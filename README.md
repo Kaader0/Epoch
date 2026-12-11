@@ -18,6 +18,8 @@ inside it (NeoForge jar-in-jar) and keeps its own mod id (`create`, `tfc`, `hbm`
 | `mods/Golem-Core/` | Library NTM and NTM Space need | Warfactory-Official/Golem-Core `main` | GPL-3.0 |
 | `mods/SuperbWarfare/` | Superb Warfare | Mercurows/SuperbWarfare `0.8.9.2-1.21` (stable; the `1.21` dev branch does not compile) | Code GPL-3.0, assets All Rights Reserved |
 | `mods/ImmersiveRailroading/` | Immersive Railroading (UMC) | TeamOpenIndustry/ImmersiveRailroading `master` | LGPL-2.1, models CC BY-NC-SA 4.0 |
+| `mods/DragonRise-Reforge/` | DragonRise:Reforge (SBW addon) | no public source: decompiled from the 1.5.1 release jar | MIT |
+| `mods/TFC-Ore-Washing/` | TFC Ore Washing | no public source: decompiled from the 1.1.7 release jar | Academic Free License 3.0 |
 | `mods/smallships/` | Small Ships (Architectury: only `neoforge/` matters) | talhanation/smallships `1.21.1` | none stated |
 
 Addons we do **not** edit (Astikor Carts TFC, TFC Aged Alcohol, TFC Support Indicator, TFC Hot or Not,
@@ -36,16 +38,14 @@ Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on 
 - Immersive Railroading is a UMC mod. Its build files were generated once with `UMCSetup.jar 1.21.1-neoforge`
   and are committed; do not run the setup again (it deletes `ImmersiveRailroadingIntegration/`). It needs
   Universal Mod Core and Track API at runtime, which `tools/build-all.sh` downloads and bundles.
+- DragonRise:Reforge and TFC Ore Washing were decompiled (Vineflower) because their authors publish no
+  source. The code builds into the same classes as the release jars, but comments and some local variable
+  names are lost. Credit their authors (listed in each `neoforge.mods.toml`) in any release.
 - Never rename a mod id. Worlds and recipes depend on them.
 - One branch per feature (`tfc-metals-in-create`), PR into `main`. Do not make branches per mod.
 - Cross-mod content (recipes, progression) goes in `epoch-core/` when possible, so the forks stay easy to diff.
 - Licenses: keep each mod's LICENSE file. Create and Superb Warfare assets are All Rights Reserved:
   ask their authors before publishing a jar that contains them.
-
-## Not set up yet
-
-- **Ore Washing TFC** and **Dragon Rise (SBW)**: they only exist as jars. Add their source here once we have it
-  (and permission from their authors if their license is not open source).
 
 ## Build everything
 
