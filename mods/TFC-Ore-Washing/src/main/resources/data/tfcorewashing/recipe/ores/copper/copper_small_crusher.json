@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"immersiveengineering"}],"type":"immersiveengineering:crusher","secondaries":[{"chance":0.2,"output":{"id":"tfcorewashing:dirty_pile_copper"}}],"result":{"id":"tfcorewashing:rocky_chunks_copper","count":2},"input":{"item":"tfc:ore/small_native_copper"},"energy":1600}

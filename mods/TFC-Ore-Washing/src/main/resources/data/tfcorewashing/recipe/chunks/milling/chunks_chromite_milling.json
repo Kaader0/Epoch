@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"create"}],"type":"create:milling","ingredients":[{"item":"tfcorewashing:chunks_chromite"}],"results":[{"id":"tfcorewashing:dirty_dust_chromite"},{"id":"tfcorewashing:dirty_pile_chromite","chance":0.15}],"processing_time":300}

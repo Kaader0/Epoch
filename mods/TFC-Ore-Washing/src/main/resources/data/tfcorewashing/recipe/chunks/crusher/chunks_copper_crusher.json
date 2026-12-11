@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"immersiveengineering"}],"type":"immersiveengineering:crusher","secondaries":[{"chance":0.2,"output":{"item":"tfcorewashing:dirty_pile_copper"}}],"result":{"id":"tfcorewashing:dirty_dust_copper"},"input":{"item":"tfcorewashing:chunks_copper"},"energy":1600}

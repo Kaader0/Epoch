@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"immersiveengineering"}],"type":"immersiveengineering:crusher","secondaries":[{"chance":0.2,"output":{"item":"tfcorewashing:dirty_pile_sulfur"}}],"result":{"id":"tfcorewashing:dirty_dust_sulfur"},"input":{"item":"tfcorewashing:chunks_sulfur"},"energy":1600}

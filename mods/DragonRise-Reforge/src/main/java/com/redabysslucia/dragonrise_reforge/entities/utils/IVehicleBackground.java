@@ -1,0 +1,35 @@
+package com.redabysslucia.dragonrise_reforge.entities.utils;
+
+import net.minecraft.resources.ResourceLocation;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.api.distmarker.OnlyIn;
+
+public interface IVehicleBackground {
+   @OnlyIn(Dist.CLIENT)
+   ResourceLocation getBackgroundTexture();
+
+   @OnlyIn(Dist.CLIENT)
+   default boolean shouldRenderBackground() {
+      return true;
+   }
+
+   @OnlyIn(Dist.CLIENT)
+   default float getBackgroundAlpha() {
+      return 1.0F;
+   }
+
+   @OnlyIn(Dist.CLIENT)
+   default boolean keepAspectRatio() {
+      return true;
+   }
+
+   @OnlyIn(Dist.CLIENT)
+   default float getBackgroundAspectRatio() {
+      return 1.0F;
+   }
+
+   @OnlyIn(Dist.CLIENT)
+   default boolean scaleByHeight() {
+      return false;
+   }
+}

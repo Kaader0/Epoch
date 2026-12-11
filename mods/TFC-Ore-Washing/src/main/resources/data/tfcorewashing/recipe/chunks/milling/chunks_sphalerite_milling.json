@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"create"}],"type":"create:milling","ingredients":[{"item":"tfcorewashing:chunks_sphalerite"}],"results":[{"id":"tfcorewashing:dirty_dust_sphalerite"},{"id":"tfcorewashing:dirty_pile_sphalerite","chance":0.15}],"processing_time":300}

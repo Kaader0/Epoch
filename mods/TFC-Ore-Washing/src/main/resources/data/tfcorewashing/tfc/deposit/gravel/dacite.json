@@ -1,0 +1,7 @@
+{
+  "ingredient": {"item": "tfc:rock/gravel/dacite"},
+  "model_stages": [
+      "tfc:item/pan/cassiterite/dacite_full","tfc:item/pan/cassiterite/dacite_half","tfc:item/pan/cassiterite/result"
+    ],
+  "loot_table": "tfcorewashing:deposit/gravel/dacite"
+}

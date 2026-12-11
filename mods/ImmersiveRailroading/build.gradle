@@ -1,0 +1,185 @@
+plugins {
+    id 'java'
+    id 'eclipse'
+    //A customized fork for better support on Cleanroom
+    id 'xyz.wagyourtail.unimined' version "1.4.18-kappa"
+    id 'com.gradleup.shadow' version "9.4.1"
+    id "maven-publish"
+    id 'xyz.wagyourtail.jvmdowngrader' version '2.0.1'
+}
+configurations {
+    umcShade
+    modImplementation.extendsFrom umcShade
+}
+
+def targetJavaVersion = JavaVersion.VERSION_21
+
+
+
+apply plugin: 'maven-publish'
+
+
+version = '1.21.1-neoforge-1.11.0'
+if (!"release".equalsIgnoreCase(System.getProperty("target"))) {
+    try {
+        version += "-" + 'git rev-parse --verify --short=7 HEAD'.execute().text.trim()
+    } catch (Exception ex) {
+        version += "-unknown"
+    }
+}
+group = "cam72cam.immersiverailroading"
+String archive_base_name = "ImmersiveRailroading"
+base.archivesName = archive_base_name
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+    options.encoding = 'UTF-8'
+}
+
+jvmdg {
+    quiet = false
+    downgradeTo = targetJavaVersion
+    //Will introduce some untraceable bugs, investigate later
+    //multiReleaseOriginal = true
+    shadeInlining = false
+    dg(configurations.umcShade, false)
+}
+
+unimined.minecraft {
+    version "1.21.1"
+
+    mappings {
+        intermediary()
+        mojmap()
+        parchment("1.21.1", "2024.11.17")
+    }
+
+    neoForge {
+        loader("216")
+    }
+
+    mods {
+        modImplementation {
+            //In case something uses named mapping in AW
+            catchAWNamespaceAssertion()
+        }
+    }
+
+    minecraftRemapper.config {
+        ignoreConflicts(true)
+    }
+
+    // Support for running in dev environment
+    def downgradeTask = tasks.register("downgrade", xyz.wagyourtail.jvmdg.gradle.task.files.DowngradeFiles) {
+        inputCollection = sourceSet.output // Only downgrade project classes
+        classpath = sourceSet.compileClasspath
+    }
+
+    def downgradedRunClasspath = {
+        def umcShadeJars = project.configurations.umcShade.files.collect { it.name.replaceFirst(/-downgraded-\d+\.jar$/, '.jar') }
+        (sourceSet.runtimeClasspath - sourceSet.output).filter { !(it.name in umcShadeJars) } +
+                downgradeTask.get().outputCollection +
+                project.files(jvmdg.getDowngradedApi(targetJavaVersion))
+    }
+
+    def devModRoot = { [project.layout.buildDirectory.dir("tmp/downgrade/main").get().asFile] + project.configurations.umcShade.files }
+
+    runs.config("client") {
+        classpath = downgradedRunClasspath()
+        environment["MOD_CLASSES"] = devModRoot().join(File.pathSeparator)
+    }
+    runs.config("server") {
+        classpath = downgradedRunClasspath()
+        environment["MOD_CLASSES"] = devModRoot().join(File.pathSeparator)
+    }
+
+    defaultRemapJar = true
+}
+
+
+repositories { maven { url = "https://teamopenindustry.cc/maven" }}
+
+dependencies {
+    implementation group: 'javax.vecmath', name: 'vecmath', version: '1.5.2'
+    modImplementation 'cam72cam.universalmodcore:UniversalModCore:1.21.1-neoforge-1.3.2-18c2ae0'
+}
+
+
+dependencies {
+    umcShade 'de.poizy:luaj-ir:3.1.1'
+}
+
+apply from: 'ImmersiveRailroadingIntegration/dependencies.gradle'
+
+jar {
+    enabled = false
+}
+
+shadowJar {
+    configurations = [project.configurations.umcShade]
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    mergeServiceFiles()
+    archiveClassifier = 'shadow'
+}
+
+remapJar {
+    inputFile = tasks.shadeDowngradedApi.archiveFile
+    dependsOn(tasks.named("shadowJar"))
+    archiveClassifier = ''
+}
+
+tasks.named("assemble") {
+    dependsOn(tasks.named("remapJar"))
+}
+
+processResources {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    inputs.property "version", project.version
+    inputs.property "mcversion", "1.21.1"
+    from(sourceSets.main.resources.srcDirs) {
+        include 'mcmod.info'
+        expand 'version':project.version, 'mcversion':"1.21.1"
+    }
+    from(sourceSets.main.resources.srcDirs) {
+        exclude 'mcmod.info'
+    }
+}
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            artifact remapJar
+            artifactId archive_base_name
+        }
+    }
+    repositories {
+        maven {
+            url "sftp://teamopenindustry.cc:22/var/www/html/maven/"
+            credentials {
+                username = "mavenci"
+                password = System.getenv("MAVENCI_PASS")
+            }
+        }
+    }
+}
+
+tasks.register('showBuildInfo') {
+    doLast {
+        String minecraftString = "1.21.1"
+        String minecraftLoader = "neoforge"
+        String umcVersionString = "1.21.1-neoforge-1.3.2-18c2ae0"
+        System.out.println("Build for MC 1.21.1 (neoforge)")
+        System.out.println("https://teamopenindustry.cc/maven/cam72cam/immersiverailroading/ImmersiveRailroading/${version}/ImmersiveRailroading-${version}.jar")
+        System.out.println("https://teamopenindustry.cc/maven/cam72cam/universalmodcore/UniversalModCore/${umcVersionString}/UniversalModCore-${umcVersionString}.jar")
+    }
+}
+
+publish.finalizedBy showBuildInfo

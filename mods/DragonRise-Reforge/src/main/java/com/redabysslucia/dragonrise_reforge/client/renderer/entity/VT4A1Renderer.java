@@ -1,0 +1,11 @@
+package com.redabysslucia.dragonrise_reforge.client.renderer.entity;
+
+import com.atsuishio.superbwarfare.client.renderer.entity.GeoVehicleRenderer;
+import com.redabysslucia.dragonrise_reforge.entities.VT4A1Entity;
+import net.minecraft.client.renderer.entity.EntityRendererProvider.Context;
+
+public class VT4A1Renderer extends GeoVehicleRenderer<VT4A1Entity> {
+   public VT4A1Renderer(Context renderManager) {
+      super(renderManager);
+   }
+}

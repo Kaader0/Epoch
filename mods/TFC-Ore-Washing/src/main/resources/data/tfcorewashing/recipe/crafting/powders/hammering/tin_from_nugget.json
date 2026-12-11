@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:not","value":{"type":"neoforge:tag_empty","tag":"c:nuggets/tin"}}],"type":"tfc:advanced_shaped_crafting","key":{"S":{"tag":"c:tools/hammer"},"K":{"tag":"c:nuggets/tin"}},"pattern":["S","K"],"remainder":{"modifiers":[{"type":"tfc:damage_crafting_remainder"}]},"result":{"count":2,"id":"tfc:powder/cassiterite"}}

@@ -1,0 +1,58 @@
+package com.redabysslucia.dragonrise_reforge.entities;
+
+import com.atsuishio.superbwarfare.Mod;
+import com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity;
+import net.minecraft.core.Direction;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec3;
+import org.jetbrains.annotations.NotNull;
+
+public class motuoEntity extends VehicleEntity {
+   public Vec3 deltaMovement0;
+
+   public motuoEntity(EntityType<motuoEntity> type, Level world) {
+      super(type, world);
+   }
+
+   public void baseTick() {
+      this.deltaMovement0 = this.getDeltaMovement();
+      super.baseTick();
+   }
+
+   public void bounceHorizontal(@NotNull Direction direction) {
+      double currentSpeed = this.deltaMovement0.length();
+      boolean isDownwardImpact = direction == Direction.DOWN;
+      if (isDownwardImpact) {
+         if (currentSpeed > 2.0) {
+            this.setDeltaMovement(this.getDeltaMovement().scale(0.3));
+         }
+
+         super.bounceHorizontal(direction);
+      } else if (currentSpeed < 0.5) {
+         super.bounceHorizontal(direction);
+      } else {
+         if (this.level() instanceof ServerLevel) {
+            for (Entity entity : this.getPassengers()) {
+               double speed = this.getDeltaMovement().length();
+               if (speed > 0.4) {
+                  entity.stopRiding();
+                  Vec3 dir = this.deltaMovement0.normalize().add(this.getUpVec(1.0F).scale(0.6));
+                  Mod.queueServerWork(1, () -> {
+                     if (entity instanceof Player player) {
+                        player.setDeltaMovement(dir.normalize().scale(speed));
+                     } else {
+                        entity.setDeltaMovement(dir.normalize().scale(speed));
+                     }
+                  });
+               }
+            }
+         }
+
+         super.bounceHorizontal(direction);
+      }
+   }
+}

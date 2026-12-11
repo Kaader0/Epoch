@@ -1,0 +1,47 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Academic Free License v3.0"
+
+[[mods]]
+modId="tfcorewashing"
+version="1.1.7"
+displayName="TFC Ore Washing"
+logoFile="logo.png"
+authors="sirRobson"
+description='''
+Ore washing system using sluices from TerraFirmaCraft.'''
+
+[[dependencies.tfcorewashing]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.176,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tfcorewashing]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tfcorewashing]]
+    modId="tfc"
+    type="required"
+    versionRange="[4.0.5-beta,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tfcorewashing]]
+    modId="tfc_ie_addon"
+    type="optional"
+    versionRange="[2.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tfcorewashing]]
+    modId="firmalife"
+    type="optional"
+    versionRange="[3.0.0,)"
+    ordering="AFTER"
+    side="BOTH"

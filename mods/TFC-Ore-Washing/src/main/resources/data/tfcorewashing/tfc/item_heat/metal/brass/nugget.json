@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:not","value":{"type":"neoforge:tag_empty","tag":"c:nuggets/brass"}}],"ingredient":{"tag":"c:nuggets/brass"},"heat_capacity":1.143,"forging_temperature":558,"welding_temperature":744}

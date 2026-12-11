@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"firmalife"}],"type":"tfc:advanced_shapeless_crafting","primary_ingredient":{"tag":"c:tools/hammer"},"remainder":{"modifiers":[{"type":"tfc:damage_crafting_remainder"}]},"ingredients":[{"item":"firmalife:ore/poor_chromite"},{"tag":"c:tools/hammer"}],"result":{"id":"tfcorewashing:rocky_chunks_chromite","count":3}}

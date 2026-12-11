@@ -1,0 +1,41 @@
+// DragonRise:Reforge 1.5.1 by red_abyss_lucia and team (MIT), decompiled from the release jar with Vineflower
+// because no source is published. It is a Superb Warfare addon and compiles against our SBW build.
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+version = '1.5.1-release'
+group = 'com.redabysslucia'
+base { archivesName = 'dragonrise_reforge' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }
+    maven { url = 'https://jitpack.io'; content { includeGroup 'com.github.mcmodderanchor' } }
+    maven { url = 'https://api.modrinth.com/maven'; content { includeGroup 'maven.modrinth' } }
+}
+
+neoForge {
+    version = '21.1.268'
+    mods { dragonrise_reforge { sourceSet(sourceSets.main) } }
+}
+
+dependencies {
+    // Build ../SuperbWarfare first (tools/build-all.sh does).
+    compileOnly fileTree('../SuperbWarfare/build/libs') { include 'superbwarfare-*.jar' }
+    compileOnly 'software.bernie.geckolib:geckolib-neoforge-1.21.1:4.7.5'
+    compileOnly 'com.github.mcmodderanchor:simplebedrockmodel:2.5.1.1-neoforge-mc1.21.1'
+    compileOnly('com.maydaymemory:mae:1.1.2') {
+        exclude group: 'com.google.code.findbugs', module: 'jsr305'
+        exclude group: 'it.unimi.dsi', module: 'fastutil'
+        exclude group: 'org.joml', module: 'joml'
+    }
+    // Optional dynamic-light compat; only used when those mods are installed.
+    compileOnly 'maven.modrinth:sodium-dynamic-lights:neoforge-1.21.1-1.0.10'
+    compileOnly 'maven.modrinth:sodium:mc1.21.1-0.6.13-neoforge'
+    compileOnly 'maven.modrinth:lambdynamiclights:4.8.12+1.21.1'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

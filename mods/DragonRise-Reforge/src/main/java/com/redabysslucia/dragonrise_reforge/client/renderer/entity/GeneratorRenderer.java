@@ -1,0 +1,11 @@
+package com.redabysslucia.dragonrise_reforge.client.renderer.entity;
+
+import com.atsuishio.superbwarfare.client.renderer.entity.GeoVehicleRenderer;
+import com.redabysslucia.dragonrise_reforge.entities.GeneratorEntity;
+import net.minecraft.client.renderer.entity.EntityRendererProvider.Context;
+
+public class GeneratorRenderer extends GeoVehicleRenderer<GeneratorEntity> {
+   public GeneratorRenderer(Context context) {
+      super(context);
+   }
+}

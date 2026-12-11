@@ -18,6 +18,8 @@ inside it (NeoForge jar-in-jar) and keeps its own mod id (`create`, `tfc`, `hbm`
 | `mods/Golem-Core/` | Library NTM and NTM Space need | Warfactory-Official/Golem-Core `main` | GPL-3.0 |
 | `mods/SuperbWarfare/` | Superb Warfare | Mercurows/SuperbWarfare `0.8.9.2-1.21` (stable; the `1.21` dev branch does not compile) | Code GPL-3.0, assets All Rights Reserved |
 | `mods/ImmersiveRailroading/` | Immersive Railroading (UMC) | TeamOpenIndustry/ImmersiveRailroading `master` | LGPL-2.1, models CC BY-NC-SA 4.0 |
+| `mods/DragonRise-Reforge/` | DragonRise:Reforge (SBW addon) | no public source: decompiled from the 1.5.1 release jar | MIT |
+| `mods/TFC-Ore-Washing/` | TFC Ore Washing | no public source: decompiled from the 1.1.7 release jar | Academic Free License 3.0 |
 | `mods/smallships/` | Small Ships (Architectury: only `neoforge/` matters) | talhanation/smallships `1.21.1` | none stated |
 
 Addons we do **not** edit (Astikor Carts TFC, TFC Aged Alcohol, TFC Support Indicator, TFC Hot or Not,
@@ -33,19 +35,35 @@ Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on 
   they are trimmed to the `1.21.1-neoforge` node. Build them with `./gradlew :1.21.1-neoforge:build`.
 - NTM and NTM Space recipe tables are committed as JSON in `mods/NTM-Continuum*/generated-data/pack/`.
   Upstream generates them from `src/recipes` on Minecraft 26.1, which we do not build. Edit the JSON directly.
+- Immersive Railroading is a UMC mod. Its build files were generated once with `UMCSetup.jar 1.21.1-neoforge`
+  and are committed; do not run the setup again (it deletes `ImmersiveRailroadingIntegration/`). It needs
+  Universal Mod Core and Track API at runtime, which `tools/build-all.sh` downloads and bundles.
+- DragonRise:Reforge and TFC Ore Washing were decompiled (Vineflower) because their authors publish no
+  source. The code builds into the same classes as the release jars, but comments and some local variable
+  names are lost. Credit their authors (listed in each `neoforge.mods.toml`) in any release.
 - Never rename a mod id. Worlds and recipes depend on them.
 - One branch per feature (`tfc-metals-in-create`), PR into `main`. Do not make branches per mod.
 - Cross-mod content (recipes, progression) goes in `epoch-core/` when possible, so the forks stay easy to diff.
 - Licenses: keep each mod's LICENSE file. Create and Superb Warfare assets are All Rights Reserved:
   ask their authors before publishing a jar that contains them.
 
-## Not set up yet
+## Set up IntelliJ and test in game
 
-- **Immersive Railroading**: its source is in `mods/ImmersiveRailroading`, but it must be generated once for
-  1.21.1 NeoForge before it builds. Run `java -jar UMCSetup.jar 1.21.1-neoforge` inside that folder, commit the
-  generated build files, then add it to `tools/build-all.sh`.
-- **Ore Washing TFC** and **Dragon Rise (SBW)**: they only exist as jars. Add their source here once we have it
-  (and permission from their authors if their license is not open source).
+1. Install [IntelliJ IDEA](https://www.jetbrains.com/idea/) and [Git for Windows](https://git-scm.com/) (it brings Git Bash).
+2. In IntelliJ: **File > New > Project from Version Control**, URL `https://github.com/Kaader0/Epoch`.
+3. **File > Project Structure > SDK**: download or pick a **JDK 21** (any vendor).
+4. IntelliJ links epoch-core and every mod as Gradle projects by itself (from `.idea/gradle.xml`). The first
+   sync takes a while: it downloads Minecraft and every mod's libraries.
+5. Put the addon jars in `addons/`. **Patchouli** is required (TFC needs it):
+   [Patchouli-1.21.1-93-NEOFORGE.jar](https://modrinth.com/mod/patchouli). Others (Astikor Carts TFC, Corpse, ...) as we add them.
+6. Pick **Epoch Client** in the run menu (top right) and press Run, or the bug icon to debug.
+
+**Epoch Client** rebuilds only the mods you changed, copies every mod and addon into `epoch-core/run/mods`, starts
+NeoForge 1.21.1 and goes straight into the creative world **Epoch Test**, without the title screen. Delete
+`epoch-core/run/saves/Epoch Test` to start over with a new world. Outside IntelliJ, double-click `launch_epoch.bat`.
+
+Push your work from **Git > Commit** (Ctrl+K), then **Git > Push** (Ctrl+Shift+K). Use one branch per feature
+(**Git > New Branch**) and open a pull request on GitHub.
 
 ## Build everything
 
@@ -54,6 +72,7 @@ Needs JDK 21 (`JAVA_HOME`). From the repo root:
 ```
 tools/build-all.sh                # every mod, then epoch-core
 tools/build-all.sh Create         # one mod, then epoch-core
+tools/build-all.sh --changed      # only the mods that changed since their last build (no epoch-core)
 ```
 
 Each mod's jar is copied to `build/mods/`, and `epoch-core` nests all of them into its jar.
