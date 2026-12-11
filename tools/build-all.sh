@@ -42,6 +42,8 @@ MODS=(
 
 # Libraries a mod needs at runtime that are not in its own jar: name | URL.
 LIBS=(
+  # GemRender (NTM's fast machine renderer) also brings the Flywheel that Create runs on; see mods/Create/build.gradle.
+  "GemRender|https://cursemaven.com/curse/maven/gemrender-1735539/10182064/gemrender-1735539-10182064.jar"
   "KotlinForForge|https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar"   # SuperbWarfare is Kotlin
   # Immersive Railroading runs on Universal Mod Core and Track API (versions from its build.gradle).
   "UniversalModCore|https://teamopenindustry.cc/maven/cam72cam/universalmodcore/UniversalModCore/1.21.1-neoforge-1.3.2-18c2ae0/UniversalModCore-1.21.1-neoforge-1.3.2-18c2ae0.jar"

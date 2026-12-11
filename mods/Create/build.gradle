@@ -133,7 +133,9 @@ dependencies {
     jarJar(api("com.tterrag.registrate:Registrate:$registrate_version"))
 
     compileOnlyApi("dev.engine-room.flywheel:flywheel-neoforge-api-$minecraft_version:$flywheel_version")
-    jarJar(runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-$minecraft_version:$flywheel_version") {
+    // Epoch: Flywheel comes from GemRender (bundled by epoch-core), whose Flywheel 1.0.6 fork it needs. Nesting
+    // the official 1.0.7 here would win NeoForge's version pick and crash GemRender.
+    (runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-$minecraft_version:$flywheel_version") {
         version {
             strictly "[${flywheel_version},2.0)"
             prefer flywheel_version

@@ -240,8 +240,8 @@ var closeOldClient = tasks.register("closeOldClient", Exec) {
     group = "epoch"
     onlyIf { System.getProperty("os.name").startsWith("Windows") }
     commandLine "powershell", "-NoProfile", "-Command",
-        "Get-CimInstance Win32_Process -Filter \"name='java.exe' or name='javaw.exe'\" | " +
-        "Where-Object { \$_.CommandLine -like '*${projectDir.path}*clientRunVmArgs*' } | " +
+        "Get-CimInstance Win32_Process | " +
+        "Where-Object { \$_.Name -like 'java*' -and \$_.CommandLine -like '*${projectDir.path}*clientRunVmArgs*' } | " +
         "ForEach-Object { Stop-Process -Id \$_.ProcessId -Force }"
 }
 
