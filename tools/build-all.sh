@@ -18,8 +18,14 @@ MODS=(
   "NTM-Continuum-Space|mods/NTM-Continuum-Space|:1.21.1-neoforge:build|versions/1.21.1-neoforge/build/libs"
   "SuperbWarfare|mods/SuperbWarfare|build|build/libs"
   "smallships|mods/smallships|:neoforge:build|neoforge/build/libs"
-  # ponytail: Immersive Railroading needs `java -jar UMCSetup.jar 1.21.1-neoforge` run once in its folder
-  # (generates its build.gradle) before it can be added here.
+  "ImmersiveRailroading|mods/ImmersiveRailroading|build|build/libs"
+)
+
+# Libraries a mod needs at runtime that are not in its own jar: name | URL.
+LIBS=(
+  # Immersive Railroading runs on Universal Mod Core and Track API (versions from its build.gradle).
+  "UniversalModCore|https://teamopenindustry.cc/maven/cam72cam/universalmodcore/UniversalModCore/1.21.1-neoforge-1.3.2-18c2ae0/UniversalModCore-1.21.1-neoforge-1.3.2-18c2ae0.jar"
+  "TrackAPI|https://teamopenindustry.cc/maven/trackapi/TrackAPI/1.21.1-neoforge-1.3/TrackAPI-1.21.1-neoforge-1.3.jar"
 )
 
 for entry in "${MODS[@]}"; do
@@ -27,14 +33,17 @@ for entry in "${MODS[@]}"; do
   if [ $# -gt 0 ] && [[ " $* " != *" $name "* ]]; then continue; fi
   echo "=== $name"
   (cd "$dir" && ./gradlew "$task" -x test --console=plain)
-  # The mod jar is the one without a classifier (-sources, -dev, -api, ...).
-  jars=$(find "$dir/$libs" -maxdepth 1 -name '*.jar' ! -name '*-sources.jar' ! -name '*-dev*.jar' ! -name '*-api.jar' ! -name '*-javadoc.jar' ! -name '*-slim.jar')
-  if [ "$(echo "$jars" | grep -c .)" -ne 1 ]; then
-    echo "Expected one jar in $dir/$libs, found: $jars" >&2
-    exit 1
-  fi
-  cp "$jars" "$OUT/$name.jar"
+  # The mod jar is the newest one without a classifier (-sources, -dev, -api, -shadow, ...).
+  jar=$(ls -t "$dir/$libs"/*.jar | grep -vE -- '-(sources|dev[a-z-]*|api|javadoc|slim|shadow|downgraded[a-z-]*)\.jar$' | head -1)
+  cp "$jar" "$OUT/$name.jar"
 done
+
+if [ $# -eq 0 ]; then
+  for entry in "${LIBS[@]}"; do
+    IFS='|' read -r name url <<<"$entry"
+    [ -f "$OUT/$name.jar" ] || curl -fsSL -o "$OUT/$name.jar" "$url"
+  done
+fi
 
 echo "=== epoch-core"
 (cd epoch-core && ./gradlew build --console=plain)
