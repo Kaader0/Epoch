@@ -27,19 +27,6 @@ build/
 ## ForgeGradle
 run/
 
-## Projects
-TrackAPI/
-ImmersiveRailroadingIntegration/
-UniversalModCore/
-
-## Generated
-build.gradle
-settings.gradle
-UMC.md
-gradle/wrapper/gradle-wrapper.properties
-src/main/java/cam72cam/immersiverailroading/Mod.java
-src/main/resources/mcmod.info
-src/main/resources/META-INF/neoforge.mods.toml
-src/main/resources/META-INF/mods.toml
-src/main/resources/pack.mcmeta
+## Epoch: the files UMCSetup.jar generates for 1.21.1-neoforge (build.gradle, settings.gradle, Mod.java,
+## neoforge.mods.toml, ...) and ImmersiveRailroadingIntegration/ are committed, so nobody has to run the setup.
 /bin/

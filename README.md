@@ -33,6 +33,9 @@ Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on 
   they are trimmed to the `1.21.1-neoforge` node. Build them with `./gradlew :1.21.1-neoforge:build`.
 - NTM and NTM Space recipe tables are committed as JSON in `mods/NTM-Continuum*/generated-data/pack/`.
   Upstream generates them from `src/recipes` on Minecraft 26.1, which we do not build. Edit the JSON directly.
+- Immersive Railroading is a UMC mod. Its build files were generated once with `UMCSetup.jar 1.21.1-neoforge`
+  and are committed; do not run the setup again (it deletes `ImmersiveRailroadingIntegration/`). It needs
+  Universal Mod Core and Track API at runtime, which `tools/build-all.sh` downloads and bundles.
 - Never rename a mod id. Worlds and recipes depend on them.
 - One branch per feature (`tfc-metals-in-create`), PR into `main`. Do not make branches per mod.
 - Cross-mod content (recipes, progression) goes in `epoch-core/` when possible, so the forks stay easy to diff.
@@ -41,9 +44,6 @@ Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on 
 
 ## Not set up yet
 
-- **Immersive Railroading**: its source is in `mods/ImmersiveRailroading`, but it must be generated once for
-  1.21.1 NeoForge before it builds. Run `java -jar UMCSetup.jar 1.21.1-neoforge` inside that folder, commit the
-  generated build files, then add it to `tools/build-all.sh`.
 - **Ore Washing TFC** and **Dragon Rise (SBW)**: they only exist as jars. Add their source here once we have it
   (and permission from their authors if their license is not open source).
 
