@@ -1,0 +1,67 @@
+{
+  "SlotIcon": "superbwarfare:textures/item/ql_1031_icon.png",
+  "Description": [
+    {
+      "Text": "Component#des.superbwarfare.ql_1031",
+      "Color": "0xAAAAAA",
+      "Italic": true
+    }
+  ],
+  "FlareSize": 2,
+  "HasSmoke": true,
+  "MuzzleFx": {
+    "Trigger": "shot",
+    "Flash": { "Length": 0.85, "Duration": 0.041 },
+    "Smoke": { "TailCount": 1 },
+    "Sparks": { "Probability": 0.1, "MaxCount": 2 }
+  },
+  "Smoke": {
+    "Size": 0.01,
+    "Growth": 1.5,
+    "Lifetime": 0.2,
+    "Speed": 5,
+    "Count": 2,
+    "Opacity": 0.35,
+    "Drag": 10,
+    "RandomSize": 0.2,
+    "RandomGrowth": 0.2,
+    "RandomLifetime": 0.05,
+    "RandomSpeed": 0.2,
+    "RandomOpacity": 0.05
+  },
+  "Animation": {
+    "Idle": "animation.ql_1031.idle",
+    "Fire": "animation.ql_1031.fire",
+    "Edit": "animation.ql_1031.edit",
+    "Melee": "animation.ql_1031.hit",
+    "Charge": "animation.ql_1031.charge"
+  },
+  "ShootRecoil": {
+    "Offset": [0.7, 1.0, 0.5],
+    "Rotation": [0.2, 0.2, 0.5],
+    "ZoomRate": 0.5,
+    "Speed": 1.0
+  },
+  "Model": {
+    "Animation": "superbwarfare:animations/bedrock/gun/ql_1031.animation.json",
+    "Model": "superbwarfare:models/bedrock/gun/ql_1031.geo.json",
+    "Texture": "superbwarfare:textures/bedrock/gun/ql_1031.png"
+  },
+  "TextShow": [
+    {
+      "Bone": "heat_count_text",
+      "Scale": 0.002,
+      "Align": "Center",
+      "ColorMode": "Switch",
+      "Color": {
+        "Default": "FFFFFF",
+        "80": "FF0000"
+      },
+      "Shadow": false,
+      "Text": "%heat%"
+    }
+  ],
+  "Script": "superbwarfare:scripts/guns/ql_1031.js",
+  "ChargeSound": "superbwarfare:ql_1031_charge",
+  "DischargeSound": "superbwarfare:ql_1031_discharge"
+}
