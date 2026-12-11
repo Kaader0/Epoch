@@ -47,6 +47,23 @@ Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on 
 - Licenses: keep each mod's LICENSE file. Create and Superb Warfare assets are All Rights Reserved:
   ask their authors before publishing a jar that contains them.
 
+## Set up IntelliJ and test in game
+
+1. Install [IntelliJ IDEA](https://www.jetbrains.com/idea/) and [Git for Windows](https://git-scm.com/) (it brings Git Bash).
+2. In IntelliJ: **File > New > Project from Version Control**, URL `https://github.com/Kaader0/Epoch`.
+3. **File > Project Structure > SDK**: download or pick a **JDK 21** (any vendor).
+4. IntelliJ links epoch-core and every mod as Gradle projects by itself (from `.idea/gradle.xml`). The first
+   sync takes a while: it downloads Minecraft and every mod's libraries.
+5. Put the addon jars (Patchouli, Astikor Carts TFC, Corpse, ...) in `addons/`.
+6. Pick **Epoch Client** in the run menu (top right) and press Run, or the bug icon to debug.
+
+**Epoch Client** rebuilds only the mods you changed, copies every mod and addon into `epoch-core/run/mods`, starts
+NeoForge 1.21.1 and goes straight into the creative world **Epoch Test**, without the title screen. Delete
+`epoch-core/run/saves/Epoch Test` to start over with a new world. Outside IntelliJ, double-click `launch_epoch.bat`.
+
+Push your work from **Git > Commit** (Ctrl+K), then **Git > Push** (Ctrl+Shift+K). Use one branch per feature
+(**Git > New Branch**) and open a pull request on GitHub.
+
 ## Build everything
 
 Needs JDK 21 (`JAVA_HOME`). From the repo root:
@@ -54,6 +71,7 @@ Needs JDK 21 (`JAVA_HOME`). From the repo root:
 ```
 tools/build-all.sh                # every mod, then epoch-core
 tools/build-all.sh Create         # one mod, then epoch-core
+tools/build-all.sh --changed      # only the mods that changed since their last build (no epoch-core)
 ```
 
 Each mod's jar is copied to `build/mods/`, and `epoch-core` nests all of them into its jar.

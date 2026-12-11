@@ -27,6 +27,7 @@ public class Dragonrise_reforge {
    public Dragonrise_reforge(IEventBus bus, ModContainer modContainer) {
       ModItems.register(bus);
       ModEntities.REGISTRY.register(bus);
+      bus.addListener(ModEntities::registerAttributes); // Epoch: missing in the 1.5.1 release, so terrorists had no attributes
       ModTabs.TABS.register(bus);
       ModSounds.REGISTRY.register(bus);
       ModRecipeSerializers.REGISTRY.register(bus);

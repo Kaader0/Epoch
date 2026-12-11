@@ -42,11 +42,12 @@ displayName="${mod_name}" #mandatory
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-#authors=""
+authors="Emperor808, Fimigon"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+Epoch takes you from the stone age to the nuclear and space age, in one pack of
+TerraFirmaCraft, Create, HBM's Nuclear Tech, Superb Warfare and more, tied together.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.

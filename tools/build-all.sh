@@ -2,12 +2,29 @@
 # Builds every mod in mods/ with its own Gradle wrapper, copies each jar to build/mods/<name>.jar,
 # then builds epoch-core, which nests all of them into one jar (epoch-core/build/libs).
 #
-#   tools/build-all.sh               every mod
-#   tools/build-all.sh Create smallships   only these (jars already in build/mods are kept)
+#   tools/build-all.sh                      every mod, then epoch-core
+#   tools/build-all.sh Create smallships    only these, then epoch-core (other jars in build/mods are kept)
+#   tools/build-all.sh --changed            only mods with files newer than their jar; no epoch-core
+#                                           (what the "Epoch Client" run uses before launching)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 OUT="$PWD/build/mods"
 mkdir -p "$OUT"
+
+CHANGED=0
+if [ "${1:-}" = "--changed" ]; then CHANGED=1; shift; fi
+
+# Fingerprint of a mod folder's current files (committed or not), via a private git index kept in build/mods.
+# git only re-reads files whose size or time changed, so this takes about a second.
+stamp() {
+  GIT_INDEX_FILE="$OUT/.git-index" git -c core.safecrlf=false add -A -- "$1" 2>/dev/null && GIT_INDEX_FILE="$OUT/.git-index" git write-tree --prefix="$1/"
+}
+# True when the mod has no jar yet, or its files changed since that jar was built.
+# ponytail: a mod is not rebuilt when only a library it compiles against changed (Golem Core for NTM,
+# SuperbWarfare for DragonRise); build it by name for that.
+changed() {
+  [ ! -f "$OUT/$1.jar" ] || [ "$(cat "$OUT/$1.stamp" 2>/dev/null)" != "$(stamp "$2")" ]
+}
 
 # name | folder | gradle task | folder holding the built jar
 MODS=(
@@ -25,6 +42,7 @@ MODS=(
 
 # Libraries a mod needs at runtime that are not in its own jar: name | URL.
 LIBS=(
+  "KotlinForForge|https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar"   # SuperbWarfare is Kotlin
   # Immersive Railroading runs on Universal Mod Core and Track API (versions from its build.gradle).
   "UniversalModCore|https://teamopenindustry.cc/maven/cam72cam/universalmodcore/UniversalModCore/1.21.1-neoforge-1.3.2-18c2ae0/UniversalModCore-1.21.1-neoforge-1.3.2-18c2ae0.jar"
   "TrackAPI|https://teamopenindustry.cc/maven/trackapi/TrackAPI/1.21.1-neoforge-1.3/TrackAPI-1.21.1-neoforge-1.3.jar"
@@ -33,19 +51,20 @@ LIBS=(
 for entry in "${MODS[@]}"; do
   IFS='|' read -r name dir task libs <<<"$entry"
   if [ $# -gt 0 ] && [[ " $* " != *" $name "* ]]; then continue; fi
+  if [ $CHANGED = 1 ] && ! changed "$name" "$dir"; then continue; fi
   echo "=== $name"
   (cd "$dir" && ./gradlew "$task" -x test --console=plain)
   # The mod jar is the newest one without a classifier (-sources, -dev, -api, -shadow, ...).
   jar=$(ls -t "$dir/$libs"/*.jar | grep -vE -- '-(sources|dev[a-z-]*|api|javadoc|slim|shadow|downgraded[a-z-]*)\.jar$' | head -1)
   cp "$jar" "$OUT/$name.jar"
+  stamp "$dir" > "$OUT/$name.stamp"
 done
 
-if [ $# -eq 0 ]; then
-  for entry in "${LIBS[@]}"; do
-    IFS='|' read -r name url <<<"$entry"
-    [ -f "$OUT/$name.jar" ] || curl -fsSL -o "$OUT/$name.jar" "$url"
-  done
-fi
+for entry in "${LIBS[@]}"; do
+  IFS='|' read -r name url <<<"$entry"
+  [ -f "$OUT/$name.jar" ] || curl -fsSL -o "$OUT/$name.jar" "$url"
+done
+[ $CHANGED = 1 ] && exit 0
 
 echo "=== epoch-core"
 (cd epoch-core && ./gradlew build --console=plain)

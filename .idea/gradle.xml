@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <list>
+        <GradleProjectSettings>
+          <option name="externalProjectPath" value="$PROJECT_DIR$/epoch-core" />
+        </GradleProjectSettings>
+        <GradleProjectSettings>
+          <option name="externalProjectPath" value="$PROJECT_DIR$/mods/Create" />
+        </GradleProjectSettings>
+        <GradleProjectSettings>
+          <option name="externalProjectPath" value="$PROJECT_DIR$/mods/TerraFirmaCraft" />
+        </GradleProjectSettings>
+        <GradleProjectSettings>
+          <option name="externalProjectPath" value="$PROJECT_DIR$/mods/NTM-Continuum-Space" />
+        </GradleProjectSettings>
+        <GradleProjectSettings>
+          <option name="externalProjectPath" value="$PROJECT_DIR$/mods/SuperbWarfare" />
+        </GradleProjectSettings>
+        <GradleProjectSettings>
+          <option name="externalProjectPath" value="$PROJECT_DIR$/mods/DragonRise-Reforge" />
+        </GradleProjectSettings>
+        <GradleProjectSettings>
+          <option name="externalProjectPath" value="$PROJECT_DIR$/mods/TFC-Ore-Washing" />
+        </GradleProjectSettings>
+        <GradleProjectSettings>
+          <option name="externalProjectPath" value="$PROJECT_DIR$/mods/smallships" />
+        </GradleProjectSettings>
+        <GradleProjectSettings>
+          <option name="externalProjectPath" value="$PROJECT_DIR$/mods/ImmersiveRailroading" />
+        </GradleProjectSettings>
+      </list>
+    </option>
+  </component>
+</project>
