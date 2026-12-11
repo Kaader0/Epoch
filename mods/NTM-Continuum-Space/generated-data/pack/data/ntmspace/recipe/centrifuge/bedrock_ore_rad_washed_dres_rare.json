@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_dres_rare"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_strontium",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_dres_rare"
+  ],
+  "order": 614
+}

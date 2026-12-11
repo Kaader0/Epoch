@@ -1,0 +1,9 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "ntmspace:nuclear_waste_short_tiny_berkelium247",
+  "output": "ntmspace:nuclear_waste_short_depleted_tiny_berkelium247",
+  "decay": "short",
+  "divisor": 10,
+  "liquid": 35,
+  "gas": 100
+}

@@ -1,0 +1,30 @@
+{
+  "type": "hbm:supercomputer",
+  "name": "com.processorbit_helium",
+  "input_items": [
+    {
+      "ingredient": "hbm:drive_disk_orbitdata"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:helium4",
+      "amount": 16000
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:drive_disk_orbitdata_processed",
+        "weight": 50
+      },
+      {
+        "data": "hbm:drive_disk_broken",
+        "weight": 50
+      }
+    ]
+  ],
+  "duration": 6000,
+  "power": 10000,
+  "order": 11
+}

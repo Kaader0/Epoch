@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1,
+  "output": "hbm:anvil_schrabidate",
+  "left": {
+    "ingredient": "hbm:anvil_lead"
+  },
+  "right": {
+    "ingredient": "#c:ingots/schrabidate",
+    "count": 10
+  },
+  "order": 15
+}

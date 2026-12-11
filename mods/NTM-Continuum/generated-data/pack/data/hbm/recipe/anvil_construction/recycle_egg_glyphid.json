@@ -1,0 +1,28 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:egg_glyphid"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:glyphid_meat",
+      "count": 2
+    },
+    {
+      "id": "hbm:glyphid_meat",
+      "chance": 0.5
+    },
+    {
+      "id": "minecraft:bone",
+      "chance": 0.75
+    },
+    {
+      "id": "minecraft:experience_bottle",
+      "chance": 0.5
+    }
+  ],
+  "tier": 1,
+  "order": 267
+}

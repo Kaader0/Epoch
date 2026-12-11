@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:bitumen",
+  "amount": 100,
+  "output": "hbm:oil_tar_crude"
+}

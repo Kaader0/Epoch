@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:stamp_iron_flat"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:stamp_iron_circuit"
+    }
+  ],
+  "tier": 1,
+  "order": 170
+}

@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.vinyl.0",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:pvc_log"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:radiosolvent",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:vinyl",
+      "amount": 1000
+    }
+  ],
+  "duration": 20,
+  "order": 48
+}

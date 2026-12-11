@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:gems/coal",
+  "output": "hbm:ingot_graphite",
+  "order": 28
+}

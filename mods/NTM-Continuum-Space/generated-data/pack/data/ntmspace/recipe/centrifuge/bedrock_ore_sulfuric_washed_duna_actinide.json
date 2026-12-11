@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_duna_actinide"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_ra226",
+      "count": 9
+    },
+    "ntmspace:bedrock_ore_crumbs_duna_actinide"
+  ],
+  "order": 447
+}

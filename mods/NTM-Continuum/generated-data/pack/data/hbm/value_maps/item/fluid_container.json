@@ -1,0 +1,102 @@
+{
+  "values": {
+    "minecraft:water_bucket": {
+      "fluid": "minecraft:water",
+      "amount": 1000,
+      "empty": "minecraft:bucket"
+    },
+    "minecraft:lava_bucket": {
+      "fluid": "minecraft:lava",
+      "amount": 1000,
+      "empty": "minecraft:bucket"
+    },
+    "hbm:bucket_mud": {
+      "fluid": "hbm:watz",
+      "amount": 1000,
+      "empty": "minecraft:bucket"
+    },
+    "hbm:bucket_schrabidic_acid": {
+      "fluid": "hbm:schrabidic",
+      "amount": 1000,
+      "empty": "minecraft:bucket"
+    },
+    "hbm:bucket_sulfuric_acid": {
+      "fluid": "hbm:sulfuric_acid",
+      "amount": 1000,
+      "empty": "minecraft:bucket"
+    },
+    "hbm:red_barrel": {
+      "fluid": "hbm:diesel",
+      "amount": 10000,
+      "empty": "hbm:tank_steel"
+    },
+    "hbm:pink_barrel": {
+      "fluid": "hbm:kerosene",
+      "amount": 10000,
+      "empty": "hbm:tank_steel"
+    },
+    "hbm:lox_barrel": {
+      "fluid": "hbm:oxygen",
+      "amount": 10000,
+      "empty": "hbm:tank_steel"
+    },
+    "hbm:ore_oil": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "hbm:ore_gneiss_gas": {
+      "fluid": "hbm:petroleum",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "hbm:bottle_mercury": {
+      "fluid": "hbm:mercury",
+      "amount": 1000,
+      "empty": "minecraft:glass_bottle"
+    },
+    "hbm:nugget_mercury": {
+      "fluid": "hbm:mercury",
+      "amount": 125
+    },
+    "hbm:rod_zirnox_tritium": {
+      "fluid": "hbm:tritium",
+      "amount": 2000,
+      "empty": "hbm:rod_zirnox_empty"
+    },
+    "hbm:particle_hydrogen": {
+      "fluid": "hbm:hydrogen",
+      "amount": 1000,
+      "empty": "hbm:particle_empty"
+    },
+    "hbm:particle_amat": {
+      "fluid": "hbm:amat",
+      "amount": 1000,
+      "empty": "hbm:particle_empty"
+    },
+    "hbm:particle_aschrab": {
+      "fluid": "hbm:aschrab",
+      "amount": 1000,
+      "empty": "hbm:particle_empty"
+    },
+    "hbm:iv_blood": {
+      "fluid": "hbm:blood",
+      "amount": 100,
+      "empty": "hbm:iv_empty"
+    },
+    "hbm:iv_xp": {
+      "fluid": "hbm:xpjuice",
+      "amount": 100,
+      "empty": "hbm:iv_xp_empty"
+    },
+    "minecraft:experience_bottle": {
+      "fluid": "hbm:xpjuice",
+      "amount": 100,
+      "empty": "minecraft:glass_bottle"
+    },
+    "hbm:can_mug": {
+      "fluid": "hbm:mug",
+      "amount": 100,
+      "empty": "hbm:can_empty"
+    }
+  }
+}

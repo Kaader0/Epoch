@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:meteor_brick_chiseled",
+  "output": "hbm:powder_meteorite"
+}

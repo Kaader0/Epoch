@@ -1,0 +1,30 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.pilethorium",
+  "input_items": [
+    {
+      "ingredient": "hbm:pile_rod_mk2_thorium_fuel"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:sulfuric_acid",
+      "amount": 100
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:billet_thorium_fuel",
+      "count": 2
+    },
+    "hbm:billet_nuclear_waste"
+  ],
+  "duration": 40,
+  "power": 100,
+  "icon": {
+    "id": "hbm:pile_rod_mk2_thorium_fuel"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.pile",
+  "order": 5
+}

@@ -16,7 +16,7 @@
 // authored file is left in a generated folder (it would be merged with or override the generated rows); fewer means rows
 // never reached this node. Logs "generatedData: packed N generated file(s) in M folder(s)".
 
-val generatedDataGenerator = findProperty("golem.build.generatedData.generator")?.toString() ?: ":1.21.1-neoforge:runGenerateData" // Epoch: only the 1.21.1 NeoForge node exists
+val generatedDataGenerator = findProperty("golem.build.generatedData.generator")?.toString() ?: ":26.1-neoforge:runGenerateData"
 val generatedDataRoot = findProperty("golem.build.generatedData.root")?.toString()?.let {
     rootProject.layout.projectDirectory.dir(it)
 } ?: rootProject.layout.buildDirectory.dir("generated/data").get()
@@ -68,7 +68,8 @@ fun generatedTagValues(file: File): List<Any> {
 }
 
 tasks.named<ProcessResources>("processResources") {
-    dependsOn(generatedDataGenerator)
+    // Epoch: "none" uses the committed pack in golem.build.generatedData.root without running a generator.
+    if (generatedDataGenerator != "none") dependsOn(generatedDataGenerator)
     from(generatedDataRoot.dir("pack"))
     from(generatedTagsMerged)
     // the authored copy is first in the copy order, so EXCLUDE keeps it; doFirst has refused any overlap unless allowed

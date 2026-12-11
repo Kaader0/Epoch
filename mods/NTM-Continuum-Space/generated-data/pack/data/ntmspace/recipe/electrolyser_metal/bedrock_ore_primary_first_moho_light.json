@@ -1,0 +1,19 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_moho_light",
+  "molten": [
+    {
+      "material": "slag",
+      "amount": 144
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:bedrock_ore_fragment_ilmenite",
+      "count": 64
+    },
+    "ntmspace:bedrock_ore_crumbs_moho_light"
+  ],
+  "duration": 20,
+  "order": 76
+}

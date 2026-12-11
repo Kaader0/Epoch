@@ -1,0 +1,45 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:circuit_bismoid",
+  "duration": 400,
+  "consumption": 10000,
+  "fluid": {
+    "type": "hbm:solvent",
+    "amount": 1000
+  },
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_chip_bismoid",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 8
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:circuit_pcb",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 2
+    }
+  ],
+  "solder": [
+    {
+      "material": "lead",
+      "shape": "wire",
+      "count": 12
+    }
+  ],
+  "requires": [
+    "lbsm_simple_crafting"
+  ],
+  "order": 6
+}

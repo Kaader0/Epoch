@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_g12_bp_slug",
+    "count": 6
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/lead"
+    },
+    "",
+    "",
+    {
+      "ingredient": "minecraft:gunpowder"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_shotshell"
+    },
+    ""
+  ],
+  "order": 43
+}

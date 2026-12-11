@@ -1,0 +1,27 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.chlorocalcite_mix.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_flux"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:chlorocalcite_solution",
+      "amount": 500
+    },
+    {
+      "type": "hbm:sulfuric_acid",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:chlorocalcite_mix",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "order": 42
+}

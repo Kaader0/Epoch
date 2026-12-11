@@ -1,0 +1,26 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "item": "hbm:machine_stirling",
+      "has_cog": false,
+      "type": "hbm:stirling"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_steel",
+      "count": 6
+    },
+    {
+      "id": "minecraft:copper_ingot",
+      "count": 8
+    },
+    {
+      "id": "hbm:coil_copper",
+      "count": 4
+    }
+  ],
+  "tier": 2,
+  "order": 230
+}

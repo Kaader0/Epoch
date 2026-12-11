@@ -1,0 +1,41 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.mutateanthrax",
+  "input_items": [
+    {
+      "ingredient": "hbm:bacteria_anthrax_inert"
+    },
+    {
+      "ingredient": "hbm:bacteria_agar"
+    },
+    {
+      "ingredient": "#c:nuggets/co60"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:bacteria_anthrax_mutated",
+        "weight": 1
+      },
+      {
+        "data": "hbm:bacteria_anthrax_dead",
+        "weight": 79
+      },
+      {
+        "data": "hbm:bacteria_anthrax_inert",
+        "weight": 20
+      }
+    ]
+  ],
+  "duration": 600,
+  "power": 2000,
+  "custom_localization": true,
+  "order": 93
+}

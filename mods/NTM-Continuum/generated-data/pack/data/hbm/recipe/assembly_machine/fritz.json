@@ -1,0 +1,41 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.fritz",
+  "input_items": [
+    {
+      "ingredient": "hbm:battery_lead"
+    },
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:circuit_advanced"
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:mechanisms/gunmetal",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:barrel_steel"
+    }
+  ],
+  "output_items": [
+    "hbm:turret_fritz"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 63232,
+  "blueprint_pools_528": [
+    "528.bmg"
+  ]
+}

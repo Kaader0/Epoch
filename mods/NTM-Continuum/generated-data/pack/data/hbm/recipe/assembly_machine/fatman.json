@@ -1,0 +1,34 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.fatman",
+  "input_items": [
+    {
+      "ingredient": "hbm:sphere_steel"
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:fins_big_steel"
+    },
+    {
+      "ingredient": "hbm:circuit_controller",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:dyes/yellow",
+      "count": 6
+    }
+  ],
+  "output_items": [
+    "hbm:nuke_man"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 53248,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

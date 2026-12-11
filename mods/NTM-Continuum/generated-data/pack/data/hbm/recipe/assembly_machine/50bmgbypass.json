@@ -1,0 +1,32 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.50bmgbypass",
+  "input_items": [
+    {
+      "ingredient": "hbm:casing_large_steel",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:item_secret_selenium_steel"
+    },
+    {
+      "ingredient": "hbm:black_diamond"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:ammo_secret_bmg50_black",
+      "count": 12
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "blueprint_pools": [
+    "secret.psalm"
+  ],
+  "order": 83200
+}

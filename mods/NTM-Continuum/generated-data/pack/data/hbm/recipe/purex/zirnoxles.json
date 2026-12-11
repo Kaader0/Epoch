@@ -1,0 +1,40 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.zirnoxles",
+  "input_items": [
+    {
+      "type": "hbm:cold",
+      "item": "hbm:waste_schrabidium"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:nugget_beryllium",
+      "count": 2
+    },
+    "hbm:nugget_pu239",
+    "hbm:nuclear_waste_tiny",
+    {
+      "id": "hbm:nuclear_waste_tiny",
+      "count": 2
+    }
+  ],
+  "duration": 100,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:waste_schrabidium"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.zirnox",
+  "order": 14
+}

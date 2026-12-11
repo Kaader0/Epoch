@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_mun_nonmetal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_silicon",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_mun_nonmetal"
+  ],
+  "order": 299
+}

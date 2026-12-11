@@ -1,0 +1,71 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.stardar",
+  "input_items": [
+    {
+      "ingredient": "hbm:motor",
+      "count": 4
+    },
+    {
+      "material": "gold",
+      "shape": "castplate",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:photo_panel",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:magnetron",
+      "count": 32
+    },
+    {
+      "ingredient": "#c:concretes",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_stardar"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 90891,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:motor",
+      "count": 4
+    },
+    {
+      "material": "gold",
+      "shape": "castplate",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:photo_panel",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:magnetron",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 4
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.aluminium"
+  ]
+}

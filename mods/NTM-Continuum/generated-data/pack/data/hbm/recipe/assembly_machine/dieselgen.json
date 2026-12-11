@@ -1,0 +1,39 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.dieselgen",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell"
+    },
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:coil_copper",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:machine_diesel"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 34816,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating"
+    },
+    {
+      "material": "copper",
+      "shape": "pipe",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:coil_copper",
+      "count": 4
+    }
+  ]
+}

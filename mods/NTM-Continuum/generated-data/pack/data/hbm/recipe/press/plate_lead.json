@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "plate",
+  "input": {
+    "ingredient": "#c:ingots/lead"
+  },
+  "output": "hbm:plate_lead",
+  "order": 17
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:debris_exchanger",
+  "output": {
+    "id": "hbm:powder_steel",
+    "count": 3
+  }
+}

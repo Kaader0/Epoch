@@ -1,0 +1,33 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.minmusicecream",
+  "input_items": [
+    {
+      "ingredient": "#c:foods/butter",
+      "count": 4
+    },
+    {
+      "ingredient": "ntmspace:minmus_smooth",
+      "count": 2
+    },
+    {
+      "ingredient": "ntmspace:minmus_stone",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:cream",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:min_cream",
+      "count": 4
+    }
+  ],
+  "duration": 150,
+  "power": 100,
+  "order": 112
+}

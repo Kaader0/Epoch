@@ -1,0 +1,28 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpt20solidmultier",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_20"
+    },
+    {
+      "material": "dura_steel",
+      "shape": "pipe",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/tungsten",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:mp_thruster_20_solid_multier"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 76032
+}

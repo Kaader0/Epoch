@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.radiosolvent.1",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:geysir_chloric"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:reformgas",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:radiosolvent",
+      "amount": 5000
+    }
+  ],
+  "duration": 20,
+  "order": 21
+}

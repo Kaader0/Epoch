@@ -1,0 +1,29 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 6
+    },
+    {
+      "material": "stainless",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:turbine_titanium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "ntmspace:machine_atmo_emitter"
+    }
+  ],
+  "tier": 2,
+  "order": 98
+}

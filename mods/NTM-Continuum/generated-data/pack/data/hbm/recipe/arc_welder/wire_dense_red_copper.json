@@ -1,0 +1,14 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "material": "red_copper",
+      "shape": "wire",
+      "count": 8
+    }
+  ],
+  "output": "hbm:wire_dense_red_copper",
+  "duration": 100,
+  "consumption": 10000,
+  "order": 5
+}

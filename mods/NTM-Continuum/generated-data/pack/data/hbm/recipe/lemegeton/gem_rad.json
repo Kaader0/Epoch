@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "hbm:gem_rad",
+  "output": "hbm:gem_alexandrite",
+  "order": 34
+}

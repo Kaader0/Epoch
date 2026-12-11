@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:naphtha_crack",
+  "left": {
+    "type": "hbm:heatingoil",
+    "amount": 30
+  },
+  "right": {
+    "type": "hbm:diesel_crack",
+    "amount": 70
+  }
+}

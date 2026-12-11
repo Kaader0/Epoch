@@ -1,0 +1,91 @@
+{
+  "entries": [
+    {
+      "item": "hbm:battery_lead",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:coil_copper",
+      "min": 2,
+      "max": 16,
+      "weight": 5
+    },
+    {
+      "item": "hbm:wire_fine_red_copper",
+      "min": 8,
+      "max": 32,
+      "weight": 5
+    },
+    {
+      "item": "hbm:cell",
+      "min": 1,
+      "max": 8,
+      "weight": 5,
+      "fluid": "DEUTERIUM"
+    },
+    {
+      "item": "hbm:cell",
+      "min": 1,
+      "max": 8,
+      "weight": 5,
+      "fluid": "TRITIUM"
+    },
+    {
+      "item": "hbm:cell",
+      "min": 1,
+      "max": 1,
+      "weight": 1,
+      "fluid": "AMAT"
+    },
+    {
+      "item": "hbm:powder_neodymium",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:powder_niobium",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:wire_dense_red_copper",
+      "min": 2,
+      "max": 4,
+      "weight": 5
+    },
+    {
+      "item": "hbm:wire_dense_gold",
+      "min": 1,
+      "max": 3,
+      "weight": 5
+    },
+    {
+      "item": "hbm:pwr_fuel",
+      "min": 1,
+      "max": 2,
+      "weight": 5
+    },
+    {
+      "item": "hbm:block_tungsten",
+      "min": 3,
+      "max": 8,
+      "weight": 5
+    },
+    {
+      "item": "hbm:red_wire_coated",
+      "min": 4,
+      "max": 8,
+      "weight": 5
+    },
+    {
+      "item": "hbm:red_cable",
+      "min": 8,
+      "max": 16,
+      "weight": 5
+    }
+  ]
+}

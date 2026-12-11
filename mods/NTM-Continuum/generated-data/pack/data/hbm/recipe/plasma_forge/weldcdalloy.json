@@ -1,0 +1,25 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.weldcdalloy",
+  "input_items": [
+    {
+      "material": "cdalloy",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:oxygen",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:plate_welded_cdalloy"
+  ],
+  "duration": 600,
+  "power": 1000000,
+  "auto_switch_group": "autoswitch.weldPlates",
+  "order": 22,
+  "ignition_temp": 500000
+}

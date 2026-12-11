@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/titanium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:deco_titanium",
+      "count": 4
+    }
+  ],
+  "tier": 1,
+  "overlay": "construction",
+  "order": 49
+}

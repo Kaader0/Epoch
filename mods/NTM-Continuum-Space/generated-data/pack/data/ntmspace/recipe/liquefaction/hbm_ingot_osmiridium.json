@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "hbm:ingot_osmiridium",
+  "output": {
+    "type": "hbm:ethanol",
+    "amount": 24000
+  }
+}

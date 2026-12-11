@@ -1,0 +1,26 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.biooilsolidfuel",
+  "input_items": [
+    {
+      "ingredient": "hbm:biomass_compressed",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:heatingoil",
+      "amount": 100
+    }
+  ],
+  "output_items": [
+    "hbm:solid_fuel"
+  ],
+  "duration": 40,
+  "power": 100,
+  "custom_localization": true,
+  "blueprint_pools": [
+    "alt..biosolidfuel"
+  ],
+  "order": 58
+}

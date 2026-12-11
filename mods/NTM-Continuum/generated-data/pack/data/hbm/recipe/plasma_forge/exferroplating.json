@@ -1,0 +1,32 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.exferroplating",
+  "input_items": [
+    {
+      "ingredient": "hbm:item_expensive_lead_plating",
+      "count": 3
+    },
+    {
+      "material": "ferrouranium",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:item_expensive_ferro_plating"
+  ],
+  "duration": 240,
+  "power": 100000,
+  "order": 9,
+  "ignition_temp": 1000000
+}

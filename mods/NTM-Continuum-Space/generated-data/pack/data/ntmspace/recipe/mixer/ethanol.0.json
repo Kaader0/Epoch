@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.ethanol.0",
+  "input_fluids": [
+    {
+      "type": "ntmspace:chloroethane",
+      "amount": 250
+    },
+    {
+      "type": "hbm:redmud",
+      "amount": 300
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:ethanol",
+      "amount": 450
+    }
+  ],
+  "duration": 30,
+  "order": 43
+}

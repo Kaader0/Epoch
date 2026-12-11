@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.cryogel.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_ice"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:coolant",
+      "amount": 1800
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:cryogel",
+      "amount": 2000
+    }
+  ],
+  "duration": 50,
+  "order": 1
+}

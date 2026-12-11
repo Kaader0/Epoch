@@ -1,0 +1,36 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.thoriumbromide",
+  "input_items": [
+    {
+      "ingredient": "#c:billets/thorium"
+    },
+    {
+      "ingredient": "hbm:powder_bromine"
+    },
+    {
+      "ingredient": "#c:ingots/asbestos"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:hydrogen",
+      "amount": 4000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:thorium_bromide",
+      "amount": 4000
+    }
+  ],
+  "duration": 200,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:fluid_icon",
+    "item_data": {
+      "fluid": "ntmspace:thorium_bromide"
+    }
+  },
+  "order": 102
+}

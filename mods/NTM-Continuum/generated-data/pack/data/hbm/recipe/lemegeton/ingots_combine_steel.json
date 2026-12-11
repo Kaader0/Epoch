@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/combine_steel",
+  "output": "hbm:ingot_dineutronium",
+  "order": 4
+}

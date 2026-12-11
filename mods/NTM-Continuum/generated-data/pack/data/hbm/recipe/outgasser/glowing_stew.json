@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.glowing_stew",
+  "input_items": [
+    {
+      "ingredient": "minecraft:mushroom_stew"
+    }
+  ],
+  "output_items": [
+    "hbm:glowing_stew"
+  ],
+  "duration": 10000,
+  "order": 12
+}

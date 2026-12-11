@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#minecraft:saplings"
+  },
+  "item_output": "hbm:powder_ash_wood",
+  "fluid_output": {
+    "type": "hbm:woodoil",
+    "amount": 50
+  },
+  "order": 15
+}

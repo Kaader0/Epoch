@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "#hbm:raw_fishes",
+  "output": {
+    "type": "hbm:fishoil",
+    "amount": 100
+  }
+}

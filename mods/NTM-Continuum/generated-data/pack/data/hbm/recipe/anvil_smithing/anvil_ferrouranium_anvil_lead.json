@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1,
+  "output": "hbm:anvil_ferrouranium",
+  "left": {
+    "ingredient": "hbm:anvil_lead"
+  },
+  "right": {
+    "ingredient": "hbm:ingot_ferrouranium",
+    "count": 10
+  },
+  "order": 12
+}

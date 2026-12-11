@@ -1,0 +1,25 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_rad_dres_crystal"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_norad_dres_crystal",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_dres_crystal",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_solvent_byproduct_dres_crystal",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_rad_byproduct_dres_crystal",
+      "count": 2
+    }
+  ],
+  "order": 650
+}

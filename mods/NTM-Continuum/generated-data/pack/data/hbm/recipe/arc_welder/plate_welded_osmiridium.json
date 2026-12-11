@@ -1,0 +1,18 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "material": "osmiridium",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "fluid": {
+    "type": "hbm:reformgas",
+    "amount": 16000
+  },
+  "output": "hbm:plate_welded_osmiridium",
+  "duration": 6000,
+  "consumption": 50000000,
+  "order": 17
+}

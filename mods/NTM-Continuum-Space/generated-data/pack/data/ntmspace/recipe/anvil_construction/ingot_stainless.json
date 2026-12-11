@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "ntmspace:deco_stainless",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "ntmspace:ingot_stainless"
+    }
+  ],
+  "tier": 1,
+  "overlay": "recycling",
+  "order": 225
+}

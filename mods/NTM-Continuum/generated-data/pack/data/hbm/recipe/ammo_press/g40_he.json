@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_g40_he",
+    "count": 4
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "hbm:ball_dynamite"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_large"
+    },
+    ""
+  ],
+  "order": 57
+}

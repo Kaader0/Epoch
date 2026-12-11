@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_crumbs_dres_crystal",
+    "count": 64
+  },
+  "acid": {
+    "type": "hbm:slop",
+    "amount": 1000
+  },
+  "output": "ntmspace:bedrock_ore_base_washed_dres_crystal",
+  "duration": 200,
+  "order": 1275
+}

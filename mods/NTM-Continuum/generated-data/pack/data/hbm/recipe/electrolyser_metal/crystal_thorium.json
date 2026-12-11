@@ -1,0 +1,21 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:crystal_thorium",
+  "molten": [
+    {
+      "material": "thorium",
+      "amount": 432
+    },
+    {
+      "material": "uranium",
+      "amount": 144
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:powder_lithium_tiny",
+      "count": 3
+    }
+  ],
+  "order": 3
+}

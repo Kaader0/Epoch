@@ -1,0 +1,13 @@
+{
+  "type": "hbm:particle_accelerator",
+  "input1": {
+    "ingredient": "minecraft:chicken"
+  },
+  "input2": {
+    "ingredient": "minecraft:chicken"
+  },
+  "momentum": 100,
+  "output1": "hbm:nugget",
+  "output2": "hbm:nugget",
+  "order": 11
+}

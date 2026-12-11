@@ -1,0 +1,15 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_moho_actinide",
+  "molten": [
+    {
+      "material": "australium",
+      "amount": 1152
+    }
+  ],
+  "byproducts": [
+    "ntmspace:bedrock_ore_crumbs_moho_actinide"
+  ],
+  "duration": 20,
+  "order": 82
+}

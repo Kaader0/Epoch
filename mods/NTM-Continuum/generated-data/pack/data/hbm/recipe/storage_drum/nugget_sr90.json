@@ -1,0 +1,7 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nugget_sr90",
+  "output": "hbm:nugget_zirconium",
+  "decay": "short",
+  "divisor": 50
+}

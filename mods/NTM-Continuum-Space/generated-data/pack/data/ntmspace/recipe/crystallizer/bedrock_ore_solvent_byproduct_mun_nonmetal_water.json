@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_byproduct_mun_nonmetal",
+    "count": 4
+  },
+  "acid": {
+    "type": "minecraft:water",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_solvent_washed_mun_nonmetal",
+  "duration": 100,
+  "order": 565
+}

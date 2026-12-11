@@ -1,0 +1,21 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_balefire",
+    "stage": 2
+  },
+  "fluid_produced": 400,
+  "fluid_consumed": 100,
+  "laser_strength": "uv",
+  "outputs": [
+    {
+      "data": "hbm:powder_balefire",
+      "weight": 50
+    },
+    {
+      "data": "hbm:nuclear_waste_tiny",
+      "weight": 50
+    }
+  ],
+  "order": 157
+}

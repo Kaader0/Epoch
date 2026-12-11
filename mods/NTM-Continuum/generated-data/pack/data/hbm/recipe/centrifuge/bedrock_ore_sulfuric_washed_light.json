@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_sulfuric_washed_light"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_ilmenite",
+      "count": 6
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_bauxite",
+      "count": 9
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_cryolite",
+      "count": 3
+    },
+    "hbm:bedrock_ore_crumbs_light"
+  ],
+  "order": 68
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.smilk.0",
+  "input_items": [
+    {
+      "ingredient": "#c:crops/strawberry",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:milk",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:smilk",
+      "amount": 500
+    }
+  ],
+  "duration": 50,
+  "order": 40
+}

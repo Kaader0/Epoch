@@ -1,0 +1,31 @@
+{
+  "type": "ntmspace:cryo_distill",
+  "name": "cryo.eveair",
+  "input_fluids": [
+    {
+      "type": "ntmspace:eveair",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:kmno4",
+      "amount": 40
+    },
+    {
+      "type": "hbm:mercury",
+      "amount": 35
+    },
+    {
+      "type": "hbm:xenon",
+      "amount": 15
+    },
+    {
+      "type": "ntmspace:ammonia",
+      "amount": 10
+    }
+  ],
+  "duration": 1,
+  "power": 20000,
+  "order": 6
+}

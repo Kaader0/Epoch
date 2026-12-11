@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_plutonium",
+  "input": {
+    "ingredient": "#c:dusts/phosphorus"
+  },
+  "output": "hbm:powder_tennessine",
+  "antimatter": 100,
+  "order": 38
+}

@@ -1,0 +1,28 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:raw_materials/nickel_pure"
+  },
+  "outputs": [
+    {
+      "item": {
+        "id": "ntmspace:chunk_ore_pentlandite",
+        "count": 2
+      },
+      "chance": 0.667
+    },
+    {
+      "item": "hbm:sulfur",
+      "chance": 0.667
+    },
+    {
+      "item": "hbm:powder_iron",
+      "chance": 0.667
+    },
+    {
+      "item": "minecraft:gravel",
+      "chance": 0.667
+    }
+  ],
+  "order": 3
+}

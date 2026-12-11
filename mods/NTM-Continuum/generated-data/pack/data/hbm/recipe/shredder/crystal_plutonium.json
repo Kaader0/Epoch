@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_plutonium",
+  "output": {
+    "id": "hbm:powder_plutonium",
+    "count": 3
+  }
+}

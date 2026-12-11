@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "hbm:bitumen",
+  "left": {
+    "type": "hbm:oil",
+    "amount": 80
+  },
+  "right": {
+    "type": "hbm:aromatics",
+    "amount": 20
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.driveprocessor",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/any_rubber",
+      "count": 2
+    },
+    {
+      "material": "copper",
+      "shape": "wire",
+      "count": 8
+    },
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:crt_display",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_drive_processor"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90892,
+  "input_items_expensive": [
+    {
+      "ingredient": "#c:ingots/any_rubber",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:crt_display",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit"
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.aluminium"
+  ]
+}

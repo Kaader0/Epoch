@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.co60_nugget",
+  "input_items": [
+    {
+      "ingredient": "#c:nuggets/cobalt"
+    }
+  ],
+  "output_items": [
+    "hbm:nugget_co60"
+  ],
+  "duration": 10000,
+  "order": 6
+}

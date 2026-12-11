@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:sands"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:ingot_fiberglass",
+  "duration": 100,
+  "productivity": 0.15,
+  "order": 43
+}

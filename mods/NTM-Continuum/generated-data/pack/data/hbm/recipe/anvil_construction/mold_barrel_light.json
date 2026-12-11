@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:mold_base"
+    },
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:mold_barrel_light"
+    }
+  ],
+  "tier": 2,
+  "order": 189
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm:magic",
+  "ingredients": [
+    "ntmspace:ingot_gwenium",
+    "hbm:ingot_dineutronium",
+    "hbm:ingot_dineutronium"
+  ],
+  "result": "ntmspace:bobblehead_gwen",
+  "order": 7
+}

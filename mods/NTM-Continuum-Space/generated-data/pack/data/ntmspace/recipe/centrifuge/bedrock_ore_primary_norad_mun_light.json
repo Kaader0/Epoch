@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_norad_mun_light"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_lithium",
+      "count": 18
+    },
+    "ntmspace:bedrock_ore_crumbs_mun_light"
+  ],
+  "order": 250
+}

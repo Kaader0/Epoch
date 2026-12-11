@@ -1,0 +1,16 @@
+{
+  "type": "hbm:pyrolysis",
+  "input_fluid": {
+    "type": "hbm:steam",
+    "amount": 500
+  },
+  "input_item": {
+    "ingredient": "#c:gems/coal"
+  },
+  "output_fluid": {
+    "type": "hbm:syngas",
+    "amount": 1000
+  },
+  "duration": 100,
+  "order": 27
+}

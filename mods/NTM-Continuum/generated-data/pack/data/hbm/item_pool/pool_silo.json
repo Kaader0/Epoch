@@ -1,0 +1,76 @@
+{
+  "entries": [
+    {
+      "item": "hbm:missile_generic",
+      "min": 1,
+      "max": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm:missile_incendiary",
+      "min": 1,
+      "max": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm:gas_mask_m65",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:battery_lead",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:designator",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:thruster_small",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:thruster_medium",
+      "min": 1,
+      "max": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm:fuel_tank_small",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:fuel_tank_medium",
+      "min": 1,
+      "max": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm:bomb_caller_carpet",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:bomb_caller_orange",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:bottle_nuka",
+      "min": 1,
+      "max": 3,
+      "weight": 10
+    }
+  ]
+}

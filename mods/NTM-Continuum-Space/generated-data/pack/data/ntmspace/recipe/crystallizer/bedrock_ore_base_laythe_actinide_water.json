@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_laythe_actinide"
+  },
+  "acid": {
+    "type": "minecraft:water",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_base_washed_laythe_actinide",
+  "duration": 100,
+  "order": 1653
+}

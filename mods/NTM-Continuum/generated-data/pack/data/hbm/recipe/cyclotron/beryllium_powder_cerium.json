@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_beryllium",
+  "input": {
+    "ingredient": "hbm:powder_cerium"
+  },
+  "output": "hbm:powder_neodymium",
+  "antimatter": 25,
+  "order": 18
+}

@@ -1,0 +1,38 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.bigasstank",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:machine_bigasstank"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 39680,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:tars",
+      "count": 16
+    }
+  ]
+}

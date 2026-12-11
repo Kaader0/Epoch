@@ -1,0 +1,19 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:bedrock_ore_primary_second_rare",
+  "molten": [
+    {
+      "material": "cobalt",
+      "amount": 160
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:bedrock_ore_fragment_rare",
+      "count": 40
+    },
+    "hbm:bedrock_ore_crumbs_rare"
+  ],
+  "duration": 20,
+  "order": 25
+}

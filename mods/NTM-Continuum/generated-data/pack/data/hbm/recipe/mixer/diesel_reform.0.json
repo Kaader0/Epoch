@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.diesel_reform.0",
+  "input_fluids": [
+    {
+      "type": "hbm:diesel",
+      "amount": 900
+    },
+    {
+      "type": "hbm:reformate",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:diesel_reform",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "order": 38
+}

@@ -1,0 +1,20 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.coal_gem",
+  "input_items": [
+    {
+      "ingredient": "#c:gems/coal"
+    }
+  ],
+  "output_items": [
+    "hbm:oil_tar_coal"
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:syngas",
+      "amount": 50
+    }
+  ],
+  "duration": 10000,
+  "order": 14
+}

@@ -1,0 +1,36 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "ntmspace:nuclear_waste_short_americium241"
+  },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "ntmspace:nugget_cm_mix",
+      "weight": 40
+    },
+    {
+      "data": "hbm:nugget_pu239",
+      "weight": 10
+    },
+    {
+      "data": "hbm:powder_cs137_tiny",
+      "weight": 5
+    },
+    {
+      "data": "hbm:powder_i131_tiny",
+      "weight": 5
+    },
+    {
+      "data": "hbm:nuclear_waste_tiny",
+      "weight": 10
+    },
+    {
+      "data": "hbm:nugget_am242",
+      "weight": 30
+    }
+  ],
+  "order": 297
+}

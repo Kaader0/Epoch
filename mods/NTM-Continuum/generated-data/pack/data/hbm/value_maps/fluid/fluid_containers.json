@@ -1,0 +1,209 @@
+{
+  "values": {
+    "hbm:oil": {
+      "canister": "#424242"
+    },
+    "hbm:heavyoil": {
+      "canister": "#513F39"
+    },
+    "hbm:bitumen": {
+      "canister": "#5A5877"
+    },
+    "hbm:smear": {
+      "canister": "#624F3B"
+    },
+    "hbm:heatingoil": {
+      "canister": "#694235"
+    },
+    "hbm:reclaimed": {
+      "canister": "#F65723"
+    },
+    "hbm:petroil": {
+      "canister": "#2369F6"
+    },
+    "hbm:lubricant": {
+      "canister": "#F1CC05"
+    },
+    "hbm:naphtha": {
+      "canister": "#5F6D44"
+    },
+    "hbm:diesel": {
+      "canister": "#FF2C2C"
+    },
+    "hbm:lightoil": {
+      "canister": "#B46B52"
+    },
+    "hbm:kerosene": {
+      "canister": "#FF377D"
+    },
+    "hbm:biofuel": {
+      "canister": "#9EB623"
+    },
+    "hbm:nitan": {
+      "canister": "#6B238C"
+    },
+    "hbm:gasoline": {
+      "canister": "#2F7747"
+    },
+    "hbm:coalgas": {
+      "canister": "#2E155F"
+    },
+    "hbm:fracksol": {
+      "canister": "#4F887F"
+    },
+    "hbm:ethanol": {
+      "canister": "#EAFFF3"
+    },
+    "hbm:crackoil": {
+      "canister": "#424242"
+    },
+    "hbm:coaloil": {
+      "canister": "#424242"
+    },
+    "hbm:naphtha_crack": {
+      "canister": "#5F6D44"
+    },
+    "hbm:lightoil_crack": {
+      "canister": "#B46B52"
+    },
+    "hbm:diesel_crack": {
+      "canister": "#FF2C2C"
+    },
+    "hbm:petroil_leaded": {
+      "canister": "#2331F6"
+    },
+    "hbm:gasoline_leaded": {
+      "canister": "#2F775A"
+    },
+    "hbm:coalgas_leaded": {
+      "canister": "#1E155F"
+    },
+    "hbm:woodoil": {
+      "canister": "#BF7E4F"
+    },
+    "hbm:coalcreosote": {
+      "canister": "#285A3F"
+    },
+    "hbm:seedslurry": {
+      "canister": "#7CC35E"
+    },
+    "hbm:solvent": {
+      "canister": "#E4E3EF"
+    },
+    "hbm:heavyoil_vacuum": {
+      "canister": "#513F39"
+    },
+    "hbm:reformate": {
+      "canister": "#D180D6"
+    },
+    "hbm:lightoil_vacuum": {
+      "canister": "#B46B52"
+    },
+    "hbm:xylene": {
+      "canister": "#A380D6"
+    },
+    "hbm:heatingoil_vacuum": {
+      "canister": "#694235"
+    },
+    "hbm:diesel_reform": {
+      "canister": "#FFC500"
+    },
+    "hbm:diesel_crack_reform": {
+      "canister": "#FFC500"
+    },
+    "hbm:kerosene_reform": {
+      "canister": "#FF377D"
+    },
+    "hbm:oil_ds": {
+      "canister": "#424242"
+    },
+    "hbm:crackoil_ds": {
+      "canister": "#424242"
+    },
+    "hbm:naphtha_ds": {
+      "canister": "#5F6D44"
+    },
+    "hbm:lightoil_ds": {
+      "canister": "#B46B52"
+    },
+    "hbm:titanium_tetrachloride": {
+      "canister": "#E1E549"
+    },
+    "hbm:deuterium": {
+      "gas_bottle": "#0000FF",
+      "gas_label": "#FFFFFF"
+    },
+    "hbm:tritium": {
+      "gas_bottle": "#000099",
+      "gas_label": "#E9FFAA"
+    },
+    "hbm:gas": {
+      "gas_bottle": "#FF4545",
+      "gas_label": "#FFE97F"
+    },
+    "hbm:petroleum": {
+      "gas_bottle": "#5E7CFF",
+      "gas_label": "#FFE97F"
+    },
+    "hbm:biogas": {
+      "gas_bottle": "#C8FF1F",
+      "gas_label": "#303030"
+    },
+    "hbm:hydrogen": {
+      "gas_bottle": "#4286F4",
+      "gas_label": "#FFFFFF"
+    },
+    "hbm:oxygen": {
+      "gas_bottle": "#98BDF9",
+      "gas_label": "#FFFFFF"
+    },
+    "hbm:xenon": {
+      "gas_bottle": "#8C21FF",
+      "gas_label": "#303030"
+    },
+    "hbm:helium3": {
+      "gas_bottle": "#FD631F",
+      "gas_label": "#FFFFFF"
+    },
+    "hbm:aromatics": {
+      "gas_bottle": "#68A09A",
+      "gas_label": "#EDCF27"
+    },
+    "hbm:unsaturateds": {
+      "gas_bottle": "#628FAE",
+      "gas_label": "#EDCF27"
+    },
+    "hbm:syngas": {
+      "gas_bottle": "#FFFFFF",
+      "gas_label": "#131313"
+    },
+    "hbm:chlorine": {
+      "gas_bottle": "#BAB572",
+      "gas_label": "#887B34"
+    },
+    "hbm:sourgas": {
+      "gas_bottle": "#C9BE0D",
+      "gas_label": "#303030"
+    },
+    "hbm:reformgas": {
+      "gas_bottle": "#9392FF",
+      "gas_label": "#FFB992"
+    },
+    "hbm:phosgene": {
+      "gas_bottle": "#CFC4A4",
+      "gas_label": "#361414"
+    },
+    "hbm:mustardgas": {
+      "gas_bottle": "#BAB572",
+      "gas_label": "#361414"
+    },
+    "hbm:helium4": {
+      "gas_bottle": "#FD631F",
+      "gas_label": "#FFFF00"
+    },
+    "hbm:flue": {
+      "gas_bottle": "#FF4545",
+      "gas_label": "#FFE97F"
+    }
+  }
+}

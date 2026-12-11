@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "plate",
+  "input": {
+    "ingredient": "#c:ingots/gold"
+  },
+  "output": "hbm:plate_gold",
+  "order": 12
+}

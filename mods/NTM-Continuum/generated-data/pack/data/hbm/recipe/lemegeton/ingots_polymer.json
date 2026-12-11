@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/polymer",
+  "output": "hbm:ingot_pc",
+  "order": 25
+}

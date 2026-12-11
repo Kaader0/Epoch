@@ -1,0 +1,67 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.gasturbine",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 10
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 12
+    },
+    {
+      "material": "dura_steel",
+      "shape": "pipe",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:turbine_tungsten"
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:machine_turbine_gas"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 36608,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 4
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 16
+    },
+    {
+      "material": "dura_steel",
+      "shape": "pipe",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:turbine_tungsten",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 3
+    }
+  ]
+}

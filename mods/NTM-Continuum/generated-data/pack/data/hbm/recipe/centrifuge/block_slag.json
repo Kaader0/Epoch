@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:block_slag"
+  },
+  "outputs": [
+    "minecraft:gravel",
+    "hbm:powder_fire",
+    "hbm:powder_calcium",
+    "hbm:dust"
+  ],
+  "order": 53
+}

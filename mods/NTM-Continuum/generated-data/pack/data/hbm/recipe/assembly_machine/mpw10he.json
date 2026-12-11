@@ -1,0 +1,26 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpw10he",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10"
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:circuit_basic"
+    }
+  ],
+  "output_items": [
+    "hbm:mp_warhead_10_he"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 79872
+}

@@ -1,0 +1,29 @@
+{
+  "type": "ntmspace:vacuum_circuit",
+  "name": "vacuum.processt3",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:circuit_gaschip",
+      "count": 48
+    },
+    {
+      "ingredient": "ntmspace:circuit_hfchip",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 8
+    },
+    {
+      "ingredient": "ntmspace:circuit_capacitor_lanthanium",
+      "count": 64
+    }
+  ],
+  "output_items": [
+    "ntmspace:circuit_processt3"
+  ],
+  "duration": 800,
+  "power": 25000,
+  "order": 2,
+  "wafers": 2
+}

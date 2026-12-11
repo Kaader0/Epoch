@@ -1,0 +1,19 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.weldtitanium",
+  "input_items": [
+    {
+      "material": "titanium",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:plate_welded_titanium"
+  ],
+  "duration": 300,
+  "power": 50000,
+  "auto_switch_group": "autoswitch.weldPlates",
+  "order": 18,
+  "ignition_temp": 500000
+}

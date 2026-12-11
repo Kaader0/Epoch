@@ -1,0 +1,18 @@
+{
+  "type": "hbm:reforming",
+  "input": "hbm:sourgas",
+  "outputs": [
+    {
+      "type": "hbm:sulfuric_acid",
+      "amount": 75
+    },
+    {
+      "type": "hbm:petroleum",
+      "amount": 10
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 15
+    }
+  ]
+}

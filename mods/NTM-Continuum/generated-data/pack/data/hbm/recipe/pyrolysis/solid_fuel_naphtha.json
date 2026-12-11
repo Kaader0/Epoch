@@ -1,0 +1,8 @@
+{
+  "type": "hbm:pyrolysis",
+  "output_item": "hbm:solid_fuel",
+  "duration": 60,
+  "solid_fuel": "hbm:naphtha",
+  "solid_fuel_energy": 1440000,
+  "order": 5
+}

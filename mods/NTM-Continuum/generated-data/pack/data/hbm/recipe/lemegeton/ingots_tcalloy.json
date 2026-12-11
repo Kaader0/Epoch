@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/tcalloy",
+  "output": "hbm:ingot_combine_steel",
+  "order": 3
+}

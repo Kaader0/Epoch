@@ -1,0 +1,58 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.electrolyzer",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:ingot_firebrick",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:arc_electrode"
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:machine_electrolyser"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 24320,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:ingot_firebrick",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:coil_copper",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_analog",
+      "count": 24
+    }
+  ]
+}

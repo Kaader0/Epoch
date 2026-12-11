@@ -1,0 +1,49 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.crystalcircuit",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_chip_quantum",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_pcb",
+      "count": 16
+    },
+    {
+      "material": "gold",
+      "shape": "wire",
+      "count": 32
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:orbital_assembly_crystal_circuit",
+        "weight": 50
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:orbital_assembly_crystal_circuit"
+          }
+        },
+        "weight": 50
+      }
+    ]
+  ],
+  "duration": 600,
+  "power": 20000,
+  "order": 0,
+  "requires": [
+    "!expensive_mode"
+  ],
+  "golem:requires": [
+    "!expensive_mode"
+  ]
+}

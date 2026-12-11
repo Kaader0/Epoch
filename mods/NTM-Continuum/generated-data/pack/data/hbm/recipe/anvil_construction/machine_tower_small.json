@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:brick_concrete",
+      "count": 64
+    },
+    {
+      "ingredient": "minecraft:iron_bars",
+      "count": 128
+    },
+    {
+      "ingredient": "hbm:machine_condenser",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_tower_small"
+    }
+  ],
+  "tier": 3,
+  "order": 94
+}

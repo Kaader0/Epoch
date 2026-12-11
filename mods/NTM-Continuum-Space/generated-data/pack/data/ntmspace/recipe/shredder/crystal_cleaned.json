@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:crystal_cleaned",
+  "output": {
+    "id": "ntmspace:mineral_dust",
+    "count": 4
+  }
+}

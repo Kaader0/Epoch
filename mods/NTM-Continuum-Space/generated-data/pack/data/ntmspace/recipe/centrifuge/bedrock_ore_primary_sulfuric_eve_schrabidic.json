@@ -1,0 +1,17 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_sulfuric_eve_schrabidic"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_nosulfuric_eve_schrabidic",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_eve_schrabidic",
+      "count": 2
+    }
+  ],
+  "order": 723
+}

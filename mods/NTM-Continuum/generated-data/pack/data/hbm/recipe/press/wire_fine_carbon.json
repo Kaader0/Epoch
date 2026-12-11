@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "wire",
+  "input": {
+    "ingredient": "#c:ingots/carbon"
+  },
+  "output": {
+    "id": "hbm:wire_fine_carbon",
+    "count": 8
+  },
+  "order": 28
+}

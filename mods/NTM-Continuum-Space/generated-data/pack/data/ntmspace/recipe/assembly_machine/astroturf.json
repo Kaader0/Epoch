@@ -1,0 +1,22 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.astroturf",
+  "input_items": [
+    {
+      "ingredient": "minecraft:dirt",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:astroturf",
+      "count": 16
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 90952
+}

@@ -1,0 +1,9 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:blood",
+  "amount": 1280,
+  "output": {
+    "id": "ntmspace:flesh_wafer",
+    "count": 8
+  }
+}

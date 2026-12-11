@@ -1,0 +1,63 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mininglaser",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    },
+    {
+      "material": "titanium",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:crystal_redstone",
+      "count": 3
+    },
+    {
+      "ingredient": "minecraft:diamond",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:machine_mining_laser"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 32768,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:crystal_redstone",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 3
+    }
+  ]
+}

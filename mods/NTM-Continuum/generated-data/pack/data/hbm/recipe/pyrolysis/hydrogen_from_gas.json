@@ -1,0 +1,14 @@
+{
+  "type": "hbm:pyrolysis",
+  "input_fluid": {
+    "type": "hbm:gas",
+    "amount": 12000
+  },
+  "output_fluid": {
+    "type": "hbm:hydrogen",
+    "amount": 8000
+  },
+  "output_item": "hbm:ingot_graphite",
+  "duration": 60,
+  "order": 38
+}

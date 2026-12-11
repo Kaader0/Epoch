@@ -1,0 +1,80 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.hydrotreater",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 8
+    },
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/niobium",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 2
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_hydrotreater"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 27392,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_bronze_tubes",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/niobium",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 4
+    },
+    {
+      "material": "dura_steel",
+      "shape": "pipe",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:motor_bismuth",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer"
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.hardplastic"
+  ]
+}

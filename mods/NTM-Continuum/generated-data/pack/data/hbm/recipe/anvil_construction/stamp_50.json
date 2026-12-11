@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:stamp_iron_flat"
+    },
+    {
+      "ingredient": "#c:ingots/gunmetal",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:stamp_50"
+    }
+  ],
+  "tier": 2,
+  "order": 184
+}

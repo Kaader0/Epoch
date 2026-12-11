@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.lubricant.2",
+  "input_fluids": [
+    {
+      "type": "hbm:sunfloweroil",
+      "amount": 800
+    },
+    {
+      "type": "hbm:ethanol",
+      "amount": 200
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:lubricant",
+      "amount": 1000
+    }
+  ],
+  "duration": 20,
+  "order": 26
+}

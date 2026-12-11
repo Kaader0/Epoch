@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:stone_resource_limestone",
+  "output": {
+    "id": "hbm:powder_limestone",
+    "count": 4
+  }
+}

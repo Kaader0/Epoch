@@ -1,0 +1,7 @@
+{
+  "recipes": [
+    "hbm:mixer/nitric_acid.0",
+    "hbm:mixer/oxyhydrogen.0",
+    "hbm:mixer/oxyhydrogen.1"
+  ]
+}

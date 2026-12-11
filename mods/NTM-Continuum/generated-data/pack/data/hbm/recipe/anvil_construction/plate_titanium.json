@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/titanium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_titanium"
+    }
+  ],
+  "tier": 3,
+  "order": 3
+}

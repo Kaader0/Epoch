@@ -1,0 +1,57 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.radar",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/any_rubber",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:magnetron",
+      "count": 5
+    },
+    {
+      "ingredient": "hbm:motor"
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:crt_display",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:machine_radar"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 33280,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:magnetron",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:crt_display",
+      "count": 4
+    }
+  ]
+}

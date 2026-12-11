@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/th232",
+  "output": "hbm:ingot_uranium",
+  "order": 13
+}

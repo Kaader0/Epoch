@@ -1,0 +1,51 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.shuttlemissile",
+  "input_items": [
+    {
+      "ingredient": "hbm:missile_generic"
+    },
+    {
+      "ingredient": "hbm:missile_strong"
+    },
+    {
+      "ingredient": "#c:dyes/orange",
+      "count": 5
+    },
+    {
+      "ingredient": "hbm:canister_full",
+      "count": 24,
+      "exact": true,
+      "item_data": {
+        "fluid": "hbm:gasoline_leaded",
+        "fluid_amount": 1000
+      }
+    },
+    {
+      "ingredient": "#c:ingots/fiberglass",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:ingots/any_plasticexplosive",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:glass_panes",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:missile_shuttle"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 70656
+}

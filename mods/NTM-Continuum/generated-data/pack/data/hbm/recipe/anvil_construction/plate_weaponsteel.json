@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/weaponsteel"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_weaponsteel"
+    }
+  ],
+  "tier": 3,
+  "order": 11
+}

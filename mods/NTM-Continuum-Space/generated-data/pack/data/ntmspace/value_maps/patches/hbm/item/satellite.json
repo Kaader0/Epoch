@@ -1,0 +1,6 @@
+{
+  "values": {
+    "ntmspace:sat_dyson_relay": "ntmspace:dyson_relay",
+    "ntmspace:sat_war": "ntmspace:railgun"
+  }
+}

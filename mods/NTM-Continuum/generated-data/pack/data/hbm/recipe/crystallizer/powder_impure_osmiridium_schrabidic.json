@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:powder_impure_osmiridium"
+  },
+  "acid": {
+    "type": "hbm:schrabidic",
+    "amount": 1000
+  },
+  "output": "hbm:crystal_osmiridium",
+  "duration": 600,
+  "order": 70
+}

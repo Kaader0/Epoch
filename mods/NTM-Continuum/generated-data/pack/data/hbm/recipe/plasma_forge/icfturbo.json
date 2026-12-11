@@ -1,0 +1,46 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.icfturbo",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 2
+    },
+    {
+      "material": "dineutronium",
+      "shape": "densewire",
+      "count": 4
+    },
+    {
+      "material": "schrabidate",
+      "shape": "densewire",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:icf_laser_component_turbo"
+  ],
+  "duration": 800,
+  "power": 10000000,
+  "order": 30,
+  "input_items_expensive": [
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 8
+    },
+    {
+      "material": "dineutronium",
+      "shape": "densewire",
+      "count": 8
+    },
+    {
+      "material": "schrabidate",
+      "shape": "densewire",
+      "count": 4
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 1000000
+}

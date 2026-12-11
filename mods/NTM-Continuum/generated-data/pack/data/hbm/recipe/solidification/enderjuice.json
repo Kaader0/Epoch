@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:enderjuice",
+  "amount": 100,
+  "output": "minecraft:ender_pearl"
+}

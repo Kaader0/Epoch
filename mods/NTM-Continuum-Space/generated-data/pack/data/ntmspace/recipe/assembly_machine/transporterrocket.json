@@ -1,0 +1,56 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.transporterrocket",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 2
+    },
+    {
+      "material": "titanium",
+      "shape": "weldedplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:crate_iron",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:thruster_small"
+    },
+    {
+      "ingredient": "ntmspace:circuit_aero"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:transporter_rocket",
+      "count": 2
+    }
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 90889,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 2
+    },
+    {
+      "material": "titanium",
+      "shape": "weldedplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:crate_iron",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:thruster_small"
+    },
+    {
+      "ingredient": "ntmspace:item_expensive_avionics"
+    }
+  ]
+}

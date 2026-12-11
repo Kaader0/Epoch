@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_moho_actinide"
+  },
+  "molten_outputs": [
+    {
+      "material": "australium",
+      "amount": 216
+    }
+  ],
+  "order": 295
+}

@@ -1,0 +1,8 @@
+{
+  "recipes": [
+    "hbm:liquefaction/cobblestone",
+    "hbm:liquefaction/packed_ice",
+    "hbm:liquefaction/stone",
+    "hbm:liquefaction/tag_minecraft_logs"
+  ]
+}

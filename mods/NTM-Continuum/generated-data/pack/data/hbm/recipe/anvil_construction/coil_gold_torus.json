@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:coil_gold",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:coil_gold_torus"
+    }
+  ],
+  "tier": 1,
+  "overlay": "construction",
+  "order": 66
+}

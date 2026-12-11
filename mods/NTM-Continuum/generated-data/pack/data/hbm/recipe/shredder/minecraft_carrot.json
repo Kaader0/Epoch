@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:carrot",
+  "output": "minecraft:sugar"
+}

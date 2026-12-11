@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpw10cloud",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10"
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:det_cord",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:powder_magic",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:mp_warhead_10_cloud"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 81408
+}

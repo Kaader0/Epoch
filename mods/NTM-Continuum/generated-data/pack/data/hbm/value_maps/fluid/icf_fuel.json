@@ -1,0 +1,11 @@
+{
+  "values": {
+    "hbm:chlorine": "chlorine",
+    "hbm:deuterium": "deuterium",
+    "hbm:helium3": "helium3",
+    "hbm:helium4": "helium4",
+    "hbm:hydrogen": "hydrogen",
+    "hbm:oxygen": "oxygen",
+    "hbm:tritium": "tritium"
+  }
+}

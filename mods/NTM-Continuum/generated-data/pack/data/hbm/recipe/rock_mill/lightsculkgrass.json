@@ -1,0 +1,45 @@
+{
+  "type": "hbm:rock_mill",
+  "name": "rock.lightsculkgrass",
+  "input_items": [
+    {
+      "ingredient": "minecraft:sculk_vein"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "minecraft:dirt",
+        "weight": 50
+      },
+      {
+        "data": "hbm:scrap_nuclear",
+        "weight": 25
+      },
+      {
+        "data": "hbm:scrap_oil",
+        "weight": 25
+      }
+    ]
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:slop",
+      "amount": 250
+    }
+  ],
+  "duration": 200,
+  "power": 25,
+  "icon": {
+    "id": "minecraft:sculk_vein"
+  },
+  "name_wrapper": "rock.crushing",
+  "auto_switch_group": "autoswitch.crushing",
+  "order": 11
+}

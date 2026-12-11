@@ -1,0 +1,12 @@
+{
+  "type": "hbm:particle_accelerator",
+  "input1": {
+    "ingredient": "hbm:particle_hydrogen"
+  },
+  "input2": {
+    "ingredient": "hbm:particle_amat"
+  },
+  "momentum": 2500,
+  "output1": "hbm:particle_muon",
+  "order": 3
+}

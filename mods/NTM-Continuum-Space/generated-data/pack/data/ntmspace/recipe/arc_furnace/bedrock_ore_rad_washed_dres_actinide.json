@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_dres_actinide"
+  },
+  "molten_outputs": [
+    {
+      "material": "u238",
+      "amount": 72
+    }
+  ],
+  "order": 353
+}

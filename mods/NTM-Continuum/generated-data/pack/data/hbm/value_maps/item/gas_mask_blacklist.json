@@ -1,0 +1,26 @@
+{
+  "values": {
+    "hbm:gas_mask": [
+      "GAS_BLISTERING"
+    ],
+    "hbm:gas_mask_m65": [
+      "GAS_BLISTERING"
+    ],
+    "hbm:gas_mask_mono": [
+      "GAS_LUNG",
+      "GAS_BLISTERING",
+      "BACTERIA"
+    ],
+    "hbm:gas_mask_olde": [
+      "GAS_BLISTERING"
+    ],
+    "hbm:attachment_mask": [
+      "GAS_BLISTERING"
+    ],
+    "hbm:attachment_mask_mono": [
+      "GAS_LUNG",
+      "GAS_BLISTERING",
+      "BACTERIA"
+    ]
+  }
+}

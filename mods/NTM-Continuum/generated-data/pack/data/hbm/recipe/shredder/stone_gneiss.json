@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:stone_gneiss",
+  "output": "hbm:powder_lithium_tiny"
+}

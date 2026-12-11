@@ -1,0 +1,20 @@
+{
+  "type": "liquid",
+  "color": "#591000",
+  "temperature": 20,
+  "hazard": {
+    "poison": 3,
+    "flammability": 1,
+    "reactivity": 1,
+    "symbol": "none"
+  },
+  "traits": {
+    "flammable": {
+      "energy": 2040000
+    },
+    "combustible": {
+      "grade": "AERO",
+      "energy": 5120000
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.assembler",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_basic"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_assembly_machine"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 21760
+}

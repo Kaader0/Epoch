@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/dineutronium",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:depth_brick"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:depth_dnt"
+    }
+  ],
+  "tier": 1916169,
+  "order": 51
+}

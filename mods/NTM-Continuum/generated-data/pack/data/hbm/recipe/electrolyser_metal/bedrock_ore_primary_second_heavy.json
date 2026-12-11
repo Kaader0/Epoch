@@ -1,0 +1,19 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:bedrock_ore_primary_second_heavy",
+  "molten": [
+    {
+      "material": "tungsten",
+      "amount": 288
+    },
+    {
+      "material": "lead",
+      "amount": 576
+    }
+  ],
+  "byproducts": [
+    "hbm:bedrock_ore_crumbs_heavy"
+  ],
+  "duration": 20,
+  "order": 22
+}

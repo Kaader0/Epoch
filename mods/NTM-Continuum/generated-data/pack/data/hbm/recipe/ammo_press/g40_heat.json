@@ -1,0 +1,27 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_g40_heat",
+    "count": 4
+  },
+  "grid": [
+    {
+      "ingredient": "#c:plates/copper"
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_large"
+    },
+    ""
+  ],
+  "order": 58
+}

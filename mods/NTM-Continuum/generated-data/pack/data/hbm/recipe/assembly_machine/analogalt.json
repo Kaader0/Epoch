@@ -1,0 +1,38 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.analogAlt",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_pcb",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    },
+    {
+      "material": "tungsten",
+      "shape": "wire",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/niobium"
+    }
+  ],
+  "output_items": [
+    "hbm:circuit_analog"
+  ],
+  "duration": 200,
+  "power": 250,
+  "custom_localization": true,
+  "blueprint_pools": [
+    "alt..circuit"
+  ],
+  "order": 8448,
+  "requires": [
+    "!enable_528"
+  ],
+  "golem:requires": [
+    "!enable_528"
+  ]
+}

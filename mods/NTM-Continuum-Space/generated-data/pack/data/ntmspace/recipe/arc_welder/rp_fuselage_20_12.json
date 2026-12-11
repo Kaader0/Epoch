@@ -1,0 +1,25 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "material": "stainless",
+      "shape": "weldedplate",
+      "count": 4
+    },
+    {
+      "ingredient": "ntmspace:rp_f_20_6"
+    },
+    {
+      "material": "titanium",
+      "shape": "shell",
+      "count": 6
+    }
+  ],
+  "fluid": {
+    "type": "hbm:oxygen",
+    "amount": 500
+  },
+  "output": "ntmspace:rp_f_20_12",
+  "duration": 250,
+  "consumption": 60000
+}

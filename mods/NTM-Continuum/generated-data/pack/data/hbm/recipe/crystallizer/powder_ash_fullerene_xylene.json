@@ -1,0 +1,15 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:powder_ash_fullerene",
+    "count": 4
+  },
+  "acid": {
+    "type": "hbm:xylene",
+    "amount": 1000
+  },
+  "output": "hbm:ingot_cft",
+  "duration": 600,
+  "productivity": 0.1,
+  "order": 58
+}

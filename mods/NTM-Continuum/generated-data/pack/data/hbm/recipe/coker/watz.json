@@ -1,0 +1,9 @@
+{
+  "type": "hbm:coker",
+  "input": "hbm:watz",
+  "amount": 4000,
+  "output": {
+    "id": "hbm:ingot_mud",
+    "count": 4
+  }
+}

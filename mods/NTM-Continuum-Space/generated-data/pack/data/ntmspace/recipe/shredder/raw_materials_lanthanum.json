@@ -1,0 +1,9 @@
+{
+  "type": "hbm:shredder",
+  "input": "#c:raw_materials/lanthanum",
+  "output": {
+    "id": "hbm:powder_lanthanium",
+    "count": 2
+  },
+  "chance": 0.667
+}

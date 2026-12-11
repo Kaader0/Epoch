@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:coil_copper_torus",
+  "output": {
+    "id": "hbm:powder_red_copper",
+    "count": 2
+  }
+}

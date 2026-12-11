@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:dusts/coal"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:coal"
+    }
+  ],
+  "tier": 3,
+  "order": 37
+}

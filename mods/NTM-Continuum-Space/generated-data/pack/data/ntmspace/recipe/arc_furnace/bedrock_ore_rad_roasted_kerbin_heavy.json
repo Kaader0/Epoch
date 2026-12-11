@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_roasted_kerbin_heavy"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_rad_arc_kerbin_heavy",
+    "count": 4
+  },
+  "order": 94
+}

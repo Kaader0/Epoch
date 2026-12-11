@@ -1,0 +1,26 @@
+{
+  "type": "hbm:exposure_chamber",
+  "name": "exposure.schrabidate",
+  "input_items": [
+    {
+      "ingredient": "hbm:particle_sparkticle"
+    },
+    {
+      "ingredient": "#c:ingots/schrabidate"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_dineutronium"
+  ],
+  "duration": 200,
+  "power": 10000,
+  "order": 3,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:particle_sparkticle"
+    },
+    {
+      "ingredient": "hbm:item_expensive_degenerate_matter"
+    }
+  ]
+}

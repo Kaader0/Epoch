@@ -1,0 +1,19 @@
+{
+  "type": "hbm:difurnace",
+  "name": "difurnace.napalm",
+  "input_items": [
+    {
+      "type": "hbm:fluid_item",
+      "item": "hbm:canister_full",
+      "fluid": "hbm:gasoline"
+    },
+    {
+      "ingredient": "#c:slime_balls"
+    }
+  ],
+  "output_items": [
+    "hbm:canister_napalm"
+  ],
+  "duration": 400,
+  "order": 6
+}

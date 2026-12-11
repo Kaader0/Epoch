@@ -1,0 +1,8 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "hbm:oil_tar_crack"
+  },
+  "item_output": "hbm:coke_petroleum",
+  "order": 18
+}

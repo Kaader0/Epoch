@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:sands"
+  },
+  "acid": {
+    "type": "hbm:colloid",
+    "amount": 1000
+  },
+  "output": "minecraft:clay",
+  "duration": 20,
+  "order": 340
+}

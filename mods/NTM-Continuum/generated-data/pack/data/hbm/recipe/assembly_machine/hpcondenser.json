@@ -1,0 +1,61 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.hpcondenser",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 3
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 24
+    },
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "hbm:lubricant",
+      "amount": 1000,
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:machine_condenser_powered"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 37888,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 5
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 24
+    },
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "hbm:lubricant",
+      "amount": 1000,
+      "count": 16
+    }
+  ]
+}

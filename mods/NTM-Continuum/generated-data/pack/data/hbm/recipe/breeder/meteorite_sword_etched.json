@@ -1,0 +1,7 @@
+{
+  "type": "hbm:breeder",
+  "input": "hbm:meteorite_sword_etched",
+  "output": "hbm:meteorite_sword_bred",
+  "flux": 1000,
+  "order": 30
+}

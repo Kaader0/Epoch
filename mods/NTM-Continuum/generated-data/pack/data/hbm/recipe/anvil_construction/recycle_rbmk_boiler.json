@@ -1,0 +1,26 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:rbmk_boiler"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:rbmk_blank"
+    },
+    {
+      "id": "hbm:pipe_copper",
+      "count": 6
+    },
+    {
+      "id": "hbm:shell_copper",
+      "count": 2
+    }
+  ],
+  "tier": 4,
+  "requires": [
+    "!enable_528"
+  ],
+  "order": 262
+}

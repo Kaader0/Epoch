@@ -1,0 +1,7 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:ingot_pb209",
+  "output": "hbm:ingot_bismuth",
+  "decay": "short",
+  "divisor": 10
+}

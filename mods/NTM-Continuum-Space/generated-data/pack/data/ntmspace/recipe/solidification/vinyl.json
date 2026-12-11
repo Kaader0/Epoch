@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "ntmspace:vinyl",
+  "amount": 1000,
+  "output": "hbm:ingot_pvc"
+}

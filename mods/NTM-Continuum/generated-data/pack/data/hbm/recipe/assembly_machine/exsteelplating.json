@@ -1,0 +1,26 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.exsteelplating",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "bolt",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:item_expensive_steel_plating"
+  ],
+  "duration": 200,
+  "power": 400,
+  "order": 4352
+}

@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_p22_fmj",
+    "count": 24
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/steel"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_small"
+    },
+    ""
+  ],
+  "order": 13
+}

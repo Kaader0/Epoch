@@ -1,0 +1,18 @@
+{
+  "type": "hbm:annihilator",
+  "tag": "c:nuggets/bismuth",
+  "milestones": [
+    {
+      "amount": 128,
+      "payout": {
+        "id": "hbm:blueprints",
+        "item_data": {
+          "blueprint_pool": "528.chip_bismoid"
+        }
+      }
+    }
+  ],
+  "requires": [
+    "enable_528"
+  ]
+}

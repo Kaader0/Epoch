@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_diamond"
+  },
+  "outputs": [
+    "hbm:powder_diamond",
+    "hbm:powder_diamond",
+    "hbm:powder_diamond",
+    "hbm:powder_diamond"
+  ],
+  "order": 159
+}

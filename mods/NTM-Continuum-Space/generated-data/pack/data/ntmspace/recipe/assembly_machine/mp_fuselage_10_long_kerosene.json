@@ -1,0 +1,28 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mp_fuselage_10_long_kerosene",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 6
+    }
+  ],
+  "output_items": [
+    "hbm:mp_fuselage_10_long_kerosene"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90934
+}

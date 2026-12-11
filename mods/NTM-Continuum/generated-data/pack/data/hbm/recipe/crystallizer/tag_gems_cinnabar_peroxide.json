@@ -1,0 +1,17 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:gems/cinnabar"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": {
+    "id": "hbm:nugget_mercury",
+    "count": 3
+  },
+  "duration": 600,
+  "productivity": 0.25,
+  "order": 46
+}

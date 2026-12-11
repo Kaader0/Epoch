@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_roasted_moho_actinide"
+  },
+  "acid": {
+    "type": "hbm:solvent",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_primary_solvent_moho_actinide",
+  "duration": 200,
+  "order": 1020
+}

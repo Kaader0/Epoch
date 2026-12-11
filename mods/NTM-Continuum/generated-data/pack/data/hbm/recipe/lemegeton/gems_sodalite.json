@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:gems/sodalite",
+  "output": "hbm:gem_volcanic",
+  "order": 32
+}

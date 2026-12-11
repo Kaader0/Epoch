@@ -1,0 +1,47 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.turrettauon",
+  "input_items": [
+    {
+      "ingredient": "hbm:capacitor_niobium"
+    },
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_advanced"
+    },
+    {
+      "ingredient": "hbm:motor_desh"
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 32
+    },
+    {
+      "ingredient": "#c:mechanisms/saturnite",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:crt_display"
+    }
+  ],
+  "output_items": [
+    "hbm:turret_tauon"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 62208,
+  "blueprint_pools_528": [
+    "528.bmg"
+  ]
+}

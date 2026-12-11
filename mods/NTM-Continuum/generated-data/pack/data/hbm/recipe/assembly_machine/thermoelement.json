@@ -1,0 +1,24 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.thermoelement",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel"
+    },
+    {
+      "material": "red_copper",
+      "shape": "wire",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dusts/quartz",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:thermo_element"
+  ],
+  "duration": 60,
+  "power": 100,
+  "order": 10240
+}

@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "hbm:briquette_lignite"
+  },
+  "item_output": "hbm:coke_lignite",
+  "fluid_output": {
+    "type": "hbm:coalcreosote",
+    "amount": 100
+  },
+  "order": 5
+}

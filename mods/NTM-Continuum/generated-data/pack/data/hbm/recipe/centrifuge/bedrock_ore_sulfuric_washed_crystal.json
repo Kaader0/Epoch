@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_sulfuric_washed_crystal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_sodalite",
+      "count": 9
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_asbestos",
+      "count": 6
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_diamond",
+      "count": 3
+    },
+    "hbm:bedrock_ore_crumbs_crystal"
+  ],
+  "order": 148
+}

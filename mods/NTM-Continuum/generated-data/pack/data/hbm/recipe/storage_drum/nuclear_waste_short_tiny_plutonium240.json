@@ -1,0 +1,9 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nuclear_waste_short_tiny_plutonium240",
+  "output": "hbm:nuclear_waste_short_depleted_tiny_plutonium240",
+  "decay": "short",
+  "divisor": 10,
+  "liquid": 35,
+  "gas": 100
+}

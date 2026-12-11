@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:coil_copper"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:killed_by_player"
+        },
+        {
+          "condition": "minecraft:value_check",
+          "value": {
+            "type": "minecraft:uniform",
+            "min": {
+              "type": "minecraft:constant",
+              "value": 0
+            },
+            "max": {
+              "type": "minecraft:constant",
+              "value": 199
+            }
+          },
+          "range": {
+            "max": {
+              "type": "golemcore:looting",
+              "add": 4,
+              "player_only": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.controller_quantum",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_chip_quantum",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_chip_bismoid",
+      "count": 48
+    },
+    {
+      "ingredient": "hbm:circuit_atomic_clock",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:upgrade_overdrive_1"
+    },
+    {
+      "material": "lead",
+      "shape": "wire",
+      "count": 32
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl_cold",
+      "amount": 6000
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:circuit_controller_quantum",
+        "weight": 75
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:circuit_controller_quantum"
+          }
+        },
+        "weight": 25
+      }
+    ]
+  ],
+  "duration": 600,
+  "power": 250000,
+  "order": 16,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

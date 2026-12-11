@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "#c:dusts/lanthanium"
+  },
+  "output": "hbm:powder_cerium",
+  "antimatter": 50,
+  "order": 9
+}

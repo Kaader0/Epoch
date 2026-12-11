@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.clusterpellets",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive"
+    }
+  ],
+  "output_items": [
+    "hbm:pellet_cluster"
+  ],
+  "duration": 50,
+  "power": 100,
+  "order": 51968
+}

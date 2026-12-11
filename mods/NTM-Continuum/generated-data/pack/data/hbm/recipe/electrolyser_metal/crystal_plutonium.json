@@ -1,0 +1,21 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:crystal_plutonium",
+  "molten": [
+    {
+      "material": "plutonium",
+      "amount": 432
+    },
+    {
+      "material": "polonium",
+      "amount": 144
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:powder_lithium_tiny",
+      "count": 3
+    }
+  ],
+  "order": 4
+}

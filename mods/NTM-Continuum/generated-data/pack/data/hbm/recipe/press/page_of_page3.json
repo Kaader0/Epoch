@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "printing3",
+  "input": {
+    "ingredient": "minecraft:paper"
+  },
+  "output": "hbm:page_of_page3",
+  "order": 42
+}

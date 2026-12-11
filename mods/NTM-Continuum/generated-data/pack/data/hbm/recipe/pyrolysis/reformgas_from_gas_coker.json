@@ -1,0 +1,13 @@
+{
+  "type": "hbm:pyrolysis",
+  "input_fluid": {
+    "type": "hbm:gas_coker",
+    "amount": 4000
+  },
+  "output_fluid": {
+    "type": "hbm:reformgas",
+    "amount": 100
+  },
+  "duration": 60,
+  "order": 37
+}

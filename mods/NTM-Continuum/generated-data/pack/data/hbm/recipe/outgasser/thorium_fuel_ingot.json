@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.thorium_fuel_ingot",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/thorium"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_thorium_fuel"
+  ],
+  "duration": 10000,
+  "order": 7
+}

@@ -1,0 +1,34 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.polymer",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/coal",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dusts/fluorite"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:petroleum",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:ingot_polymer",
+      "count": 4
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 39,
+  "requires": [
+    "!enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "!enable_528_pressurized"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:packed_ice",
+  "output": "hbm:powder_ice"
+}

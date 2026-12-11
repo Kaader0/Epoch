@@ -1,0 +1,18 @@
+{
+  "type": "hbm:annihilator",
+  "tag": "c:ingots/aluminium",
+  "milestones": [
+    {
+      "amount": 512,
+      "payout": {
+        "id": "hbm:blueprints",
+        "item_data": {
+          "blueprint_pool": "528.aluminium"
+        }
+      }
+    }
+  ],
+  "requires": [
+    "enable_528"
+  ]
+}

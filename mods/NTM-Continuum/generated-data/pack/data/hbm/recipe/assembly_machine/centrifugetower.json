@@ -1,0 +1,23 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.centrifugetower",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor"
+    }
+  ],
+  "output_items": [
+    "hbm:centrifuge_element"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 9728
+}

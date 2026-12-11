@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "hbm:oil_tar_coal",
+  "output": {
+    "type": "hbm:bitumen",
+    "amount": 50
+  }
+}

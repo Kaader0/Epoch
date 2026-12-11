@@ -1,0 +1,39 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.concreteasbestos",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_cement",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/asbestos",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:sands",
+      "count": 8
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 2000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:concrete_asbestos",
+      "count": 16
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 25,
+  "requires": [
+    "!lbsm_simple_chemistry"
+  ],
+  "golem:requires": [
+    "!lbsm_simple_chemistry"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "hbm:ball_resin",
+    "hbm:cinnabar",
+    "hbm:coke_coal",
+    "hbm:coke_lignite",
+    "hbm:coke_petroleum",
+    "hbm:gem_alexandrite",
+    "hbm:gem_rad",
+    "hbm:gem_sodalite",
+    "hbm:gem_tantalium",
+    "hbm:gem_volcanic",
+    "hbm:lignite",
+    "hbm:stone_resource_bauxite"
+  ]
+}

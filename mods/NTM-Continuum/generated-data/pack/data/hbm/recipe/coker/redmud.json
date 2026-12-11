@@ -1,0 +1,10 @@
+{
+  "type": "hbm:coker",
+  "input": "hbm:redmud",
+  "amount": 450,
+  "output": "minecraft:iron_ingot",
+  "byproduct": {
+    "type": "hbm:mercury",
+    "amount": 50
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.relaysat",
+  "input_items": [
+    {
+      "material": "aluminium",
+      "shape": "shell",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:photo_panel",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:part_generic_lde",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_controller"
+    }
+  ],
+  "output_items": [
+    "hbm:sat_relay"
+  ],
+  "duration": 1200,
+  "power": 25000,
+  "order": 89088
+}

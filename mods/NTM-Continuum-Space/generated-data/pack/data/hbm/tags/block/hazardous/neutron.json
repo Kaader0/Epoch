@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm:block_pu240",
+    "hbm:block_pu_mix",
+    "hbm:lamp_demon"
+  ]
+}

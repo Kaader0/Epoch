@@ -1,0 +1,25 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_industrial_boiler"
+    }
+  ],
+  "tier": 3,
+  "order": 91
+}

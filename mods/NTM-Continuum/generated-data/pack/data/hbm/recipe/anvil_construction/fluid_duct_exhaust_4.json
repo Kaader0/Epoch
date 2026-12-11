@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/iron"
+    },
+    {
+      "ingredient": "hbm:plate_polymer"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:fluid_duct_exhaust_4",
+      "count": 8
+    }
+  ],
+  "tier": 2,
+  "order": 153
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:crystal_niobium",
+  "output": {
+    "id": "hbm:powder_niobium",
+    "count": 3
+  }
+}

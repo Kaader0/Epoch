@@ -1,0 +1,28 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_rocket_heat",
+    "count": 2
+  },
+  "grid": [
+    {
+      "ingredient": "#c:plates/copper"
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_large"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 3
+    },
+    ""
+  ],
+  "order": 64
+}

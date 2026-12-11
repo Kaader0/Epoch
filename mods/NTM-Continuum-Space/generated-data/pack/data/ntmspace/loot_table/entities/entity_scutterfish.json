@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ntmspace:scuttertail",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": {
+                  "type": "minecraft:constant",
+                  "value": 0
+                },
+                "max": {
+                  "type": "minecraft:constant",
+                  "value": 2
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": {
+                  "type": "minecraft:constant",
+                  "value": 0
+                },
+                "max": {
+                  "type": "golemcore:looting"
+                }
+              },
+              "add": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

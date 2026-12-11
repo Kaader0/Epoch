@@ -1,0 +1,25 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:upgrade_afterburn_1",
+  "duration": 200,
+  "consumption": 1000,
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_vacuum_tube",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor"
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:upgrade_template"
+    },
+    {
+      "ingredient": "#c:dusts/tungsten",
+      "count": 4
+    }
+  ],
+  "order": 20
+}

@@ -1,0 +1,32 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.hydrogencoke",
+  "input_items": [
+    {
+      "ingredient": "#c:cokes"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 8000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:hydrogen",
+      "amount": 500
+    }
+  ],
+  "duration": 20,
+  "power": 400,
+  "icon": {
+    "id": "hbm:gas_full",
+    "item_data": {
+      "fluid": "hbm:hydrogen",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "order": 1
+}

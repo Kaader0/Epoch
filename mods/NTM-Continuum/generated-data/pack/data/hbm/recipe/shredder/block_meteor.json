@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:block_meteor",
+  "output": {
+    "id": "hbm:powder_meteorite",
+    "count": 10
+  }
+}

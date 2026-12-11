@@ -1,0 +1,12 @@
+{
+  "type": "hbm:particle_accelerator",
+  "input1": {
+    "ingredient": "hbm:particle_aschrab"
+  },
+  "input2": {
+    "ingredient": "hbm:particle_aschrab"
+  },
+  "momentum": 10000,
+  "output1": "hbm:particle_dark",
+  "order": 2
+}

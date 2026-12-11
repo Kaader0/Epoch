@@ -1,0 +1,18 @@
+{
+  "type": "hbm:exposure_chamber",
+  "name": "exposure.uranium",
+  "input_items": [
+    {
+      "ingredient": "hbm:particle_higgs"
+    },
+    {
+      "ingredient": "#c:ingots/uranium"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_schraranium"
+  ],
+  "duration": 200,
+  "power": 10000,
+  "order": 0
+}

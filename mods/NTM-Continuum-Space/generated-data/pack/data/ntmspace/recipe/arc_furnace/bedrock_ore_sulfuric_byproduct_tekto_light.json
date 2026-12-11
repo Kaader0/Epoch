@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_byproduct_tekto_light"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_sulfuric_arc_tekto_light",
+    "count": 2
+  },
+  "order": 529
+}

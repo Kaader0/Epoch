@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_dres_light"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_gallium",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_dres_light"
+  ],
+  "order": 584
+}

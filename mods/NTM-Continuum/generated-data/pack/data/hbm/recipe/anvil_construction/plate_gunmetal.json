@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/gunmetal"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_gunmetal"
+    }
+  ],
+  "tier": 3,
+  "order": 10
+}

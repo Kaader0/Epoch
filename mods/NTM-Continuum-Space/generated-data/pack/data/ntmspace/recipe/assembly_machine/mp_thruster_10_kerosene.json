@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mp_thruster_10_kerosene",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10"
+    },
+    {
+      "material": "steel",
+      "shape": "pipe"
+    },
+    {
+      "ingredient": "#c:ingots/tungsten",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:mp_thruster_10_kerosene"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90906
+}

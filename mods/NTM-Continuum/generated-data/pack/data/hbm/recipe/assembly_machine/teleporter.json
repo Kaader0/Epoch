@@ -1,0 +1,31 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.teleporter",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 12
+    },
+    {
+      "material": "gold",
+      "shape": "wire",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:entanglement_kit"
+    },
+    {
+      "ingredient": "hbm:battery_lithium"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_teleporter"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 33024
+}

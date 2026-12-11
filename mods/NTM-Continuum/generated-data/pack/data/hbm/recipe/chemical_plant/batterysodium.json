@@ -1,0 +1,24 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.batterysodium",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/sodium",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:dusts/iron",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 12
+    }
+  ],
+  "output_items": [
+    "hbm:battery_sodium"
+  ],
+  "duration": 100,
+  "power": 10000,
+  "order": 32
+}

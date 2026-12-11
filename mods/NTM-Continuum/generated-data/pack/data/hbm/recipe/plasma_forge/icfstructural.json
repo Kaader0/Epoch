@@ -1,0 +1,39 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.icfstructural",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 2
+    },
+    {
+      "material": "copper",
+      "shape": "weldedplate",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze"
+    }
+  ],
+  "output_items": [
+    "hbm:icf_component_structure"
+  ],
+  "duration": 800,
+  "power": 10000000,
+  "order": 36,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_bronze_tubes"
+    },
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 8
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 1000000
+}

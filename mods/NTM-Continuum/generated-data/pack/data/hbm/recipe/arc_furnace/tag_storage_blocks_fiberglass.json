@@ -1,0 +1,17 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "#c:storage_blocks/fiberglass"
+  },
+  "solid_output": {
+    "id": "hbm:nugget_silicon",
+    "count": 40
+  },
+  "molten_outputs": [
+    {
+      "material": "silicon",
+      "amount": 324
+    }
+  ],
+  "order": 6
+}

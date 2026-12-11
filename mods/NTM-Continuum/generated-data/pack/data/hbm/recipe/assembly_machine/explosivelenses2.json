@@ -1,0 +1,32 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.explosivelenses2",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/aluminium",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_plasticexplosive",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:neutron_reflector",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:ball_tatb",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:man_explosive8"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 56576
+}

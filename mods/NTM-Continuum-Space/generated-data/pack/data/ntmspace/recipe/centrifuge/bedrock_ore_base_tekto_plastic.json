@@ -1,0 +1,11 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_tekto_plastic"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_tekto_plastic",
+    "minecraft:gravel"
+  ],
+  "order": 975
+}

@@ -1,0 +1,7 @@
+{
+  "type": "hbm:breeder",
+  "input": "hbm:rod_quad_co",
+  "output": "hbm:rod_quad_co60",
+  "flux": 300,
+  "order": 5
+}

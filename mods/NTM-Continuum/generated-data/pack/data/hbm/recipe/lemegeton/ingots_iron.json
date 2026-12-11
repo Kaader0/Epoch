@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/iron",
+  "output": "hbm:ingot_steel",
+  "order": 0
+}

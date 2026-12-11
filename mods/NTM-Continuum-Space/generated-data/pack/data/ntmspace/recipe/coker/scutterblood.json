@@ -1,0 +1,10 @@
+{
+  "type": "hbm:coker",
+  "input": "ntmspace:scutterblood",
+  "amount": 16000,
+  "output": "hbm:coke_petroleum",
+  "byproduct": {
+    "type": "hbm:gas_coker",
+    "amount": 1600
+  }
+}

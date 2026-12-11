@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "#c:dusts/polonium"
+  },
+  "output": "hbm:powder_astatine",
+  "antimatter": 50,
+  "order": 8
+}

@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:stones",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_ashpit"
+    }
+  ],
+  "tier": 2,
+  "order": 76
+}

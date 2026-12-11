@@ -1,0 +1,21 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:rbmk_control_auto"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:rbmk_control"
+    },
+    {
+      "id": "hbm:circuit_advanced"
+    },
+    {
+      "id": "hbm:crt_display"
+    }
+  ],
+  "tier": 4,
+  "order": 255
+}

@@ -1,0 +1,28 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:concretes",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:steel_grate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:filter_coal",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:chimney_industrial"
+    }
+  ],
+  "tier": 3,
+  "order": 102
+}

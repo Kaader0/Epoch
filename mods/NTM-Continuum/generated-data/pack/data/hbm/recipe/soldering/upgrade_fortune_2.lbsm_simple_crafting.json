@@ -1,0 +1,30 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:upgrade_fortune_2",
+  "duration": 300,
+  "consumption": 10000,
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 2
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:upgrade_fortune_1"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    }
+  ],
+  "requires": [
+    "!enable_528",
+    "lbsm_simple_crafting"
+  ],
+  "order": 36
+}

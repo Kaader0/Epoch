@@ -1,0 +1,26 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.hardplastic",
+  "input_fluids": [
+    {
+      "type": "hbm:xylene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:phosgene",
+      "amount": 500
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_pc"
+  ],
+  "duration": 100,
+  "power": 1000,
+  "order": 45,
+  "requires": [
+    "!enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "!enable_528_pressurized"
+  ]
+}

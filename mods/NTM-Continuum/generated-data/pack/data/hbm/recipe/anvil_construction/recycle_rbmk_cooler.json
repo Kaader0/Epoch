@@ -1,0 +1,26 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:rbmk_cooler"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:rbmk_blank"
+    },
+    {
+      "id": "hbm:steel_grate",
+      "count": 4
+    },
+    {
+      "id": "hbm:plate_polymer",
+      "count": 4
+    }
+  ],
+  "tier": 4,
+  "requires": [
+    "!enable_528"
+  ],
+  "order": 263
+}

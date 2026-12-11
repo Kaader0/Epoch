@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_lead"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_lead",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_lead",
+      "count": 2
+    },
+    "hbm:powder_gold",
+    "hbm:powder_lithium_tiny"
+  ],
+  "order": 171
+}

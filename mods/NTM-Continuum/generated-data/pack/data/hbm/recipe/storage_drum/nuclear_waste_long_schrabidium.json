@@ -1,0 +1,7 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nuclear_waste_long_schrabidium",
+  "output": "hbm:nuclear_waste_long_depleted_schrabidium",
+  "decay": "long",
+  "gas": 250
+}

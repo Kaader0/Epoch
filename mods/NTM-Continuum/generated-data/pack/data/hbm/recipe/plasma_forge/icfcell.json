@@ -1,0 +1,41 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.icfcell",
+  "input_items": [
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:glass_quartz",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:icf_laser_component_cell"
+  ],
+  "duration": 800,
+  "power": 10000000,
+  "order": 27,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_cmb_tubes"
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:glass_quartz",
+      "count": 16
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 1000000
+}

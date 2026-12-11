@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/gold"
+  },
+  "outputs": [
+    "hbm:powder_gold",
+    "hbm:powder_gold",
+    "hbm:powder_gold",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "!lbsm_simple_centrifuge"
+  ],
+  "order": 5
+}

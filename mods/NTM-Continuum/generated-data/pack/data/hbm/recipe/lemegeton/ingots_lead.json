@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/lead",
+  "output": "minecraft:gold_ingot",
+  "order": 10
+}

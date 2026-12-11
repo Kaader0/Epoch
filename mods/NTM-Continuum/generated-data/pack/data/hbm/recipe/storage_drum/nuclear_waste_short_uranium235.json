@@ -1,0 +1,7 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nuclear_waste_short_uranium235",
+  "output": "hbm:nuclear_waste_short_depleted_uranium235",
+  "decay": "short",
+  "gas": 100
+}

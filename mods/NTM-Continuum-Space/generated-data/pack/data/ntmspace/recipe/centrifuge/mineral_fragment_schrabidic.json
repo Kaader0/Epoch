@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:mineral_fragment_schrabidic"
+  },
+  "outputs": [
+    "hbm:powder_co60",
+    "hbm:nugget_bismuth",
+    {
+      "id": "hbm:powder_asbestos",
+      "count": 6
+    },
+    "hbm:nugget_technetium"
+  ],
+  "order": 52
+}

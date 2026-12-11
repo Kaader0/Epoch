@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_byproduct_moho_actinide"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_solvent_arc_moho_actinide",
+    "count": 2
+  },
+  "order": 289
+}

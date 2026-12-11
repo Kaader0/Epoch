@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#c:gems/sodalite"
+  },
+  "item_output": "hbm:powder_sodium",
+  "fluid_output": {
+    "type": "hbm:chlorine",
+    "amount": 100
+  },
+  "order": 10
+}

@@ -1,0 +1,40 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pwrheatex",
+  "input_items": [
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:pwr_heatex",
+      "count": 4
+    }
+  ],
+  "duration": 200,
+  "power": 500,
+  "order": 45056,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 2
+    },
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 4
+    }
+  ],
+  "input_fluids_expensive": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 4000
+    }
+  ]
+}

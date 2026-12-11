@@ -1,0 +1,11 @@
+{
+  "type": "hbm:magic",
+  "ingredients": [
+    "hbm:shimmer_handle",
+    "hbm:powder_dineutronium",
+    "hbm:blades_desh",
+    "hbm:diamond_gavel"
+  ],
+  "result": "hbm:mese_gavel",
+  "order": 6
+}

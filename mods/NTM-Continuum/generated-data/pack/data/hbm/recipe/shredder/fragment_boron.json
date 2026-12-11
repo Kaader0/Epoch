@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:fragment_boron",
+  "output": "hbm:powder_boron_tiny"
+}

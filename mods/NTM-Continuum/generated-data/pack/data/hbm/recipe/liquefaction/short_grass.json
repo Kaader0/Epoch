@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:short_grass",
+  "output": {
+    "type": "hbm:seedslurry",
+    "amount": 100
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:powder_calcium"
+  },
+  "acid": {
+    "type": "hbm:redmud",
+    "amount": 75
+  },
+  "output": {
+    "id": "hbm:powder_cement",
+    "count": 8
+  },
+  "duration": 100,
+  "productivity": 0.1,
+  "order": 35
+}

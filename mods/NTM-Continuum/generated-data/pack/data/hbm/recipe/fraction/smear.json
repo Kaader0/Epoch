@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:smear",
+  "left": {
+    "type": "hbm:heatingoil",
+    "amount": 60
+  },
+  "right": {
+    "type": "hbm:lubricant",
+    "amount": 40
+  }
+}

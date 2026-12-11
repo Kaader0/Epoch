@@ -1,0 +1,61 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pyrooven",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 24
+    },
+    {
+      "material": "copper",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:motor_desh"
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_pyrooven"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 27648,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_bronze_tubes",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor_bismuth",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer",
+      "count": 2
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.hardplastic"
+  ]
+}

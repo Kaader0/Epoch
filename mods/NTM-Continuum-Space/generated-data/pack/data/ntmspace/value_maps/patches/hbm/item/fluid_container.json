@@ -1,0 +1,178 @@
+{
+  "values": {
+    "ntmspace:ore_oil": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_oil_mun": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_oil_minmus": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_oil_duna": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_oil_moho": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_oil_dres": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_oil_eve": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_oil_ike": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_oil_laythe": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_oil_tekto": {
+      "fluid": "hbm:oil",
+      "amount": 250
+    },
+    "ntmspace:ore_gas": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_gas_mun": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_gas_minmus": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_gas_duna": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_gas_moho": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_gas_dres": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_gas_eve": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_gas_ike": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_gas_laythe": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_gas_tekto": {
+      "fluid": "hbm:gas",
+      "amount": 100
+    },
+    "ntmspace:ore_shale": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:ore_shale_mun": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:ore_shale_minmus": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:ore_shale_duna": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:ore_shale_moho": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:ore_shale_dres": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:ore_shale_eve": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:ore_shale_ike": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:ore_shale_laythe": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:ore_shale_tekto": {
+      "fluid": "hbm:gas",
+      "amount": 250,
+      "amount_528": 50
+    },
+    "ntmspace:bucket_mercury": {
+      "fluid": "hbm:mercury",
+      "amount": 1000,
+      "empty": "minecraft:bucket"
+    },
+    "ntmspace:bucket_bromine": {
+      "fluid": "ntmspace:bromine",
+      "amount": 1000,
+      "empty": "minecraft:bucket"
+    },
+    "ntmspace:bucket_ccl": {
+      "fluid": "ntmspace:ccl",
+      "amount": 1000,
+      "empty": "minecraft:bucket"
+    },
+    "minecraft:milk_bucket": {
+      "fluid": "ntmspace:milk",
+      "amount": 1000,
+      "empty": "minecraft:bucket"
+    },
+    "ntmspace:glass_smilk": {
+      "fluid": "ntmspace:smilk",
+      "amount": 100,
+      "empty": "ntmspace:glass_empty"
+    },
+    "hbm:coffee": {
+      "fluid": "ntmspace:coffee",
+      "amount": 100,
+      "empty": "ntmspace:cmug_empty"
+    },
+    "ntmspace:teacup": {
+      "fluid": "ntmspace:tea",
+      "amount": 100,
+      "empty": "ntmspace:teacup_empty"
+    },
+    "ntmspace:bottle_honey": {
+      "fluid": "ntmspace:honey",
+      "amount": 100,
+      "empty": "minecraft:glass_bottle"
+    },
+    "ntmspace:dry_ice": {
+      "fluid": "hbm:carbondioxide",
+      "amount": 1000
+    }
+  }
+}

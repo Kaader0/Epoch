@@ -1,0 +1,64 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.detector",
+  "input_items": [
+    {
+      "ingredient": "hbm:pa_beamline",
+      "count": 3
+    },
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 24
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_quantum",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:pa_detector"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 41728,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:pa_beamline",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:item_expensive_cmb_tubes",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:item_expensive_plastic",
+      "count": 8
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:circuit_quantum",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer",
+      "count": 8
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chip_quantum"
+  ]
+}

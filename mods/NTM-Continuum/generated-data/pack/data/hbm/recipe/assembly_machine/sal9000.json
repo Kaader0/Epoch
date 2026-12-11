@@ -1,0 +1,60 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.sal9000",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 64
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 32
+    },
+    {
+      "material": "copper",
+      "shape": "pipe",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_supercomputer"
+  ],
+  "duration": 400,
+  "power": 1000,
+  "order": 23040,
+  "input_items_expensive": [
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:item_expensive_plastic",
+      "count": 8
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 8
+    }
+  ]
+}

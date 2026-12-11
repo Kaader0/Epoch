@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:moon_turf",
+    "count": 16
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:chunk_ore_moonstone",
+  "duration": 1200,
+  "order": 347
+}

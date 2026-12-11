@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.dicyanoacetylene.0",
+  "input_fluids": [
+    {
+      "type": "ntmspace:ammonia",
+      "amount": 300
+    },
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:dicyanoacetylene",
+      "amount": 750
+    }
+  ],
+  "duration": 50,
+  "order": 40
+}

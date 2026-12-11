@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_minmus_crystal"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_minmus_crystal",
+    "ntmspace:bedrock_ore_primary_minmus_crystal",
+    "minecraft:gravel"
+  ],
+  "order": 377
+}

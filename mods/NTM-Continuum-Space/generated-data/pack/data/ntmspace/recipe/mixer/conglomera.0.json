@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.conglomera.0",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:stone_resource_conglomerate"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:aqueous_nickel",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:conglomera",
+      "amount": 1000
+    }
+  ],
+  "duration": 70,
+  "order": 47
+}

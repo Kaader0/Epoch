@@ -1,0 +1,24 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.flashlead",
+  "input_items": [
+    {
+      "ingredient": "#c:billets/pb209"
+    },
+    {
+      "ingredient": "hbm:billet_balefire_gold"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:amat",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:billet_flashlead"
+  ],
+  "duration": 600,
+  "power": 1000,
+  "order": 2
+}

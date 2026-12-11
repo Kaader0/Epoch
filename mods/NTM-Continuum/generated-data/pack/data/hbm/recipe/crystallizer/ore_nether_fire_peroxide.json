@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:ore_nether_fire"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:crystal_phosphorus",
+  "duration": 600,
+  "productivity": 0.05,
+  "order": 39
+}

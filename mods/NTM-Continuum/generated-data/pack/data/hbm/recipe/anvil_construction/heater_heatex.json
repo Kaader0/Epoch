@@ -1,0 +1,29 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:heater_heatex"
+    }
+  ],
+  "tier": 3,
+  "order": 79
+}

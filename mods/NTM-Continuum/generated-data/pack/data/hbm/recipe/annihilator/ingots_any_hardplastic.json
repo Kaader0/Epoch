@@ -1,0 +1,18 @@
+{
+  "type": "hbm:annihilator",
+  "tag": "c:ingots/any_hardplastic",
+  "milestones": [
+    {
+      "amount": 1024,
+      "payout": {
+        "id": "hbm:blueprints",
+        "item_data": {
+          "blueprint_pool": "528.hardplastic"
+        }
+      }
+    }
+  ],
+  "requires": [
+    "enable_528"
+  ]
+}

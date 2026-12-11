@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_roasted_mun_crystal"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_rad_arc_mun_crystal",
+    "count": 4
+  },
+  "order": 158
+}

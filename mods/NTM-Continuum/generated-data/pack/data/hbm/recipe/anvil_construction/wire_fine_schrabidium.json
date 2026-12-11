@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/schrabidium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:wire_fine_schrabidium",
+      "count": 8
+    }
+  ],
+  "tier": 4,
+  "order": 28
+}

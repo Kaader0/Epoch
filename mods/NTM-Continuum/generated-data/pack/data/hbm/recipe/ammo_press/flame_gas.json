@@ -1,0 +1,24 @@
+{
+  "type": "hbm:ammo_press",
+  "output": "hbm:ammo_standard_flame_gas",
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:plates/steel"
+    },
+    "",
+    "",
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "hbm:gas",
+      "amount": 1000
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:plates/steel"
+    },
+    ""
+  ],
+  "order": 75
+}

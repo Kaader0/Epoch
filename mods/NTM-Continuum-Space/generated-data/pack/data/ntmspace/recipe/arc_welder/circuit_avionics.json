@@ -1,0 +1,18 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "material": "aluminium",
+      "shape": "castplate",
+      "count": 2
+    },
+    {
+      "ingredient": "ntmspace:circuit_aero",
+      "count": 2
+    }
+  ],
+  "output": "ntmspace:circuit_avionics",
+  "duration": 250,
+  "consumption": 25000,
+  "order": 41
+}

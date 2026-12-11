@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:tnt",
+  "output": {
+    "id": "minecraft:gunpowder",
+    "count": 5
+  }
+}

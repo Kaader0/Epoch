@@ -1,0 +1,21 @@
+{
+  "golem:conditions": [
+    {
+      "type": "mod_loaded",
+      "mod": "lootr"
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 22,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "hbm:chests/temporary_glunch_beyond_black_room_item_pool"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 3,
+  "output": "hbm:cobalt_decorated_sword",
+  "left": {
+    "ingredient": "hbm:cobalt_sword"
+  },
+  "right": {
+    "ingredient": "hbm:ingot_meteorite"
+  },
+  "hot": true,
+  "order": 31
+}

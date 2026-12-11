@@ -1,0 +1,27 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.pheromone_m.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:pill_herbal"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:pheromone",
+      "amount": 1500
+    },
+    {
+      "type": "hbm:blood",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:pheromone_m",
+      "amount": 2000
+    }
+  ],
+  "duration": 10,
+  "order": 43
+}

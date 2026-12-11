@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:bedrock_ore_crumbs_rare",
+  "output": "minecraft:gravel"
+}

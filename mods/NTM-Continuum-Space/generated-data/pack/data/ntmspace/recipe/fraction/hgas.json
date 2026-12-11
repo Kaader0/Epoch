@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "ntmspace:hgas",
+  "left": {
+    "type": "ntmspace:chloromethane",
+    "amount": 25
+  },
+  "right": {
+    "type": "hbm:chlorine",
+    "amount": 85
+  }
+}

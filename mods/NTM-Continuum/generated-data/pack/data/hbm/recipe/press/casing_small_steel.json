@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "c9",
+  "input": {
+    "ingredient": "#c:plates/weaponsteel"
+  },
+  "output": {
+    "id": "hbm:casing_small_steel",
+    "count": 4
+  },
+  "order": 26
+}

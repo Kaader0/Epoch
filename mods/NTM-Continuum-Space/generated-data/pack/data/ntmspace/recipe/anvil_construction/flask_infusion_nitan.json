@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:glass_quartz",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:pill_herbal",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:powder_magic",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "ntmspace:flask_infusion_nitan"
+    }
+  ],
+  "tier": 2,
+  "order": 113
+}

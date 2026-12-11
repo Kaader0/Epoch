@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_duna_nonmetal"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_duna_nonmetal",
+    "ntmspace:bedrock_ore_primary_duna_nonmetal",
+    "minecraft:gravel"
+  ],
+  "order": 452
+}

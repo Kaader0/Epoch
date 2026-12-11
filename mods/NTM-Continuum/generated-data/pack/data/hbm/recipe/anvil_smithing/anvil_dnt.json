@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1,
+  "output": "hbm:anvil_dnt",
+  "left": {
+    "ingredient": "hbm:anvil_iron"
+  },
+  "right": {
+    "ingredient": "#c:ingots/dineutronium",
+    "count": 10
+  },
+  "order": 7
+}

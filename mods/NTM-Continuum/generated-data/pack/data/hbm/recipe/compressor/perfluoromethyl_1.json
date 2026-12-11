@@ -1,0 +1,11 @@
+{
+  "type": "hbm:compressor",
+  "input": "hbm:perfluoromethyl",
+  "pressure": 1,
+  "amount": 1000,
+  "output": {
+    "type": "hbm:perfluoromethyl_cold",
+    "amount": 1000
+  },
+  "duration": 50
+}

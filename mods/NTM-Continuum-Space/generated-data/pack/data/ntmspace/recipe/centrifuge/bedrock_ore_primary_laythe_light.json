@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_laythe_light"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_aluminium",
+      "count": 18
+    }
+  ],
+  "order": 816
+}

@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:deco_pipe_rim_red",
+  "output": "hbm:powder_steel"
+}

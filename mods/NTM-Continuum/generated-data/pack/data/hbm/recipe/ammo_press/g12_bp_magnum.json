@@ -1,0 +1,26 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_g12_bp_magnum",
+    "count": 6
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:nuggets/lead",
+      "count": 8
+    },
+    "",
+    "",
+    {
+      "ingredient": "minecraft:gunpowder"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_shotshell"
+    },
+    ""
+  ],
+  "order": 42
+}

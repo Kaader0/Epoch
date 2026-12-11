@@ -1,0 +1,34 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.qedoor",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "material": "dura_steel",
+      "shape": "bolt",
+      "count": 32
+    },
+    {
+      "ingredient": "#c:dyes/black",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:qe_containment"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 17920
+}

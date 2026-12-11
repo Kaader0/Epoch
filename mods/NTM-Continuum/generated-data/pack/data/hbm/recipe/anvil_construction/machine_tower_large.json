@@ -1,0 +1,29 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:concrete_smooth",
+      "count": 128
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:machine_condenser",
+      "count": 16
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_tower_large"
+    }
+  ],
+  "tier": 4,
+  "order": 95
+}

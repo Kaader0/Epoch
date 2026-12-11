@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:cobblestone",
+  "output": {
+    "type": "minecraft:lava",
+    "amount": 250
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "hbm:sawmill",
+  "input": {
+    "ingredient": "minecraft:stick"
+  },
+  "output": "hbm:powder_sawdust",
+  "hidden": true,
+  "order": 1
+}

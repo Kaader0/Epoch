@@ -1,0 +1,25 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:rbmk_outgasser"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:rbmk_blank"
+    },
+    {
+      "id": "hbm:steel_grate",
+      "count": 6
+    },
+    {
+      "id": "hbm:tank_steel"
+    },
+    {
+      "id": "minecraft:hopper"
+    }
+  ],
+  "tier": 4,
+  "order": 258
+}

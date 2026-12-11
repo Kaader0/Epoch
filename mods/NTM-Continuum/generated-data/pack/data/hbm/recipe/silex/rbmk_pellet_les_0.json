@@ -1,0 +1,37 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_les",
+    "stage": 0
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "hbm:nugget_les",
+      "weight": 90
+    },
+    {
+      "data": "hbm:nuclear_waste_long_tiny_neptunium",
+      "weight": 2
+    },
+    {
+      "data": "hbm:nuclear_waste_short_tiny_neptunium",
+      "weight": 2
+    },
+    {
+      "data": "hbm:nuclear_waste_long_tiny_schrabidium",
+      "weight": 1
+    },
+    {
+      "data": "hbm:nuclear_waste_short_tiny_schrabidium",
+      "weight": 1
+    },
+    {
+      "data": "hbm:powder_coal_tiny",
+      "weight": 4
+    }
+  ],
+  "order": 49
+}

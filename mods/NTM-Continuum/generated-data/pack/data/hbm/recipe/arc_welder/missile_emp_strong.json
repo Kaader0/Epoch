@@ -1,0 +1,19 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "ingredient": "hbm:emp_bomb",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:fuel_tank_medium"
+    },
+    {
+      "ingredient": "hbm:thruster_medium"
+    }
+  ],
+  "output": "hbm:missile_emp_strong",
+  "duration": 200,
+  "consumption": 10000,
+  "order": 34
+}

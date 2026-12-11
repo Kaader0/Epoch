@@ -1,0 +1,23 @@
+{
+  "type": "ntmspace:alkylation",
+  "name": "alkylation.chloromethane",
+  "input_fluids": [
+    {
+      "type": "ntmspace:chloromethane",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 75
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 25
+    }
+  ],
+  "duration": 2,
+  "power": 4000,
+  "order": 0
+}

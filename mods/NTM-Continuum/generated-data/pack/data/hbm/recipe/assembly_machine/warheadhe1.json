@@ -1,0 +1,23 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.warheadhe1",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:ball_dynamite",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_chip"
+    }
+  ],
+  "output_items": [
+    "hbm:warhead_generic_small"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 66304
+}

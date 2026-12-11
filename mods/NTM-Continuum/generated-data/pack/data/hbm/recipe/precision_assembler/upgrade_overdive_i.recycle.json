@@ -1,0 +1,56 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.upgrade_overdive_i.recycle",
+  "input_items": [
+    {
+      "ingredient": "hbm:broken_item",
+      "exact": true,
+      "item_data": {
+        "broken_item": "hbm:upgrade_overdrive_1"
+      }
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:upgrade_speed_3",
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:upgrade_effect_3",
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:ingot_saturnite",
+      "count": 16,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:ingot_pc",
+      "count": 16,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:circuit_advanced",
+      "count": 16,
+      "chance": 0.75
+    }
+  ],
+  "duration": 200,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:broken_item",
+    "item_data": {
+      "broken_item": "hbm:upgrade_overdrive_1"
+    }
+  },
+  "name_wrapper": "precass.recycle",
+  "order": 39,
+  "requires": [
+    "enable_528",
+    "!expensive_mode"
+  ],
+  "golem:requires": [
+    "enable_528",
+    "!expensive_mode"
+  ]
+}

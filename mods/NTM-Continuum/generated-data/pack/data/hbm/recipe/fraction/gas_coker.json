@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:gas_coker",
+  "left": {
+    "type": "hbm:aromatics",
+    "amount": 25
+  },
+  "right": {
+    "type": "hbm:carbondioxide",
+    "amount": 75
+  }
+}

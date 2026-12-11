@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_carbon",
+  "input": {
+    "ingredient": "hbm:powder_neodymium"
+  },
+  "output": "hbm:powder_gold",
+  "antimatter": 10,
+  "order": 24
+}

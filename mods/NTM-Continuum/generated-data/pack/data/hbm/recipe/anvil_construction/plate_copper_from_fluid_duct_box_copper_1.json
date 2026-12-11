@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:fluid_duct_box_copper_1"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_copper"
+    }
+  ],
+  "tier": 2,
+  "overlay": "recycling",
+  "order": 127
+}

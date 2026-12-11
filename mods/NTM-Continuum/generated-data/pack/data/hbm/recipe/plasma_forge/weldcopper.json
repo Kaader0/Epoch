@@ -1,0 +1,19 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.weldcopper",
+  "input_items": [
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:plate_welded_copper"
+  ],
+  "duration": 50,
+  "power": 1000,
+  "auto_switch_group": "autoswitch.weldPlates",
+  "order": 17,
+  "ignition_temp": 500000
+}

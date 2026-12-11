@@ -1,0 +1,23 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.cmbtile",
+  "input_items": [
+    {
+      "ingredient": "#c:concretes",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/combine_steel",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:cmb_brick",
+      "count": 8
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 14592
+}

@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/bakelite",
+  "output": "hbm:ingot_pvc",
+  "order": 26
+}

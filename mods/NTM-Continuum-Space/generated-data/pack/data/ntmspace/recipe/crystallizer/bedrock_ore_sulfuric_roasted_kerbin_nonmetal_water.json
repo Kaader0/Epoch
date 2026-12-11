@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_roasted_kerbin_nonmetal",
+    "count": 4
+  },
+  "acid": {
+    "type": "minecraft:water",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_sulfuric_washed_kerbin_nonmetal",
+  "duration": 100,
+  "order": 418
+}

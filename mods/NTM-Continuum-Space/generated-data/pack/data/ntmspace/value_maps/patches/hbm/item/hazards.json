@@ -1,0 +1,852 @@
+{
+  "values": {
+    "ntmspace:rbmk_fuel_bk247": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 42.0,
+          "modifiers": [
+            {
+              "target": 2280.0,
+              "type": "hbm:rbmk_radiation"
+            }
+          ]
+        },
+        {
+          "type": "hbm:hot",
+          "level": 0.0,
+          "modifiers": [
+            {
+              "type": "hbm:rbmk_hot"
+            }
+          ]
+        }
+      ]
+    },
+    "ntmspace:rbmk_fuel_lecm": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 10.5600004196167,
+          "modifiers": [
+            {
+              "target": 60.0,
+              "type": "hbm:rbmk_radiation"
+            }
+          ]
+        },
+        {
+          "type": "hbm:hot",
+          "level": 0.0,
+          "modifiers": [
+            {
+              "type": "hbm:rbmk_hot"
+            }
+          ]
+        }
+      ]
+    },
+    "ntmspace:rbmk_fuel_mecm": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 17.600000381469727,
+          "modifiers": [
+            {
+              "target": 180.0,
+              "type": "hbm:rbmk_radiation"
+            }
+          ]
+        },
+        {
+          "type": "hbm:hot",
+          "level": 0.0,
+          "modifiers": [
+            {
+              "type": "hbm:rbmk_hot"
+            }
+          ]
+        }
+      ]
+    },
+    "ntmspace:rbmk_fuel_hecm": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 35.20000076293945,
+          "modifiers": [
+            {
+              "target": 300.0,
+              "type": "hbm:rbmk_radiation"
+            }
+          ]
+        },
+        {
+          "type": "hbm:hot",
+          "level": 0.0,
+          "modifiers": [
+            {
+              "type": "hbm:rbmk_hot"
+            }
+          ]
+        }
+      ]
+    },
+    "ntmspace:rbmk_pellet_bk247": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 5.25,
+          "modifiers": [
+            {
+              "target": 277.5,
+              "type": "hbm:rbmk_radiation"
+            }
+          ]
+        }
+      ]
+    },
+    "ntmspace:rbmk_pellet_lecm": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0,
+          "modifiers": [
+            {
+              "target": 573.75,
+              "type": "hbm:rbmk_radiation"
+            }
+          ]
+        }
+      ]
+    },
+    "ntmspace:rbmk_pellet_mecm": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0,
+          "modifiers": [
+            {
+              "target": 596.699951171875,
+              "type": "hbm:rbmk_radiation"
+            }
+          ]
+        }
+      ]
+    },
+    "ntmspace:rbmk_pellet_hecm": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0,
+          "modifiers": [
+            {
+              "target": 619.6500244140625,
+              "type": "hbm:rbmk_radiation"
+            }
+          ]
+        }
+      ]
+    },
+    "ntmspace:pellet_rtg_depleted_americium": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 13.5
+        }
+      ]
+    },
+    "ntmspace:watz_pellet_pu241": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 100.0
+        }
+      ]
+    },
+    "ntmspace:watz_pellet_amrg": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 36.0
+        }
+      ]
+    },
+    "ntmspace:watz_pellet_cmrg": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 24.0
+        }
+      ]
+    },
+    "ntmspace:watz_pellet_cmf": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 8.800000190734863
+        }
+      ]
+    },
+    "ntmspace:watz_pellet_bk247": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 42.0
+        }
+      ]
+    },
+    "ntmspace:watz_pellet_cf252": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 61.20000076293945
+        }
+      ]
+    },
+    "ntmspace:watz_pellet_es253": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 73.19999694824219
+        }
+      ]
+    },
+    "#c:nuggets/cm242": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.9300000071525574
+        }
+      ]
+    },
+    "#c:billets/cm242": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 4.650000095367432
+        }
+      ]
+    },
+    "#c:ingots/cm242": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 9.300000190734863
+        }
+      ]
+    },
+    "#c:nuggets/cm243": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.5600000023841858
+        }
+      ]
+    },
+    "#c:billets/cm243": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 2.799999952316284
+        }
+      ]
+    },
+    "#c:ingots/cm243": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 5.599999904632568
+        }
+      ]
+    },
+    "#c:nuggets/cm244": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.20000000298023224
+        }
+      ]
+    },
+    "#c:billets/cm244": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation"
+        }
+      ]
+    },
+    "#c:ingots/cm244": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 2.0
+        }
+      ]
+    },
+    "#c:nuggets/cm245": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.08000000566244125
+        }
+      ]
+    },
+    "#c:billets/cm245": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.4000000059604645
+        }
+      ]
+    },
+    "#c:ingots/cm245": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.800000011920929
+        }
+      ]
+    },
+    "#c:nuggets/cm246": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.25
+        }
+      ]
+    },
+    "#c:billets/cm246": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 1.25
+        }
+      ]
+    },
+    "#c:ingots/cm246": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 2.5
+        }
+      ]
+    },
+    "#c:nuggets/cm247": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.020000001415610313
+        }
+      ]
+    },
+    "#c:billets/cm247": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.10000000149011612
+        }
+      ]
+    },
+    "#c:ingots/cm247": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.20000000298023224
+        }
+      ]
+    },
+    "#c:nuggets/cm_mix": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.6000000238418579
+        }
+      ]
+    },
+    "#c:billets/cm_mix": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0
+        }
+      ]
+    },
+    "#c:ingots/cm_mix": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 6.0
+        }
+      ]
+    },
+    "#c:nuggets/cm_fuel": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.2200000137090683
+        }
+      ]
+    },
+    "#c:billets/cm_fuel": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 1.100000023841858
+        }
+      ]
+    },
+    "#c:ingots/cm_fuel": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 2.200000047683716
+        }
+      ]
+    },
+    "#c:nuggets/bk247": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 1.0500000715255737
+        }
+      ]
+    },
+    "#c:billets/bk247": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 5.25
+        }
+      ]
+    },
+    "#c:ingots/bk247": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 10.5
+        }
+      ]
+    },
+    "#c:nuggets/cf251": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 1.4300000667572021
+        },
+        {
+          "type": "hbm:hot",
+          "level": 0.20000000298023224
+        }
+      ]
+    },
+    "#c:billets/cf251": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 7.150000095367432
+        },
+        {
+          "type": "hbm:hot"
+        }
+      ]
+    },
+    "#c:ingots/cf251": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 14.300000190734863
+        },
+        {
+          "type": "hbm:hot",
+          "level": 2.0
+        }
+      ]
+    },
+    "#c:nuggets/cf252": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 1.53000009059906
+        },
+        {
+          "type": "hbm:hot",
+          "level": 0.30000001192092896
+        }
+      ]
+    },
+    "#c:billets/cf252": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 7.650000095367432
+        },
+        {
+          "type": "hbm:hot",
+          "level": 1.5
+        }
+      ]
+    },
+    "#c:ingots/cf252": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 15.300000190734863
+        },
+        {
+          "type": "hbm:hot",
+          "level": 3.0
+        }
+      ]
+    },
+    "#c:nuggets/es253": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 1.8299999237060547
+        },
+        {
+          "type": "hbm:hot",
+          "level": 0.4000000059604645
+        }
+      ]
+    },
+    "#c:billets/es253": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 9.149999618530273
+        },
+        {
+          "type": "hbm:hot",
+          "level": 2.0
+        }
+      ]
+    },
+    "#c:ingots/es253": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 18.299999237060547
+        },
+        {
+          "type": "hbm:hot",
+          "level": 4.0
+        }
+      ]
+    },
+    "#c:ingots/es255": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 19.299999237060547
+        }
+      ]
+    },
+    "#c:nuggets/cn989": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 8.90000057220459
+        },
+        {
+          "type": "hbm:hot",
+          "level": 0.4000000059604645
+        }
+      ]
+    },
+    "#c:billets/cn989": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 44.5
+        },
+        {
+          "type": "hbm:hot",
+          "level": 2.0
+        }
+      ]
+    },
+    "#c:ingots/cn989": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 89.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 4.0
+        }
+      ]
+    },
+    "#c:dusts/cn989": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 267.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 12.0
+        }
+      ]
+    },
+    "#c:plates/cn989": {
+      "mutex": 1,
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 89.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 4.0
+        }
+      ]
+    },
+    "ntmspace:ammonium_nitrate": {
+      "entries": [
+        {
+          "type": "hbm:explosive",
+          "level": 4.0
+        }
+      ]
+    },
+    "ntmspace:powder_wd2004": {
+      "entries": [
+        {
+          "type": "hbm:digamma"
+        }
+      ]
+    },
+    "ntmspace:powder_wd2004_tiny": {
+      "entries": [
+        {
+          "type": "hbm:digamma",
+          "level": 0.05000000074505806
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_americium241": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 30.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 5.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_tiny_americium241": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 5.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_depleted_americium241": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_depleted_tiny_americium241": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.3
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_berkelium247": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 30.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 5.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_tiny_berkelium247": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 5.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_depleted_berkelium247": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_depleted_tiny_berkelium247": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.3
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_curium244": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 30.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 5.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_tiny_curium244": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 5.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_depleted_curium244": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_depleted_tiny_curium244": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.3
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_curium245": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 30.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 5.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_tiny_curium245": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0
+        },
+        {
+          "type": "hbm:hot",
+          "level": 5.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_depleted_curium245": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 3.0
+        }
+      ]
+    },
+    "ntmspace:nuclear_waste_short_depleted_tiny_curium245": {
+      "entries": [
+        {
+          "type": "hbm:radiation",
+          "level": 0.3
+        }
+      ]
+    },
+    "ntmspace:bobblehead_juice": {
+      "entries": [
+        {
+          "type": "hbm:asbestos"
+        }
+      ]
+    },
+    "hbm:bobblehead_microwave": {
+      "entries": [
+        {
+          "type": "ntmspace:glitch"
+        }
+      ]
+    },
+    "hbm:sat_gerald": {
+      "entries": [
+        {
+          "type": "ntmspace:autism"
+        }
+      ]
+    }
+  }
+}

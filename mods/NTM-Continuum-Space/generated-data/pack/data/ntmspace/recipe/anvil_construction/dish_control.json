@@ -1,0 +1,30 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#minecraft:planks",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_analog"
+    },
+    {
+      "ingredient": "hbm:circuit_vacuum_tube",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:pole_satellite_receiver"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "ntmspace:dish_control"
+    }
+  ],
+  "tier": 3,
+  "order": 71
+}

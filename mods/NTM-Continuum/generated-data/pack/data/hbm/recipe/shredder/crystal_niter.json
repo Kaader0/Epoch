@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_niter",
+  "output": {
+    "id": "hbm:niter",
+    "count": 8
+  }
+}

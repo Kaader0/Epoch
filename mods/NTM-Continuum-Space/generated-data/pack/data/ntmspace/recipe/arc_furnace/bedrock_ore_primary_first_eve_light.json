@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_first_eve_light"
+  },
+  "molten_outputs": [
+    {
+      "material": "sodium",
+      "amount": 720
+    }
+  ],
+  "order": 376
+}

@@ -217,7 +217,7 @@ apply(from = rootProject.file("../Golem-Core/gradle/mod/mixin-validation.gradle.
 // files on this node only, by Golem Core's DataGenerator in a headless server run, as HBM does (see HBM's
 // build.neoforge.gradle.kts). Every node's processResources depends on the run (../Golem-Core/gradle/mod/generated-data
 // .gradle.kts). src/recipes is not shipped.
-if (project.name == "1.21.1-neoforge") { // Epoch: was 26.1-neoforge, the only node is 1.21.1
+if (project.name == "26.1-neoforge") {
     val main = sourceSets["main"]
     val generatedDataRoot = rootProject.layout.buildDirectory.dir("generated/data")
     val recipes = sourceSets.create("recipes") {

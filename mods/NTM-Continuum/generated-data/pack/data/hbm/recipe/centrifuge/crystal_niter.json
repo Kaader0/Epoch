@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_niter"
+  },
+  "outputs": [
+    {
+      "id": "hbm:niter",
+      "count": 3
+    },
+    {
+      "id": "hbm:niter",
+      "count": 3
+    },
+    {
+      "id": "hbm:niter",
+      "count": 3
+    },
+    "hbm:powder_lithium_tiny"
+  ],
+  "order": 165
+}

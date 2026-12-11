@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_eve_schrabidic"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_eve_schrabidic",
+    "ntmspace:bedrock_ore_primary_eve_schrabidic",
+    "minecraft:gravel"
+  ],
+  "order": 722
+}

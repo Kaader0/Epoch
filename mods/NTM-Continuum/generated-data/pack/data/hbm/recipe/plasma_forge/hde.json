@@ -1,0 +1,30 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.hde",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze",
+      "count": 2
+    },
+    {
+      "material": "combine_steel",
+      "shape": "weldedplate"
+    },
+    {
+      "ingredient": "hbm:ingot_cft"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:stellar_flux",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    "hbm:part_generic_hde"
+  ],
+  "duration": 600,
+  "power": 25000000,
+  "order": 2,
+  "ignition_temp": 10000000
+}

@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.petroil.0",
+  "input_fluids": [
+    {
+      "type": "hbm:reclaimed",
+      "amount": 800
+    },
+    {
+      "type": "hbm:lubricant",
+      "amount": 200
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:petroil",
+      "amount": 1000
+    }
+  ],
+  "duration": 30,
+  "order": 23
+}

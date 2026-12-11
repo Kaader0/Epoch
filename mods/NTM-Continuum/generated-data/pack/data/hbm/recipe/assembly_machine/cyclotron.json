@@ -1,0 +1,61 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.cyclotron",
+  "input_items": [
+    {
+      "ingredient": "hbm:battery_lithium"
+    },
+    {
+      "material": "neodymium",
+      "shape": "densewire",
+      "count": 32
+    },
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:machine_cyclotron"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 40192,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 8
+    },
+    {
+      "material": "neodymium",
+      "shape": "densewire",
+      "count": 32
+    },
+    {
+      "material": "aluminium",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 8
+    }
+  ]
+}

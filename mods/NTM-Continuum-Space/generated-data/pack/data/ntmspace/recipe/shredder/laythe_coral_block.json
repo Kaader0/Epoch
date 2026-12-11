@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:laythe_coral_block",
+  "output": {
+    "id": "hbm:powder_calcium",
+    "count": 4
+  }
+}

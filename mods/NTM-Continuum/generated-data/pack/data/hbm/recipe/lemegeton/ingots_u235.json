@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/u235",
+  "output": "hbm:ingot_plutonium",
+  "order": 16
+}

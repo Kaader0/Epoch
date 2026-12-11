@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "hbm:stamp_titanium_flat",
+  "materials": [
+    {
+      "material": "titanium",
+      "amount": 216
+    }
+  ]
+}

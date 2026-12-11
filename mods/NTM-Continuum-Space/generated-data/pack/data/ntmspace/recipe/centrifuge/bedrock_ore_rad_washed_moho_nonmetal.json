@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_moho_nonmetal"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_white_phosphorus",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_moho_nonmetal"
+  ],
+  "order": 554
+}

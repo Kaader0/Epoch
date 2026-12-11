@@ -1,0 +1,28 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.icfpress",
+  "input_items": [
+    {
+      "material": "gold",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_icf_press"
+  ],
+  "duration": 800,
+  "power": 10000000,
+  "order": 38,
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 1000000
+}

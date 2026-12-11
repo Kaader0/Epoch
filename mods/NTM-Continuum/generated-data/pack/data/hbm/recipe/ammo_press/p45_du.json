@@ -1,0 +1,26 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_p45_du",
+    "count": 8
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/u238"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 2
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_small_steel"
+    },
+    ""
+  ],
+  "order": 24
+}

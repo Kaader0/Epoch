@@ -1,0 +1,11 @@
+{
+  "type": "hbm:compressor",
+  "input": "hbm:blood",
+  "pressure": 3,
+  "amount": 1000,
+  "output": {
+    "type": "hbm:heavyoil",
+    "amount": 250
+  },
+  "duration": 200
+}

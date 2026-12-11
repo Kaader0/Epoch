@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:pipe_dura_steel"
+    }
+  ],
+  "tier": 1,
+  "order": 63
+}

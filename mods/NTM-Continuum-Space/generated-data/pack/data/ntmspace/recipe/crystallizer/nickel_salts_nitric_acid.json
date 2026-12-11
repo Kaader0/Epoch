@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:nickel_salts"
+  },
+  "acid": {
+    "type": "hbm:nitric_acid",
+    "amount": 500
+  },
+  "output": "ntmspace:crystal_nickel",
+  "duration": 600,
+  "order": 70
+}

@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:ores/rare"
+  },
+  "acid": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 500
+  },
+  "output": "hbm:crystal_rare",
+  "duration": 600,
+  "productivity": 0.05,
+  "order": 37
+}

@@ -1,0 +1,9 @@
+{
+  "type": "hbm:shredder",
+  "input": "#c:raw_materials/australium",
+  "output": {
+    "id": "hbm:powder_australium",
+    "count": 2
+  },
+  "chance": 0.667
+}

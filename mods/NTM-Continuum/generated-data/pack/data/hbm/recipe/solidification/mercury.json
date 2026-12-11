@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:mercury",
+  "amount": 125,
+  "output": "hbm:nugget_mercury"
+}

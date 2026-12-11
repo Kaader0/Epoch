@@ -1,0 +1,19 @@
+{
+  "type": "liquid",
+  "color": "#675454",
+  "temperature": 20,
+  "hazard": {
+    "poison": 1,
+    "flammability": 3,
+    "reactivity": 0,
+    "symbol": "radiation"
+  },
+  "traits": {
+    "corrosive": {
+      "rating": 10
+    },
+    "ventradiation": {
+      "rad_per_mb": 0.5
+    }
+  }
+}

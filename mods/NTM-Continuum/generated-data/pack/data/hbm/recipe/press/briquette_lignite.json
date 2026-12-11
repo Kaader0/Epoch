@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "flat",
+  "input": {
+    "ingredient": "#c:dusts/lignite"
+  },
+  "output": "hbm:briquette_lignite",
+  "order": 9
+}

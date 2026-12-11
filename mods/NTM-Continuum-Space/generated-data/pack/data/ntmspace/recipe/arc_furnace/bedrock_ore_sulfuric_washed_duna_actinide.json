@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_duna_actinide"
+  },
+  "molten_outputs": [
+    {
+      "material": "ra226",
+      "amount": 216
+    }
+  ],
+  "order": 240
+}

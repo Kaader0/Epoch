@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_roasted_minmus_crystal"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_solvent_arc_minmus_crystal",
+    "count": 4
+  },
+  "order": 200
+}

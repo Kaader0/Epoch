@@ -1,0 +1,25 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_rad_duna_crystal"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_norad_duna_crystal",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_duna_crystal",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_solvent_byproduct_duna_crystal",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_rad_byproduct_duna_crystal",
+      "count": 2
+    }
+  ],
+  "order": 470
+}

@@ -1,0 +1,65 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.htr3",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 4
+    },
+    {
+      "material": "dura_steel",
+      "shape": "bolt",
+      "count": 16
+    },
+    {
+      "material": "tungsten",
+      "shape": "weldedplate",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor_bismuth"
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 8
+    },
+    {
+      "ingredient": "ntmspace:circuit_aero",
+      "count": 2
+    },
+    {
+      "material": "dura_steel",
+      "shape": "pipe",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_htr3"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90904,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_lead_plating",
+      "count": 8
+    },
+    {
+      "material": "tungsten",
+      "shape": "weldedplate",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor_bismuth",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.gascent",
+  "input_items": [
+    {
+      "ingredient": "hbm:centrifuge_element",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/desh",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_advanced"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_gascent"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 23552,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:centrifuge_element",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame"
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit"
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.gascent"
+  ]
+}

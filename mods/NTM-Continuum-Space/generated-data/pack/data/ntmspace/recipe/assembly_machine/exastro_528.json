@@ -1,0 +1,39 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.exastro",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:item_expensive_avionics",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced"
+    },
+    {
+      "ingredient": "ntmspace:circuit_molychip",
+      "count": 32
+    },
+    {
+      "ingredient": "ntmspace:circuit_gaschip",
+      "count": 16
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:xenon",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "ntmspace:item_expensive_astro"
+  ],
+  "duration": 2000,
+  "power": 100000,
+  "order": 6405,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:mineral_fragment_nitric"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:powder_gallium",
+      "count": 4
+    },
+    {
+      "id": "hbm:powder_beryllium",
+      "count": 2
+    },
+    "hbm:powder_niobium",
+    "hbm:fragment_lanthanium"
+  ],
+  "order": 52
+}

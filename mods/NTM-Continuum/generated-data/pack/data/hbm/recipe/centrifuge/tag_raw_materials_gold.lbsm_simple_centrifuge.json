@@ -1,0 +1,31 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:raw_materials/gold"
+  },
+  "outputs": [
+    {
+      "item": {
+        "id": "hbm:powder_gold",
+        "count": 2
+      },
+      "chance": 0.6666667
+    },
+    {
+      "item": "hbm:powder_gold",
+      "chance": 0.6666667
+    },
+    {
+      "item": "hbm:nugget_bismuth",
+      "chance": 0.6666667
+    },
+    {
+      "item": "minecraft:gravel",
+      "chance": 0.6666667
+    }
+  ],
+  "requires": [
+    "lbsm_simple_centrifuge"
+  ],
+  "order": 8
+}

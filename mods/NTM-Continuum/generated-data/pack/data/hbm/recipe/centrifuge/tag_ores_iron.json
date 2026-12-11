@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/iron"
+  },
+  "outputs": [
+    "hbm:powder_iron",
+    "hbm:powder_iron",
+    "hbm:powder_iron",
+    "minecraft:gravel"
+  ],
+  "order": 3
+}

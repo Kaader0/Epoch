@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:debris_concrete",
+  "output": {
+    "id": "hbm:scrap_nuclear",
+    "count": 2
+  }
+}

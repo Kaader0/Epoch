@@ -1,0 +1,44 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.forcefield",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:plate_desh",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:coil_gold_torus",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:coil_magnetized_tungsten",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:motor"
+    },
+    {
+      "ingredient": "hbm:upgrade_radius"
+    },
+    {
+      "ingredient": "hbm:upgrade_health"
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:machine_transformer"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_forcefield"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 33792
+}

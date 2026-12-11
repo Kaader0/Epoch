@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#hbm:blast_resistant/obsidian",
+    "ntmspace:ore_schrabidium",
+    "ntmspace:troll_disturber"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_kerbin_light",
+  "molten": [
+    {
+      "material": "iron",
+      "amount": 1152
+    }
+  ],
+  "byproducts": [
+    "ntmspace:bedrock_ore_crumbs_kerbin_light"
+  ],
+  "duration": 20,
+  "order": 36
+}

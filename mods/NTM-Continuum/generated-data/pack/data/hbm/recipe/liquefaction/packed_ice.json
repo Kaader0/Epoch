@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:packed_ice",
+  "output": {
+    "type": "minecraft:water",
+    "amount": 1000
+  }
+}

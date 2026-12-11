@@ -1,0 +1,17 @@
+{
+  "type": "hbm:tool_conversion",
+  "tool": "bolt",
+  "from": "hbm:icf_component_structure",
+  "to": "hbm:icf_component_structure_bolted",
+  "materials": [
+    {
+      "material": "steel",
+      "shape": "castplate"
+    },
+    {
+      "material": "dura_steel",
+      "shape": "bolt",
+      "count": 4
+    }
+  ]
+}

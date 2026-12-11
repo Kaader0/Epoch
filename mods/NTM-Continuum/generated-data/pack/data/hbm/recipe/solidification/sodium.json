@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:sodium",
+  "amount": 100,
+  "output": "hbm:powder_sodium"
+}

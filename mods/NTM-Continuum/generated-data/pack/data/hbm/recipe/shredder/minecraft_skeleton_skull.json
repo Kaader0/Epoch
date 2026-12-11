@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:skeleton_skull",
+  "output": {
+    "id": "hbm:biomass",
+    "count": 4
+  }
+}

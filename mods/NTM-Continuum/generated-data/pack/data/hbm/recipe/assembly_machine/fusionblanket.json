@@ -1,0 +1,45 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.fusionblanket",
+  "input_items": [
+    {
+      "material": "tungsten",
+      "shape": "weldedplate"
+    },
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/beryllium",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:fusion_component_blanket",
+      "count": 4
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 47616,
+  "input_items_expensive": [
+    {
+      "material": "tungsten",
+      "shape": "weldedplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame"
+    },
+    {
+      "ingredient": "#c:ingots/beryllium",
+      "count": 4
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.tcalloy"
+  ]
+}

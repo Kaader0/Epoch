@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "item": "hbm:twinkie",
+      "min": 1,
+      "max": 3,
+      "weight": 4
+    },
+    {
+      "item": "hbm:ingot_steel",
+      "min": 1,
+      "max": 2,
+      "weight": 7
+    },
+    {
+      "item": "hbm:ingot_red_copper",
+      "min": 1,
+      "max": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm:ingot_titanium",
+      "min": 1,
+      "max": 3,
+      "weight": 5
+    },
+    {
+      "item": "hbm:wire_fine_red_copper",
+      "min": 2,
+      "max": 3,
+      "weight": 7
+    },
+    {
+      "item": "hbm:circuit_vacuum_tube",
+      "min": 1,
+      "max": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm:circuit_capacitor",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:battery_redstone",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:powder_iodine",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:powder_bromine",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:steel_poles",
+      "min": 1,
+      "max": 4,
+      "weight": 8
+    },
+    {
+      "item": "hbm:steel_scaffold",
+      "min": 1,
+      "max": 3,
+      "weight": 8
+    },
+    {
+      "item": "hbm:pole_top",
+      "min": 1,
+      "max": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm:pole_satellite_receiver",
+      "min": 1,
+      "max": 1,
+      "weight": 7
+    },
+    {
+      "item": "hbm:scrap",
+      "min": 1,
+      "max": 3,
+      "weight": 10
+    },
+    {
+      "item": "hbm:dust",
+      "min": 2,
+      "max": 4,
+      "weight": 9
+    },
+    {
+      "item": "hbm:bottle_opener",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:bottle_nuka",
+      "min": 1,
+      "max": 3,
+      "weight": 4
+    },
+    {
+      "item": "hbm:bottle_cherry",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:stealth_boy",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:cap_nuka",
+      "min": 1,
+      "max": 15,
+      "weight": 7
+    },
+    {
+      "item": "hbm:bomb_caller_carpet",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:gas_mask_filter",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    }
+  ]
+}

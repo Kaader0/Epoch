@@ -1,0 +1,7 @@
+{
+  "type": "hbm:breeder",
+  "input": "hbm:rod_quad_rgp",
+  "output": "hbm:rod_quad_waste",
+  "flux": 600,
+  "order": 29
+}

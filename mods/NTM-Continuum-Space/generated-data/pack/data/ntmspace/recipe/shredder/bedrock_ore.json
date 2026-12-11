@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "#ntmspace:bedrock_ores",
+  "output": "minecraft:gravel"
+}

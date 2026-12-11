@@ -1,0 +1,6 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nuclear_waste_long_uranium235",
+  "output": "hbm:nuclear_waste_long_depleted_uranium235",
+  "decay": "long"
+}

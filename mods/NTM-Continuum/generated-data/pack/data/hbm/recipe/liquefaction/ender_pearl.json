@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:ender_pearl",
+  "output": {
+    "type": "hbm:enderjuice",
+    "amount": 100
+  }
+}

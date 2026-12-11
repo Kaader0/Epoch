@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "#c:ores/niobium",
+  "output": {
+    "id": "hbm:powder_niobium",
+    "count": 2
+  }
+}

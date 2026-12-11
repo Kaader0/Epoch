@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:dusts/cinnabar"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 50
+  },
+  "output": "hbm:cinnabar",
+  "duration": 100,
+  "requires": "c:dusts/cinnabar",
+  "order": 346
+}

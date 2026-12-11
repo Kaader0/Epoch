@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#c:dusts/limestone"
+  },
+  "item_output": "hbm:powder_calcium",
+  "fluid_output": {
+    "type": "hbm:carbondioxide",
+    "amount": 50
+  },
+  "order": 13
+}
