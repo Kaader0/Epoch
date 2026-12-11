@@ -16,13 +16,13 @@ inside it (NeoForge jar-in-jar) and keeps its own mod id (`create`, `tfc`, `hbm`
 | `mods/NTM-Continuum/` | HBM's Nuclear Tech (Continuum) | Warfactory-Official/NTM-Continuum `main` | GPL-3.0 |
 | `mods/NTM-Continuum-Space/` | NTM Space addon | Warfactory-Official/NTM-Continuum-Space `main` | GPL-3.0 |
 | `mods/Golem-Core/` | Library NTM and NTM Space need | Warfactory-Official/Golem-Core `main` | GPL-3.0 |
-| `mods/SuperbWarfare/` | Superb Warfare | Mercurows/SuperbWarfare `1.21` | Code GPL-3.0, assets All Rights Reserved |
+| `mods/SuperbWarfare/` | Superb Warfare | Mercurows/SuperbWarfare `0.8.9.2-1.21` (stable; the `1.21` dev branch does not compile) | Code GPL-3.0, assets All Rights Reserved |
 | `mods/ImmersiveRailroading/` | Immersive Railroading (UMC) | TeamOpenIndustry/ImmersiveRailroading `master` | LGPL-2.1, models CC BY-NC-SA 4.0 |
 | `mods/smallships/` | Small Ships (Architectury: only `neoforge/` matters) | talhanation/smallships `1.21.1` | none stated |
 
 Addons we do **not** edit (Astikor Carts TFC, TFC Aged Alcohol, TFC Support Indicator, TFC Hot or Not,
 Better Prospecting TFC, Macaw's, Macaw's for TFC Reborn, Corpse) are not in this repo. They are installed
-next to the Epoch jar.
+next to the Epoch jar. **Patchouli** (TFC needs it) must also be installed next to the Epoch jar.
 
 Each mod keeps its own Gradle build, because they use different Gradle versions and build plugins.
 Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on the glue.
@@ -31,11 +31,21 @@ Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on 
 
 - **NeoForge 1.21.1 only.** NTM, NTM Space and Golem Core are multi-version (Stonecutter) projects;
   they are trimmed to the `1.21.1-neoforge` node. Build them with `./gradlew :1.21.1-neoforge:build`.
+- NTM and NTM Space recipe tables are committed as JSON in `mods/NTM-Continuum*/generated-data/pack/`.
+  Upstream generates them from `src/recipes` on Minecraft 26.1, which we do not build. Edit the JSON directly.
 - Never rename a mod id. Worlds and recipes depend on them.
 - One branch per feature (`tfc-metals-in-create`), PR into `main`. Do not make branches per mod.
 - Cross-mod content (recipes, progression) goes in `epoch-core/` when possible, so the forks stay easy to diff.
 - Licenses: keep each mod's LICENSE file. Create and Superb Warfare assets are All Rights Reserved:
   ask their authors before publishing a jar that contains them.
+
+## Not set up yet
+
+- **Immersive Railroading**: its source is in `mods/ImmersiveRailroading`, but it must be generated once for
+  1.21.1 NeoForge before it builds. Run `java -jar UMCSetup.jar 1.21.1-neoforge` inside that folder, commit the
+  generated build files, then add it to `tools/build-all.sh`.
+- **Ore Washing TFC** and **Dragon Rise (SBW)**: they only exist as jars. Add their source here once we have it
+  (and permission from their authors if their license is not open source).
 
 ## Build everything
 
