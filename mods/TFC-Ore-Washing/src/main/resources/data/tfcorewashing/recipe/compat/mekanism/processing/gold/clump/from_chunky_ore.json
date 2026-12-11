@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"mekanism"}],"type":"mekanism:purifying","item_input":{"amount":10,"tag":"c:ores/chunks/gold"},"chemical_input":{"amount":1,"chemical":"mekanism:oxygen"},"output":{"count":1,"id":"mekanism:clump_gold"},"per_tick_usage":true}

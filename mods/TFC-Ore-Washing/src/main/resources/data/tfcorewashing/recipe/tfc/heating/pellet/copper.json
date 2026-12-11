@@ -1,0 +1,1 @@
+{"type":"tfc:heating","ingredient":[{"item":"tfcorewashing:pellet_copper"},{"item":"tfcorewashing:pellet_tetrahedrite"},{"item":"tfcorewashing:pellet_malachite"}],"result_fluid":{"id":"tfc:metal/copper","amount":20},"temperature":1080}

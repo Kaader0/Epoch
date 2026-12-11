@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"immersiveengineering"}],"type":"immersiveengineering:crusher","secondaries":[{"chance":0.2,"output":{"item":"tfcorewashing:dirty_pile_cinnabar"}}],"result":{"id":"tfcorewashing:dirty_dust_cinnabar"},"input":{"item":"tfcorewashing:chunks_cinnabar"},"energy":1600}

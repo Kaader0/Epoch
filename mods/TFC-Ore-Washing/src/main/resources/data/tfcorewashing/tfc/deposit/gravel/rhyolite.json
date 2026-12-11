@@ -1,0 +1,7 @@
+{
+  "ingredient": {"item": "tfc:rock/gravel/rhyolite"},
+  "model_stages": [
+      "tfc:item/pan/cassiterite/rhyolite_full","tfc:item/pan/cassiterite/rhyolite_half","tfc:item/pan/cassiterite/result"
+    ],
+  "loot_table": "tfcorewashing:deposit/gravel/rhyolite"
+}

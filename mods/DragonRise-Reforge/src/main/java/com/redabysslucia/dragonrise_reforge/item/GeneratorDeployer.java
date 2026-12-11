@@ -1,0 +1,119 @@
+package com.redabysslucia.dragonrise_reforge.item;
+
+import com.redabysslucia.dragonrise_reforge.entities.GeneratorEntity;
+import com.redabysslucia.dragonrise_reforge.init.ModEntities;
+import java.util.List;
+import net.minecraft.ChatFormatting;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.Direction.Axis;
+import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.Item.Properties;
+import net.minecraft.world.item.Item.TooltipContext;
+import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.ClipContext.Fluid;
+import net.minecraft.world.level.block.LiquidBlock;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.gameevent.GameEvent;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.HitResult.Type;
+import net.minecraft.world.phys.shapes.Shapes;
+import net.minecraft.world.phys.shapes.VoxelShape;
+import org.jetbrains.annotations.NotNull;
+
+public class GeneratorDeployer extends Item {
+   public GeneratorDeployer() {
+      super(new Properties().rarity(Rarity.EPIC));
+   }
+
+   @NotNull
+   public InteractionResult useOn(UseOnContext pContext) {
+      Level level = pContext.getLevel();
+      if (!(level instanceof ServerLevel)) {
+         return InteractionResult.SUCCESS;
+      } else {
+         ItemStack stack = pContext.getItemInHand();
+         BlockPos clickedPos = pContext.getClickedPos();
+         Direction direction = pContext.getClickedFace();
+         Player player = pContext.getPlayer();
+         if (player == null) {
+            return InteractionResult.PASS;
+         } else {
+            BlockState blockstate = level.getBlockState(clickedPos);
+            BlockPos pos;
+            if (blockstate.getCollisionShape(level, clickedPos).isEmpty()) {
+               pos = clickedPos;
+            } else {
+               pos = clickedPos.relative(direction);
+            }
+
+            GeneratorEntity entity = new GeneratorEntity((EntityType<? extends GeneratorEntity>)ModEntities.GENERATOR.get(), level);
+            entity.setPos(pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5);
+            double yOffset = this.getYOffset(level, pos, !pos.equals(clickedPos) && direction == Direction.UP, entity.getBoundingBox());
+            entity.moveTo(pos.getX() + 0.5, pos.getY() + yOffset, pos.getZ() + 0.5);
+            level.addFreshEntity(entity);
+            if (!player.getAbilities().instabuild) {
+               stack.shrink(1);
+            }
+
+            level.gameEvent(pContext.getPlayer(), GameEvent.ENTITY_PLACE, clickedPos);
+            return InteractionResult.CONSUME;
+         }
+      }
+   }
+
+   public double getYOffset(LevelReader pLevel, BlockPos pPos, boolean pShouldOffsetYMore, AABB pBox) {
+      AABB aabb = new AABB(pPos);
+      if (pShouldOffsetYMore) {
+         aabb = aabb.expandTowards(0.0, -1.0, 0.0);
+      }
+
+      Iterable<VoxelShape> iterable = pLevel.getCollisions(null, aabb);
+      return 1.0 + Shapes.collide(Axis.Y, pBox, iterable, pShouldOffsetYMore ? -2.0 : -1.0);
+   }
+
+   @NotNull
+   public InteractionResultHolder<ItemStack> use(Level pLevel, Player pPlayer, InteractionHand pHand) {
+      ItemStack itemstack = pPlayer.getItemInHand(pHand);
+      BlockHitResult blockhitresult = getPlayerPOVHitResult(pLevel, pPlayer, Fluid.SOURCE_ONLY);
+      if (blockhitresult.getType() != Type.BLOCK) {
+         return InteractionResultHolder.pass(itemstack);
+      } else if (!(pLevel instanceof ServerLevel)) {
+         return InteractionResultHolder.success(itemstack);
+      } else {
+         BlockPos blockpos = blockhitresult.getBlockPos();
+         if (!(pLevel.getBlockState(blockpos).getBlock() instanceof LiquidBlock)) {
+            return InteractionResultHolder.pass(itemstack);
+         } else if (pLevel.mayInteract(pPlayer, blockpos) && pPlayer.mayUseItemAt(blockpos, blockhitresult.getDirection(), itemstack)) {
+            GeneratorEntity entity = new GeneratorEntity((EntityType<? extends GeneratorEntity>)ModEntities.GENERATOR.get(), pLevel);
+            entity.setPos(blockpos.getX() + 0.5, blockpos.getY(), blockpos.getZ() + 0.5);
+            pLevel.addFreshEntity(entity);
+            if (!pPlayer.getAbilities().instabuild) {
+               itemstack.shrink(1);
+            }
+
+            pLevel.gameEvent(pPlayer, GameEvent.ENTITY_PLACE, entity.position());
+            return InteractionResultHolder.consume(itemstack);
+         } else {
+            return InteractionResultHolder.fail(itemstack);
+         }
+      }
+   }
+
+   public void appendHoverText(ItemStack pStack, TooltipContext pContext, List<Component> pTooltipComponents, TooltipFlag pIsAdvanced) {
+      pTooltipComponents.add(Component.translatable("des.dragonrise_reforge.generator_deployer").withStyle(ChatFormatting.GRAY));
+   }
+}

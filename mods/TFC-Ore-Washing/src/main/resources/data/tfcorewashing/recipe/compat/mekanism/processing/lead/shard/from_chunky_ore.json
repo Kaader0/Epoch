@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"mekanism"}],"type":"mekanism:injecting","item_input":{"count":5,"tag":"c:ores/chunks/lead"},"chemical_input":{"amount":1,"chemical":"mekanism:hydrogen_chloride"},"output":{"id":"mekanism:shard_lead","count":1},"per_tick_usage":true}

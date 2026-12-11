@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:not","value":{"type":"neoforge:tag_empty","tag":"c:nuggets/zinc"}}],"ingredient":{"tag":"c:nuggets/zinc"},"heat_capacity":0.683,"forging_temperature":252,"welding_temperature":336}

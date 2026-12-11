@@ -1,0 +1,1 @@
+{"type":"tfc:heating","ingredient":[{"item":"tfcorewashing:briquet_hematite"},{"item":"tfcorewashing:briquet_limonite"},{"item":"tfcorewashing:briquet_magnetite"}],"result_fluid":{"id":"tfc:metal/cast_iron","amount":80},"temperature":1535}

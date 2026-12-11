@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"create"}],"type":"create:milling","ingredients":[{"item":"tfcorewashing:chunks_cassiterite"}],"results":[{"id":"tfcorewashing:dirty_dust_cassiterite"},{"id":"tfcorewashing:dirty_pile_cassiterite","chance":0.15}],"processing_time":300}

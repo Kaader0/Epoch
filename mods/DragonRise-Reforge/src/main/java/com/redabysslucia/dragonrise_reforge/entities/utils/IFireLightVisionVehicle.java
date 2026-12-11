@@ -1,0 +1,17 @@
+package com.redabysslucia.dragonrise_reforge.entities.utils;
+
+import net.minecraft.resources.ResourceLocation;
+
+public interface IFireLightVisionVehicle {
+   ResourceLocation getNightVisionShader();
+
+   ResourceLocation getThermalVisionShader();
+
+   boolean getNVEnable();
+
+   void setNVEnable(boolean var1);
+
+   boolean getTVGEnable();
+
+   void setTVGEnable(boolean var1);
+}

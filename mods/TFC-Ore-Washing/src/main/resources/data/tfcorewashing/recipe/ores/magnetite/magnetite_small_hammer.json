@@ -1,0 +1,1 @@
+{"type":"tfc:advanced_shapeless_crafting","primary_ingredient":{"tag":"c:tools/hammer"},"remainder":{"modifiers":[{"type":"tfc:damage_crafting_remainder"}]},"ingredients":[{"item":"tfc:ore/small_magnetite"},{"tag":"c:tools/hammer"}],"result":{"id":"tfcorewashing:rocky_chunks_magnetite","count":2}}

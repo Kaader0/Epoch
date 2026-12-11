@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"create"}],"type":"create:milling","ingredients":[{"item":"tfcorewashing:chunks_bauxite"}],"results":[{"id":"tfcorewashing:dirty_dust_bauxite"},{"id":"tfcorewashing:dirty_pile_bauxite","chance":0.15}],"processing_time":300}

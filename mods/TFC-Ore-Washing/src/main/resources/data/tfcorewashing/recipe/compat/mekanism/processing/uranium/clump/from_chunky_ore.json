@@ -1,0 +1,1 @@
+{"neoforge:conditions": [{"type":"neoforge:mod_loaded","modid": "mekanism"}],"type":"mekanism:purifying","chemical_input":{"amount":1,"chemical":"mekanism:oxygen"},"item_input":{"count":10,"tag":"c:ores/chunks/uranium"},"output":{"count":1,"id":"mekanism:clump_uranium"},"per_tick_usage":true}

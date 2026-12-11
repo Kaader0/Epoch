@@ -1,0 +1,6 @@
+{
+  "ingredient": {
+    "item": "tfcorewashing:rocky_chunks_bauxite"
+  },
+  "loot_table": "tfcorewashing:deposit/rocky_chunk/bauxite"
+}
