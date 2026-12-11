@@ -1,0 +1,27 @@
+{
+  "multipart": [
+	{
+      "apply": [
+        {
+          "model": "tfc:block/plant/trillium_empty"
+        }
+      ]
+    },
+	{
+      "apply": [
+        {
+		  "model": "tfc:block/plant/trillium_dynamic"
+		},
+		{
+		  "model": "tfc:block/plant/trillium_dynamic", "y": 90
+		},
+		{
+		  "model": "tfc:block/plant/trillium_dynamic", "y": 180
+		},
+		{
+		  "model": "tfc:block/plant/trillium_dynamic", "y": 270
+		}
+      ]
+    }
+  ]
+}
