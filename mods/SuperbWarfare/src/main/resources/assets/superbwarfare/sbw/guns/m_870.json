@@ -1,0 +1,50 @@
+{
+  "SlotIcon": "superbwarfare:textures/item/m_870_icon.png",
+  "AnimationController": "superbwarfare:m_870",
+  "Animation": {
+    "Idle": "animation.m_870.idle",
+    "Fire": "animation.m_870.fire",
+    "Prepare": "animation.m_870.prepare",
+    "PrepareLoad": "animation.m_870.prepare_load",
+    "Iterative": "animation.m_870.iterative_load",
+    "Finish": "animation.m_870.finish",
+    "Bolt": "animation.m_870.bolt",
+    "Edit": "animation.m_870.edit",
+    "Melee": "animation.m_870.hit"
+  },
+  "ShootRecoil": {
+    "Offset": [1.0, 1.0, 3.5],
+    "Rotation": [1.1, 0.6, 0.5],
+    "ZoomRate": 0.9,
+    "Speed": 1.0
+  },
+  "Model": {
+    "Animation": "superbwarfare:animations/bedrock/gun/m_870.animation.json",
+    "Model": "superbwarfare:models/bedrock/gun/m_870.geo.json",
+    "Texture": "superbwarfare:textures/bedrock/gun/m_870.png",
+    "LODModel": "superbwarfare:models/bedrock/gun_lod/m_870.geo.json",
+    "LODTexture": "superbwarfare:textures/bedrock/gun_lod/m_870.png"
+  },
+  "FlareSize": 2.5,
+  "HasSmoke": true,
+  "MuzzleFx": {
+    "Trigger": "shot",
+    "Flash": { "Length": 0.85, "Duration": 0.041 },
+    "Smoke": { "TailCount": 1 },
+    "Sparks": { "Probability": 0.5, "MaxCount": 2 }
+  },
+  "Smoke": {
+    "Size": 0.1,
+    "Growth": 2.5,
+    "Lifetime": 0.2,
+    "Speed": 5,
+    "Count": 2,
+    "Opacity": 0.75,
+    "Drag": 10,
+    "RandomSize": 0.2,
+    "RandomGrowth": 0.2,
+    "RandomLifetime": 0.05,
+    "RandomSpeed": 0.2,
+    "RandomOpacity": 0.05
+  }
+}

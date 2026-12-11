@@ -1,0 +1,90 @@
+{
+  "SlotIcon": "superbwarfare:textures/item/insidious_icon.png",
+  "Animation": {
+    "Idle": "animation.insidious.idle",
+    "Fire": "animation.insidious.fire",
+    "ReloadEmpty": "animation.insidious.reload",
+    "Edit": "animation.insidious.edit",
+    "Melee": "animation.insidious.hit"
+  },
+  "ShootRecoil": {
+    "Offset": [0.7, 1.0, 0.5],
+    "Rotation": [0.2, 0.2, 0.5],
+    "ZoomRate": 0.5,
+    "Speed": 1.0
+  },
+  "Model": {
+    "Animation": "superbwarfare:animations/bedrock/gun/insidious.animation.json",
+    "Model": "superbwarfare:models/bedrock/gun/insidious.geo.json",
+    "Texture": "superbwarfare:textures/bedrock/gun/insidious.png",
+    "LODModel": "superbwarfare:models/bedrock/gun_lod/insidious.geo.json",
+    "LODTexture": "superbwarfare:textures/bedrock/gun_lod/insidious.png"
+  },
+  "Script": "superbwarfare:scripts/guns/insidious.js",
+  "FlareSize": 2,
+  "HasSmoke": true,
+  "MuzzleFx": {
+    "Trigger": "shot",
+    "Flash": { "Length": 0.85, "Duration": 0.041 },
+    "Smoke": { "TailCount": 1 },
+    "Sparks": { "Probability": 0.1, "MaxCount": 2 }
+  },
+  "Smoke": {
+    "Size": 0.01,
+    "Growth": 1.5,
+    "Lifetime": 0.2,
+    "Speed": 5,
+    "Count": 2,
+    "Opacity": 0.35,
+    "Drag": 10,
+    "RandomSize": 0.2,
+    "RandomGrowth": 0.2,
+    "RandomLifetime": 0.05,
+    "RandomSpeed": 0.2,
+    "RandomOpacity": 0.05
+  },
+  "ItemDisplay": {
+    "firstperson_righthand": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "thirdperson_righthand": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "thirdperson_lefthand": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  }
+}

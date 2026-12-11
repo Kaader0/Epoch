@@ -1,0 +1,232 @@
+package com.atsuishio.superbwarfare.event
+
+import com.atsuishio.superbwarfare.config.common.GameplayConfig
+import com.atsuishio.superbwarfare.config.server.MiscConfig
+import com.atsuishio.superbwarfare.data.gun.GunData
+import com.atsuishio.superbwarfare.data.gun.GunProp
+import com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity
+import com.atsuishio.superbwarfare.init.ModItems
+import com.atsuishio.superbwarfare.init.ModParticleTypes
+import com.atsuishio.superbwarfare.init.ModSounds
+import com.atsuishio.superbwarfare.init.ModTags
+import com.atsuishio.superbwarfare.item.gun.GunItem
+import com.atsuishio.superbwarfare.network.message.send.UseActionMessage
+import com.atsuishio.superbwarfare.perk.MeleeAttackContext
+import com.atsuishio.superbwarfare.tools.InventoryTool
+import com.atsuishio.superbwarfare.tools.NBTTool
+import com.atsuishio.superbwarfare.tools.ParticleTool
+import com.atsuishio.superbwarfare.tools.TraceTool
+import net.minecraft.core.BlockPos
+import net.minecraft.server.level.ServerLevel
+import net.minecraft.server.level.ServerPlayer
+import net.minecraft.sounds.SoundEvents
+import net.minecraft.sounds.SoundSource
+import net.minecraft.world.entity.EquipmentSlot
+import net.minecraft.world.entity.player.Player
+import net.minecraft.world.item.ItemStack
+import net.neoforged.bus.api.EventPriority
+import net.neoforged.bus.api.SubscribeEvent
+import net.neoforged.fml.common.EventBusSubscriber
+import net.neoforged.neoforge.event.AnvilUpdateEvent
+import net.neoforged.neoforge.event.entity.living.LivingDeathEvent
+import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent
+import net.neoforged.neoforge.event.entity.player.AttackEntityEvent
+import net.neoforged.neoforge.event.entity.player.PlayerEvent
+import net.neoforged.neoforge.event.entity.player.PlayerEvent.PlayerRespawnEvent
+import net.neoforged.neoforge.event.tick.PlayerTickEvent
+import kotlin.math.ceil
+
+@EventBusSubscriber
+object PlayerEventHandler {
+    private const val MELEE_RESPAWN_UNTIL = "sbwMeleeRespawnUntil"
+    private const val MELEE_RESPAWN_GRACE_TICKS = 5L
+
+    /** 服务器世界总 tick，不受立即复活、昼夜规则或玩家实体计数重置影响。 */
+    fun isMeleeBlockedAfterRespawn(player: Player): Boolean {
+        if (player !is ServerPlayer) return false
+        val tag = player.persistentData
+        if (!tag.contains(MELEE_RESPAWN_UNTIL)) return false
+        if (player.server.overworld().gameTime < tag.getLong(MELEE_RESPAWN_UNTIL)) return true
+        tag.remove(MELEE_RESPAWN_UNTIL)
+        return false
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    fun blockRespawnMeleeAttack(event: AttackEntityEvent) {
+        val player = event.entity
+        if (!isMeleeBlockedAfterRespawn(player)) return
+        if (player.mainHandItem.item is GunItem || MeleeAttackContext.get(player.uuid) != null) {
+            event.isCanceled = true
+        }
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    fun blockRespawnMeleeDamage(event: LivingIncomingDamageEvent) {
+        val attacker = event.source.entity as? ServerPlayer ?: return
+        // 同一近战调用栈里的 Perk 伤害也受限；普通射击不走这个上下文。
+        if (MeleeAttackContext.get(attacker.uuid) != null && isMeleeBlockedAfterRespawn(attacker)) {
+            event.isCanceled = true
+        }
+    }
+
+    @SubscribeEvent
+    fun onPlayerDeath(event: LivingDeathEvent) {
+        val player = event.entity as? ServerPlayer ?: return
+
+        UseActionMessage.clear(player)
+        UseActionMessage.clearChargeCooldown(player)
+    }
+
+    @SubscribeEvent
+    fun onPlayerRespawned(event: PlayerRespawnEvent) {
+        val player = event.entity
+
+        if (player is ServerPlayer && !event.isEndConquered) {
+            player.persistentData.putLong(
+                MELEE_RESPAWN_UNTIL,
+                player.server.overworld().gameTime + MELEE_RESPAWN_GRACE_TICKS
+            )
+        }
+
+        handleRespawnReload(player)
+        handleRespawnAutoArmor(player)
+    }
+
+    @SubscribeEvent
+    fun onPlayerTick(event: PlayerTickEvent.Post) {
+        val player = event.entity
+        val stack = player.mainHandItem
+
+        if (stack.item is GunItem) {
+            handleSpecialWeaponAmmo(player)
+        };
+
+        DeployedWeaponHandler.serverTick(player)
+    }
+
+    @SubscribeEvent
+    fun onPlayerChangedDimension(event: PlayerEvent.PlayerChangedDimensionEvent) {
+        DeployedWeaponHandler.undeploy(event.entity)
+    }
+
+    private fun handleSpecialWeaponAmmo(player: Player) {
+        val stack = player.mainHandItem
+        val data = GunData.from(stack)
+
+        if (data.hasEnoughAmmoToShoot(player)) {
+            data.isEmpty.set(false)
+        }
+    }
+
+    private fun handleRespawnReload(player: Player) {
+        if (!GameplayConfig.RESPAWN_RELOAD.get()) return
+
+        for (stack in player.getInventory().items) {
+            if (stack.item is GunItem) {
+                val data = GunData.from(stack)
+
+                if (!InventoryTool.hasCreativeAmmoBox(player)) {
+                    data.reloadAmmo(player)
+                } else {
+                    data.ammo.set(data.get(GunProp.MAGAZINE))
+                }
+                data.holdOpen.set(false)
+                data.save()
+            }
+        }
+    }
+
+    private fun handleRespawnAutoArmor(player: Player) {
+        if (!GameplayConfig.RESPAWN_AUTO_ARMOR.get()) return
+
+        val armor = player.getItemBySlot(EquipmentSlot.CHEST)
+        if (armor == ItemStack.EMPTY) return
+
+        val tag = NBTTool.getTag(armor)
+        val armorPlate = tag.getDouble("ArmorPlate")
+
+        var armorLevel = MiscConfig.DEFAULT_ARMOR_LEVEL.get()
+        if (armor.`is`(ModTags.Items.MILITARY_ARMOR)) {
+            armorLevel = MiscConfig.MILITARY_ARMOR_LEVEL.get()
+        } else if (armor.`is`(ModTags.Items.MILITARY_ARMOR_HEAVY)) {
+            armorLevel = MiscConfig.HEAVY_MILITARY_ARMOR_LEVEL.get()
+        }
+
+        if (armorPlate >= armorLevel * MiscConfig.ARMOR_POINT_PER_LEVEL.get()) return
+
+        for (stack in player.getInventory().items) {
+            if (stack.`is`(ModItems.ARMOR_PLATE.get())) {
+                val stackTag = NBTTool.getTag(stack)
+                if (stackTag.getBoolean("Infinite")) {
+                    tag.putDouble("ArmorPlate", (armorLevel * MiscConfig.ARMOR_POINT_PER_LEVEL.get()).toDouble())
+                    if (player is ServerPlayer) {
+                        player.level().playSound(
+                            null,
+                            player.onPos,
+                            SoundEvents.ARMOR_EQUIP_IRON.value(),
+                            SoundSource.PLAYERS,
+                            0.5f,
+                            1f
+                        )
+                    }
+                } else {
+                    var index0 = 0
+                    while (index0 < ceil(((armorLevel * MiscConfig.ARMOR_POINT_PER_LEVEL.get()) - armorPlate) / MiscConfig.ARMOR_POINT_PER_LEVEL.get())) {
+                        stack.finishUsingItem(player.level(), player)
+                        index0++
+                    }
+                }
+            }
+        }
+
+        NBTTool.saveTag(armor, tag)
+    }
+
+    @SubscribeEvent
+    fun onAnvilUpdate(event: AnvilUpdateEvent) {
+        val left = event.left
+        val right = event.right
+
+        if (left.item is GunItem && right.item == ModItems.SHORTCUT_PACK.get()) {
+            val output = left.copy()
+
+            val data = GunData.from(output)
+            data.level.add(1)
+            data.save()
+
+            event.output = output
+            event.cost = 10
+            event.materialCost = 1
+        }
+    }
+
+    @SubscribeEvent
+    fun onAttackEntity(event: AttackEntityEvent) {
+        val target = event.target
+        if (target is VehicleEntity) {
+            val position =
+                TraceTool.playerFindLookingPos(event.entity, target, event.entity.entityInteractionRange())
+
+            if (position != null) {
+                if (target.shouldSendHitSounds()) {
+                    target.level().playSound(
+                        null,
+                        BlockPos.containing(position),
+                        ModSounds.HIT.get(),
+                        SoundSource.PLAYERS,
+                        1f,
+                        1f
+                    )
+                }
+
+                val level = target.level()
+                if (target.shouldSendHitParticles() && level is ServerLevel) {
+                    ParticleTool.sendParticle(
+                        level, ModParticleTypes.FIRE_STAR.get(), position.x, position.y, position.z,
+                        2, 0.0, 0.0, 0.0, 0.2, false
+                    )
+                }
+            }
+        }
+    }
+}
