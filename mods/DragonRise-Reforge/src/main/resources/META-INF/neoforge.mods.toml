@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "dragonrise_reforge"
+version = "1.5.1-release"
+displayName = "DragonRise:Reforge"
+authors = "red_abyss_lucia, CJY2, LY01, boy1145141919810, twosomebody, LOL_141, CHINACAT_2025, XingYu"
+logoFile = "logo.jpg"
+description = '''What was your mission in Shanghai!'''
+
+[[mixins]]
+config = "dragonrise_reforge.mixins.json"
+
+[[dependencies.dragonrise_reforge]]
+modId = "neoforge"
+mandatory = true
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.dragonrise_reforge]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.dragonrise_reforge]]
+modId = "superbwarfare"
+mandatory = true
+versionRange = "[0.8.9,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,6 @@
+{
+  "ingredient": {
+    "item": "tfcorewashing:rocky_chunks_cryolite"
+  },
+  "loot_table": "tfcorewashing:deposit/rocky_chunk/cryolite"
+}

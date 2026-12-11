@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:not","value":{"type":"neoforge:tag_empty","tag":"c:nuggets/nickel"}}],"ingredient":{"tag":"c:nuggets/nickel"},"heat_capacity":1.042,"forging_temperature":872,"welding_temperature":1162}

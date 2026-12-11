@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"create"}],"type":"create:milling","ingredients":[{"item":"tfcorewashing:chunks_silver"}],"results":[{"id":"tfcorewashing:dirty_dust_silver"},{"id":"tfcorewashing:dirty_pile_silver","chance":0.15}],"processing_time":300}

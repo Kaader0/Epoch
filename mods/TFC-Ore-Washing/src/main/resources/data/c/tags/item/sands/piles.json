@@ -1,0 +1,12 @@
+{
+    "replace": false,
+    "values": [
+        "tfcorewashing:pile_red_sand",
+        "tfcorewashing:pile_black_sand",
+        "tfcorewashing:pile_brown_sand",
+        "tfcorewashing:pile_green_sand",
+        "tfcorewashing:pile_pink_sand",
+        "tfcorewashing:pile_white_sand",
+        "tfcorewashing:pile_yellow_sand"
+    ]
+}

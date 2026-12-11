@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"immersiveengineering"}],"type":"immersiveengineering:crusher","secondaries":[{"chance":0.2,"output":{"item":"tfcorewashing:dirty_pile_sphalerite"}}],"result":{"id":"tfcorewashing:dirty_dust_sphalerite"},"input":{"item":"tfcorewashing:chunks_sphalerite"},"energy":1600}

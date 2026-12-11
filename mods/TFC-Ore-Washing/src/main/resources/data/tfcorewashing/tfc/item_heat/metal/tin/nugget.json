@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:not","value":{"type":"neoforge:tag_empty","tag":"c:nuggets/tin"}}],"ingredient":{"tag":"c:nuggets/tin"},"heat_capacity":0.42,"forging_temperature":300,"welding_temperature":400}

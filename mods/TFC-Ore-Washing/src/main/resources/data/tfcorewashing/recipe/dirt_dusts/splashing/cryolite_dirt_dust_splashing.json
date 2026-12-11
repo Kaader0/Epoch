@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"create"}],"type":"create:splashing","ingredients":[{"item":"tfcorewashing:dirty_dust_cryolite"}],"results":[{"id":"minecraft:redstone"},{"id":"tfcorewashing:pile_white_sand"},{"id":"tfcorewashing:dirty_pile_cryolite","chance":0.15}],"processingTime":1200}

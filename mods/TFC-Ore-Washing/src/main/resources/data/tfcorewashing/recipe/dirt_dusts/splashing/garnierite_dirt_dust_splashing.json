@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"create"}],"type":"create:splashing","ingredients":[{"item":"tfcorewashing:dirty_dust_garnierite"}],"results":[{"id":"tfc:powder/garnierite"},{"id":"tfcorewashing:pile_green_sand"},{"id":"tfcorewashing:dirty_pile_garnierite","chance":0.15}],"processingTime":1200}

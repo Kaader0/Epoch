@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:not","value":{"type":"neoforge:tag_empty","tag":"c:nuggets/cast_iron"}}],"ingredient":{"tag":"c:nuggets/cast_iron"},"heat_capacity":1.13,"forging_temperature":921,"welding_temperature":1228}

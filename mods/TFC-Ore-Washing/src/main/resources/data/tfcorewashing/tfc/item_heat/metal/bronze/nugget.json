@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:not","value":{"type":"neoforge:tag_empty","tag":"c:nuggets/bronze"}}],"ingredient":{"tag":"c:nuggets/bronze"},"heat_capacity":1.143,"forging_temperature":570,"welding_temperature":760}
