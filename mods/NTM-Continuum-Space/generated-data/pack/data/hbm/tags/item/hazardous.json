@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "#hbm:hazardous/asbestos",
+    "#hbm:hazardous/blinding",
+    "#hbm:hazardous/coal_dust",
+    "#hbm:hazardous/digamma",
+    "#hbm:hazardous/explosive",
+    "#hbm:hazardous/hot",
+    "#hbm:hazardous/hydroactive",
+    "#hbm:hazardous/neutron",
+    "#hbm:hazardous/radioactive"
+  ]
+}

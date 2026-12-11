@@ -1,0 +1,33 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.dfcinjector",
+  "input_items": [
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "material": "saturnite",
+      "shape": "castplate",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:stellar_flux",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    "hbm:dfc_injector"
+  ],
+  "duration": 1200,
+  "power": 10000000,
+  "order": 45,
+  "ignition_temp": 50000000
+}

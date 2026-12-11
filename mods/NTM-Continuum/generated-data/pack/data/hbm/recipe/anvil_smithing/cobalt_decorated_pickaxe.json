@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 3,
+  "output": "hbm:cobalt_decorated_pickaxe",
+  "left": {
+    "ingredient": "hbm:cobalt_pickaxe"
+  },
+  "right": {
+    "ingredient": "hbm:ingot_meteorite"
+  },
+  "hot": true,
+  "order": 32
+}

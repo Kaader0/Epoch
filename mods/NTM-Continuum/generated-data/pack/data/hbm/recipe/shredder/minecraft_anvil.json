@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:anvil",
+  "output": {
+    "id": "hbm:powder_iron",
+    "count": 31
+  }
+}

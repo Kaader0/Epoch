@@ -1,0 +1,35 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.excomputer",
+  "input_items": [
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:circuit_controller",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor_board",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:glass_quartz",
+      "count": 8
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 2000
+    }
+  ],
+  "output_items": [
+    "hbm:item_expensive_computer"
+  ],
+  "duration": 240,
+  "power": 100000,
+  "order": 10,
+  "ignition_temp": 1000000
+}

@@ -1,0 +1,20 @@
+{
+  "values": {
+    "hbm:jackt": {
+      "category": {
+        "PHYS": {
+          "threshold": 1.0,
+          "resistance": 0.2
+        }
+      }
+    },
+    "hbm:jackt2": {
+      "category": {
+        "PHYS": {
+          "threshold": 2.0,
+          "resistance": 0.25
+        }
+      }
+    }
+  }
+}

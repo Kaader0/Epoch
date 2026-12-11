@@ -1,0 +1,27 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.nitan.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_nitan_mix"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 600
+    },
+    {
+      "type": "hbm:mercury",
+      "amount": 200
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:nitan",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "order": 2
+}

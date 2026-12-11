@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "wire",
+  "input": {
+    "ingredient": "#c:ingots/lead"
+  },
+  "output": {
+    "id": "hbm:wire_fine_lead",
+    "count": 8
+  },
+  "order": 34
+}

@@ -1,0 +1,36 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.rocketfuel",
+  "input_items": [
+    {
+      "ingredient": "hbm:solid_fuel",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:petroleum",
+      "amount": 200,
+      "pressure": 1
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 100
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:rocket_fuel",
+      "count": 4
+    }
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 72,
+  "requires": [
+    "enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "enable_528_pressurized"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:pole_top"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:ingot_tungsten",
+      "count": 3
+    },
+    {
+      "id": "hbm:ingot_red_copper"
+    },
+    {
+      "id": "hbm:ingot_beryllium",
+      "count": 2
+    },
+    {
+      "id": "hbm:ingot_beryllium",
+      "chance": 0.5
+    }
+  ],
+  "tier": 2,
+  "order": 243
+}

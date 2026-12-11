@@ -1,0 +1,47 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.watzes253",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:watz_pellet_depleted_es253"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:nugget_es253",
+      "count": 3
+    },
+    {
+      "id": "ntmspace:nugget_cf252",
+      "count": 3
+    },
+    {
+      "id": "hbm:nuclear_waste",
+      "count": 24
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:watz",
+      "amount": 1000
+    }
+  ],
+  "duration": 60,
+  "power": 10000,
+  "icon": {
+    "id": "ntmspace:watz_pellet_depleted_es253"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.watz",
+  "order": 60
+}

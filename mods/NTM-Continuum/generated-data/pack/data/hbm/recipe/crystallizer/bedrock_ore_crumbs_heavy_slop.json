@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_crumbs_heavy",
+    "count": 64
+  },
+  "acid": {
+    "type": "hbm:slop",
+    "amount": 1000
+  },
+  "output": "hbm:bedrock_ore_base_heavy",
+  "duration": 200,
+  "order": 168
+}

@@ -1,0 +1,20 @@
+{
+  "type": "hbm:ammo_press",
+  "output": "hbm:ammo_standard_nuke_balefire",
+  "grid": [
+    "",
+    {
+      "ingredient": "hbm:egg_balefire_shard"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:assembly_nuke"
+    },
+    "",
+    "",
+    "",
+    ""
+  ],
+  "order": 88
+}

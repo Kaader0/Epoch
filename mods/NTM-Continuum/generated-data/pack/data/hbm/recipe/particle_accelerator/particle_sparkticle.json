@@ -1,0 +1,13 @@
+{
+  "type": "hbm:particle_accelerator",
+  "input1": {
+    "ingredient": "hbm:particle_strange"
+  },
+  "input2": {
+    "ingredient": "hbm:powder_magic"
+  },
+  "momentum": 12500,
+  "output1": "hbm:particle_sparkticle",
+  "output2": "hbm:dust",
+  "order": 7
+}

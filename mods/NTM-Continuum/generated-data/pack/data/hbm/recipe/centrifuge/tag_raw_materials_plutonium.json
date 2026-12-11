@@ -1,0 +1,28 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:raw_materials/plutonium"
+  },
+  "outputs": [
+    {
+      "item": "hbm:powder_plutonium",
+      "chance": 0.6666667
+    },
+    {
+      "item": "hbm:powder_plutonium",
+      "chance": 0.6666667
+    },
+    {
+      "item": {
+        "id": "hbm:nugget_polonium",
+        "count": 3
+      },
+      "chance": 0.6666667
+    },
+    {
+      "item": "minecraft:gravel",
+      "chance": 0.6666667
+    }
+  ],
+  "order": 34
+}

@@ -1,0 +1,30 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.mentholfromminmus",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:minmus_smooth",
+      "count": 40
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:steam",
+      "amount": 350
+    },
+    {
+      "type": "hbm:sulfuric_acid",
+      "amount": 500
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:ingot_menthol",
+      "count": 15
+    }
+  ],
+  "duration": 50,
+  "power": 300,
+  "custom_localization": true,
+  "order": 115
+}

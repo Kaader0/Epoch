@@ -1,0 +1,37 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.sensorrelay",
+  "input_items": [
+    {
+      "material": "aluminium",
+      "shape": "shell"
+    },
+    {
+      "ingredient": "hbm:coil_gold",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_quantum"
+    },
+    {
+      "ingredient": "hbm:part_generic_lde"
+    }
+  ],
+  "output_items": [
+    "hbm:satellite_science_sensor"
+  ],
+  "duration": 600,
+  "power": 25000,
+  "order": 86528,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_bronze_tubes"
+    },
+    {
+      "ingredient": "hbm:circuit_quantum"
+    },
+    {
+      "ingredient": "hbm:part_generic_lde"
+    }
+  ]
+}

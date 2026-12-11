@@ -1,0 +1,18 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "#c:raw_materials/iron",
+  "materials": [
+    {
+      "material": "iron",
+      "amount": 96
+    },
+    {
+      "material": "titanium",
+      "amount": 16
+    },
+    {
+      "material": "stone",
+      "amount": 108
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "#c:ores/lanthanum",
+  "output": {
+    "id": "hbm:powder_lanthanium",
+    "count": 2
+  }
+}

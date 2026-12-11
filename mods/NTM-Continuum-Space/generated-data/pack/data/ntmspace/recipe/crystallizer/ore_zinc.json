@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:ores/zinc"
+  },
+  "acid": {
+    "type": "hbm:nitric_acid",
+    "amount": 500
+  },
+  "output": "ntmspace:crystal_zinc",
+  "duration": 600,
+  "productivity": 0.05,
+  "order": 20
+}

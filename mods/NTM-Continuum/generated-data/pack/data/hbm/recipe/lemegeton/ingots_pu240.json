@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/pu240",
+  "output": "hbm:ingot_pu241",
+  "order": 20
+}

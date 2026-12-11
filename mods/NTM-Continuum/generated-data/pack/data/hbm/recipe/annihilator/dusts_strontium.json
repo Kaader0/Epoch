@@ -1,0 +1,18 @@
+{
+  "type": "hbm:annihilator",
+  "tag": "c:dusts/strontium",
+  "milestones": [
+    {
+      "amount": 256,
+      "payout": {
+        "id": "hbm:blueprints",
+        "item_data": {
+          "blueprint_pool": "528.strontium"
+        }
+      }
+    }
+  ],
+  "requires": [
+    "enable_528"
+  ]
+}

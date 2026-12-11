@@ -1,0 +1,27 @@
+{
+  "type": "hbm:crucible",
+  "name": "crucible.hsss",
+  "frequency": 12,
+  "icon": "hbm:ingot_dura_steel",
+  "inputs": [
+    {
+      "material": "stainless",
+      "amount": 40
+    },
+    {
+      "material": "tungsten",
+      "amount": 24
+    },
+    {
+      "material": "cobalt",
+      "amount": 8
+    }
+  ],
+  "outputs": [
+    {
+      "material": "dura_steel",
+      "amount": 144
+    }
+  ],
+  "order": 4
+}

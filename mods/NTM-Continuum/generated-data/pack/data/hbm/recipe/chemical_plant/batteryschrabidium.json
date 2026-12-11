@@ -1,0 +1,26 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.batteryschrabidium",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/schrabidium",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze",
+      "count": 8
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:helium4",
+      "amount": 8000
+    }
+  ],
+  "output_items": [
+    "hbm:battery_schrabidium"
+  ],
+  "duration": 100,
+  "power": 25000,
+  "order": 33
+}

@@ -1,0 +1,31 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#minecraft:planks",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:sawblade"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_sawmill"
+    }
+  ],
+  "tier": 2,
+  "order": 86
+}

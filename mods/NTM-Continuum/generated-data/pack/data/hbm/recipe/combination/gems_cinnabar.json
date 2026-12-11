@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#c:gems/cinnabar"
+  },
+  "item_output": "hbm:sulfur",
+  "fluid_output": {
+    "type": "hbm:mercury",
+    "amount": 100
+  },
+  "order": 8
+}

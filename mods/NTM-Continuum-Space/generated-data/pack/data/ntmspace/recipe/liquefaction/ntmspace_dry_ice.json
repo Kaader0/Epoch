@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "ntmspace:dry_ice",
+  "output": {
+    "type": "hbm:carbondioxide",
+    "amount": 1000
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "values": {
+    "hbm:battery_redstone": {
+      "capacity": 1800000,
+      "charge_rate": 1000,
+      "discharge_rate": 100,
+      "texture": "hbm:textures/models/machines/battery_redstone.png"
+    },
+    "hbm:battery_lead": {
+      "capacity": 18000000,
+      "charge_rate": 10000,
+      "discharge_rate": 1000,
+      "texture": "hbm:textures/models/machines/battery_lead.png"
+    },
+    "hbm:battery_lithium": {
+      "capacity": 180000000,
+      "charge_rate": 100000,
+      "discharge_rate": 10000,
+      "texture": "hbm:textures/models/machines/battery_lithium.png"
+    },
+    "hbm:battery_sodium": {
+      "capacity": 900000000,
+      "charge_rate": 500000,
+      "discharge_rate": 50000,
+      "texture": "hbm:textures/models/machines/battery_sodium.png"
+    },
+    "hbm:battery_schrabidium": {
+      "capacity": 4500000000,
+      "charge_rate": 2500000,
+      "discharge_rate": 250000,
+      "texture": "hbm:textures/models/machines/battery_schrabidium.png"
+    },
+    "hbm:battery_quantum": {
+      "capacity": 72000000000,
+      "charge_rate": 10000000,
+      "discharge_rate": 1000000,
+      "texture": "hbm:textures/models/machines/battery_quantum.png"
+    },
+    "hbm:capacitor_copper": {
+      "capacity": 600000,
+      "charge_rate": 1000,
+      "discharge_rate": 1000,
+      "capacitor": true,
+      "texture": "hbm:textures/models/machines/capacitor_copper.png"
+    },
+    "hbm:capacitor_gold": {
+      "capacity": 6000000,
+      "charge_rate": 10000,
+      "discharge_rate": 10000,
+      "capacitor": true,
+      "texture": "hbm:textures/models/machines/capacitor_gold.png"
+    },
+    "hbm:capacitor_niobium": {
+      "capacity": 60000000,
+      "charge_rate": 100000,
+      "discharge_rate": 100000,
+      "capacitor": true,
+      "texture": "hbm:textures/models/machines/capacitor_niobium.png"
+    },
+    "hbm:capacitor_tantalum": {
+      "capacity": 300000000,
+      "charge_rate": 500000,
+      "discharge_rate": 500000,
+      "capacitor": true,
+      "texture": "hbm:textures/models/machines/capacitor_tantalum.png"
+    },
+    "hbm:capacitor_bismuth": {
+      "capacity": 1500000000,
+      "charge_rate": 2500000,
+      "discharge_rate": 2500000,
+      "capacitor": true,
+      "texture": "hbm:textures/models/machines/capacitor_bismuth.png"
+    },
+    "hbm:capacitor_spark": {
+      "capacity": 6000000000,
+      "charge_rate": 10000000,
+      "discharge_rate": 10000000,
+      "capacitor": true,
+      "texture": "hbm:textures/models/machines/capacitor_spark.png"
+    }
+  }
+}

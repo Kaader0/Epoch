@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_roasted_kerbin_crystal"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_sulfuric_arc_kerbin_crystal",
+    "count": 4
+  },
+  "order": 107
+}

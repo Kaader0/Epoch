@@ -1,0 +1,37 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.dfcemitter",
+  "input_items": [
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "material": "starmetal",
+      "shape": "densewire",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_controller_quantum",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_crystal",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:stellar_flux",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    "hbm:dfc_emitter"
+  ],
+  "duration": 1200,
+  "power": 10000000,
+  "order": 43,
+  "ignition_temp": 50000000
+}

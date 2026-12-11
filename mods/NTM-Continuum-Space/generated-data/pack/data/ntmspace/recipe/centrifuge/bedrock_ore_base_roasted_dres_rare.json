@@ -1,0 +1,11 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_roasted_dres_rare"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_dres_rare",
+    "minecraft:gravel"
+  ],
+  "order": 601
+}

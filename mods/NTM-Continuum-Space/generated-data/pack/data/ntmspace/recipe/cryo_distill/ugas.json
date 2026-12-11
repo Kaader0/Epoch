@@ -1,0 +1,31 @@
+{
+  "type": "ntmspace:cryo_distill",
+  "name": "cryo.ugas",
+  "input_fluids": [
+    {
+      "type": "ntmspace:ugas",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:oxygen",
+      "amount": 45
+    },
+    {
+      "type": "ntmspace:nitrogen",
+      "amount": 25
+    },
+    {
+      "type": "ntmspace:methanol",
+      "amount": 15
+    },
+    {
+      "type": "hbm:aromatics",
+      "amount": 15
+    }
+  ],
+  "duration": 1,
+  "power": 20000,
+  "order": 4
+}

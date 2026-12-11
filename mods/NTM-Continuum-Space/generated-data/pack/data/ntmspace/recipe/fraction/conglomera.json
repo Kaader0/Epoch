@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "ntmspace:conglomera",
+  "left": {
+    "type": "ntmspace:brine",
+    "amount": 25
+  },
+  "right": {
+    "type": "ntmspace:aqueous_nickel",
+    "amount": 75
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ntmspace:cryo_distill",
+  "name": "cryo.tektoair",
+  "input_fluids": [
+    {
+      "type": "ntmspace:tektoair",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:chloromethane",
+      "amount": 55
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 25
+    },
+    {
+      "type": "hbm:gas",
+      "amount": 15
+    },
+    {
+      "type": "ntmspace:hcl",
+      "amount": 5
+    }
+  ],
+  "duration": 1,
+  "power": 20000,
+  "order": 1
+}

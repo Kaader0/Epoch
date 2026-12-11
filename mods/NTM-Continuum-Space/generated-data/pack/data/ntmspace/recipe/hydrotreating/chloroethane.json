@@ -1,0 +1,19 @@
+{
+  "type": "hbm:hydrotreating",
+  "input": "ntmspace:chloroethane",
+  "hydrogen": {
+    "type": "hbm:hydrogen",
+    "amount": 10,
+    "pressure": 1
+  },
+  "outputs": [
+    {
+      "type": "ntmspace:vinyl",
+      "amount": 50
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 20
+    }
+  ]
+}

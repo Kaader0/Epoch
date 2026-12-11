@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_rad_byproduct_crystal"
+  },
+  "solid_output": {
+    "id": "hbm:bedrock_ore_rad_arc_crystal",
+    "count": 2
+  },
+  "order": 71
+}

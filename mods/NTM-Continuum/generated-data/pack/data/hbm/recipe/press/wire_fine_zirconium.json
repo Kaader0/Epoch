@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "wire",
+  "input": {
+    "ingredient": "#c:ingots/zirconium"
+  },
+  "output": {
+    "id": "hbm:wire_fine_zirconium",
+    "count": 8
+  },
+  "order": 35
+}

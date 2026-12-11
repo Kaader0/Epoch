@@ -1,0 +1,49 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.arty",
+  "input_items": [
+    {
+      "ingredient": "hbm:battery_lithium"
+    },
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 64
+    },
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 5
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 3
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:mechanisms/weaponsteel",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:machine_radar"
+    },
+    {
+      "ingredient": "hbm:crt_display"
+    }
+  ],
+  "output_items": [
+    "hbm:turret_arty"
+  ],
+  "duration": 1200,
+  "power": 100,
+  "order": 63488,
+  "blueprint_pools_528": [
+    "528.arty"
+  ]
+}

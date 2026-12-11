@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_first_eve_schrabidic"
+  },
+  "molten_outputs": [
+    {
+      "material": "schrabidium",
+      "amount": 720
+    }
+  ],
+  "order": 418
+}

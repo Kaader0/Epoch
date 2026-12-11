@@ -1,0 +1,25 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.napalm",
+  "input_items": [
+    {
+      "ingredient": "hbm:canister_empty"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:gasoline",
+      "amount": 100
+    },
+    {
+      "type": "hbm:aromatics",
+      "amount": 50
+    }
+  ],
+  "output_items": [
+    "hbm:canister_napalm"
+  ],
+  "duration": 40,
+  "power": 100,
+  "order": 80
+}

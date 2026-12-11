@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_capacitor_ir",
+    "count": 4
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/any_plastic"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:ingots/niobium"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:ingots/any_plastic"
+    },
+    ""
+  ],
+  "order": 79
+}

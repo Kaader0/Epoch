@@ -1,0 +1,117 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.gerald",
+  "input_items": [
+    {
+      "material": "schrabidate",
+      "shape": "castplate",
+      "count": 64
+    },
+    {
+      "material": "schrabidate",
+      "shape": "castplate",
+      "count": 64
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:det_nuke",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:part_generic_hde",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:part_generic_hde",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:part_generic_hde",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:part_generic_hde",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:circuit_controller_quantum",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:circuit_crystal",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:drive_disk_orbitdata_processed",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:sat_gerald"
+  ],
+  "duration": 12000,
+  "power": 50000000,
+  "order": 41,
+  "input_items_expensive": [
+    {
+      "material": "schrabidate",
+      "shape": "castplate",
+      "count": 64
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:det_nuke",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:item_expensive_cmb_tubes",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:item_expensive_cmb_tubes",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:part_generic_hde",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:part_generic_hde",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:part_generic_hde",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:circuit_controller_quantum",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:circuit_crystal",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:drive_disk_orbitdata_processed",
+      "count": 64
+    }
+  ],
+  "ignition_temp": 25000000
+}

@@ -1,0 +1,30 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.ammoniumnitrate",
+  "input_fluids": [
+    {
+      "type": "ntmspace:ammonia",
+      "amount": 500,
+      "pressure": 1
+    },
+    {
+      "type": "ntmspace:nitrogen",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:ammonium_nitrate",
+      "count": 4
+    }
+  ],
+  "duration": 250,
+  "power": 1000,
+  "order": 107,
+  "requires": [
+    "enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "enable_528_pressurized"
+  ]
+}

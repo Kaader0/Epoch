@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_nosulfuric_duna_actinide"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_thorium",
+      "count": 18
+    },
+    "ntmspace:bedrock_ore_crumbs_duna_actinide"
+  ],
+  "order": 443
+}

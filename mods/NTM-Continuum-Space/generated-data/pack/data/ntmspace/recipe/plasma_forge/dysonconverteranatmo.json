@@ -1,0 +1,41 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.dysonconverteranatmo",
+  "input_items": [
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "material": "combine_steel",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "material": "dineutronium",
+      "shape": "densewire",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:singularity_spark"
+    },
+    {
+      "ingredient": "hbm:circuit_controller_quantum",
+      "count": 16
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:stellar_flux",
+      "amount": 16000
+    }
+  ],
+  "output_items": [
+    "ntmspace:dyson_converter_anatmogenesis"
+  ],
+  "duration": 1200,
+  "power": 10000000,
+  "order": 46,
+  "ignition_temp": 50000000
+}

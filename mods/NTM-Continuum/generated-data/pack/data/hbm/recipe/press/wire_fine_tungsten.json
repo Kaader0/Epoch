@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "wire",
+  "input": {
+    "ingredient": "#c:ingots/tungsten"
+  },
+  "output": {
+    "id": "hbm:wire_fine_tungsten",
+    "count": 8
+  },
+  "order": 32
+}

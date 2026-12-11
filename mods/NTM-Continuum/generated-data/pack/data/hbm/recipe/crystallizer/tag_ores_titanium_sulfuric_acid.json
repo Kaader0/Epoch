@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:ores/titanium"
+  },
+  "acid": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 500
+  },
+  "output": "hbm:crystal_titanium",
+  "duration": 600,
+  "productivity": 0.05,
+  "order": 9
+}

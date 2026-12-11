@@ -1,0 +1,14 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "output": "hbm:plate_welded_steel",
+  "duration": 100,
+  "consumption": 500,
+  "order": 8
+}

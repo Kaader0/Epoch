@@ -1,0 +1,11 @@
+{
+  "type": "hbm:compressor",
+  "input": "hbm:petroleum",
+  "pressure": 1,
+  "amount": 2000,
+  "output": {
+    "type": "hbm:lpg",
+    "amount": 1000
+  },
+  "duration": 20
+}

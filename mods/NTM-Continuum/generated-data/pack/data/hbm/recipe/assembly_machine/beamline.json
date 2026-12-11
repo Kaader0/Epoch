@@ -1,0 +1,44 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.beamline",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 16
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:pa_beamline"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 40448,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 16
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 4
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chip_quantum"
+  ]
+}

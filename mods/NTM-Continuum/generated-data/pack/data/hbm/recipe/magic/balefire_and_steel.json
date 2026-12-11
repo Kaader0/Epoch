@@ -1,0 +1,9 @@
+{
+  "type": "hbm:magic",
+  "ingredients": [
+    "#c:ingots/steel",
+    "hbm:egg_balefire_shard"
+  ],
+  "result": "hbm:balefire_and_steel",
+  "order": 2
+}

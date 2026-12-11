@@ -1,0 +1,7 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nugget_au198",
+  "output": "hbm:nugget_mercury_tiny",
+  "decay": "short",
+  "divisor": 100
+}

@@ -1,0 +1,27 @@
+{
+  "type": "ntmspace:alkylation",
+  "name": "alkylation.chloroethane",
+  "input_fluids": [
+    {
+      "type": "ntmspace:chloroethane",
+      "amount": 100
+    },
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 60
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:cbenz",
+      "amount": 70
+    },
+    {
+      "type": "ntmspace:chloromethane",
+      "amount": 10
+    }
+  ],
+  "duration": 2,
+  "power": 4000,
+  "order": 5
+}

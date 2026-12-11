@@ -1,0 +1,33 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.kevlar",
+  "input_fluids": [
+    {
+      "type": "hbm:aromatics",
+      "amount": 200
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 100
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 100
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:plate_kevlar",
+      "count": 4
+    }
+  ],
+  "duration": 60,
+  "power": 300,
+  "order": 49,
+  "requires": [
+    "!enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "!enable_528_pressurized"
+  ]
+}

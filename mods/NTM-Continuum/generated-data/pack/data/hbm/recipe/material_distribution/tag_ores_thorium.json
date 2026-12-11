@@ -1,0 +1,18 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "#c:ores/thorium",
+  "materials": [
+    {
+      "material": "thorium",
+      "amount": 144
+    },
+    {
+      "material": "uranium",
+      "amount": 24
+    },
+    {
+      "material": "stone",
+      "amount": 162
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "minecraft:glowstone_dust"
+  },
+  "item_output": "hbm:sulfur",
+  "fluid_output": {
+    "type": "hbm:chlorine",
+    "amount": 100
+  },
+  "order": 9
+}

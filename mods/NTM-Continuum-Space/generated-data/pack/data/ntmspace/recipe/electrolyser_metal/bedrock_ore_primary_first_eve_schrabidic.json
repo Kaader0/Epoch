@@ -1,0 +1,15 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_eve_schrabidic",
+  "molten": [
+    {
+      "material": "schrabidium",
+      "amount": 1152
+    }
+  ],
+  "byproducts": [
+    "ntmspace:bedrock_ore_crumbs_eve_schrabidic"
+  ],
+  "duration": 20,
+  "order": 108
+}

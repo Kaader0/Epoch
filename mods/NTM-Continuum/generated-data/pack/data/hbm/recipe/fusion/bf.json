@@ -1,0 +1,33 @@
+{
+  "type": "hbm:fusion",
+  "name": "fus.bf",
+  "input_fluids": [
+    {
+      "type": "hbm:balefire",
+      "amount": 15
+    },
+    {
+      "type": "hbm:amat",
+      "amount": 5
+    }
+  ],
+  "output_items": [
+    "hbm:powder_balefire"
+  ],
+  "duration": 100,
+  "power": 25000,
+  "icon": {
+    "id": "hbm:fluid_icon",
+    "item_data": {
+      "fluid": "hbm:balefire"
+    }
+  },
+  "custom_localization": true,
+  "order": 8,
+  "ignition_temp": 1000000,
+  "output_temp": 12500000,
+  "neutron_flux": 2000.0,
+  "red": 0.2,
+  "green": 1.0,
+  "blue": 0.2
+}

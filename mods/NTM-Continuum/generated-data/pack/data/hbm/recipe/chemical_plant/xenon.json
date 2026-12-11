@@ -1,0 +1,27 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.xenon",
+  "input_fluids": [
+    {
+      "type": "hbm:air",
+      "amount": 16000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:xenon",
+      "amount": 50
+    }
+  ],
+  "duration": 300,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:gas_full",
+    "item_data": {
+      "fluid": "hbm:xenon",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "order": 3
+}

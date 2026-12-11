@@ -1,0 +1,9 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nuclear_waste_short_tiny_uranium233",
+  "output": "hbm:nuclear_waste_short_depleted_tiny_uranium233",
+  "decay": "short",
+  "divisor": 10,
+  "liquid": 5,
+  "gas": 10
+}

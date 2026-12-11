@@ -1,0 +1,23 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.thermoelementsilicon",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel"
+    },
+    {
+      "material": "gold",
+      "shape": "wire",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:billets/silicon"
+    }
+  ],
+  "output_items": [
+    "hbm:thermo_element"
+  ],
+  "duration": 60,
+  "power": 100,
+  "order": 10496
+}

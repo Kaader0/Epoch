@@ -1,0 +1,47 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.turretjeremy",
+  "input_items": [
+    {
+      "ingredient": "hbm:battery_lead"
+    },
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_advanced"
+    },
+    {
+      "ingredient": "hbm:motor_desh"
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:mechanisms/weaponsteel",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:crate_steel"
+    },
+    {
+      "ingredient": "hbm:crt_display"
+    }
+  ],
+  "output_items": [
+    "hbm:turret_jeremy"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 61952,
+  "blueprint_pools_528": [
+    "528.bmg"
+  ]
+}

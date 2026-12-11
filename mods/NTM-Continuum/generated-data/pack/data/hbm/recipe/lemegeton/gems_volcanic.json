@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:gems/volcanic",
+  "output": "hbm:gem_rad",
+  "order": 33
+}

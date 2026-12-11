@@ -1,0 +1,30 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:upgrade_speed_2",
+  "duration": 300,
+  "consumption": 10000,
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 4
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:upgrade_speed_1"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    }
+  ],
+  "requires": [
+    "!enable_528",
+    "!lbsm_simple_crafting"
+  ],
+  "order": 23
+}

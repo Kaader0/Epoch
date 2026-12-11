@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:gems/diamond",
+  "output": "hbm:ingot_cft",
+  "order": 30
+}

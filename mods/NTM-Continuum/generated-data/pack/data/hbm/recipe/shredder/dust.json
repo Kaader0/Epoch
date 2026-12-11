@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:dust",
+  "output": "hbm:dust"
+}

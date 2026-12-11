@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_ike_heavy"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_arsenic",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_ike_heavy"
+  ],
+  "order": 779
+}

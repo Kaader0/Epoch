@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:pipe_rubber"
+    }
+  ],
+  "tier": 1,
+  "order": 64
+}

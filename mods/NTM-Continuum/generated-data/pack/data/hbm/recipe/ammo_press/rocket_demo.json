@@ -1,0 +1,27 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_rocket_demo",
+    "count": 2
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 2
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_large"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 3
+    },
+    ""
+  ],
+  "order": 66
+}

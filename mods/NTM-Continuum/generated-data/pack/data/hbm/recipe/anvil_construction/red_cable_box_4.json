@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/red_copper"
+    },
+    {
+      "ingredient": "hbm:plate_polymer"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:red_cable_box_4",
+      "count": 16
+    }
+  ],
+  "tier": 2,
+  "order": 163
+}

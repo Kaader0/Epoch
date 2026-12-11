@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:melon_slice",
+  "output": {
+    "type": "hbm:ethanol",
+    "amount": 100
+  }
+}

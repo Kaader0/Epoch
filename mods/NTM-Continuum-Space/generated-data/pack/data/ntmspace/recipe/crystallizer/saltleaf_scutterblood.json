@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:saltleaf",
+    "count": 5
+  },
+  "acid": {
+    "type": "ntmspace:scutterblood",
+    "amount": 1000
+  },
+  "output": "hbm:gem_sodalite",
+  "duration": 600,
+  "order": 70
+}

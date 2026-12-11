@@ -1,0 +1,32 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.synleather",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/any_plastic"
+    },
+    {
+      "ingredient": "minecraft:string",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:peroxide",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    "minecraft:leather"
+  ],
+  "duration": 200,
+  "power": 500,
+  "custom_localization": true,
+  "order": 122,
+  "requires": [
+    "!enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "!enable_528_pressurized"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/carbon"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:wire_fine_carbon",
+      "count": 8
+    }
+  ],
+  "tier": 4,
+  "order": 26
+}

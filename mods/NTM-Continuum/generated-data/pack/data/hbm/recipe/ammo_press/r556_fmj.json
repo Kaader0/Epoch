@@ -1,0 +1,28 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_r556_fmj",
+    "count": 16
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 2
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 2
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_small",
+      "count": 2
+    },
+    ""
+  ],
+  "order": 26
+}

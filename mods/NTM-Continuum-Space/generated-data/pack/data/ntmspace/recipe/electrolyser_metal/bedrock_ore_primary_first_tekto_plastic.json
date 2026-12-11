@@ -1,0 +1,19 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_tekto_plastic",
+  "molten": [
+    {
+      "material": "slag",
+      "amount": 144
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_polymer",
+      "count": 64
+    },
+    "ntmspace:bedrock_ore_crumbs_tekto_plastic"
+  ],
+  "duration": 20,
+  "order": 142
+}

@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_mun_crystal"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_lapis",
+      "count": 9
+    },
+    "ntmspace:bedrock_ore_crumbs_mun_crystal"
+  ],
+  "order": 312
+}

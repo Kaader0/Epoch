@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_schrabidium"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_schrabidium",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_schrabidium",
+      "count": 2
+    },
+    "hbm:powder_plutonium",
+    "hbm:powder_lithium_tiny"
+  ],
+  "order": 173
+}

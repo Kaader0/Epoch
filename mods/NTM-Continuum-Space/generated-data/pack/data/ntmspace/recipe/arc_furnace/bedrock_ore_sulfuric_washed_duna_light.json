@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_duna_light"
+  },
+  "molten_outputs": [
+    {
+      "material": "nickel_pure",
+      "amount": 216
+    }
+  ],
+  "order": 211
+}

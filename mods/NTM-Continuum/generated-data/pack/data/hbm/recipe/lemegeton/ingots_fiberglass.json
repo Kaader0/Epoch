@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/fiberglass",
+  "output": "hbm:ingot_asbestos",
+  "order": 36
+}

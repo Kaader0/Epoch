@@ -1,0 +1,25 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:crystal_lithium",
+  "molten": [
+    {
+      "material": "lithium",
+      "amount": 432
+    },
+    {
+      "material": "boron",
+      "amount": 144
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:powder_quartz",
+      "count": 2
+    },
+    {
+      "id": "hbm:fluorite",
+      "count": 2
+    }
+  ],
+  "order": 15
+}

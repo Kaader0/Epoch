@@ -1,0 +1,35 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pwrheatsink",
+  "input_items": [
+    {
+      "material": "saturnite",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:pwr_heatsink",
+      "count": 4
+    }
+  ],
+  "duration": 200,
+  "power": 500,
+  "order": 45312,
+  "input_items_expensive": [
+    {
+      "material": "saturnite",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating"
+    }
+  ]
+}

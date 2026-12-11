@@ -1,0 +1,78 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.reformer",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/niobium",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 3
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor"
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_catalytic_reformer"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 27136,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_bronze_tubes",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/niobium",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 4
+    },
+    {
+      "material": "dura_steel",
+      "shape": "pipe",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:motor_bismuth",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer"
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.hardplastic"
+  ]
+}

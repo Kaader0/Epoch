@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "hbm:smear",
+  "left": {
+    "type": "hbm:naphtha",
+    "amount": 60
+  },
+  "right": {
+    "type": "hbm:petroleum",
+    "amount": 40
+  }
+}

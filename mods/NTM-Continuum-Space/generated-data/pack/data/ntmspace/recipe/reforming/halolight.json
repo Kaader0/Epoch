@@ -1,0 +1,18 @@
+{
+  "type": "hbm:reforming",
+  "input": "ntmspace:halolight",
+  "outputs": [
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 50
+    },
+    {
+      "type": "hbm:reformgas",
+      "amount": 35
+    },
+    {
+      "type": "ntmspace:hcl",
+      "amount": 10
+    }
+  ]
+}

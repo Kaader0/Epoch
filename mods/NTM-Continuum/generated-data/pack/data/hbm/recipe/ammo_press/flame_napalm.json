@@ -1,0 +1,22 @@
+{
+  "type": "hbm:ammo_press",
+  "output": "hbm:ammo_standard_flame_napalm",
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:plates/steel"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:canister_napalm"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:plates/steel"
+    },
+    ""
+  ],
+  "order": 74
+}

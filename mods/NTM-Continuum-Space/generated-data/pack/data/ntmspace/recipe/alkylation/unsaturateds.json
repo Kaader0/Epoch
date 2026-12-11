@@ -1,0 +1,23 @@
+{
+  "type": "ntmspace:alkylation",
+  "name": "alkylation.unsaturateds",
+  "input_fluids": [
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:aromatics",
+      "amount": 70
+    },
+    {
+      "type": "hbm:petroleum",
+      "amount": 30
+    }
+  ],
+  "duration": 2,
+  "power": 4000,
+  "order": 1
+}

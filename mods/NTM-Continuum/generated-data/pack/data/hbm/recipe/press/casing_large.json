@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "c50",
+  "input": {
+    "ingredient": "#c:plates/gunmetal"
+  },
+  "output": {
+    "id": "hbm:casing_large",
+    "count": 2
+  },
+  "order": 25
+}

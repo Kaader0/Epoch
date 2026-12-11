@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/graphite",
+  "output": "minecraft:diamond",
+  "order": 29
+}

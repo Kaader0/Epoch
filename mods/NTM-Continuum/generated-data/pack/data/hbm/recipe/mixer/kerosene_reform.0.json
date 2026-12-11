@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.kerosene_reform.0",
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 900
+    },
+    {
+      "type": "hbm:reformate",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:kerosene_reform",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "order": 40
+}

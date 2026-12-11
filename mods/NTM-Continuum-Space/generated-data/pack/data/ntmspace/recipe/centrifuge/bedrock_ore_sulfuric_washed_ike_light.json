@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_ike_light"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_bauxite",
+      "count": 9
+    },
+    "ntmspace:bedrock_ore_crumbs_ike_light"
+  ],
+  "order": 762
+}

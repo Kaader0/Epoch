@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:fusion_heater"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:pipe_steel",
+      "count": 4
+    },
+    {
+      "id": "hbm:pipe_copper",
+      "count": 2
+    },
+    {
+      "id": "hbm:circuit_analog",
+      "chance": 0.5
+    }
+  ],
+  "tier": 1,
+  "order": 268
+}

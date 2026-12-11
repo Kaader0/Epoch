@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/iron"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:platemetal_base",
+      "count": 4
+    }
+  ],
+  "tier": 1,
+  "overlay": "construction",
+  "order": 43
+}

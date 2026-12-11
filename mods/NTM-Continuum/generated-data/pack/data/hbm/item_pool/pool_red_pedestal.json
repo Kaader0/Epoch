@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "item": "hbm:ballistic_gauntlet",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:armor_polish",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:bandaid",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:serum",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:quartz_plutonium",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:morning_glory",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:spider_milk",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:ink",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:heart_container",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:black_diamond",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:scrumpy",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:wild_p",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:card_aos",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:card_qos",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:starmetal_sword",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:gem_alexandrite",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:crackpipe",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:flask_infusion_shield",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:boxcar",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:book_of_",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:gun_hangman",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:gun_mas36",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:item_secret_folly",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:weapon_mod_special_nickel",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:weapon_mod_special_doubloons",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_byproduct_tekto_heavy"
+  },
+  "item_output": "ntmspace:bedrock_ore_solvent_roasted_tekto_heavy",
+  "fluid_output": {
+    "type": "hbm:vitriol",
+    "amount": 50
+  },
+  "order": 301
+}

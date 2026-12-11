@@ -1,0 +1,23 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:plate_dineutronium",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:particle_sparkticle"
+    },
+    {
+      "ingredient": "hbm:plate_armor_fau",
+      "count": 6
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_armor_dnt"
+    }
+  ],
+  "tier": 7,
+  "order": 113
+}

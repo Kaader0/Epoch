@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:heavyoil_vacuum",
+  "amount": 150,
+  "output": "hbm:oil_tar_crude"
+}

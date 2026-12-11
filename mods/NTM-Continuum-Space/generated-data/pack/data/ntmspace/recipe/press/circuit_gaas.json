@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "circuit",
+  "input": {
+    "ingredient": "#c:billets/gaas"
+  },
+  "output": "ntmspace:circuit_gaas",
+  "order": 39
+}

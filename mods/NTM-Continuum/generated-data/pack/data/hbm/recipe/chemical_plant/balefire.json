@@ -1,0 +1,33 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.balefire",
+  "input_items": [
+    {
+      "ingredient": "hbm:egg_balefire_shard"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 6000
+    }
+  ],
+  "output_items": [
+    "hbm:powder_balefire"
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:balefire",
+      "amount": 8000
+    }
+  ],
+  "duration": 100,
+  "power": 10000,
+  "icon": {
+    "id": "hbm:fluid_icon",
+    "item_data": {
+      "fluid": "hbm:balefire"
+    }
+  },
+  "order": 87
+}

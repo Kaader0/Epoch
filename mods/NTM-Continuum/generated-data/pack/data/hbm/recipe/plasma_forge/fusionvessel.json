@@ -1,0 +1,64 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.fusionvessel",
+  "input_items": [
+    {
+      "ingredient": "hbm:fusion_component",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component_motor",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component_motor",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component_motor",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component_blanket",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fusion_component_blanket",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:circuit_quantum",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:fusion_torus"
+  ],
+  "duration": 1200,
+  "power": 2000000,
+  "order": 26,
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 3000000
+}

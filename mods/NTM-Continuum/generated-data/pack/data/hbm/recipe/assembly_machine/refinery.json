@@ -1,0 +1,58 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.refinery",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 8
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_analog",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:machine_refinery"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 25856,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_analog",
+      "count": 5
+    }
+  ]
+}

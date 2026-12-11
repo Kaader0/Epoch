@@ -1,0 +1,36 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.rp_capsule_20",
+  "input_items": [
+    {
+      "ingredient": "hbm:rocket_fuel",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:thruster_small",
+      "count": 4
+    },
+    {
+      "ingredient": "ntmspace:circuit_aero"
+    },
+    {
+      "ingredient": "#c:ingots/any_rubber",
+      "count": 16
+    },
+    {
+      "material": "aluminium",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/fiberglass",
+      "count": 12
+    }
+  ],
+  "output_items": [
+    "ntmspace:rp_c_20"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 90950
+}

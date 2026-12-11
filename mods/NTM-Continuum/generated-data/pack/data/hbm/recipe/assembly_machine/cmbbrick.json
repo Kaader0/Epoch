@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.cmbbrick",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/magnetized_tungsten",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:ducrete",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:cmb_brick",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:cmb_brick_reinforced",
+      "count": 8
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 14848
+}

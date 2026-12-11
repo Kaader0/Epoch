@@ -1,0 +1,26 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_rocket_he",
+    "count": 2
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "hbm:ball_dynamite"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_large"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 3
+    },
+    ""
+  ],
+  "order": 62
+}

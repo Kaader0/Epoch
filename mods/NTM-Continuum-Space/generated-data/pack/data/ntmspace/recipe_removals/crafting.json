@@ -1,0 +1,11 @@
+{
+  "recipes": [
+    "hbm:coffee",
+    "hbm:laser_crystal_dnt",
+    "hbm:powder_fertilizer",
+    "hbm:powder_fertilizer_1",
+    "hbm:refueler",
+    "hbm:rtg_fuel_gold",
+    "hbm:rtg_fuel_lead"
+  ]
+}

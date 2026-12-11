@@ -1,0 +1,19 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.weldzirconium",
+  "input_items": [
+    {
+      "material": "zirconium",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:plate_welded_zirconium"
+  ],
+  "duration": 300,
+  "power": 10000,
+  "auto_switch_group": "autoswitch.weldPlates",
+  "order": 19,
+  "ignition_temp": 500000
+}

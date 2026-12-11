@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:stone_gneiss"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:powder_lithium",
+  "duration": 100,
+  "productivity": 0.25,
+  "order": 53
+}

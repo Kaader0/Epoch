@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:wheat_seeds",
+  "output": {
+    "type": "hbm:seedslurry",
+    "amount": 50
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.xenonoxy",
+  "input_fluids": [
+    {
+      "type": "hbm:air",
+      "amount": 8000
+    },
+    {
+      "type": "hbm:oxygen",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:xenon",
+      "amount": 50
+    }
+  ],
+  "duration": 20,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:gas_full",
+    "item_data": {
+      "fluid": "hbm:xenon",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "blueprint_pools": [
+    "alt..xenonoxy"
+  ],
+  "order": 4
+}

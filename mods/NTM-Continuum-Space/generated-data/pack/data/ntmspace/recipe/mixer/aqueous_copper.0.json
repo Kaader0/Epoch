@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.aqueous_copper.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:chunk_ore_malachite"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:brine",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:aqueous_copper",
+      "amount": 1000
+    }
+  ],
+  "duration": 80,
+  "order": 47
+}

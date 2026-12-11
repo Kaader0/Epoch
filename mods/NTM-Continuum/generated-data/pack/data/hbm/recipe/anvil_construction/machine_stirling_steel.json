@@ -1,0 +1,32 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/beryllium",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:coil_gold",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:gear_large_steel",
+      "exact": true
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_stirling_steel"
+    }
+  ],
+  "tier": 2,
+  "order": 84
+}

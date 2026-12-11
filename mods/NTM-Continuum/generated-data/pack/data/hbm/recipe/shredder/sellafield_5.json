@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:sellafield_5",
+  "output": {
+    "id": "hbm:scrap_nuclear",
+    "count": 15
+  }
+}

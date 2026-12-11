@@ -1,0 +1,25 @@
+{
+  "type": "ntmspace:vacuum_circuit",
+  "name": "vacuum.processt2",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:circuit_gaschip",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 32
+    }
+  ],
+  "output_items": [
+    "ntmspace:circuit_processt2"
+  ],
+  "duration": 400,
+  "power": 1000,
+  "order": 1,
+  "wafers": 1
+}

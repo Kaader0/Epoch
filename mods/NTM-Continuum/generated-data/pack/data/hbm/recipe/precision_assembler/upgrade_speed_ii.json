@@ -1,0 +1,47 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.upgrade_speed_ii",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor_tantalium",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:upgrade_speed_1"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:upgrade_speed_2",
+        "weight": 50
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:upgrade_speed_2"
+          }
+        },
+        "weight": 50
+      }
+    ]
+  ],
+  "duration": 300,
+  "power": 10000,
+  "order": 18,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

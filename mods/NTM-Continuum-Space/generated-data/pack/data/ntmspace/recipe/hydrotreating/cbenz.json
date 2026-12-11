@@ -1,0 +1,19 @@
+{
+  "type": "hbm:hydrotreating",
+  "input": "ntmspace:cbenz",
+  "hydrogen": {
+    "type": "hbm:hydrogen",
+    "amount": 10,
+    "pressure": 1
+  },
+  "outputs": [
+    {
+      "type": "hbm:xylene",
+      "amount": 50
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 40
+    }
+  ]
+}

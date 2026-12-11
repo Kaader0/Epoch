@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_first_laythe_crystal"
+  },
+  "molten_outputs": [
+    {
+      "material": "asbestos",
+      "amount": 720
+    }
+  ],
+  "order": 527
+}

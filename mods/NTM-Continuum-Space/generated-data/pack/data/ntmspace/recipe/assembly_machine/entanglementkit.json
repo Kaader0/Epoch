@@ -1,0 +1,32 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.entanglementkit",
+  "input_items": [
+    {
+      "material": "dura_steel",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 24
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 16
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:krypton",
+      "amount": 8000
+    }
+  ],
+  "output_items": [
+    "hbm:entanglement_kit"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 11520
+}

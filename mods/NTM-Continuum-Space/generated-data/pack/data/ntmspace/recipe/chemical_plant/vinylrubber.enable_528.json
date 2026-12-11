@@ -1,0 +1,31 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.vinylrubber",
+  "input_fluids": [
+    {
+      "type": "ntmspace:vinyl",
+      "amount": 500
+    },
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 400,
+      "pressure": 2
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:ingot_rubber",
+      "count": 2
+    }
+  ],
+  "duration": 100,
+  "power": 400,
+  "custom_localization": true,
+  "order": 43,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "wire",
+  "input": {
+    "ingredient": "#c:ingots/zinc"
+  },
+  "output": {
+    "id": "ntmspace:wire_fine_zinc",
+    "count": 8
+  },
+  "order": 35
+}

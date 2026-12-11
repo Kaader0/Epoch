@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "#c:stones",
+  "materials": [
+    {
+      "material": "stone",
+      "amount": 648
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_tekto_light",
+  "molten": [
+    {
+      "material": "titanium",
+      "amount": 1152
+    }
+  ],
+  "byproducts": [
+    "ntmspace:bedrock_ore_crumbs_tekto_light"
+  ],
+  "duration": 20,
+  "order": 132
+}

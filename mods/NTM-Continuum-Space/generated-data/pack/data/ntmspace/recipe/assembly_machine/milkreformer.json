@@ -1,0 +1,45 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.milkreformer",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 14
+    },
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_milk_reformer"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 90884,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 8
+    }
+  ]
+}

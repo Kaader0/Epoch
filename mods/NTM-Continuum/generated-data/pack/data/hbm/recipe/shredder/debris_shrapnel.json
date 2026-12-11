@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:debris_shrapnel",
+  "output": {
+    "id": "hbm:powder_steel_tiny",
+    "count": 5
+  }
+}

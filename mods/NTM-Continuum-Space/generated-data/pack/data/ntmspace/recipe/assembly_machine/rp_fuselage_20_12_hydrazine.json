@@ -1,0 +1,30 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.rp_fuselage_20_12_hydrazine",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_20",
+      "count": 2
+    },
+    {
+      "material": "titanium",
+      "shape": "shell",
+      "count": 12
+    },
+    {
+      "material": "aluminium",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/polymer",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "ntmspace:mp_fuselage_20_hydrazine"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90949
+}

@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:concrete_smooth",
+  "output": "minecraft:gravel"
+}

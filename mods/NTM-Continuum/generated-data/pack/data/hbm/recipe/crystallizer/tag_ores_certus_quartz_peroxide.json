@@ -1,0 +1,17 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:ores/certus_quartz"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": {
+    "tag": "c:gems/certus_quartz",
+    "count": 12
+  },
+  "duration": 600,
+  "requires": "c:gems/certus_quartz",
+  "order": 343
+}

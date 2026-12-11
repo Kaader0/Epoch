@@ -1,0 +1,11 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_base_light"
+  },
+  "outputs": [
+    "hbm:bedrock_ore_primary_light",
+    "minecraft:gravel"
+  ],
+  "order": 55
+}

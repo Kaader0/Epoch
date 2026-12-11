@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.warheadbb2",
+  "input_items": [
+    {
+      "ingredient": "hbm:warhead_generic_medium"
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:warhead_buster_medium"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 68864
+}

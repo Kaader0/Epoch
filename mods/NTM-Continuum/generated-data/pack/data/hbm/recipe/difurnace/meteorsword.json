@@ -1,0 +1,31 @@
+{
+  "type": "hbm:difurnace",
+  "name": "difurnace.meteorSword",
+  "input_items": [
+    {
+      "ingredient": "hbm:meteorite_sword_hardened"
+    },
+    {
+      "type": "hbm:any_of",
+      "of": [
+        {
+          "ingredient": "#c:ingots/cobalt"
+        },
+        {
+          "ingredient": "#c:plates/cobalt"
+        },
+        {
+          "ingredient": "#c:gems/cobalt"
+        },
+        {
+          "ingredient": "#c:dusts/cobalt"
+        }
+      ]
+    }
+  ],
+  "output_items": [
+    "hbm:meteorite_sword_alloyed"
+  ],
+  "duration": 400,
+  "order": 12
+}

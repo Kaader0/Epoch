@@ -1,0 +1,31 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mp_thruster_20_methalox_dual",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_20"
+    },
+    {
+      "material": "steel",
+      "shape": "pipe"
+    },
+    {
+      "ingredient": "#c:ingots/tungsten",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/desh",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "ntmspace:mp_thruster_20_methalox_dual"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90923
+}

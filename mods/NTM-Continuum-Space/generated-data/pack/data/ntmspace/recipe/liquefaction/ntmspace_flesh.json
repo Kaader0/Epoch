@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "ntmspace:flesh",
+  "output": {
+    "type": "hbm:blood",
+    "amount": 100
+  }
+}

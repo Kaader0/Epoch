@@ -1,0 +1,17 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.wax_tar",
+  "input_items": [
+    {
+      "ingredient": "hbm:oil_tar_wax"
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:radiosolvent",
+      "amount": 100
+    }
+  ],
+  "duration": 10000,
+  "order": 19
+}

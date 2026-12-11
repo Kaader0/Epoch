@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/lapis"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_lapis",
+      "count": 6
+    },
+    "hbm:powder_cobalt_tiny",
+    "hbm:gem_sodalite",
+    "minecraft:gravel"
+  ],
+  "order": 47
+}

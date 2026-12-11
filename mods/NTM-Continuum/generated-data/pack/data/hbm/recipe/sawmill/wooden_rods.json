@@ -1,0 +1,8 @@
+{
+  "type": "hbm:sawmill",
+  "input": {
+    "ingredient": "#c:rods/wooden"
+  },
+  "output": "hbm:powder_sawdust",
+  "order": 0
+}

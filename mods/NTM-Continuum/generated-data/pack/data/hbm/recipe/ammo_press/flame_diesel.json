@@ -1,0 +1,24 @@
+{
+  "type": "hbm:ammo_press",
+  "output": "hbm:ammo_standard_flame_diesel",
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:plates/steel"
+    },
+    "",
+    "",
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "hbm:diesel",
+      "amount": 1000
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:plates/steel"
+    },
+    ""
+  ],
+  "order": 73
+}

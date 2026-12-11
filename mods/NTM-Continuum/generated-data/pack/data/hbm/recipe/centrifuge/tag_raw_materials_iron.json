@@ -1,0 +1,25 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:raw_materials/iron"
+  },
+  "outputs": [
+    {
+      "item": "hbm:powder_iron",
+      "chance": 0.6666667
+    },
+    {
+      "item": "hbm:powder_iron",
+      "chance": 0.6666667
+    },
+    {
+      "item": "hbm:powder_iron",
+      "chance": 0.6666667
+    },
+    {
+      "item": "minecraft:gravel",
+      "chance": 0.6666667
+    }
+  ],
+  "order": 4
+}

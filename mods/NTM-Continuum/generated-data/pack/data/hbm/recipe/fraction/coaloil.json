@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:coaloil",
+  "left": {
+    "type": "hbm:coalgas",
+    "amount": 30
+  },
+  "right": {
+    "type": "hbm:oil",
+    "amount": 70
+  }
+}

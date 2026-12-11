@@ -1,0 +1,31 @@
+{
+  "type": "ntmspace:cryo_distill",
+  "name": "cryo.sarnusgas",
+  "input_fluids": [
+    {
+      "type": "ntmspace:sarnusgas",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:hydrogen",
+      "amount": 45
+    },
+    {
+      "type": "hbm:helium3",
+      "amount": 35
+    },
+    {
+      "type": "hbm:gas",
+      "amount": 15
+    },
+    {
+      "type": "ntmspace:nitrogen",
+      "amount": 5
+    }
+  ],
+  "duration": 1,
+  "power": 20000,
+  "order": 5
+}

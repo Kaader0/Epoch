@@ -1,0 +1,52 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pumpjack",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 8
+    },
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 8
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:motor_desh"
+    },
+    {
+      "ingredient": "hbm:drill_titanium"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_pumpjack"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 25088,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame"
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:drill_titanium"
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.steel"
+  ]
+}

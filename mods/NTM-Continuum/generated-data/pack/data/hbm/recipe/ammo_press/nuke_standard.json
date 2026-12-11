@@ -1,0 +1,20 @@
+{
+  "type": "hbm:ammo_press",
+  "output": "hbm:ammo_standard_nuke_standard",
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:nuggets/pu239"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:assembly_nuke"
+    },
+    "",
+    "",
+    "",
+    ""
+  ],
+  "order": 83
+}

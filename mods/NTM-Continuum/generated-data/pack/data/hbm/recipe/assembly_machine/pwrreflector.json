@@ -1,0 +1,33 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pwrreflector",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:neutron_reflector",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:pwr_reflector",
+      "count": 4
+    }
+  ],
+  "duration": 200,
+  "power": 500,
+  "order": 45568,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating"
+    },
+    {
+      "ingredient": "hbm:neutron_reflector",
+      "count": 16
+    }
+  ]
+}

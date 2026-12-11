@@ -1,0 +1,28 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mikecooler",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:coil_copper",
+      "count": 5
+    },
+    {
+      "ingredient": "hbm:coil_tungsten",
+      "count": 5
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:mike_cooling_unit"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 59648
+}

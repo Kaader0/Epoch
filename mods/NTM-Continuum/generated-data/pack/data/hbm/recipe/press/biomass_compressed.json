@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "flat",
+  "input": {
+    "ingredient": "hbm:biomass"
+  },
+  "output": "hbm:biomass_compressed",
+  "order": 4
+}

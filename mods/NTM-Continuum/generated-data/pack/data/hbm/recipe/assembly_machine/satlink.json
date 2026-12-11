@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.satlink",
+  "input_items": [
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/aluminium",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:magnetron",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:circuit_controller"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_satlink"
+  ],
+  "duration": 100,
+  "power": 1000,
+  "order": 90368
+}

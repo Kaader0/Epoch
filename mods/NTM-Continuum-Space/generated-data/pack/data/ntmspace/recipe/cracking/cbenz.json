@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "ntmspace:cbenz",
+  "left": {
+    "type": "hbm:aromatics",
+    "amount": 50
+  },
+  "right": {
+    "type": "hbm:chlorine",
+    "amount": 30
+  }
+}

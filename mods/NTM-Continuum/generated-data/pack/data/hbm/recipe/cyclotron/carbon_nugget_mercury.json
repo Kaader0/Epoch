@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_carbon",
+  "input": {
+    "ingredient": "hbm:nugget_mercury"
+  },
+  "output": "hbm:powder_polonium",
+  "antimatter": 10,
+  "order": 25
+}

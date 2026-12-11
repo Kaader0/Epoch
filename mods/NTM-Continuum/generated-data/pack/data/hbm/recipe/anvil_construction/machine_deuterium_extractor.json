@@ -1,0 +1,30 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:sulfur",
+      "count": 12
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_deuterium_extractor"
+    }
+  ],
+  "tier": 2,
+  "order": 97
+}

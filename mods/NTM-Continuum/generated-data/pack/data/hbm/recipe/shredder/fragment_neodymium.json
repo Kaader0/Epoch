@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:fragment_neodymium",
+  "output": "hbm:powder_neodymium_tiny"
+}

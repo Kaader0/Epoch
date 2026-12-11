@@ -1,0 +1,27 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.schrabidic.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:pellet_charged"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:sas3",
+      "amount": 8000
+    },
+    {
+      "type": "hbm:peroxide",
+      "amount": 6000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:schrabidic",
+      "amount": 16000
+    }
+  ],
+  "duration": 100,
+  "order": 22
+}

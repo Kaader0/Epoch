@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_roasted_ike_light"
+  },
+  "acid": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_primary_sulfuric_ike_light",
+  "duration": 200,
+  "order": 1453
+}

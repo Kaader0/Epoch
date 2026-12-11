@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "hbm:billet_sr90",
+    "hbm:block_lithium",
+    "hbm:crystal_lithium",
+    "hbm:ingot_raw_sodium",
+    "hbm:ingot_raw_strontium",
+    "hbm:ingot_sr90",
+    "hbm:lithium",
+    "hbm:nugget_raw_lithium",
+    "hbm:nugget_raw_sodium",
+    "hbm:nugget_raw_strontium",
+    "hbm:nugget_sr90",
+    "hbm:nugget_strontium",
+    "hbm:ore_gneiss_lithium",
+    "hbm:powder_caesium",
+    "hbm:powder_cs137",
+    "hbm:powder_cs137_tiny",
+    "hbm:powder_lithium",
+    "hbm:powder_lithium_tiny",
+    "hbm:powder_sodium",
+    "hbm:powder_sr90",
+    "hbm:powder_sr90_tiny",
+    "hbm:powder_strontium",
+    "hbm:raw_lithium"
+  ]
+}

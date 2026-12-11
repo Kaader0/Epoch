@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/iron"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_iron"
+    }
+  ],
+  "tier": 3,
+  "order": 13
+}

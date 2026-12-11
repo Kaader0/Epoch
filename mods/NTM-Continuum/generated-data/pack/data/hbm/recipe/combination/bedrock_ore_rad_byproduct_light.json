@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_rad_byproduct_light"
+  },
+  "item_output": "hbm:bedrock_ore_rad_roasted_light",
+  "fluid_output": {
+    "type": "hbm:vitriol",
+    "amount": 50
+  },
+  "order": 27
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_copper",
+  "input": {
+    "ingredient": "#c:dusts/iron"
+  },
+  "output": "hbm:powder_niobium",
+  "antimatter": 15,
+  "order": 31
+}

@@ -1,0 +1,32 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.liquidconk",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_cement"
+    },
+    {
+      "ingredient": "minecraft:gravel",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:sands",
+      "count": 8
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 2000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:concrete",
+      "amount": 16000
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 28
+}

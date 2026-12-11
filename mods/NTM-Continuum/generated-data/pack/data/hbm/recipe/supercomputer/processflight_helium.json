@@ -1,0 +1,30 @@
+{
+  "type": "hbm:supercomputer",
+  "name": "com.processflight_helium",
+  "input_items": [
+    {
+      "ingredient": "hbm:drive_disk_flightdata"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:helium4",
+      "amount": 16000
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:drive_disk_flightdata_processed",
+        "weight": 90
+      },
+      {
+        "data": "hbm:drive_disk_broken",
+        "weight": 10
+      }
+    ]
+  ],
+  "duration": 2400,
+  "power": 10000,
+  "order": 8
+}

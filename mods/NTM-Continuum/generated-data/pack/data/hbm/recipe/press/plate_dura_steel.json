@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "plate",
+  "input": {
+    "ingredient": "#c:ingots/dura_steel"
+  },
+  "output": "hbm:plate_dura_steel",
+  "order": 19
+}

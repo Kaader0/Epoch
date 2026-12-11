@@ -1,0 +1,14 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "#c:raw_materials/zinc",
+  "materials": [
+    {
+      "material": "zinc",
+      "amount": 96
+    },
+    {
+      "material": "stone",
+      "amount": 108
+    }
+  ]
+}

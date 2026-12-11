@@ -1,0 +1,26 @@
+{
+  "type": "hbm:blast_furnace",
+  "name": "blast.mingradeOre_raw",
+  "input_items": [
+    {
+      "ingredient": "#c:raw_materials/copper"
+    },
+    {
+      "ingredient": "#c:dusts/redstone",
+      "count": 6
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:ingot_red_copper",
+      "count": 6,
+      "chance": 0.6666667
+    },
+    {
+      "id": "hbm:ingot_raw_slag",
+      "chance": 0.6666667
+    }
+  ],
+  "duration": 1200,
+  "order": 11
+}

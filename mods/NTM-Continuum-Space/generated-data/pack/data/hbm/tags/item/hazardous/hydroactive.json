@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ntmspace:ore_lithium",
+    "ntmspace:ore_lithium_dres",
+    "ntmspace:ore_lithium_duna",
+    "ntmspace:ore_lithium_eve",
+    "ntmspace:ore_lithium_ike",
+    "ntmspace:ore_lithium_laythe",
+    "ntmspace:ore_lithium_minmus",
+    "ntmspace:ore_lithium_moho",
+    "ntmspace:ore_lithium_mun",
+    "ntmspace:ore_lithium_tekto"
+  ]
+}

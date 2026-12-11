@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "plate",
+  "input": {
+    "ingredient": "#c:ingots/saturnite"
+  },
+  "output": "hbm:plate_saturnite",
+  "order": 23
+}

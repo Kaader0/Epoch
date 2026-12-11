@@ -1,0 +1,17 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_sulfuric_moho_nonmetal"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_nosulfuric_moho_nonmetal",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_moho_nonmetal",
+      "count": 2
+    }
+  ],
+  "order": 543
+}

@@ -1,0 +1,31 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.exferroplating",
+  "input_items": [
+    {
+      "ingredient": "hbm:item_expensive_lead_plating",
+      "count": 3
+    },
+    {
+      "material": "ferrouranium",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:item_expensive_ferro_plating"
+  ],
+  "duration": 1200,
+  "power": 10000,
+  "order": 5376
+}

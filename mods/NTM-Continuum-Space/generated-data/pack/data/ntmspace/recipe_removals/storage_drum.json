@@ -1,0 +1,6 @@
+{
+  "recipes": [
+    "hbm:storage_drum/nuclear_waste_short_schrabidium",
+    "hbm:storage_drum/nuclear_waste_short_tiny_schrabidium"
+  ]
+}

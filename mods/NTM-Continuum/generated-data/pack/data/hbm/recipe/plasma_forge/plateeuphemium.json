@@ -1,0 +1,33 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.plateeuphemium",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/euphemium",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:dusts/astatine",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:dusts/bismuth"
+    },
+    {
+      "ingredient": "#c:gems/volcanic"
+    },
+    {
+      "ingredient": "#c:ingots/osmiridium"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:plate_euphemium",
+      "count": 4
+    }
+  ],
+  "duration": 600,
+  "power": 10000000,
+  "order": 0,
+  "ignition_temp": 1000000
+}

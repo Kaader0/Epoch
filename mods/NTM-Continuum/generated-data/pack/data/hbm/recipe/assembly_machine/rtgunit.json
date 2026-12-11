@@ -1,0 +1,25 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.rtgunit",
+  "input_items": [
+    {
+      "material": "lead",
+      "shape": "castplate",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:thermo_element",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:rtg_unit"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 10752
+}

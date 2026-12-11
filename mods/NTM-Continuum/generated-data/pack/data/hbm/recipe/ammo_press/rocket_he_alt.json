@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_rocket_he",
+    "count": 2
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "hbm:ball_dynamite"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_large"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:rocket_fuel"
+    },
+    ""
+  ],
+  "order": 63
+}

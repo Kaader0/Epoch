@@ -1,0 +1,18 @@
+{
+  "type": "hbm:reforming",
+  "input": "hbm:naphtha",
+  "outputs": [
+    {
+      "type": "hbm:reformate",
+      "amount": 50
+    },
+    {
+      "type": "hbm:petroleum",
+      "amount": 15
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 10
+    }
+  ]
+}

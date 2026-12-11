@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_washed_dres_actinide"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_technetium",
+      "count": 6
+    },
+    "ntmspace:bedrock_ore_crumbs_dres_actinide"
+  ],
+  "order": 628
+}

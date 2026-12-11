@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_first_kerbin_heavy"
+  },
+  "molten_outputs": [
+    {
+      "material": "tungsten",
+      "amount": 720
+    }
+  ],
+  "order": 95
+}

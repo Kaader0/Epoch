@@ -1,0 +1,39 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.bloodfuel",
+  "input_fluids": [
+    {
+      "type": "ntmspace:ammonia",
+      "amount": 350,
+      "pressure": 1
+    },
+    {
+      "type": "hbm:blood",
+      "amount": 800,
+      "pressure": 2
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:bloodgas",
+      "amount": 1000
+    }
+  ],
+  "duration": 250,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:canister_full",
+    "item_data": {
+      "fluid": "ntmspace:bloodgas",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "order": 105,
+  "requires": [
+    "enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "enable_528_pressurized"
+  ]
+}

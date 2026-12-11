@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_crumbs_mun_rare"
+  },
+  "molten_outputs": [
+    {
+      "material": "cobalt",
+      "amount": 144
+    }
+  ],
+  "order": 143
+}

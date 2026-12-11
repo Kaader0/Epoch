@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_plutonium",
+  "input": {
+    "ingredient": "hbm:pellet_charged"
+  },
+  "output": "hbm:nugget_schrabidium",
+  "antimatter": 1000,
+  "order": 41
+}

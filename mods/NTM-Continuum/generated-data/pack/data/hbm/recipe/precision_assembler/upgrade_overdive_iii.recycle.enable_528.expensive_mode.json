@@ -1,0 +1,60 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.upgrade_overdive_iii.recycle",
+  "input_items": [
+    {
+      "ingredient": "hbm:broken_item",
+      "exact": true,
+      "item_data": {
+        "broken_item": "hbm:upgrade_overdrive_3"
+      }
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:upgrade_overdrive_2",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:upgrade_speed_3",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:upgrade_effect_3",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:ingot_bismuth_bronze",
+      "count": 16,
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:ingot_cft",
+      "count": 16,
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:circuit_bismoid",
+      "count": 16,
+      "chance": 0.5
+    }
+  ],
+  "duration": 1200,
+  "power": 100000,
+  "icon": {
+    "id": "hbm:broken_item",
+    "item_data": {
+      "broken_item": "hbm:upgrade_overdrive_3"
+    }
+  },
+  "name_wrapper": "precass.recycle",
+  "order": 43,
+  "requires": [
+    "enable_528",
+    "expensive_mode"
+  ],
+  "golem:requires": [
+    "enable_528",
+    "expensive_mode"
+  ]
+}

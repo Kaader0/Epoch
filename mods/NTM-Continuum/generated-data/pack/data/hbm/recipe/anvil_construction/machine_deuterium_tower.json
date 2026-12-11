@@ -1,0 +1,40 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:deuterium_filter",
+      "count": 2
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 5
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:concrete_asbestos",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 16
+    },
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "hbm:sourgas",
+      "amount": 1000,
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_deuterium_tower"
+    }
+  ],
+  "tier": 4,
+  "order": 98
+}

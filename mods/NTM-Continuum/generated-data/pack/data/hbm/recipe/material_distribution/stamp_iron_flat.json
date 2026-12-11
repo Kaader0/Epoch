@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "hbm:stamp_iron_flat",
+  "materials": [
+    {
+      "material": "iron",
+      "amount": 216
+    }
+  ]
+}

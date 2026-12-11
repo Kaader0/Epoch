@@ -1,0 +1,20 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "hbm:alumina",
+  "amount": 200,
+  "output1": {
+    "type": "hbm:carbondioxide",
+    "amount": 100
+  },
+  "duration": 40,
+  "byproducts": [
+    {
+      "id": "hbm:powder_aluminium",
+      "count": 7
+    },
+    {
+      "id": "hbm:fluorite",
+      "count": 2
+    }
+  ]
+}

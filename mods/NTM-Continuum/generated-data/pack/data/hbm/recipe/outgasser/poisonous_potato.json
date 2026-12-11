@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.poisonous_potato",
+  "input_items": [
+    {
+      "ingredient": "minecraft:potato"
+    }
+  ],
+  "output_items": [
+    "minecraft:poisonous_potato"
+  ],
+  "duration": 10000,
+  "order": 13
+}

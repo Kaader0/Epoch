@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_coal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_coal",
+      "count": 3
+    },
+    {
+      "id": "hbm:powder_coal",
+      "count": 3
+    },
+    {
+      "id": "hbm:powder_coal",
+      "count": 3
+    },
+    "hbm:powder_lithium_tiny"
+  ],
+  "order": 154
+}

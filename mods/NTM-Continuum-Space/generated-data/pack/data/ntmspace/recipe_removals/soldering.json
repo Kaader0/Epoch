@@ -1,0 +1,6 @@
+{
+  "recipes": [
+    "hbm:soldering/circuit_controller_advanced",
+    "hbm:soldering/circuit_controller_advanced.lbsm_simple_crafting"
+  ]
+}

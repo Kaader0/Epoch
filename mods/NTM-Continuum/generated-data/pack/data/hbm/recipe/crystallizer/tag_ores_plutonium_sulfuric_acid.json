@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:ores/plutonium"
+  },
+  "acid": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 500
+  },
+  "output": "hbm:crystal_plutonium",
+  "duration": 600,
+  "productivity": 0.05,
+  "order": 8
+}

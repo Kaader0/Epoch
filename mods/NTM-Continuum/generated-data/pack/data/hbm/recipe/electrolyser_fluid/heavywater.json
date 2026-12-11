@@ -1,0 +1,14 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "hbm:heavywater",
+  "amount": 2000,
+  "output1": {
+    "type": "hbm:deuterium",
+    "amount": 200
+  },
+  "output2": {
+    "type": "hbm:oxygen",
+    "amount": 200
+  },
+  "duration": 10
+}

@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_crumbs_ike_heavy",
+    "count": 64
+  },
+  "acid": {
+    "type": "hbm:slop",
+    "amount": 1000
+  },
+  "output": "ntmspace:bedrock_ore_base_washed_ike_heavy",
+  "duration": 200,
+  "order": 1507
+}

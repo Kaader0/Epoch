@@ -1,0 +1,50 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.singularity.recycle",
+  "input_items": [
+    {
+      "ingredient": "hbm:broken_item",
+      "exact": true,
+      "item_data": {
+        "broken_item": "hbm:orbital_assembly_singularity"
+      }
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:singularity_proto",
+      "chance": 1.0
+    },
+    {
+      "id": "hbm:powder_schrabidium",
+      "count": 32,
+      "chance": 1.0
+    },
+    {
+      "id": "hbm:plate_welded_tcalloy",
+      "count": 8,
+      "chance": 1.0
+    },
+    {
+      "id": "hbm:wire_dense_bscco",
+      "count": 16,
+      "chance": 1.0
+    }
+  ],
+  "duration": 600,
+  "power": 20000,
+  "icon": {
+    "id": "hbm:broken_item",
+    "item_data": {
+      "broken_item": "hbm:orbital_assembly_singularity"
+    }
+  },
+  "name_wrapper": "precass.recycle",
+  "order": 3,
+  "requires": [
+    "!expensive_mode"
+  ],
+  "golem:requires": [
+    "!expensive_mode"
+  ]
+}

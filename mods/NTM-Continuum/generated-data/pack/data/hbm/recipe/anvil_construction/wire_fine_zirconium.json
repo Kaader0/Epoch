@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/zirconium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:wire_fine_zirconium",
+      "count": 8
+    }
+  ],
+  "tier": 4,
+  "order": 33
+}

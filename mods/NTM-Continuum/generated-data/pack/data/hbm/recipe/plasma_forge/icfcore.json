@@ -1,0 +1,66 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.icfcore",
+  "input_items": [
+    {
+      "material": "combine_steel",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze",
+      "count": 16
+    },
+    {
+      "material": "schrabidate",
+      "shape": "densewire",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_quantum",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:struct_icf_core"
+  ],
+  "duration": 3000,
+  "power": 10000000,
+  "order": 37,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_cmb_tubes",
+      "count": 12
+    },
+    {
+      "material": "combine_steel",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "material": "schrabidate",
+      "shape": "densewire",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_quantum",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer",
+      "count": 16
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 1000000
+}

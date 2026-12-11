@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "ntmspace:laythe_root",
+  "output": {
+    "type": "hbm:mug",
+    "amount": 100
+  }
+}

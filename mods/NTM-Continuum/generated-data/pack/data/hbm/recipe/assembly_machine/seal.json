@@ -1,0 +1,36 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.seal",
+  "input_items": [
+    {
+      "ingredient": "hbm:cmb_brick_reinforced",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 64
+    },
+    {
+      "ingredient": "#c:ingots/any_rubber",
+      "count": 36
+    },
+    {
+      "ingredient": "#c:storage_blocks/steel",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:dyes/yellow",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:transition_seal"
+  ],
+  "duration": 1200,
+  "power": 100,
+  "order": 16896
+}

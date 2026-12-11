@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_nosulfuric_minmus_nonmetal"
+  },
+  "acid": {
+    "type": "hbm:hydrogen",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_primary_first_minmus_nonmetal",
+  "duration": 200,
+  "order": 719
+}

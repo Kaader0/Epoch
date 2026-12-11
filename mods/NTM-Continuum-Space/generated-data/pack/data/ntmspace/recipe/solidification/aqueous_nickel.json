@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "ntmspace:aqueous_nickel",
+  "amount": 500,
+  "output": "ntmspace:nickel_salts"
+}

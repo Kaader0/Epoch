@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_nosulfuric_moho_nonmetal"
+  },
+  "acid": {
+    "type": "hbm:solvent",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_primary_solvent_moho_nonmetal",
+  "duration": 200,
+  "order": 1050
+}

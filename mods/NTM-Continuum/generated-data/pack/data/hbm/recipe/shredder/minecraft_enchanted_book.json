@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:enchanted_book",
+  "output": "hbm:powder_magic"
+}

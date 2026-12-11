@@ -1,0 +1,25 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.weldcmb",
+  "input_items": [
+    {
+      "material": "combine_steel",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:reformgas",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:plate_welded_combine_steel"
+  ],
+  "duration": 600,
+  "power": 10000000,
+  "auto_switch_group": "autoswitch.weldPlates",
+  "order": 24,
+  "ignition_temp": 500000
+}

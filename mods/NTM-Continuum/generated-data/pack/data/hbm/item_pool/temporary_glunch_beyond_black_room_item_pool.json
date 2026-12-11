@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "item": "hbm:item_secret_aberrator",
+      "min": 2,
+      "max": 2,
+      "weight": 10
+    },
+    {
+      "item": "hbm:item_secret_folly",
+      "min": 2,
+      "max": 2,
+      "weight": 10
+    },
+    {
+      "item": "hbm:blueprint_folder_secret",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    }
+  ]
+}

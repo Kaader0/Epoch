@@ -1,0 +1,32 @@
+{
+  "type": "liquid",
+  "color": "#D1CEBE",
+  "temperature": 200,
+  "flags": [
+    "viscous"
+  ],
+  "traits": {
+    "corrosive": {
+      "rating": 65
+    },
+    "pwrmoderator": {
+      "multiplier": 1.75
+    },
+    "ventradiation": {
+      "rad_per_mb": 0.1
+    },
+    "heatable": {
+      "steps": [
+        {
+          "amount_req": 1,
+          "heat_req": 300,
+          "produces": "ntmspace:gaseous_uranium_bromide",
+          "amount_produced": 1
+        }
+      ],
+      "efficiency": {
+        "PWR": 1.0
+      }
+    }
+  }
+}

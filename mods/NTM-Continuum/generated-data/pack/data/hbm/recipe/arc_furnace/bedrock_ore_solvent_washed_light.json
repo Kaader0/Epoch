@@ -1,0 +1,17 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_solvent_washed_light"
+  },
+  "molten_outputs": [
+    {
+      "material": "lithium",
+      "amount": 120
+    },
+    {
+      "material": "sodium",
+      "amount": 72
+    }
+  ],
+  "order": 22
+}

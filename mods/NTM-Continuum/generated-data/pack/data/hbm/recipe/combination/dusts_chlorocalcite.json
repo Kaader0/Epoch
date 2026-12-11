@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#c:dusts/chlorocalcite"
+  },
+  "item_output": "hbm:powder_calcium",
+  "fluid_output": {
+    "type": "hbm:chlorine",
+    "amount": 250
+  },
+  "order": 6
+}

@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:coil_copper",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:coil_copper_torus"
+    }
+  ],
+  "tier": 1,
+  "overlay": "construction",
+  "order": 65
+}

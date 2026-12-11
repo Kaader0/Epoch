@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/copper"
+  },
+  "outputs": [
+    "hbm:powder_copper",
+    "hbm:powder_copper",
+    "hbm:powder_gold",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "!lbsm_simple_centrifuge"
+  ],
+  "order": 20
+}

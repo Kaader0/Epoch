@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_norad_eve_actinide"
+  },
+  "acid": {
+    "type": "hbm:hydrogen",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_primary_first_eve_actinide",
+  "duration": 200,
+  "order": 1390
+}

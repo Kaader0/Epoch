@@ -1,0 +1,36 @@
+{
+  "type": "hbm:supercomputer",
+  "name": "com.processorbit_pfm",
+  "input_items": [
+    {
+      "ingredient": "hbm:drive_disk_orbitdata"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl_cold",
+      "amount": 16000
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:drive_disk_orbitdata_processed",
+        "weight": 65
+      },
+      {
+        "data": "hbm:drive_disk_broken",
+        "weight": 35
+      }
+    ]
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 16000
+    }
+  ],
+  "duration": 36000,
+  "power": 10000,
+  "order": 10
+}

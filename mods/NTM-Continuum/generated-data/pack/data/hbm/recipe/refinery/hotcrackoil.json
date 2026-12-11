@@ -1,0 +1,23 @@
+{
+  "type": "hbm:refinery",
+  "input": "hbm:hotcrackoil",
+  "outputs": [
+    {
+      "type": "hbm:naphtha_crack",
+      "amount": 40
+    },
+    {
+      "type": "hbm:lightoil_crack",
+      "amount": 30
+    },
+    {
+      "type": "hbm:aromatics",
+      "amount": 15
+    },
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 15
+    }
+  ],
+  "byproduct": "hbm:oil_tar_crack"
+}

@@ -1,0 +1,15 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.dalekanium",
+  "input_items": [
+    {
+      "ingredient": "hbm:block_meteor"
+    }
+  ],
+  "output_items": [
+    "hbm:plate_dalekanium"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 3584
+}

@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_byproduct_tekto_actinide"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_rad_arc_tekto_actinide",
+    "count": 2
+  },
+  "order": 565
+}

@@ -1,0 +1,15 @@
+{
+  "values": {
+    "hbm:ore_oil": {
+      "primary": "hbm:oil",
+      "secondary": "hbm:gas",
+      "empty": "hbm:ore_oil_empty"
+    },
+    "hbm:ore_bedrock_oil": {
+      "primary": "hbm:oil",
+      "secondary": "hbm:gas",
+      "yield": 0.1,
+      "fracking_only": true
+    }
+  }
+}

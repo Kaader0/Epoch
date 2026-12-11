@@ -1,0 +1,23 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.warheadhe2",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_basic"
+    }
+  ],
+  "output_items": [
+    "hbm:warhead_generic_medium"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 66560
+}

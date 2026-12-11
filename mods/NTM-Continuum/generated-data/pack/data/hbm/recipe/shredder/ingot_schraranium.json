@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:ingot_schraranium",
+  "output": {
+    "id": "hbm:nugget_schrabidium",
+    "count": 2
+  }
+}

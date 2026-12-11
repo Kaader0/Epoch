@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#c:gems/lignite"
+  },
+  "item_output": "hbm:coke_lignite",
+  "fluid_output": {
+    "type": "hbm:coalcreosote",
+    "amount": 50
+  },
+  "order": 3
+}

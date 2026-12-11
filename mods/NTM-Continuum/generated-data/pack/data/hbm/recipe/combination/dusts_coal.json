@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#c:dusts/coal"
+  },
+  "item_output": "hbm:coke_coal",
+  "fluid_output": {
+    "type": "hbm:coalcreosote",
+    "amount": 100
+  },
+  "order": 1
+}

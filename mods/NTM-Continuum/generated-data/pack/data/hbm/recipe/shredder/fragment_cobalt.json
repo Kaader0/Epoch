@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:fragment_cobalt",
+  "output": "hbm:powder_cobalt_tiny"
+}

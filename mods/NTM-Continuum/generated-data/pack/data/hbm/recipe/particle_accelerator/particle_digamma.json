@@ -1,0 +1,12 @@
+{
+  "type": "hbm:particle_accelerator",
+  "input1": {
+    "ingredient": "hbm:particle_sparkticle"
+  },
+  "input2": {
+    "ingredient": "hbm:particle_higgs"
+  },
+  "momentum": 70000,
+  "output1": "hbm:particle_digamma",
+  "order": 9
+}

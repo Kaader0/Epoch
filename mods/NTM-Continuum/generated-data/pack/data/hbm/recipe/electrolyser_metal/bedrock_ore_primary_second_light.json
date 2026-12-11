@@ -1,0 +1,19 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:bedrock_ore_primary_second_light",
+  "molten": [
+    {
+      "material": "iron",
+      "amount": 288
+    },
+    {
+      "material": "copper",
+      "amount": 576
+    }
+  ],
+  "byproducts": [
+    "hbm:bedrock_ore_crumbs_light"
+  ],
+  "duration": 20,
+  "order": 19
+}

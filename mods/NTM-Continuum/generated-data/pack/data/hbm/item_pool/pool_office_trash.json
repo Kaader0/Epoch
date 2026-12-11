@@ -1,0 +1,94 @@
+{
+  "entries": [
+    {
+      "item": "minecraft:paper",
+      "min": 1,
+      "max": 12,
+      "weight": 10
+    },
+    {
+      "item": "minecraft:book",
+      "min": 1,
+      "max": 3,
+      "weight": 4
+    },
+    {
+      "item": "hbm:twinkie",
+      "min": 1,
+      "max": 2,
+      "weight": 6
+    },
+    {
+      "item": "hbm:coffee",
+      "min": 1,
+      "max": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm:flame_politics",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:ring_pull",
+      "min": 1,
+      "max": 1,
+      "weight": 4
+    },
+    {
+      "item": "hbm:can_empty",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:can_creature",
+      "min": 1,
+      "max": 2,
+      "weight": 2
+    },
+    {
+      "item": "hbm:can_smart",
+      "min": 1,
+      "max": 3,
+      "weight": 2
+    },
+    {
+      "item": "hbm:can_mrsugar",
+      "min": 1,
+      "max": 2,
+      "weight": 2
+    },
+    {
+      "item": "hbm:cap_nuka",
+      "min": 1,
+      "max": 16,
+      "weight": 2
+    },
+    {
+      "item": "hbm:book_guide_starter",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:deco_computer_ibm_300pl",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:blueprint_folder",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:coin_token",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    }
+  ]
+}

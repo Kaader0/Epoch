@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:cobbled_deepslate",
+  "output": "minecraft:gravel"
+}

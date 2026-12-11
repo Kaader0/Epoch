@@ -1,0 +1,7 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nugget_pb209",
+  "output": "hbm:nugget_bismuth",
+  "decay": "short",
+  "divisor": 50
+}

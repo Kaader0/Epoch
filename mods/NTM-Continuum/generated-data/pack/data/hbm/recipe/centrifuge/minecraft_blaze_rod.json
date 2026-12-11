@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "minecraft:blaze_rod"
+  },
+  "outputs": [
+    "minecraft:blaze_powder",
+    "minecraft:blaze_powder",
+    "hbm:powder_fire",
+    "hbm:powder_fire"
+  ],
+  "order": 153
+}

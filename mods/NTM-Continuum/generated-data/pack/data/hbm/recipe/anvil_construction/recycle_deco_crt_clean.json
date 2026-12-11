@@ -1,0 +1,46 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "type": "hbm:any_of",
+      "of": [
+        {
+          "ingredient": "hbm:deco_crt_clean"
+        },
+        {
+          "ingredient": "hbm:deco_crt_broken"
+        },
+        {
+          "ingredient": "hbm:deco_crt_blinking"
+        },
+        {
+          "ingredient": "hbm:deco_crt_bsod"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:crt_display"
+    },
+    {
+      "id": "hbm:scrap",
+      "count": 2
+    },
+    {
+      "id": "hbm:wire_fine_copper",
+      "count": 2
+    },
+    {
+      "id": "hbm:wire_fine_gold",
+      "count": 2,
+      "chance": 0.25
+    },
+    {
+      "id": "hbm:circuit_vacuum_tube",
+      "chance": 0.25
+    }
+  ],
+  "tier": 2,
+  "order": 237
+}

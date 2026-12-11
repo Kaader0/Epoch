@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_laythe_rare"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_niobium",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_laythe_rare"
+  ],
+  "order": 854
+}

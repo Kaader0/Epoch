@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:stone_porous",
+  "output": "hbm:scrap_oil"
+}

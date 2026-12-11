@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:ingot_gallium",
+  "output": "ntmspace:powder_gallium"
+}

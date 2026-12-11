@@ -1,0 +1,45 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.icfcapacitor",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy"
+    },
+    {
+      "material": "neodymium",
+      "shape": "densewire",
+      "count": 16
+    },
+    {
+      "material": "schrabidate",
+      "shape": "densewire",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:icf_laser_component_capacitor"
+  ],
+  "duration": 800,
+  "power": 10000000,
+  "order": 29,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 3
+    },
+    {
+      "material": "neodymium",
+      "shape": "densewire",
+      "count": 16
+    },
+    {
+      "material": "schrabidate",
+      "shape": "densewire",
+      "count": 2
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 1000000
+}

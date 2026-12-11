@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "wire",
+  "input": {
+    "ingredient": "#c:ingots/red_copper"
+  },
+  "output": {
+    "id": "hbm:wire_fine_red_copper",
+    "count": 8
+  },
+  "order": 37
+}

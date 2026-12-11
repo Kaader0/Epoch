@@ -1,0 +1,32 @@
+{
+  "type": "liquid",
+  "color": "#7A5542",
+  "temperature": 200,
+  "flags": [
+    "viscous"
+  ],
+  "traits": {
+    "corrosive": {
+      "rating": 65
+    },
+    "pwrmoderator": {
+      "multiplier": 1.5
+    },
+    "ventradiation": {
+      "rad_per_mb": 0.1
+    },
+    "heatable": {
+      "steps": [
+        {
+          "amount_req": 1,
+          "heat_req": 300,
+          "produces": "ntmspace:gaseous_thorium_bromide",
+          "amount_produced": 1
+        }
+      ],
+      "efficiency": {
+        "PWR": 1.0
+      }
+    }
+  }
+}

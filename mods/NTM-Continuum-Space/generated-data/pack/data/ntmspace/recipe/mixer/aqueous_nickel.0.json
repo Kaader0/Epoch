@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.aqueous_nickel.0",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/nickel"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:brine",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:aqueous_nickel",
+      "amount": 1000
+    }
+  ],
+  "duration": 80,
+  "order": 47
+}

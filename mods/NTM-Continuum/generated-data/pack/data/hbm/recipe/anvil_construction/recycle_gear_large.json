@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:gear_large"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_iron",
+      "count": 8
+    },
+    {
+      "id": "minecraft:copper_ingot"
+    }
+  ],
+  "tier": 2,
+  "order": 233
+}

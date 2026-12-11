@@ -1,0 +1,24 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.tea.0",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:tea_leaf",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:tea",
+      "amount": 200
+    }
+  ],
+  "duration": 50,
+  "order": 40
+}

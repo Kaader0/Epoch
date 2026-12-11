@@ -1,0 +1,10 @@
+{
+  "type": "hbm:pseudo_fluid",
+  "name": "MEUF6",
+  "consumed": 200,
+  "produced": 100,
+  "next": "HEUF6",
+  "outputs": [
+    "hbm:nugget_u238"
+  ]
+}

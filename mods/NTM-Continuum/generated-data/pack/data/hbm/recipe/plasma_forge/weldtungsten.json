@@ -1,0 +1,25 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.weldtungsten",
+  "input_items": [
+    {
+      "material": "tungsten",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:oxygen",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:plate_welded_tungsten"
+  ],
+  "duration": 600,
+  "power": 250000,
+  "auto_switch_group": "autoswitch.weldPlates",
+  "order": 23,
+  "ignition_temp": 500000
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:nickel_salts"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_iron",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:powder_nickel",
+      "count": 2
+    },
+    "hbm:powder_sodium",
+    "hbm:sulfur"
+  ],
+  "order": 179
+}

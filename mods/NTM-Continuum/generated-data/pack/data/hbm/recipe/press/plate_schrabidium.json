@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "plate",
+  "input": {
+    "ingredient": "#c:ingots/schrabidium"
+  },
+  "output": "hbm:plate_schrabidium",
+  "order": 13
+}

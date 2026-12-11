@@ -1,0 +1,31 @@
+{
+  "type": "hbm:fusion",
+  "name": "fus.dd",
+  "input_fluids": [
+    {
+      "type": "hbm:deuterium",
+      "amount": 20
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:helium4",
+      "amount": 1000
+    }
+  ],
+  "duration": 100,
+  "power": 25000,
+  "icon": {
+    "id": "hbm:gas_full",
+    "item_data": {
+      "fluid": "hbm:deuterium",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "order": 0,
+  "ignition_temp": 750000,
+  "output_temp": 1000000,
+  "neutron_flux": 50.0,
+  "blue": 0.2
+}

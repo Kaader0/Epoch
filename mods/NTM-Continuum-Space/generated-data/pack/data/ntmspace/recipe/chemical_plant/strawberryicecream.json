@@ -1,0 +1,32 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.strawberryicecream",
+  "input_items": [
+    {
+      "ingredient": "#c:foods/butter",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:packed_ice"
+    },
+    {
+      "ingredient": "#c:crops/strawberry",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:cream",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:s_cream",
+      "count": 4
+    }
+  ],
+  "duration": 150,
+  "power": 100,
+  "order": 111
+}

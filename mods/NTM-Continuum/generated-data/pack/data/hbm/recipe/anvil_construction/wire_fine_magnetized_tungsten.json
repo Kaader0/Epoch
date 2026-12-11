@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/magnetized_tungsten"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:wire_fine_magnetized_tungsten",
+      "count": 8
+    }
+  ],
+  "tier": 4,
+  "order": 36
+}

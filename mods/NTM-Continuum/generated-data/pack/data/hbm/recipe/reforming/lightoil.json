@@ -1,0 +1,18 @@
+{
+  "type": "hbm:reforming",
+  "input": "hbm:lightoil",
+  "outputs": [
+    {
+      "type": "hbm:aromatics",
+      "amount": 50
+    },
+    {
+      "type": "hbm:reformgas",
+      "amount": 10
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 15
+    }
+  ]
+}

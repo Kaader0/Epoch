@@ -1,0 +1,11 @@
+{
+  "type": "hbm:sawmill",
+  "input": {
+    "ingredient": "ntmspace:pvc_log"
+  },
+  "output": {
+    "id": "ntmspace:pvc_planks",
+    "count": 6
+  },
+  "order": -1
+}

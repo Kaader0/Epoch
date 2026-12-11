@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/latex",
+  "output": "hbm:ingot_rubber",
+  "order": 27
+}

@@ -1,0 +1,37 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.spysat",
+  "input_items": [
+    {
+      "material": "aluminium",
+      "shape": "shell",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:photo_panel",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:part_generic_glass_polarized",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:part_generic_lde",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_controller",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:satellite_spy"
+  ],
+  "duration": 1200,
+  "power": 25000,
+  "order": 87040
+}

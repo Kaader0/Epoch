@@ -1,0 +1,25 @@
+{
+  "type": "hbm:soldering",
+  "output": "ntmspace:hard_drive",
+  "duration": 200,
+  "consumption": 250,
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 2
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:circuit_pcb",
+      "count": 16
+    }
+  ],
+  "solder": [
+    {
+      "material": "red_copper",
+      "shape": "wire",
+      "count": 4
+    }
+  ]
+}

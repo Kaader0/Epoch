@@ -1,0 +1,58 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.purex",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "material": "rubber",
+      "shape": "pipe",
+      "count": 8
+    },
+    {
+      "material": "lead",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor_desh"
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:machine_purex"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 22528,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_lead_plating",
+      "count": 2
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "material": "rubber",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 2
+    }
+  ]
+}

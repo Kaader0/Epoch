@@ -1,0 +1,37 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.zirnoxheu233",
+  "input_items": [
+    {
+      "type": "hbm:cold",
+      "item": "hbm:waste_u233"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    "hbm:nugget_u235",
+    "hbm:nugget_neptunium",
+    "hbm:nugget_technetium",
+    {
+      "id": "hbm:nuclear_waste_tiny",
+      "count": 3
+    }
+  ],
+  "duration": 100,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:waste_u233"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.zirnox",
+  "order": 12
+}

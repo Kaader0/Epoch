@@ -1,0 +1,37 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.hydrazine",
+  "input_fluids": [
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 2000
+    },
+    {
+      "type": "ntmspace:ammonia",
+      "amount": 1000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:hydrazine",
+      "amount": 800
+    }
+  ],
+  "duration": 250,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:canister_full",
+    "item_data": {
+      "fluid": "ntmspace:hydrazine",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "order": 103,
+  "requires": [
+    "!enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "!enable_528_pressurized"
+  ]
+}

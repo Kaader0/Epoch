@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:sand",
+  "output": {
+    "id": "hbm:dust",
+    "count": 2
+  }
+}

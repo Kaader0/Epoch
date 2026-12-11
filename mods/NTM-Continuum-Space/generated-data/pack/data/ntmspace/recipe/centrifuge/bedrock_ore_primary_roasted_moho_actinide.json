@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_roasted_moho_actinide"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_australium",
+      "count": 18
+    }
+  ],
+  "order": 532
+}

@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:oil_coker",
+  "left": {
+    "type": "hbm:crackoil",
+    "amount": 30
+  },
+  "right": {
+    "type": "hbm:heatingoil",
+    "amount": 70
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_washed_tekto_heavy"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_zinc",
+      "count": 6
+    },
+    "ntmspace:bedrock_ore_crumbs_tekto_heavy"
+  ],
+  "order": 928
+}

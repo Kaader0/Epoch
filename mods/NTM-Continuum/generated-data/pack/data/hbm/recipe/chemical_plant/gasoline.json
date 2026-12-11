@@ -1,0 +1,27 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.gasoline",
+  "input_fluids": [
+    {
+      "type": "hbm:naphtha",
+      "amount": 1000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:gasoline",
+      "amount": 800
+    }
+  ],
+  "duration": 40,
+  "power": 100,
+  "icon": {
+    "id": "hbm:canister_full",
+    "item_data": {
+      "fluid": "hbm:gasoline",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "order": 14
+}

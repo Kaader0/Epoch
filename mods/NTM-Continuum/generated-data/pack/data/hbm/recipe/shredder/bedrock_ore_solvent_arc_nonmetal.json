@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:bedrock_ore_solvent_arc_nonmetal",
+  "output": "minecraft:gravel"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:rbmk_absorber"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:rbmk_blank"
+    },
+    {
+      "id": "hbm:ingot_boron",
+      "count": 8
+    }
+  ],
+  "tier": 4,
+  "order": 251
+}

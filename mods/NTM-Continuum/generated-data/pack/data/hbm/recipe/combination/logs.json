@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#minecraft:logs"
+  },
+  "item_output": "minecraft:charcoal",
+  "fluid_output": {
+    "type": "hbm:woodoil",
+    "amount": 250
+  },
+  "order": 14
+}

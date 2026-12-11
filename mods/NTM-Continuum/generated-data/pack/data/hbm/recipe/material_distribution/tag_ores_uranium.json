@@ -1,0 +1,18 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "#c:ores/uranium",
+  "materials": [
+    {
+      "material": "uranium",
+      "amount": 144
+    },
+    {
+      "material": "lead",
+      "amount": 24
+    },
+    {
+      "material": "stone",
+      "amount": 162
+    }
+  ]
+}

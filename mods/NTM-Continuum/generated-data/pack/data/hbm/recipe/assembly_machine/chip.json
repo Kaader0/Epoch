@@ -1,0 +1,28 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.chip",
+  "input_items": [
+    {
+      "ingredient": "hbm:plate_polymer"
+    },
+    {
+      "ingredient": "hbm:circuit_silicon"
+    },
+    {
+      "material": "gold",
+      "shape": "wire"
+    }
+  ],
+  "output_items": [
+    "hbm:circuit_chip"
+  ],
+  "duration": 50,
+  "power": 250,
+  "order": 7424,
+  "requires": [
+    "!enable_528"
+  ],
+  "golem:requires": [
+    "!enable_528"
+  ]
+}

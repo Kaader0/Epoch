@@ -1,0 +1,16 @@
+{
+  "type": "hbm:pedestal",
+  "output": "hbm:key_red",
+  "grid": [
+    "",
+    "hbm:item_secret_selenium_steel",
+    "",
+    "hbm:item_secret_selenium_steel",
+    "hbm:key_red_cracked",
+    "hbm:item_secret_selenium_steel",
+    "",
+    "hbm:gem_alexandrite",
+    ""
+  ],
+  "order": 0
+}

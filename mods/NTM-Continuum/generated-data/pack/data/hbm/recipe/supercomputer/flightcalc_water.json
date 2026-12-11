@@ -1,0 +1,36 @@
+{
+  "type": "hbm:supercomputer",
+  "name": "com.flightcalc_water",
+  "input_items": [
+    {
+      "ingredient": "hbm:drive_flash_empty"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 16000
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:drive_flash_flightsim",
+        "weight": 95
+      },
+      {
+        "data": "hbm:drive_flash_broken",
+        "weight": 5
+      }
+    ]
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:spentsteam",
+      "amount": 16000
+    }
+  ],
+  "duration": 18000,
+  "power": 10000,
+  "order": 0
+}

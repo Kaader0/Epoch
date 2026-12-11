@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ntmspace:ore_schrabidium",
+    "ntmspace:ore_schrabidium_dres",
+    "ntmspace:ore_schrabidium_duna",
+    "ntmspace:ore_schrabidium_eve",
+    "ntmspace:ore_schrabidium_ike",
+    "ntmspace:ore_schrabidium_laythe",
+    "ntmspace:ore_schrabidium_minmus",
+    "ntmspace:ore_schrabidium_moho",
+    "ntmspace:ore_schrabidium_mun",
+    "ntmspace:ore_schrabidium_tekto"
+  ]
+}

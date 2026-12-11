@@ -1,0 +1,30 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.laminate",
+  "input_items": [
+    {
+      "ingredient": "#c:glass_blocks"
+    },
+    {
+      "material": "steel",
+      "shape": "bolt",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:xylene",
+      "amount": 50
+    },
+    {
+      "type": "hbm:phosgene",
+      "amount": 50
+    }
+  ],
+  "output_items": [
+    "hbm:reinforced_laminate"
+  ],
+  "duration": 20,
+  "power": 100,
+  "order": 81
+}

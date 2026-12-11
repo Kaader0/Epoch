@@ -1,0 +1,22 @@
+{
+  "type": "hbm:vacuum_distill",
+  "input": "ntmspace:tcrude",
+  "outputs": [
+    {
+      "type": "ntmspace:halolight",
+      "amount": 40
+    },
+    {
+      "type": "ntmspace:chloromethane",
+      "amount": 25
+    },
+    {
+      "type": "ntmspace:hcl",
+      "amount": 20
+    },
+    {
+      "type": "ntmspace:hgas",
+      "amount": 15
+    }
+  ]
+}

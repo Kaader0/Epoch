@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:bean_roast",
+  "output": "ntmspace:powder_coffee"
+}

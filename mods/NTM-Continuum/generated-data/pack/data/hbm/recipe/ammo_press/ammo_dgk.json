@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": "hbm:ammo_dgk",
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 5
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 5
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:plates/gunmetal",
+      "count": 5
+    },
+    ""
+  ],
+  "order": 91
+}

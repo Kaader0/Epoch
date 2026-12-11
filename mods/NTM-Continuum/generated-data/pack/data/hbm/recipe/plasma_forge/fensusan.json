@@ -1,0 +1,115 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "ass.fensusan",
+  "input_items": [
+    {
+      "ingredient": "hbm:ingot_electronium",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:battery_quantum"
+    },
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 64
+    },
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 64
+    },
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze",
+      "count": 64
+    },
+    {
+      "material": "combine_steel",
+      "shape": "castplate",
+      "count": 32
+    },
+    {
+      "material": "magnetized_tungsten",
+      "shape": "densewire",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:plate_dineutronium",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:powder_magic",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:ingot_u238m2"
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 64
+    }
+  ],
+  "output_items": [
+    "hbm:machine_battery_redd"
+  ],
+  "duration": 6000,
+  "power": 50000000,
+  "order": 40,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:ingot_electronium",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:battery_quantum"
+    },
+    {
+      "ingredient": "hbm:item_expensive_cmb_tubes",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 64
+    },
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 64
+    },
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 64
+    },
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 64
+    },
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze",
+      "count": 64
+    },
+    {
+      "material": "combine_steel",
+      "shape": "castplate",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:ingot_u238m2"
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 64
+    }
+  ],
+  "ignition_temp": 50000000
+}

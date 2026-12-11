@@ -1,0 +1,26 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_p9_ap",
+    "count": 12
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/weaponsteel"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 2
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_small_steel"
+    },
+    ""
+  ],
+  "order": 19
+}

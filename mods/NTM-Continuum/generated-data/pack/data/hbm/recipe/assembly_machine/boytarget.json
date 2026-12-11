@@ -1,0 +1,16 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.boytarget",
+  "input_items": [
+    {
+      "ingredient": "#c:nuggets/u235",
+      "count": 18
+    }
+  ],
+  "output_items": [
+    "hbm:boy_target"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 57600
+}

@@ -1,0 +1,43 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.himarslargetb",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:rocket_fuel",
+      "count": 36
+    },
+    {
+      "ingredient": "hbm:ball_tatb",
+      "count": 24
+    },
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "hbm:kerosene_reform",
+      "amount": 1000,
+      "count": 16
+    },
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "hbm:peroxide",
+      "amount": 1000,
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_advanced"
+    }
+  ],
+  "output_items": [
+    "hbm:ammo_himars_single_tb"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 65792
+}

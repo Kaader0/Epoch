@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:player_head",
+  "output": {
+    "id": "hbm:biomass",
+    "count": 4
+  }
+}

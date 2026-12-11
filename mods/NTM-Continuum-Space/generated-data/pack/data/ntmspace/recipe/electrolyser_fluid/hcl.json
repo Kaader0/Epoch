@@ -1,0 +1,14 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "ntmspace:hcl",
+  "amount": 1000,
+  "output1": {
+    "type": "hbm:hydrogen",
+    "amount": 500
+  },
+  "output2": {
+    "type": "hbm:chlorine",
+    "amount": 500
+  },
+  "duration": 40
+}

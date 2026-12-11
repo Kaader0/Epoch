@@ -1,0 +1,20 @@
+{
+  "type": "hbm:difurnace",
+  "name": "difurnace.paa",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/gold"
+    },
+    {
+      "ingredient": "hbm:plate_mixed"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:plate_paa",
+      "count": 2
+    }
+  ],
+  "duration": 400,
+  "order": 9
+}

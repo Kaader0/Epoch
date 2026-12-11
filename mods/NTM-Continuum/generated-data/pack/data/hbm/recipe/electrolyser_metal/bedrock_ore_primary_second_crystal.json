@@ -1,0 +1,19 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:bedrock_ore_primary_second_crystal",
+  "molten": [
+    {
+      "material": "redstone",
+      "amount": 288
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:bedrock_ore_fragment_cinnabar",
+      "count": 32
+    },
+    "hbm:bedrock_ore_crumbs_crystal"
+  ],
+  "duration": 20,
+  "order": 34
+}

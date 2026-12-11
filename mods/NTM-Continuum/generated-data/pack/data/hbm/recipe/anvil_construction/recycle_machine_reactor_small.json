@@ -1,0 +1,46 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:machine_reactor_small"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:ingot_steel",
+      "count": 8
+    },
+    {
+      "id": "hbm:ingot_tcalloy",
+      "count": 4
+    },
+    {
+      "id": "hbm:motor_desh",
+      "count": 2
+    },
+    {
+      "id": "hbm:ingot_boron",
+      "count": 5
+    },
+    {
+      "id": "hbm:plate_lead",
+      "count": 8
+    },
+    {
+      "id": "hbm:crt_display",
+      "count": 3
+    },
+    {
+      "id": "hbm:circuit_basic"
+    },
+    {
+      "id": "hbm:circuit_basic",
+      "chance": 0.5
+    }
+  ],
+  "tier": 4,
+  "requires": [
+    "!enable_528"
+  ],
+  "order": 264
+}

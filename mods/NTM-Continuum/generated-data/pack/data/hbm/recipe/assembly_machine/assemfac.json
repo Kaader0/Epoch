@@ -1,0 +1,72 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.assemfac",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/dura_steel",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/boron",
+      "count": 8
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:machine_assembly_factory"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 34304,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/boron",
+      "count": 8
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 4
+    }
+  ]
+}

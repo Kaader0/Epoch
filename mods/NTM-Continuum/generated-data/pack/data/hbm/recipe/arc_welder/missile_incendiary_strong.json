@@ -1,0 +1,18 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "ingredient": "hbm:warhead_incendiary_medium"
+    },
+    {
+      "ingredient": "hbm:fuel_tank_medium"
+    },
+    {
+      "ingredient": "hbm:thruster_medium"
+    }
+  ],
+  "output": "hbm:missile_incendiary_strong",
+  "duration": 200,
+  "consumption": 10000,
+  "order": 31
+}

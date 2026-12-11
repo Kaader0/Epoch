@@ -1,0 +1,23 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/iron",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/niobium"
+    },
+    {
+      "ingredient": "hbm:plate_armor_titanium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_armor_ajr",
+      "count": 2
+    }
+  ],
+  "tier": 3,
+  "order": 109
+}

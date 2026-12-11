@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_ike_hazard"
+  },
+  "molten_outputs": [
+    {
+      "material": "technetium",
+      "amount": 72
+    }
+  ],
+  "order": 472
+}

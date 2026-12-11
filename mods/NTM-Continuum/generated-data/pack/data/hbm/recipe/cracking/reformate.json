@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "hbm:reformate",
+  "left": {
+    "type": "hbm:unsaturateds",
+    "amount": 40
+  },
+  "right": {
+    "type": "hbm:reformgas",
+    "amount": 60
+  }
+}

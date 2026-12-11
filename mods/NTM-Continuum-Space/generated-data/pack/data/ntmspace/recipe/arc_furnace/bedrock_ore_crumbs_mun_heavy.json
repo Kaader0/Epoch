@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_crumbs_mun_heavy"
+  },
+  "molten_outputs": [
+    {
+      "material": "lead",
+      "amount": 144
+    }
+  ],
+  "order": 132
+}

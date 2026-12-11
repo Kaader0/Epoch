@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:coal_infernal",
+  "output": {
+    "id": "hbm:powder_coal",
+    "count": 2
+  }
+}

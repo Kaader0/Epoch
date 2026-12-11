@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:sellafield_0",
+  "output": "hbm:scrap_nuclear"
+}

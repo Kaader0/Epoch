@@ -1,0 +1,18 @@
+{
+  "type": "hbm:reforming",
+  "input": "ntmspace:hgas",
+  "outputs": [
+    {
+      "type": "hbm:aromatics",
+      "amount": 60
+    },
+    {
+      "type": "ntmspace:chloromethane",
+      "amount": 25
+    },
+    {
+      "type": "ntmspace:hcl",
+      "amount": 10
+    }
+  ]
+}

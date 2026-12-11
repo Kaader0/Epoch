@@ -1,0 +1,17 @@
+{
+  "add": {
+    "traits": {
+      "coolable": {
+        "cools_to": "hbm:wastefluid",
+        "amount_req": 1,
+        "amount_produced": 1,
+        "heat_energy": 300,
+        "efficiency": {}
+      },
+      "ntmspace:rocket": {
+        "isp": 900,
+        "thrust": 700000
+      }
+    }
+  }
+}

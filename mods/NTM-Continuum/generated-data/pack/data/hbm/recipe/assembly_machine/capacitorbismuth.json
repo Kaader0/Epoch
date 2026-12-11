@@ -1,0 +1,23 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.capacitorbismuth",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:ingots/bismuth",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:circuit_chip_quantum"
+    }
+  ],
+  "output_items": [
+    "hbm:capacitor_bismuth"
+  ],
+  "duration": 100,
+  "power": 25000,
+  "order": 38912
+}

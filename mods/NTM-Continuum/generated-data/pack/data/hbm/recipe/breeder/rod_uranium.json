@@ -1,0 +1,7 @@
+{
+  "type": "hbm:breeder",
+  "input": "hbm:rod_uranium",
+  "output": "hbm:rod_rgp",
+  "flux": 200,
+  "order": 24
+}

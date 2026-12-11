@@ -1,0 +1,28 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "minecraft:stone_bricks",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:ingot_firebrick",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_annihilator"
+    }
+  ],
+  "tier": 2,
+  "order": 42
+}

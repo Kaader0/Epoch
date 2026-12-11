@@ -1,0 +1,11 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_roasted_duna_crystal"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_duna_crystal",
+    "minecraft:gravel"
+  ],
+  "order": 466
+}

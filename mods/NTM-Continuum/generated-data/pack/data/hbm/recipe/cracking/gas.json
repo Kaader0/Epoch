@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "hbm:gas",
+  "left": {
+    "type": "hbm:petroleum",
+    "amount": 30
+  },
+  "right": {
+    "type": "hbm:unsaturateds",
+    "amount": 20
+  }
+}

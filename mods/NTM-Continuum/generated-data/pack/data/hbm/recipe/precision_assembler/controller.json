@@ -1,0 +1,61 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.controller",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor_tantalium",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_controller_chassis"
+    },
+    {
+      "ingredient": "hbm:upgrade_speed_1"
+    },
+    {
+      "material": "lead",
+      "shape": "wire",
+      "count": 16
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:circuit_controller",
+        "weight": 75
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:circuit_controller"
+          }
+        },
+        "weight": 25
+      }
+    ]
+  ],
+  "duration": 400,
+  "power": 15000,
+  "order": 12,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

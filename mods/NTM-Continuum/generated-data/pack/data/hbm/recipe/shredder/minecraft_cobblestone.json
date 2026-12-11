@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:cobblestone",
+  "output": "minecraft:gravel"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "#c:dusts/phosphorus"
+  },
+  "output": "hbm:sulfur",
+  "antimatter": 50,
+  "order": 4
+}

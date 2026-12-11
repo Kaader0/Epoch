@@ -1,0 +1,18 @@
+{
+  "type": "hbm:reforming",
+  "input": "hbm:heatingoil",
+  "outputs": [
+    {
+      "type": "hbm:naphtha",
+      "amount": 50
+    },
+    {
+      "type": "hbm:petroleum",
+      "amount": 15
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 10
+    }
+  ]
+}

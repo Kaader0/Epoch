@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "hbm:biogas",
+  "left": {
+    "type": "hbm:petroleum",
+    "amount": 20
+  },
+  "right": {
+    "type": "hbm:aromatics",
+    "amount": 20
+  }
+}

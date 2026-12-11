@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:block_slag",
+  "output": {
+    "id": "hbm:powder_cement",
+    "count": 4
+  }
+}

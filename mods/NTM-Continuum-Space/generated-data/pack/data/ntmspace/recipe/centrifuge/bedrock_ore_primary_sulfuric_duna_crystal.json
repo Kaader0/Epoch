@@ -1,0 +1,17 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_sulfuric_duna_crystal"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_nosulfuric_duna_crystal",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_duna_crystal",
+      "count": 2
+    }
+  ],
+  "order": 468
+}

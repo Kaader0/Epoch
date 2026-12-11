@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hbm:powder_coal",
+    "hbm:powder_coal_tiny",
+    "hbm:powder_lignite"
+  ]
+}

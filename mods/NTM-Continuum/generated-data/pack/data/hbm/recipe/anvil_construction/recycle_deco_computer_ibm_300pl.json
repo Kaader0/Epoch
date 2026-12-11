@@ -1,0 +1,43 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:deco_computer_ibm_300pl"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:crt_display"
+    },
+    {
+      "id": "hbm:scrap",
+      "count": 3
+    },
+    {
+      "id": "hbm:wire_fine_copper",
+      "count": 4
+    },
+    {
+      "id": "hbm:circuit_pcb",
+      "count": 2
+    },
+    {
+      "id": "hbm:circuit_vacuum_tube",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:circuit_capacitor",
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:circuit_capacitor",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:circuit_analog",
+      "chance": 0.1
+    }
+  ],
+  "tier": 2,
+  "order": 236
+}

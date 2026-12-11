@@ -1,0 +1,12 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1916169,
+  "output": "hbm:wings_murk",
+  "left": {
+    "ingredient": "hbm:wings_limp"
+  },
+  "right": {
+    "ingredient": "hbm:particle_tachyon"
+  },
+  "order": 36
+}

@@ -1,0 +1,46 @@
+{
+  "entries": [
+    {
+      "item": "hbm:moon_turf",
+      "min": 48,
+      "max": 48,
+      "weight": 5
+    },
+    {
+      "item": "hbm:moon_turf",
+      "min": 32,
+      "max": 32,
+      "weight": 7
+    },
+    {
+      "item": "hbm:moon_turf",
+      "min": 16,
+      "max": 16,
+      "weight": 5
+    },
+    {
+      "item": "hbm:powder_lithium",
+      "min": 3,
+      "max": 3,
+      "weight": 5
+    },
+    {
+      "item": "hbm:powder_iron",
+      "min": 3,
+      "max": 3,
+      "weight": 5
+    },
+    {
+      "item": "hbm:crystal_iron",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:crystal_lithium",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    }
+  ]
+}

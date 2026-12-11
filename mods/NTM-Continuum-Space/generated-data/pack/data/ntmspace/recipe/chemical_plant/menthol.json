@@ -1,0 +1,25 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.menthol",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:mint_leaves",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:steam",
+      "amount": 350
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:ingot_menthol",
+      "count": 2
+    }
+  ],
+  "duration": 50,
+  "power": 100,
+  "order": 114
+}

@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_mun_rare"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_mun_rare",
+    "ntmspace:bedrock_ore_primary_mun_rare",
+    "minecraft:gravel"
+  ],
+  "order": 272
+}

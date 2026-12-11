@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:obsidian",
+  "output": {
+    "type": "minecraft:lava",
+    "amount": 500
+  }
+}

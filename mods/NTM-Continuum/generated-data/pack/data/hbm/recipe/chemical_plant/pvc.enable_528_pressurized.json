@@ -1,0 +1,36 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.pvc",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/cadmium"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 250,
+      "pressure": 2
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 250,
+      "pressure": 2
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:ingot_pvc",
+      "count": 2
+    }
+  ],
+  "duration": 100,
+  "power": 1000,
+  "order": 47,
+  "requires": [
+    "enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "enable_528_pressurized"
+  ]
+}

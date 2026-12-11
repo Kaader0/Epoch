@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:dusts/diamond"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:diamond"
+    }
+  ],
+  "tier": 3,
+  "order": 40
+}

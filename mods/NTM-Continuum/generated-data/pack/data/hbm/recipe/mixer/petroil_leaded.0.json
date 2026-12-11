@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.petroil_leaded.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:fuel_additive_antiknock"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:petroil",
+      "amount": 10000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:petroil_leaded",
+      "amount": 12000
+    }
+  ],
+  "duration": 40,
+  "order": 35
+}

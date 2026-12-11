@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "#ntmspace:ores/ore_rare",
+  "output": "hbm:powder_desh_mix"
+}

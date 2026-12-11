@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:dusts/white_phosphorus"
+  },
+  "acid": {
+    "type": "hbm:aromatics",
+    "amount": 50
+  },
+  "output": "hbm:ingot_phosphorus",
+  "duration": 100,
+  "requires": "c:dusts/white_phosphorus",
+  "order": 345
+}

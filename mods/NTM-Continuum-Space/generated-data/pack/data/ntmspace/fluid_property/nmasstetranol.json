@@ -1,0 +1,30 @@
+{
+  "type": "liquid",
+  "color": "#F1DB0F",
+  "temperature": 20,
+  "hazard": {
+    "poison": 1,
+    "flammability": 3,
+    "reactivity": 0,
+    "symbol": "none"
+  },
+  "traits": {
+    "corrosive": {
+      "rating": 70
+    },
+    "flammable": {
+      "energy": 256000000000
+    },
+    "combustible": {
+      "grade": "HIGH",
+      "energy": 2688000000000
+    },
+    "poison": {
+      "withering": true,
+      "level": 0
+    },
+    "ventradiation": {
+      "rad_per_mb": 0.01
+    }
+  }
+}

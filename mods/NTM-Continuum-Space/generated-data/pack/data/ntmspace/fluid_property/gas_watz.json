@@ -1,0 +1,33 @@
+{
+  "type": "gaseous",
+  "color": "#86653E",
+  "temperature": 2500,
+  "hazard": {
+    "poison": 4,
+    "flammability": 0,
+    "reactivity": 3,
+    "symbol": "acid"
+  },
+  "flags": [
+    "noid",
+    "nocontainer"
+  ],
+  "traits": {
+    "coolable": {
+      "cools_to": "hbm:watz",
+      "amount_req": 1,
+      "amount_produced": 1,
+      "heat_energy": 300,
+      "efficiency": {}
+    },
+    "polluting": {
+      "release": {
+        "POISON": 5.0E-4
+      }
+    },
+    "ntmspace:rocket": {
+      "isp": 1200,
+      "thrust": 700000
+    }
+  }
+}

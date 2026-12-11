@@ -1,0 +1,18 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "material": "tungsten",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "fluid": {
+    "type": "hbm:oxygen",
+    "amount": 1000
+  },
+  "output": "hbm:plate_welded_tungsten",
+  "duration": 1200,
+  "consumption": 250000,
+  "order": 15
+}

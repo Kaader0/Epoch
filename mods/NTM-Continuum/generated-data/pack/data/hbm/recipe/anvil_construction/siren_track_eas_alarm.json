@@ -1,0 +1,18 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/steel"
+    },
+    {
+      "ingredient": "hbm:plate_polymer"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:siren_track_eas_alarm"
+    }
+  ],
+  "tier": 2,
+  "order": 213
+}

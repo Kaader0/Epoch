@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.bauxite_solution.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:stone_resource_bauxite"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:lye",
+      "amount": 50
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:bauxite_solution",
+      "amount": 300
+    }
+  ],
+  "duration": 80,
+  "order": 44
+}

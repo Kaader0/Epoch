@@ -1,0 +1,64 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.chip_quantum.recycle",
+  "input_items": [
+    {
+      "ingredient": "hbm:broken_item",
+      "exact": true,
+      "item_data": {
+        "broken_item": "hbm:circuit_chip_quantum"
+      }
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:circuit_silicon",
+      "count": 8,
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:wire_dense_bscco",
+      "count": 2,
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:ingot_pc",
+      "count": 4,
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:pellet_charged",
+      "count": 4,
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:wire_fine_gold",
+      "count": 8,
+      "chance": 0.5
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:helium4",
+      "amount": 125
+    }
+  ],
+  "duration": 300,
+  "power": 20000,
+  "icon": {
+    "id": "hbm:broken_item",
+    "item_data": {
+      "broken_item": "hbm:circuit_chip_quantum"
+    }
+  },
+  "name_wrapper": "precass.recycle",
+  "order": 9,
+  "requires": [
+    "enable_528",
+    "expensive_mode"
+  ],
+  "golem:requires": [
+    "enable_528",
+    "expensive_mode"
+  ]
+}

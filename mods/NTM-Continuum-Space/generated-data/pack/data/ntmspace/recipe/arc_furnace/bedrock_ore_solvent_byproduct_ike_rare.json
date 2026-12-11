@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_byproduct_ike_rare"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_solvent_arc_ike_rare",
+    "count": 2
+  },
+  "order": 453
+}

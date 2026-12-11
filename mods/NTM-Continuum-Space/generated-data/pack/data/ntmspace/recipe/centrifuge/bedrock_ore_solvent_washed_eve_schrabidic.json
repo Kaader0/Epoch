@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_washed_eve_schrabidic"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_gh336",
+      "count": 6
+    },
+    "ntmspace:bedrock_ore_crumbs_eve_schrabidic"
+  ],
+  "order": 733
+}

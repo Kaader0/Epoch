@@ -1,0 +1,25 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:crystal_gold",
+  "molten": [
+    {
+      "material": "gold",
+      "amount": 432
+    },
+    {
+      "material": "lead",
+      "amount": 144
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:powder_lithium_tiny",
+      "count": 3
+    },
+    {
+      "id": "hbm:nugget_mercury",
+      "count": 2
+    }
+  ],
+  "order": 1
+}

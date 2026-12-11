@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_dres_rare"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_tantalium",
+      "count": 18
+    }
+  ],
+  "order": 606
+}

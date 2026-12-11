@@ -1,0 +1,13 @@
+{
+  "values": {
+    "hbm:scrap_nuclear": {
+      "production": 50,
+      "duration": 6000
+    },
+    "hbm:gem_rad": {
+      "production": 25000,
+      "duration": 36000,
+      "output": "minecraft:diamond"
+    }
+  }
+}

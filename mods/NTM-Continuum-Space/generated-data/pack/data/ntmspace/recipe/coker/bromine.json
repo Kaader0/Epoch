@@ -1,0 +1,10 @@
+{
+  "type": "hbm:coker",
+  "input": "ntmspace:bromine",
+  "amount": 1000,
+  "output": "hbm:powder_bromine",
+  "byproduct": {
+    "type": "hbm:gas",
+    "amount": 500
+  }
+}

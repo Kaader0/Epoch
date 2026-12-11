@@ -1,0 +1,23 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:tank_steel"
+    },
+    {
+      "ingredient": "#c:plates/lead",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:nuclear_waste",
+      "count": 10
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:yellow_barrel"
+    }
+  ],
+  "tier": 3,
+  "order": 103
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/diamond"
+  },
+  "outputs": [
+    "hbm:powder_diamond",
+    "hbm:powder_diamond",
+    "hbm:powder_diamond",
+    "minecraft:gravel"
+  ],
+  "order": 9
+}

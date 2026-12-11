@@ -1,0 +1,78 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.chemfac",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/dura_steel",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 16
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 12
+    },
+    {
+      "material": "copper",
+      "shape": "pipe",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:coil_tungsten",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:machine_chemical_factory"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 34560,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 16
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 12
+    },
+    {
+      "material": "copper",
+      "shape": "pipe",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 4
+    }
+  ]
+}

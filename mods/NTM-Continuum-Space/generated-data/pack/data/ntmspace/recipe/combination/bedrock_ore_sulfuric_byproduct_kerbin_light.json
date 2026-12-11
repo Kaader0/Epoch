@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_byproduct_kerbin_light"
+  },
+  "item_output": "ntmspace:bedrock_ore_sulfuric_roasted_kerbin_light",
+  "fluid_output": {
+    "type": "hbm:vitriol",
+    "amount": 50
+  },
+  "order": 55
+}

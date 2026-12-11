@@ -1,0 +1,17 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pilepobe",
+  "input_items": [
+    {
+      "ingredient": "hbm:billet_po210be",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:pile_rod_mk2_po210be"
+  ],
+  "duration": 40,
+  "power": 200,
+  "auto_switch_group": "autoswitch.pilerod",
+  "order": 12288
+}

@@ -1,0 +1,18 @@
+{
+  "type": "hbm:annihilator",
+  "item": "ntmspace:circuit_gaschip",
+  "milestones": [
+    {
+      "amount": 512,
+      "payout": {
+        "id": "hbm:blueprints",
+        "item_data": {
+          "blueprint_pool": "528.gaschip"
+        }
+      }
+    }
+  ],
+  "requires": [
+    "enable_528"
+  ]
+}

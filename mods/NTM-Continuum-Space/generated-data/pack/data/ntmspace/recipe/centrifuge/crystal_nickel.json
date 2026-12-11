@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:crystal_nickel"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:powder_nickel",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:powder_nickel",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_iron",
+      "count": 2
+    },
+    "hbm:powder_titanium"
+  ],
+  "order": 179
+}

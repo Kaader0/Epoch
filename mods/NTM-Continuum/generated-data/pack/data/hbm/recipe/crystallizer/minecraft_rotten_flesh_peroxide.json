@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "minecraft:rotten_flesh"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "minecraft:leather",
+  "duration": 100,
+  "productivity": 0.25,
+  "order": 51
+}

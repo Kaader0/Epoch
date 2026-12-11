@@ -1,0 +1,18 @@
+{
+  "type": "hbm:annihilator",
+  "item": "hbm:ammo_standard_bmg50_fmj",
+  "milestones": [
+    {
+      "amount": 256,
+      "payout": {
+        "id": "hbm:blueprints",
+        "item_data": {
+          "blueprint_pool": "528.bmg"
+        }
+      }
+    }
+  ],
+  "requires": [
+    "enable_528"
+  ]
+}

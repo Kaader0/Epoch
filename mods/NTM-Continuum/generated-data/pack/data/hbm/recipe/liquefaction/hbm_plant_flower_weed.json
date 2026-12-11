@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "hbm:plant_flower_weed",
+  "output": {
+    "type": "hbm:ethanol",
+    "amount": 100
+  }
+}

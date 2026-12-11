@@ -1,0 +1,42 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pwrport",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/lead",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:concretes",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:pwr_port",
+      "count": 4
+    }
+  ],
+  "duration": 200,
+  "power": 500,
+  "order": 46592,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_lead_plating"
+    },
+    {
+      "ingredient": "#c:concretes",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 4
+    }
+  ]
+}

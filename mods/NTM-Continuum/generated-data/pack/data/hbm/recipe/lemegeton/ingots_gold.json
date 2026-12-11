@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/gold",
+  "output": "hbm:ingot_bismuth",
+  "order": 11
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "#c:gems/lignite",
+  "output": {
+    "type": "hbm:coaloil",
+    "amount": 150
+  }
+}

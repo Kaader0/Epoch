@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:leaf_rubber",
+    "count": 64
+  },
+  "acid": {
+    "type": "ntmspace:hcl",
+    "amount": 500
+  },
+  "output": "hbm:ingot_rubber",
+  "duration": 600,
+  "order": 70
+}

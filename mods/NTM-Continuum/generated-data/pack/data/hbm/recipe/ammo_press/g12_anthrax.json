@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_g12_anthrax",
+    "count": 6
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "hbm:bacteria_anthrax_mutated"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_buckshot_advanced"
+    },
+    ""
+  ],
+  "order": 50
+}

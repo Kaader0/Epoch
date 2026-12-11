@@ -1,0 +1,27 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_rocket_phosphorus",
+    "count": 2
+  },
+  "grid": [
+    {
+      "ingredient": "#c:ingots/white_phosphorus"
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_large"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:rocket_fuel"
+    },
+    ""
+  ],
+  "order": 71
+}

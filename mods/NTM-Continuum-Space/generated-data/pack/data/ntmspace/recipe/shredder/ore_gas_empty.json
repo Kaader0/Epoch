@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:ore_gas_empty",
+  "output": "minecraft:gravel"
+}

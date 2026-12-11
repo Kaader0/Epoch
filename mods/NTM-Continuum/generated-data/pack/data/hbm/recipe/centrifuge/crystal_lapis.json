@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_lapis"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_lapis",
+      "count": 4
+    },
+    {
+      "id": "hbm:powder_lapis",
+      "count": 4
+    },
+    "hbm:powder_cobalt",
+    {
+      "id": "hbm:gem_sodalite",
+      "count": 2
+    }
+  ],
+  "order": 158
+}

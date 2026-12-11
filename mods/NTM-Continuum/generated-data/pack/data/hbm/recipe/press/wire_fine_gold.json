@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "wire",
+  "input": {
+    "ingredient": "#c:ingots/gold"
+  },
+  "output": {
+    "id": "hbm:wire_fine_gold",
+    "count": 8
+  },
+  "order": 29
+}

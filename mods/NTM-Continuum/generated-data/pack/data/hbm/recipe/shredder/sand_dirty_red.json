@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:sand_dirty_red",
+  "output": "hbm:scrap_oil"
+}

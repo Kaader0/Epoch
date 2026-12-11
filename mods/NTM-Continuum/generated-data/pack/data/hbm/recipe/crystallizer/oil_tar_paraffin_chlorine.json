@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:oil_tar_paraffin"
+  },
+  "acid": {
+    "type": "hbm:chlorine",
+    "amount": 100
+  },
+  "output": "hbm:oil_tar_wax",
+  "duration": 20,
+  "order": 337
+}

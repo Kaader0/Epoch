@@ -1,0 +1,39 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pwrcontrol",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/boron",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:pwr_control",
+      "count": 4
+    }
+  ],
+  "duration": 200,
+  "power": 500,
+  "order": 44544,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating"
+    },
+    {
+      "ingredient": "#c:ingots/boron",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor"
+    }
+  ]
+}

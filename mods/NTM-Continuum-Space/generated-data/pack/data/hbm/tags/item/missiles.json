@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "ntmspace:combat_drop",
+    "ntmspace:gas_dock",
+    "ntmspace:launch_pad_rocket",
+    "ntmspace:machine_rocket_assembly",
+    "ntmspace:mp_fuselage_10_hydrazine",
+    "ntmspace:mp_fuselage_20_hydrazine",
+    "ntmspace:mp_thruster_10_hydrazine",
+    "ntmspace:mp_thruster_20_hydrazine",
+    "ntmspace:mp_thruster_20_hydrogen",
+    "ntmspace:mp_thruster_20_hydrogen_dual",
+    "ntmspace:mp_thruster_20_hydrogen_triple",
+    "ntmspace:mp_thruster_20_methalox",
+    "ntmspace:mp_thruster_20_methalox_dual",
+    "ntmspace:mp_thruster_20_methalox_triple",
+    "ntmspace:rp_c_20",
+    "ntmspace:rp_f_20_1",
+    "ntmspace:rp_f_20_12",
+    "ntmspace:rp_f_20_3",
+    "ntmspace:rp_f_20_6",
+    "ntmspace:rp_l_20",
+    "ntmspace:rp_pod_20",
+    "ntmspace:rp_sc_20",
+    "ntmspace:sat_dyson_relay"
+  ]
+}

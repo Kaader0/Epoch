@@ -1,0 +1,34 @@
+{
+  "type": "hbm:supercomputer",
+  "name": "com.copyparticlecalc",
+  "input_items": [
+    {
+      "ingredient": "hbm:drive_flash_particlesim"
+    },
+    {
+      "ingredient": "hbm:drive_flash_empty"
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": {
+          "id": "hbm:drive_flash_particlesim",
+          "count": 2
+        },
+        "weight": 95
+      },
+      {
+        "data": {
+          "id": "hbm:drive_flash_broken",
+          "count": 2
+        },
+        "weight": 5
+      }
+    ]
+  ],
+  "duration": 18000,
+  "power": 10000,
+  "name_wrapper": "com.copy",
+  "order": 13
+}

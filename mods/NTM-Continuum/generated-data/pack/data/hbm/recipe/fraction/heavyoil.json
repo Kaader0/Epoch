@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:heavyoil",
+  "left": {
+    "type": "hbm:bitumen",
+    "amount": 30
+  },
+  "right": {
+    "type": "hbm:smear",
+    "amount": 70
+  }
+}

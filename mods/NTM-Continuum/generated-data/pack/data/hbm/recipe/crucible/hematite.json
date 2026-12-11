@@ -1,0 +1,27 @@
+{
+  "type": "hbm:crucible",
+  "name": "crucible.hematite",
+  "frequency": 6,
+  "icon": "hbm:stone_resource_hematite",
+  "inputs": [
+    {
+      "material": "hematite",
+      "amount": 144
+    },
+    {
+      "material": "flux",
+      "amount": 16
+    }
+  ],
+  "outputs": [
+    {
+      "material": "iron",
+      "amount": 72
+    },
+    {
+      "material": "slag",
+      "amount": 24
+    }
+  ],
+  "order": 1
+}
