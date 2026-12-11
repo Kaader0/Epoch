@@ -30,17 +30,17 @@ public final class Explosions {
     /** One native callback context whose identity survives allocation and block processing. */
     public abstract static class Context
             //? if >=1.21.11 {
-            implements Explosion
-            //?} else {
-            /*extends Explosion
-            *///?}
+            /*implements Explosion
+            *///?} else {
+            extends Explosion
+            //?}
     {
         protected Context(Level level, @Nullable Entity source, double x, double y, double z, float radius) {
             //? if >=1.21 && <1.21.11 {
-            /*super(level, source, level.damageSources().explosion(source, sourceOwner(source)), null,
+            super(level, source, level.damageSources().explosion(source, sourceOwner(source)), null,
                     x, y, z, radius, false, BlockInteraction.DESTROY_WITH_DECAY,
                     ParticleTypes.EXPLOSION, ParticleTypes.EXPLOSION_EMITTER, SoundEvents.GENERIC_EXPLODE);
-            *///?} elif <1.21 {
+            //?} elif <1.21 {
             /*super(level, source, level.damageSources().explosion(source, sourceOwner(source)), null,
                     x, y, z, radius, false, BlockInteraction.DESTROY_WITH_DECAY);
             *///?}
@@ -78,11 +78,11 @@ public final class Explosions {
         }
 
         //? if <1.21.11 {
-        /*@Override
+        @Override
         public final boolean interactsWithBlocks() {
             return getBlockInteraction() != BlockInteraction.KEEP;
         }
-        *///?}
+        //?}
 
         //? if <1.21 {
         /*@Override
@@ -215,16 +215,16 @@ public final class Explosions {
 
         // One hurt carries the final 1.7 damage.
         //? if >=1.21.11 {
-        @Override
+        /*@Override
         public float getEntityDamageAmount(Explosion explosion, Entity entity, float seen) {
             return legacyAmount(explosion, entity, seen);
         }
-        //?} else {
-        /*@Override
+        *///?} else {
+        @Override
         public float getEntityDamageAmount(Explosion explosion, Entity entity) {
             return legacyAmount(explosion, entity, Explosion.getSeenPercent(explosion.center(), entity));
         }
-        *///?}
+        //?}
 
         private static float legacyAmount(Explosion explosion, Entity entity, float seen) {
             float reach = explosion.radius() * 2.0F;

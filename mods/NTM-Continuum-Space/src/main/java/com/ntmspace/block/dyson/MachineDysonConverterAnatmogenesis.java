@@ -75,7 +75,7 @@ public class MachineDysonConverterAnatmogenesis extends BlockMultiblockMachine i
     @Override
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand,
                                           ItemStack stack, BlockHitResult hit) {
-        if (stack.isEmpty() || !(stack.getItem() instanceof IItemFluidId identifier)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (stack.isEmpty() || !(stack.getItem() instanceof IItemFluidId identifier)) return InteractionResult.PASS;
         if (level.isClientSide()) return InteractionResult.SUCCESS;
         if (!(MultiblockSurface.coreEntity(level, pos) instanceof TileEntityDysonConverterAnatmogenesis converter)) {
             return InteractionResult.FAIL;

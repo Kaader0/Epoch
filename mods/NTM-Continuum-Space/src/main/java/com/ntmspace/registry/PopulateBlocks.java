@@ -68,7 +68,7 @@ public final class PopulateBlocks {
     private static RegistryObject<BlockStalagmite> spike(String id, Direction anchor) {
         String texture = "ntmspace:blocks/" + id.replace("_flesh", ".flesh");
         RegistryObject<BlockStalagmite> block = REG.block(id, p -> new BlockStalagmite(p, anchor, PopulateBlocks::flesh),
-                        p -> p.strength(0.5F, 2.0F).sound(SoundType.STONE).noOcclusion().noCollision().noLootTable())
+                        p -> p.strength(0.5F, 2.0F).sound(SoundType.STONE).noOcclusion().noCollission().noLootTable())
                 .model(d -> d.models(Models.renderType("minecraft:cutout", Models.cross(texture))).states(Variants.simple()))
                 .tag(BlockTag.PICKAXE);
         REG.blockItem(block, Compat::blockDescription).icon(d -> d.models(Models.generated(texture))).tab(HbmTab.RESOURCES);

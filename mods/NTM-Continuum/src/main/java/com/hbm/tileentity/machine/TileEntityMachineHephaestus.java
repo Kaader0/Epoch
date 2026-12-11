@@ -71,7 +71,7 @@ public class TileEntityMachineHephaestus extends TileEntityLoadedBase implements
 
         heatex.heat[height] = 0;
 
-        if (y >= level.getMinY()) {
+        if (y >= level.getMinBuildHeight()) {
             BlockPos.MutableBlockPos scan = new BlockPos.MutableBlockPos();
             for (int x = -range; x <= range; x++) {
                 for (int z = -range; z <= range; z++) {

@@ -15,11 +15,11 @@ import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.ItemStack;
 
@@ -38,7 +38,7 @@ import net.minecraft.world.item.ItemStack;
  */
 public class GUIWarController extends CompatContainerScreen<ContainerMachineWarController> {
 
-    private static final Identifier TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_controlpanel.png");
+    private static final ResourceLocation TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_controlpanel.png");
     private static final int MAX_HISTORY = 6; // Number of lines to keep visible (1.7)
 
     private List<String> commandHistory = new ArrayList<>();
@@ -70,12 +70,12 @@ public class GUIWarController extends CompatContainerScreen<ContainerMachineWarC
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 256, 256);
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         int yOffset = 15;
         float scale = 0.5F;
         for (int x = Math.max(0, commandHistory.size() - MAX_HISTORY); x < commandHistory.size(); x++) {
@@ -96,7 +96,7 @@ public class GUIWarController extends CompatContainerScreen<ContainerMachineWarC
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         // 1.7 drawElectricityInfo(132, 18, 16, 52, getPower() = 0, getMaxPower() = 0)
         if (leftPos + 132 <= mouseX && leftPos + 132 + 16 > mouseX && topPos + 18 < mouseY && topPos + 18 + 52 >= mouseY) {
             GuiUtil.tooltip(graphics, font, GuiUtil.energyTooltip(0, 0), mouseX, mouseY);

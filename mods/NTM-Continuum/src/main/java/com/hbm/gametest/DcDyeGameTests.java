@@ -118,6 +118,6 @@ public final class DcDyeGameTests {
     }
 
     private static Item item(String namespace, String path) {
-        return BuiltInRegistries.ITEM.getValue(Ids.of(namespace, path));
+        return BuiltInRegistries.ITEM.get(Ids.of(namespace, path));
     }
 }

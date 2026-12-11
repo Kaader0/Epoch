@@ -64,21 +64,21 @@ public class NeoForgeEntrypoint {
             ModifyDefaultComponentsEvent event) {
         for (var patch : ComponentPatches.all()) {
             //? if >=26.1 {
-            event.modify(patch.getKey().get(), (components, context, item) -> patch.getValue().accept(components));
-            //?} else {
-            /*event.modify(patch.getKey().get(), patchBuilder -> {
+            /*event.modify(patch.getKey().get(), (components, context, item) -> patch.getValue().accept(components));
+            *///?} else {
+            event.modify(patch.getKey().get(), patchBuilder -> {
                 DataComponentMap.Builder builder = DataComponentMap.builder();
                 patch.getValue().accept(builder);
                 DataComponentMap built = builder.build();
                 for (var type : built.keySet()) copyComponent(built, patchBuilder, type);
             });
-            *///?}
+            //?}
         }
     }
 
     //? if >=26.1 {
     //?} else {
-    /*// Copies one set entry into a patch builder (1.21.1 takes patches, not maps);
+    // Copies one set entry into a patch builder (1.21.1 takes patches, not maps);
     // set-only, which is all a default-component patch needs.
     private static <T> void copyComponent(DataComponentMap map,
             DataComponentPatch.Builder builder,
@@ -86,7 +86,7 @@ public class NeoForgeEntrypoint {
         T value = map.get(type);
         if (value != null) builder.set(type, value);
     }
-    *///?}
+    //?}
 
     /** @throws IllegalStateException if called before the mod is constructed. */
     public static IEventBus modBus() {

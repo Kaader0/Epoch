@@ -5,7 +5,7 @@ import dev.golem.core.world.ToolTier;
 import dev.golem.core.world.Tools;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.animal.squid.Squid;
+import net.minecraft.world.entity.animal.Squid;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 

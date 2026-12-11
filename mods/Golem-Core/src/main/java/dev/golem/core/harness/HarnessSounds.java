@@ -96,10 +96,10 @@ final class HarnessSounds {
         try {
             String id;
             //? if >=1.21.11 {
-            id = String.valueOf(sound.getIdentifier());
-            //?} else {
-            /*id = String.valueOf(sound.getLocation());
-            *///?}
+            /*id = String.valueOf(sound.getIdentifier());
+            *///?} else {
+            id = String.valueOf(sound.getLocation());
+            //?}
             float volume, pitch;
             try {
                 volume = sound.getVolume();

@@ -4,7 +4,7 @@ import com.hbm.client.model.WavefrontObj;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.ntmspace.entity.mob.EntityWarBehemoth;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * hbm-space {@code RenderBehemoth} + {@code ModelBehemoth}: the war machine at 1.2x, its hull pitched by the entity's
@@ -22,7 +22,7 @@ public class RenderBehemoth extends RenderObjMob<EntityWarBehemoth> {
     }
 
     @Override
-    protected Identifier skin(EntityWarBehemoth entity) {
+    protected ResourceLocation skin(EntityWarBehemoth entity) {
         return SpaceMobModels.BEHEMOTH_BODY;
     }
 

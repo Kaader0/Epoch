@@ -29,10 +29,10 @@ public final class Poses {
     public static PoseStack copyOf(PoseStack.Pose pose) {
         PoseStack copy = new PoseStack();
         //? if >=1.21.11 {
-        copy.last().set(pose);
-        //?} elif >=1.21 {
-        /*copy.mulPose(pose.pose());
-        *///?} else {
+        /*copy.last().set(pose);
+        *///?} elif >=1.21 {
+        copy.mulPose(pose.pose());
+        //?} else {
         /*copy.last().pose().set(pose.pose());
         copy.last().normal().set(pose.normal());
         *///?}
@@ -54,10 +54,10 @@ public final class Poses {
         //? if >=26.3 {
         /*poseStack.rotate(rotation);
         *///?} elif >=1.21.11 {
-        poseStack.mulPose(rotation);
-        //?} else {
-        /*poseStack.mulPose(new Quaternionf(rotation));
-        *///?}
+        /*poseStack.mulPose(rotation);
+        *///?} else {
+        poseStack.mulPose(new Quaternionf(rotation));
+        //?}
     }
 
     /**
@@ -66,11 +66,11 @@ public final class Poses {
      */
     public static void rotate(PoseStack.Pose pose, Quaternionf rotation) {
         //? if >=1.21.11 {
-        pose.rotate(rotation);
-        //?} else {
-        /*pose.pose().rotate(rotation);
+        /*pose.rotate(rotation);
+        *///?} else {
+        pose.pose().rotate(rotation);
         pose.normal().rotate(rotation);
-        *///?}
+        //?}
     }
 
     /**
@@ -80,18 +80,18 @@ public final class Poses {
      */
     public static void scale(PoseStack.Pose pose, float x, float y, float z) {
         //? if >=1.21.11 {
-        pose.scale(x, y, z);
-        //?} else {
-        /*pose.pose().scale(x, y, z);
-        *///?}
+        /*pose.scale(x, y, z);
+        *///?} else {
+        pose.pose().scale(x, y, z);
+        //?}
     }
 
     /** Translates a pose in place. Same split as {@link #scale}; a translation never affects normals. */
     public static void translate(PoseStack.Pose pose, float x, float y, float z) {
         //? if >=1.21.11 {
-        pose.translate(x, y, z);
-        //?} else {
-        /*pose.pose().translate(x, y, z);
-        *///?}
+        /*pose.translate(x, y, z);
+        *///?} else {
+        pose.pose().translate(x, y, z);
+        //?}
     }
 }

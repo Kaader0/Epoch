@@ -7,7 +7,7 @@ import dev.golem.core.registry.RegistryObject;
 import dev.golem.core.registry.Entities;
 import com.hbm.entity.mob.glyphid.GlyphidStats.StatBundle;
 import com.hbm.main.ResourceManager;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
@@ -38,7 +38,7 @@ public class EntityGlyphidBlaster extends EntityGlyphidBombardier {
     }
 
     @Override
-    public Identifier getSkin() {
+    public ResourceLocation getSkin() {
         return ResourceManager.glyphid_blaster_tex;
     }
 

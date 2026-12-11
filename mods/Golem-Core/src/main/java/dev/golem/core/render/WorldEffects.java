@@ -14,10 +14,10 @@ import net.minecraft.client.multiplayer.ClientLevel;
 import org.joml.Matrix4f;
 import org.joml.Quaternionf;
 //? if >=1.21.11 {
-import net.minecraft.client.renderer.rendertype.RenderType;
-//?} else {
-/*import net.minecraft.client.renderer.RenderType;
-*///?}
+/*import net.minecraft.client.renderer.rendertype.RenderType;
+*///?} else {
+import net.minecraft.client.renderer.RenderType;
+//?}
 
 /** Frame-scoped geometry drawn after world translucency, with the submitting renderer's exact pose. */
 public final class WorldEffects {
@@ -57,30 +57,30 @@ public final class WorldEffects {
         });
         // 26.1 has no loader callback after the transparency framegraph has been composed.
         //? if >=1.21.11 {
-        //? if fabric && >=26.1 {
-        /*net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BEFORE_TRANSLUCENT_TERRAIN
+        /*//? if fabric && >=26.1 {
+        /^net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BEFORE_TRANSLUCENT_TERRAIN
                 .register(context -> beforeTranslucent());
         net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.AFTER_TRANSLUCENT_TERRAIN
                 .register(context -> captureDepth());
-        *///?} elif fabric {
-        /*net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.BEFORE_TRANSLUCENT
+        ^///?} elif fabric {
+        /^net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.BEFORE_TRANSLUCENT
                 .register(context -> beforeTranslucent());
         // 1.21.11 has no event after translucent terrain; only particles and weather separate it from the main end.
         net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.END_MAIN.register(context -> captureDepth());
-        *///?} elif neoforge {
+        ^///?} elif neoforge {
         //? if >=26.1 {
-        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
+        /^net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
                 (net.neoforged.neoforge.client.event.RenderLevelStageEvent.AfterTranslucentFeatures event) -> beforeTranslucent());
-        //?} else {
-        /*net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
+        ^///?} else {
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
                 (net.neoforged.neoforge.client.event.RenderLevelStageEvent.AfterEntities event) -> beforeTranslucent());
-        *///?}
+        //?}
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
                 (net.neoforged.neoforge.client.event.RenderLevelStageEvent.AfterTranslucentBlocks event) -> captureDepth());
         //?}
-        //?} else {
-        /*//? if fabric {
-        //? if >=1.21 {
+        *///?} else {
+        //? if fabric {
+        /*//? if >=1.21 {
         net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.START.register(context -> begin(context.positionMatrix()));
         //?} else {
         /^net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.START.register(context -> begin(context.matrixStack().last().pose()));
@@ -93,24 +93,24 @@ public final class WorldEffects {
             if (!dev.golem.core.client.ShaderPacks.inUse()) end();
         });
         net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.END.register(context -> end());
-        //?} elif neoforge {
-        /^net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
+        *///?} elif neoforge {
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
                 (net.neoforged.neoforge.client.event.RenderLevelStageEvent event) -> {
                     if (event.getStage() == net.neoforged.neoforge.client.event.RenderLevelStageEvent.Stage.AFTER_SKY) begin(event.getModelViewMatrix());
                     if (event.getStage() == net.neoforged.neoforge.client.event.RenderLevelStageEvent.Stage.AFTER_BLOCK_ENTITIES) beforeTranslucent();
                     if (event.getStage() == net.neoforged.neoforge.client.event.RenderLevelStageEvent.Stage.AFTER_TRANSLUCENT_BLOCKS) captureDepth();
                     if (event.getStage() == net.neoforged.neoforge.client.event.RenderLevelStageEvent.Stage.AFTER_LEVEL) end();
                 });
-        ^///?} elif forge {
-        /^net.minecraftforge.common.MinecraftForge.EVENT_BUS.addListener(
+        //?} elif forge {
+        /*net.minecraftforge.common.MinecraftForge.EVENT_BUS.addListener(
                 (net.minecraftforge.client.event.RenderLevelStageEvent event) -> {
                     if (event.getStage() == net.minecraftforge.client.event.RenderLevelStageEvent.Stage.AFTER_SKY) begin(event.getPoseStack().last().pose());
                     if (event.getStage() == net.minecraftforge.client.event.RenderLevelStageEvent.Stage.AFTER_BLOCK_ENTITIES) beforeTranslucent();
                     if (event.getStage() == net.minecraftforge.client.event.RenderLevelStageEvent.Stage.AFTER_TRANSLUCENT_BLOCKS) captureDepth();
                     if (event.getStage() == net.minecraftforge.client.event.RenderLevelStageEvent.Stage.AFTER_LEVEL) end();
                 });
-        ^///?}
         *///?}
+        //?}
     }
 
     /**
@@ -123,16 +123,16 @@ public final class WorldEffects {
         Minecraft minecraft = Minecraft.getInstance();
         if (WorldTargets.translucent() != null) return;
         //? if <1.21.11 {
-        /*int readTarget = org.lwjgl.opengl.GL11.glGetInteger(org.lwjgl.opengl.GL30.GL_READ_FRAMEBUFFER_BINDING);
+        int readTarget = org.lwjgl.opengl.GL11.glGetInteger(org.lwjgl.opengl.GL30.GL_READ_FRAMEBUFFER_BINDING);
         int drawTarget = org.lwjgl.opengl.GL11.glGetInteger(org.lwjgl.opengl.GL30.GL_DRAW_FRAMEBUFFER_BINDING);
-        *///?}
+        //?}
         try {
             Translucency.before(minecraft.getMainRenderTarget());
         } finally {
             //? if <1.21.11 {
-            /*com.mojang.blaze3d.platform.GlStateManager._glBindFramebuffer(org.lwjgl.opengl.GL30.GL_READ_FRAMEBUFFER, readTarget);
+            com.mojang.blaze3d.platform.GlStateManager._glBindFramebuffer(org.lwjgl.opengl.GL30.GL_READ_FRAMEBUFFER, readTarget);
             com.mojang.blaze3d.platform.GlStateManager._glBindFramebuffer(org.lwjgl.opengl.GL30.GL_DRAW_FRAMEBUFFER, drawTarget);
-            *///?}
+            //?}
         }
     }
 
@@ -156,17 +156,17 @@ public final class WorldEffects {
         Minecraft minecraft = Minecraft.getInstance();
         var source = minecraft.getMainRenderTarget();
         //? if <1.21.11 {
-        /*int readTarget = org.lwjgl.opengl.GL11.glGetInteger(org.lwjgl.opengl.GL30.GL_READ_FRAMEBUFFER_BINDING);
+        int readTarget = org.lwjgl.opengl.GL11.glGetInteger(org.lwjgl.opengl.GL30.GL_READ_FRAMEBUFFER_BINDING);
         int drawTarget = org.lwjgl.opengl.GL11.glGetInteger(org.lwjgl.opengl.GL30.GL_DRAW_FRAMEBUFFER_BINDING);
-        *///?}
+        //?}
         try {
             if (worldDepth == null || worldDepth.width != source.width || worldDepth.height != source.height) {
                 if (worldDepth != null) worldDepth.destroyBuffers();
                 //? if >=1.21.11 {
-                worldDepth = Passes.target("golem_world_effect_depth", source.width, source.height, true);
-                //?} else {
-                /*worldDepth = new com.mojang.blaze3d.pipeline.TextureTarget(source.width, source.height, true, false);
-                *///?}
+                /*worldDepth = Passes.target("golem_world_effect_depth", source.width, source.height, true);
+                *///?} else {
+                worldDepth = new com.mojang.blaze3d.pipeline.TextureTarget(source.width, source.height, true, false);
+                //?}
             }
             // Entity translucency has its own depth attachment in Fabulous. A terrain-only copy
             // loses the player/armor silhouettes; overwriting it with entity depth loses water.
@@ -177,22 +177,22 @@ public final class WorldEffects {
                     WorldTargets.itemEntity());
         } finally {
             //? if <1.21.11 {
-            /*com.mojang.blaze3d.platform.GlStateManager._glBindFramebuffer(org.lwjgl.opengl.GL30.GL_READ_FRAMEBUFFER, readTarget);
+            com.mojang.blaze3d.platform.GlStateManager._glBindFramebuffer(org.lwjgl.opengl.GL30.GL_READ_FRAMEBUFFER, readTarget);
             com.mojang.blaze3d.platform.GlStateManager._glBindFramebuffer(org.lwjgl.opengl.GL30.GL_DRAW_FRAMEBUFFER, drawTarget);
-            *///?}
+            //?}
         }
     }
 
     /** 26.1 entry, from the {@code renderLevel} head: the frame's view rotation is the camera state's. */
     public static void begin() {
         //? if >=26.1 {
-        begin(Minecraft.getInstance().gameRenderer.getGameRenderState().levelRenderState.cameraRenderState.viewRotationMatrix);
-        //?} elif >=1.21.11 {
+        /*begin(Minecraft.getInstance().gameRenderer.getGameRenderState().levelRenderState.cameraRenderState.viewRotationMatrix);
+        *///?} elif >=1.21.11 {
         /*begin(new Matrix4f().rotation(Minecraft.getInstance().gameRenderer.getMainCamera().rotation()
                 .conjugate(new org.joml.Quaternionf())));
         *///?} else {
-        /*begin(new Matrix4f());
-        *///?}
+        begin(new Matrix4f());
+        //?}
     }
 
     /**
@@ -288,15 +288,15 @@ public final class WorldEffects {
 
     private static Runnable captureDrawState() {
         //? if >=1.21.11 {
-        var projection = RenderSystem.getProjectionMatrixBuffer();
+        /*var projection = RenderSystem.getProjectionMatrixBuffer();
         var projectionType = RenderSystem.getProjectionType();
         var fog = RenderSystem.getShaderFog();
         return () -> {
             RenderSystem.setProjectionMatrix(projection, projectionType);
             RenderSystem.setShaderFog(fog);
         };
-        //?} else {
-        /*Matrix4f projection = new Matrix4f(RenderSystem.getProjectionMatrix());
+        *///?} else {
+        Matrix4f projection = new Matrix4f(RenderSystem.getProjectionMatrix());
         var sorting = RenderSystem.getVertexSorting();
         float fogStart = RenderSystem.getShaderFogStart();
         float fogEnd = RenderSystem.getShaderFogEnd();
@@ -311,7 +311,7 @@ public final class WorldEffects {
             RenderSystem.setShaderFogColor(fogColor[0], fogColor[1], fogColor[2], fogColor[3]);
             RenderSystem.setShaderColor(color[0], color[1], color[2], color[3]);
         };
-        *///?}
+        //?}
     }
 
     /**
@@ -370,8 +370,8 @@ public final class WorldEffects {
     private static void useDepth(RenderTarget main, RenderTarget depth) {
         main.copyDepthFrom(depth);
         //? if <1.21.11 {
-        /*main.bindWrite(false);
-        *///?}
+        main.bindWrite(false);
+        //?}
     }
 
     public static void clear() {
@@ -396,8 +396,8 @@ public final class WorldEffects {
             RenderTarget main = Minecraft.getInstance().getMainRenderTarget();
             main.copyDepthFrom(worldDepth);
             //? if <1.21.11 {
-            /*Minecraft.getInstance().getMainRenderTarget().bindWrite(false);
-            *///?}
+            Minecraft.getInstance().getMainRenderTarget().bindWrite(false);
+            //?}
             ENTRIES.sort(Comparator.comparingInt(Entry::order));
             restoreState = captureDrawState();
             // Before 26.1 a render type's NO_DEPTH_TEST shard does nothing: vanilla's DepthTestStateShard only
@@ -405,7 +405,7 @@ public final class WorldEffects {
             // test off. At the level-end event it is still on, so every see-through type was depth tested.
             // Start from that between-types default, and put the event's state back afterwards.
             //? if <1.21.11 {
-            /*boolean depthWasOn = org.lwjgl.opengl.GL11.glIsEnabled(org.lwjgl.opengl.GL11.GL_DEPTH_TEST);
+            boolean depthWasOn = org.lwjgl.opengl.GL11.glIsEnabled(org.lwjgl.opengl.GL11.GL_DEPTH_TEST);
             RenderSystem.disableDepthTest();
             Runnable drawState = restoreState;
             restoreState = () -> {
@@ -413,7 +413,7 @@ public final class WorldEffects {
                 if (depthWasOn) RenderSystem.enableDepthTest();
                 else RenderSystem.disableDepthTest();
             };
-            *///?}
+            //?}
             boolean captured = false;
             for (Entry entry : ENTRIES) {
                 if (!captured && entry.type() != null && HeatDistortionRenderType.isSceneSampling(entry.type())) {
@@ -425,8 +425,8 @@ public final class WorldEffects {
                 //? if >=1.21 {
                 RenderSystem.getModelViewStack().pushMatrix().set(entry.modelView());
                 //? if <1.21.11 {
-                /*RenderSystem.applyModelViewMatrix();
-                *///?}
+                RenderSystem.applyModelViewMatrix();
+                //?}
                 //?} else {
                 /*RenderSystem.getModelViewStack().pushPose();
                 RenderSystem.getModelViewStack().last().pose().set(entry.modelView());
@@ -444,8 +444,8 @@ public final class WorldEffects {
                     //? if >=1.21 {
                     RenderSystem.getModelViewStack().popMatrix();
                     //? if <1.21.11 {
-                    /*RenderSystem.applyModelViewMatrix();
-                    *///?}
+                    RenderSystem.applyModelViewMatrix();
+                    //?}
                     //?} else {
                     /*RenderSystem.getModelViewStack().popPose();
                     RenderSystem.applyModelViewMatrix();

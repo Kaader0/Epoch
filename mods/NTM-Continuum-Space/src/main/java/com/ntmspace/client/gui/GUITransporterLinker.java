@@ -12,11 +12,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Player;
 import org.jspecify.annotations.Nullable;
@@ -33,7 +33,7 @@ import org.jspecify.annotations.Nullable;
  */
 public final class GUITransporterLinker extends CompatScreen {
 
-    private static final Identifier TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/tool/gui_transport_linker.png");
+    private static final ResourceLocation TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/tool/gui_transport_linker.png");
 
     private final int xSize = 218;
     private final int ySize = 201;
@@ -86,7 +86,7 @@ public final class GUITransporterLinker extends CompatScreen {
     }
 
     @Override
-    protected void extractBackgroundCompat(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    protected void extractBackgroundCompat(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         if (dragging) mouseClickMove(mouseX, mouseY);
 
         int hideScroll = visibleTransporters.size() <= 5 ? 20 : 0;
@@ -122,7 +122,7 @@ public final class GUITransporterLinker extends CompatScreen {
     }
 
     @Override
-    protected void extractForegroundCompat(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    protected void extractForegroundCompat(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         int x = guiLeft + 10;
 
         if (isInAABB(mouseX, mouseY, x, guiTop + 13, 18, 18)) {

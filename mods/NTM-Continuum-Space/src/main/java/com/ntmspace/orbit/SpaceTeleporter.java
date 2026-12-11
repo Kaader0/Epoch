@@ -173,6 +173,6 @@ public final class SpaceTeleporter {
         var chunk = target.getChunk(ix >> 4, iz >> 4);
         if (!grounded) return y;
         int top = chunk.getHeight(Heightmap.Types.WORLD_SURFACE, ix, iz);
-        return top > target.getMinY() ? top + 5 : y;
+        return top > target.getMinBuildHeight() ? top + 5 : y;
     }
 }

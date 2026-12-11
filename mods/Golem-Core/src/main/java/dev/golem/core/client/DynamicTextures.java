@@ -9,10 +9,10 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.texture.DynamicTexture;
 
 //? if >=1.21.11 {
-import net.minecraft.resources.Identifier;
-//?} else {
-/*import net.minecraft.resources.ResourceLocation;
-*///?}
+/*import net.minecraft.resources.Identifier;
+*///?} else {
+import net.minecraft.resources.ResourceLocation;
+//?}
 
 /**
  * Textures made from pixels at run time - legacy {@code TextureManager.getDynamicTextureLocation(name, new
@@ -30,18 +30,18 @@ public final class DynamicTextures {
     /** Uploads {@code argb} ({@code width * height}) as {@code id}, replacing whatever was registered there. */
     public static void register(
             //? if >=1.21.11 {
-            Identifier id,
-            //?} else {
-            /*ResourceLocation id,
-            *///?}
+            /*Identifier id,
+            *///?} else {
+            ResourceLocation id,
+            //?}
             int width, int height, int[] argb) {
         NativeImage image = new NativeImage(width, height, false);
         write(image, width, height, argb);
         //? if >=1.21.11 {
-        DynamicTexture texture = new DynamicTexture(id::toString, image);
-        //?} else {
-        /*DynamicTexture texture = new DynamicTexture(image);
-        *///?}
+        /*DynamicTexture texture = new DynamicTexture(id::toString, image);
+        *///?} else {
+        DynamicTexture texture = new DynamicTexture(image);
+        //?}
         Minecraft.getInstance().getTextureManager().register(id, texture);
         UPDATED.put(id, texture);
     }
@@ -52,10 +52,10 @@ public final class DynamicTextures {
      */
     public static void update(
             //? if >=1.21.11 {
-            Identifier id,
-            //?} else {
-            /*ResourceLocation id,
-            *///?}
+            /*Identifier id,
+            *///?} else {
+            ResourceLocation id,
+            //?}
             int width, int height, int[] argb) {
         DynamicTexture texture = UPDATED.get(id);
         NativeImage image = texture == null ? null : texture.getPixels();
@@ -72,10 +72,10 @@ public final class DynamicTextures {
             for (int x = 0; x < width; x++) {
                 int pixel = argb[y * width + x];
                 //? if >=1.21.11 {
-                image.setPixel(x, y, pixel);
-                //?} else {
-                /*image.setPixelRGBA(x, y, (pixel & 0xFF00FF00) | ((pixel >> 16) & 0xFF) | ((pixel & 0xFF) << 16));
-                *///?}
+                /*image.setPixel(x, y, pixel);
+                *///?} else {
+                image.setPixelRGBA(x, y, (pixel & 0xFF00FF00) | ((pixel >> 16) & 0xFF) | ((pixel & 0xFF) << 16));
+                //?}
             }
         }
     }
@@ -92,11 +92,11 @@ public final class DynamicTextures {
             for (int y = 0; y < h; y++) {
                 for (int x = 0; x < w; x++) {
                     //? if >=1.21.11 {
-                    pixels[y * w + x] = image.getPixel(x, y);
-                    //?} else {
-                    /*int abgr = image.getPixelRGBA(x, y);
+                    /*pixels[y * w + x] = image.getPixel(x, y);
+                    *///?} else {
+                    int abgr = image.getPixelRGBA(x, y);
                     pixels[y * w + x] = (abgr & 0xFF00FF00) | ((abgr >> 16) & 0xFF) | ((abgr & 0xFF) << 16);
-                    *///?}
+                    //?}
                 }
             }
             size[0] = w;

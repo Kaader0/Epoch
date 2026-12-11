@@ -186,7 +186,7 @@ public class MachineRocketAssembly extends BlockMultiblockMachine implements ILo
 
     @Override
     protected InteractionResult useAtCore(BlockState state, Level level, BlockPos core, Player player, BlockHitResult hit) {
-        if (Orbit.inOrbit(level)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (Orbit.inOrbit(level)) return InteractionResult.PASS;
         return super.useAtCore(state, level, core, player, hit);
     }
 

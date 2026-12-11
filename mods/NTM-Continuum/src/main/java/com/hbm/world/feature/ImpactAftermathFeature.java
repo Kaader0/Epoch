@@ -206,7 +206,7 @@ public class ImpactAftermathFeature extends Feature<ImpactAftermathFeature.Confi
         for (int i = 0; i < sections.length; i++) {
             LevelChunkSection section = sections[i];
             if (section == null || section.hasOnlyAir()) continue;
-            int baseY = (chunk.getMinSectionY() + i) << 4;
+            int baseY = (chunk.getMinSection() + i) << 4;
             for (int y = 0; y < 16; y++) {
                 for (int z = 0; z < 16; z++) {
                     for (int x = 0; x < 16; x++) {

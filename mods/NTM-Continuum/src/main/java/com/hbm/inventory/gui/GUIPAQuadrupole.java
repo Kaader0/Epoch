@@ -6,16 +6,16 @@ import com.hbm.tileentity.machine.albion.TileEntityCooledBase;
 import com.hbm.tileentity.machine.albion.TileEntityPAQuadrupole;
 import dev.golem.core.Ids;
 import dev.golem.core.gui.GuiDraw;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 import org.jspecify.annotations.Nullable;
 
 /** Quadrupole panel: three lamps for power, coolant and coil, the three things a focus pass needs. */
 public class GUIPAQuadrupole extends GUIPABase<ContainerPAQuadrupole> {
 
-    private static final Identifier TEXTURE =
+    private static final ResourceLocation TEXTURE =
             Ids.of("hbm", "textures/gui/particleaccelerator/gui_quadrupole.png");
 
     public GUIPAQuadrupole(ContainerPAQuadrupole menu, Inventory playerInventory, Component title) {
@@ -23,7 +23,7 @@ public class GUIPAQuadrupole extends GUIPABase<ContainerPAQuadrupole> {
     }
 
     @Override
-    protected Identifier texture() {
+    protected ResourceLocation texture() {
         return TEXTURE;
     }
 
@@ -33,7 +33,7 @@ public class GUIPAQuadrupole extends GUIPABase<ContainerPAQuadrupole> {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         int x = leftPos;
         int y = topPos;
         GuiDraw.blit(graphics, TEXTURE, x, y, 0F, 0F, imageWidth, imageHeight, 256, 256);
@@ -62,13 +62,13 @@ public class GUIPAQuadrupole extends GUIPABase<ContainerPAQuadrupole> {
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         drawTitleAndInventory(graphics, -9, 6, 0xffffff);
         drawTemperature(graphics, 118, 22, 148, 12);
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         commonTooltip(graphics, mouseX, mouseY, 26, 18, 116, 36);
     }
 }

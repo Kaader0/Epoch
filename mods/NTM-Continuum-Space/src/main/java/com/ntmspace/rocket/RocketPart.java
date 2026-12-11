@@ -6,7 +6,7 @@ import com.hbm.items.weapon.ItemCustomMissilePart.PartType;
 import com.ntmspace.fluid.SpaceFluids;
 import dev.golem.core.Ids;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import org.jspecify.annotations.Nullable;
@@ -27,23 +27,23 @@ import org.jspecify.annotations.Nullable;
  */
 public record RocketPart(String id, PartType type, @Nullable String fuel, @Nullable String warhead, double topRadius,
                          double bottomRadius, int tankSize, int mass, int thrust, int isp, double height, double guiHeight,
-                         Identifier mesh, Identifier skin, @Nullable Identifier deployedMesh, @Nullable Identifier shroudMesh,
+                         ResourceLocation mesh, ResourceLocation skin, @Nullable ResourceLocation deployedMesh, @Nullable ResourceLocation shroudMesh,
                          @Nullable String renderer, boolean renderInventoryModel) {
 
     /** The registered item, or air before the registries are filled or for a part whose item does not exist. */
     public Item item() {
-        Item item = BuiltInRegistries.ITEM.getValue(Ids.parse(id));
+        Item item = BuiltInRegistries.ITEM.get(Ids.parse(id));
         return item == null ? Items.AIR : item;
     }
 
     /** 1.7 {@code getModel(deployed)}. */
-    public Identifier getModel(boolean deployed) {
+    public ResourceLocation getModel(boolean deployed) {
         if (deployed && deployedMesh != null) return deployedMesh;
         return mesh;
     }
 
     /** 1.7 {@code getShroud()}. */
-    public Identifier getShroud() {
+    public ResourceLocation getShroud() {
         if (shroudMesh != null) return shroudMesh;
         return mesh;
     }

@@ -162,7 +162,7 @@ public class TileEntityMachineExcavator extends TileEntityMachineBase
             te.speed *= (1 + speedLevel / 2D);
 
             // 1.7: yCoord - 4 with the world floor at 0; the floor is the level's minimum here.
-            int maxDepth = pos.getY() - 4 - level.getMinY();
+            int maxDepth = pos.getY() - 4 - level.getMinBuildHeight();
 
             if ((te.bedrockDrilling || te.targetDepth <= maxDepth) && te.tryDrill(1 + radiusLevel * 2)) {
                 te.targetDepth++;
@@ -277,7 +277,7 @@ public class TileEntityMachineExcavator extends TileEntityMachineBase
         int y = getY();
         int xCoord = worldPosition.getX(), zCoord = worldPosition.getZ();
 
-        if (targetDepth == 0 || y == level.getMinY()) {
+        if (targetDepth == 0 || y == level.getMinBuildHeight()) {
             radius = 1;
         }
 

@@ -13,7 +13,7 @@ import dev.golem.core.registry.RegistryObject;
 import io.netty.handler.codec.DecoderException;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionHand;
@@ -32,7 +32,7 @@ public final class SatelliteSettings {
 
     public record Edit(int containerId, String owner, float altitude, float inclination, float phaseOffset,
                        boolean blinking, float blinkPeriod, int red, int green, int blue) implements GolemPayload {
-        @Override public Identifier id() { return CODEC.id(); }
+        @Override public ResourceLocation id() { return CODEC.id(); }
     }
 
     public static final GolemCodec<Edit> CODEC = GolemCodec.of(Edit.class, Ids.of(NtmSpace.MOD_ID, "satellite_settings"),

@@ -6,9 +6,9 @@ import dev.golem.core.gui.CompatContainerScreen;
 import dev.golem.core.gui.GuiDraw;
 import com.hbm.inventory.container.ContainerPyroOven;
 import com.hbm.tileentity.machine.oil.TileEntityMachinePyroOven;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 /** Screen for the pyro oven, the 1.7.10 {@code GUIPyroOven} ({@code processing/gui_pyrooven.png}, 176×204 on 256×256).
@@ -16,7 +16,7 @@ import net.minecraft.world.entity.player.Inventory;
  * upgrade info panel at (108,76). */
 public class GUIPyroOven extends CompatContainerScreen<ContainerPyroOven> implements IUpgradeInfoProviderSource {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/processing/gui_pyrooven.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/processing/gui_pyrooven.png");
 
     public GUIPyroOven(ContainerPyroOven menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title, 176, 204);
@@ -24,13 +24,13 @@ public class GUIPyroOven extends CompatContainerScreen<ContainerPyroOven> implem
 
     /** 1.7: title centred 18 px left of the panel centre, inventory at (8, ySize-96+2), both 4210752. */
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         GuiDraw.text(graphics, this.font, this.title, this.imageWidth / 2 - this.font.width(this.title) / 2 - 18, 6, 4210752, false);
         GuiDraw.text(graphics, this.font, this.playerInventoryTitle, 8, this.imageHeight - 96 + 2, 4210752, false);
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, this.leftPos, this.topPos, 0.0F, 0.0F, this.imageWidth, this.imageHeight, 256, 256);
 
         TileEntityMachinePyroOven te = this.menu.getTile();
@@ -49,7 +49,7 @@ public class GUIPyroOven extends CompatContainerScreen<ContainerPyroOven> implem
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachinePyroOven te = this.menu.getTile();
         if (te == null) return;
         int gl = this.leftPos, gt = this.topPos;

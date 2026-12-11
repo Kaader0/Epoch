@@ -81,7 +81,7 @@ public final class OrbitEnvironment {
      * with gravity 1.6 times its station's switch (0 below 0.2), any other 0.
      */
     public static float gravity(LivingEntity entity) {
-        if (entity instanceof net.minecraft.world.entity.animal.fish.WaterAnimal) return STANDARD_GRAVITY;
+        if (entity instanceof net.minecraft.world.entity.animal.WaterAnimal) return STANDARD_GRAVITY;
         if (!HAS_GRAVITY.invoker().hasGravity(entity).orElse(false)) return 0;
         OrbitalStation station = entity.level().isClientSide() || entity.level().getServer() == null
                 ? OrbitalStation.clientStation

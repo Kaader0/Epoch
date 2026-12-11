@@ -30,11 +30,9 @@ stonecutter {
             version("$version-$it", version).buildscript = "build.$it.gradle.kts"
         }
 
-        match("26.1", "fabric", "neoforge")
-        match("1.21.1", "fabric", "neoforge")
-        match("1.20.1", "fabric", "forge")
+        match("1.21.1", "neoforge")
 
-        vcsVersion = "26.1-neoforge"
+        vcsVersion = "1.21.1-neoforge"
     }
 }
 
@@ -51,9 +49,7 @@ rootProject.name = "hbm"
 includeBuild("../Golem-Core") {
     dependencySubstitution {
         listOf(
-            "26.1-fabric", "26.1-neoforge",
-            "1.21.1-fabric", "1.21.1-neoforge",
-            "1.20.1-fabric", "1.20.1-forge",
+            "1.21.1-neoforge",
         ).forEach { node ->
             val (mc, loader) = node.split('-', limit = 2)
             substitute(module("dev.golem:golemcore-$loader-$mc")).using(project(":$node"))

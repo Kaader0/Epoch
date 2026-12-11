@@ -7,13 +7,13 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.phys.Vec3;
 
 //? if >=1.21.11 {
-import net.minecraft.client.renderer.rendertype.RenderType;
+/*import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.resources.Identifier;
-//?} else {
-/*import net.minecraft.client.renderer.RenderType;
+*///?} else {
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.resources.ResourceLocation;
-*///?}
+//?}
 
 /**
  * Compile-only proof that a renderer written once against the Golem shape resolves on every supported
@@ -71,30 +71,30 @@ public final class SpikeRenderer implements CompatBER<BlockEntity, SpikeRenderer
     // The real module will expose these as CompatRenderTypes / Ids.
     private static RenderType entityCutout(
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             texture) {
         //? if >=1.21.11 {
-        return CompatRenderTypes.entityCutoutNoCull(texture);
-        //?} else {
-        /*return RenderType.entityCutout(texture);
-        *///?}
+        /*return CompatRenderTypes.entityCutoutNoCull(texture);
+        *///?} else {
+        return RenderType.entityCutout(texture);
+        //?}
     }
 
     private static
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             id(String namespace, String path) {
         //? if >=1.21.11 {
-        return Ids.of(namespace, path);
-        //?} elif >=1.21 {
         /*return Ids.of(namespace, path);
-        *///?} else {
+        *///?} elif >=1.21 {
+        return Ids.of(namespace, path);
+        //?} else {
         /*return Ids.of(namespace, path);
         *///?}
     }

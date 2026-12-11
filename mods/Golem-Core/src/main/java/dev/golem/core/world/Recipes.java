@@ -29,12 +29,12 @@ public final class Recipes {
     public static boolean hasRecipe(Level level, String namespace, String path) {
         var id = Ids.of(namespace, path);
         //? if >=1.21.11 {
-        if (level.getServer() == null) return false;
+        /*if (level.getServer() == null) return false;
         return level.getServer().getRecipeManager().getRecipes().stream()
                 .anyMatch(recipe -> recipe.id().identifier().equals(id));
-        //?} else {
-        /*return level.getRecipeManager().byKey(id).isPresent();
-        *///?}
+        *///?} else {
+        return level.getRecipeManager().byKey(id).isPresent();
+        //?}
     }
 
     /**
@@ -44,19 +44,19 @@ public final class Recipes {
     public static List<Map.Entry<ItemStack, ItemStack>> smeltingPairs(Level level) {
         List<Map.Entry<ItemStack, ItemStack>> pairs = new ArrayList<>();
         //? if <1.21.11 {
-        /*for (var entry : level.getRecipeManager().getAllRecipesFor(RecipeType.SMELTING)) {
+        for (var entry : level.getRecipeManager().getAllRecipesFor(RecipeType.SMELTING)) {
             //? if >=1.21.1 {
             var recipe = entry.value();
             //?} else {
-            /^var recipe = entry;
-            ^///?}
+            /*var recipe = entry;
+            *///?}
             ItemStack result = recipe.getResultItem(level.registryAccess());
             if (result.isEmpty() || recipe.getIngredients().isEmpty()) continue;
             for (ItemStack input : recipe.getIngredients().get(0).getItems()) {
                 pairs.add(Map.entry(input.copyWithCount(1), result.copy()));
             }
         }
-        *///?}
+        //?}
         return pairs;
     }
 
@@ -70,17 +70,17 @@ public final class Recipes {
         if (input.isEmpty()) return Optional.empty();
 
         //? if >=1.21.11 {
-        if (!(level instanceof ServerLevel serverLevel)) return Optional.empty();
+        /*if (!(level instanceof ServerLevel serverLevel)) return Optional.empty();
         return serverLevel.recipeAccess().getRecipeFor(RecipeType.SMELTING, new SingleRecipeInput(input), level)
                 .map(holder -> assemble(holder.value(), new SingleRecipeInput(input), level))
                 .filter(result -> !result.isEmpty())
                 .map(ItemStack::copy);
-        //?} elif >=1.21.1 {
-        /*return level.getRecipeManager().getRecipeFor(RecipeType.SMELTING, new SingleRecipeInput(input), level)
+        *///?} elif >=1.21.1 {
+        return level.getRecipeManager().getRecipeFor(RecipeType.SMELTING, new SingleRecipeInput(input), level)
                 .map(holder -> holder.value().assemble(new SingleRecipeInput(input), level.registryAccess()))
                 .filter(result -> !result.isEmpty())
                 .map(ItemStack::copy);
-        *///?} else {
+        //?} else {
         /*return level.getRecipeManager().getRecipeFor(RecipeType.SMELTING, new SimpleContainer(input), level)
                 .map(recipe -> recipe.assemble(new SimpleContainer(input), level.registryAccess()))
                 .filter(result -> !result.isEmpty())
@@ -97,19 +97,19 @@ public final class Recipes {
         if (input.isEmpty()) return Optional.empty();
 
         //? if >=1.21.11 {
-        if (!(level instanceof ServerLevel serverLevel)) return Optional.empty();
+        /*if (!(level instanceof ServerLevel serverLevel)) return Optional.empty();
         CraftingInput craftingInput = CraftingInput.of(1, 1, List.of(input));
         return serverLevel.recipeAccess().getRecipeFor(RecipeType.CRAFTING, craftingInput, level)
                 .map(holder -> assemble(holder.value(), craftingInput, level))
                 .filter(result -> !result.isEmpty())
                 .map(ItemStack::copy);
-        //?} elif >=1.21.1 {
-        /*CraftingInput craftingInput = CraftingInput.of(1, 1, List.of(input));
+        *///?} elif >=1.21.1 {
+        CraftingInput craftingInput = CraftingInput.of(1, 1, List.of(input));
         return level.getRecipeManager().getRecipeFor(RecipeType.CRAFTING, craftingInput, level)
                 .map(holder -> holder.value().assemble(craftingInput, level.registryAccess()))
                 .filter(result -> !result.isEmpty())
                 .map(ItemStack::copy);
-        *///?} else {
+        //?} else {
         /*TransientCraftingContainer craftingInput = new TransientCraftingContainer(null, 1, 1,
                 NonNullList.of(ItemStack.EMPTY, input));
         return level.getRecipeManager().getRecipeFor(RecipeType.CRAFTING, craftingInput, level)
@@ -125,19 +125,19 @@ public final class Recipes {
         if (width <= 0 || height <= 0 || inputs.size() != width * height) return Optional.empty();
 
         //? if >=1.21.11 {
-        if (!(level instanceof ServerLevel serverLevel)) return Optional.empty();
+        /*if (!(level instanceof ServerLevel serverLevel)) return Optional.empty();
         CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
         return serverLevel.recipeAccess().getRecipeFor(RecipeType.CRAFTING, craftingInput, level)
                 .map(holder -> assemble(holder.value(), craftingInput, level))
                 .filter(result -> !result.isEmpty())
                 .map(ItemStack::copy);
-        //?} elif >=1.21.1 {
-        /*CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
+        *///?} elif >=1.21.1 {
+        CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
         return level.getRecipeManager().getRecipeFor(RecipeType.CRAFTING, craftingInput, level)
                 .map(holder -> holder.value().assemble(craftingInput, level.registryAccess()))
                 .filter(result -> !result.isEmpty())
                 .map(ItemStack::copy);
-        *///?} else {
+        //?} else {
         /*NonNullList<ItemStack> slots = NonNullList.withSize(width * height, ItemStack.EMPTY);
         for (int i = 0; i < inputs.size(); i++) slots.set(i, inputs.get(i));
         TransientCraftingContainer craftingInput = new TransientCraftingContainer(null, width, height, slots);
@@ -154,15 +154,15 @@ public final class Recipes {
         if (width <= 0 || height <= 0 || inputs.size() != width * height) return Optional.empty();
 
         //? if >=1.21.11 {
-        if (!(level instanceof ServerLevel serverLevel)) return Optional.empty();
+        /*if (!(level instanceof ServerLevel serverLevel)) return Optional.empty();
         CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
         return serverLevel.recipeAccess().getRecipeFor(RecipeType.CRAFTING, craftingInput, level)
                 .map(holder -> List.copyOf(holder.value().getRemainingItems(craftingInput)));
-        //?} elif >=1.21.1 {
-        /*CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
+        *///?} elif >=1.21.1 {
+        CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
         return level.getRecipeManager().getRecipeFor(RecipeType.CRAFTING, craftingInput, level)
                 .map(holder -> List.copyOf(holder.value().getRemainingItems(craftingInput)));
-        *///?} else {
+        //?} else {
         /*NonNullList<ItemStack> slots = NonNullList.withSize(width * height, ItemStack.EMPTY);
         for (int i = 0; i < inputs.size(); i++) slots.set(i, inputs.get(i));
         TransientCraftingContainer craftingInput = new TransientCraftingContainer(null, width, height, slots);
@@ -189,7 +189,7 @@ public final class Recipes {
         if (width <= 0 || height <= 0 || inputs.size() != width * height) return List.of();
         List<CraftingMatch> matches = new java.util.ArrayList<>();
         //? if >=1.21.11 {
-        if (!(level instanceof ServerLevel serverLevel)) return List.of();
+        /*if (!(level instanceof ServerLevel serverLevel)) return List.of();
         CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
         for (net.minecraft.world.item.crafting.RecipeHolder<?> holder : serverLevel.recipeAccess().getRecipes()) {
             if (holder.value().getType() != RecipeType.CRAFTING) continue;
@@ -198,8 +198,8 @@ public final class Recipes {
                     (net.minecraft.world.item.crafting.Recipe<CraftingInput>) holder.value();
             if (recipe.matches(craftingInput, level)) matches.add(new CraftingMatch(recipe, holder.id().identifier().toString()));
         }
-        //?} elif >=1.21.1 {
-        /*if (level.isClientSide()) return List.of();
+        *///?} elif >=1.21.1 {
+        if (level.isClientSide()) return List.of();
         CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
         for (net.minecraft.world.item.crafting.RecipeHolder<?> holder : level.getRecipeManager().getRecipes()) {
             if (holder.value().getType() != RecipeType.CRAFTING) continue;
@@ -208,7 +208,7 @@ public final class Recipes {
                     (net.minecraft.world.item.crafting.Recipe<CraftingInput>) holder.value();
             if (recipe.matches(craftingInput, level)) matches.add(new CraftingMatch(recipe, holder.id().toString()));
         }
-        *///?} else {
+        //?} else {
         /*if (level.isClientSide()) return List.of();
         NonNullList<ItemStack> slots = NonNullList.withSize(width * height, ItemStack.EMPTY);
         for (int i = 0; i < inputs.size(); i++) slots.set(i, inputs.get(i));
@@ -232,22 +232,22 @@ public final class Recipes {
                                                       List<ItemStack> inputs) {
         if (width <= 0 || height <= 0 || inputs.size() != width * height) return Optional.empty();
         //? if >=1.21.11 {
-        if (!(level instanceof ServerLevel)) return Optional.empty();
+        /*if (!(level instanceof ServerLevel)) return Optional.empty();
         CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
         @SuppressWarnings("unchecked")
         net.minecraft.world.item.crafting.Recipe<CraftingInput> recipe =
                 (net.minecraft.world.item.crafting.Recipe<CraftingInput>) match.recipe();
         if (!recipe.matches(craftingInput, level)) return Optional.empty();
         ItemStack result = assemble(recipe, craftingInput, level);
-        //?} elif >=1.21.1 {
-        /*if (level.isClientSide()) return Optional.empty();
+        *///?} elif >=1.21.1 {
+        if (level.isClientSide()) return Optional.empty();
         CraftingInput craftingInput = CraftingInput.of(width, height, inputs);
         @SuppressWarnings("unchecked")
         net.minecraft.world.item.crafting.Recipe<CraftingInput> recipe =
                 (net.minecraft.world.item.crafting.Recipe<CraftingInput>) match.recipe();
         if (!recipe.matches(craftingInput, level)) return Optional.empty();
         ItemStack result = recipe.assemble(craftingInput, level.registryAccess());
-        *///?} else {
+        //?} else {
         /*if (level.isClientSide()) return Optional.empty();
         NonNullList<ItemStack> slots = NonNullList.withSize(width * height, ItemStack.EMPTY);
         for (int i = 0; i < inputs.size(); i++) slots.set(i, inputs.get(i));
@@ -262,13 +262,13 @@ public final class Recipes {
     }
 
     //? if >=1.21.11 {
-    private static <I extends net.minecraft.world.item.crafting.RecipeInput> ItemStack assemble(
+    /*private static <I extends net.minecraft.world.item.crafting.RecipeInput> ItemStack assemble(
             net.minecraft.world.item.crafting.Recipe<I> recipe, I input, Level level) {
         //? if >=26.1 {
-        return recipe.assemble(input);
-        //?} else {
-        /*return recipe.assemble(input, level.registryAccess());
-        *///?}
+        /^return recipe.assemble(input);
+        ^///?} else {
+        return recipe.assemble(input, level.registryAccess());
+        //?}
     }
-    //?}
+    *///?}
 }

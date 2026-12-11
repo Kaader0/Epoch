@@ -19,7 +19,7 @@ import net.minecraft.client.model.geom.builders.LayerDefinition;
 import net.minecraft.client.model.geom.builders.MeshDefinition;
 import net.minecraft.client.renderer.entity.RenderLayerParent;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * hbm-space {@code ItemModHeavyBoots.armorRender}: worn boots draw the legs of 1.7's {@code ModelBiped(0.5F)}, unculled
@@ -27,7 +27,7 @@ import net.minecraft.resources.Identifier;
  */
 public class HeavyBootsRenderLayer extends CompatHumanoidLayer {
 
-    private static final Identifier TEXTURE =
+    private static final ResourceLocation TEXTURE =
             Ids.of(NtmSpace.MOD_ID, "textures/entity/equipment/humanoid_leggings/heavy_boots.png");
     private static final ModelPart RIGHT_LEG = bake(false);
     private static final ModelPart LEFT_LEG = bake(true);

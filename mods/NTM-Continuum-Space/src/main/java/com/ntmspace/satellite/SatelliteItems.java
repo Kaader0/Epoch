@@ -42,19 +42,19 @@ public final class SatelliteItems {
 
     public static InteractionResult use(ItemStack stack, SatelliteType type, Level level, Player player, InteractionHand hand) {
         if (player.isSpectator() || player.getItemInHand(hand) != stack || stack.isEmpty()
-                || XSatelliteRegistry.typeFor(stack) != type) return InteractionResult.TRY_WITH_EMPTY_HAND;
-        if (type == null || !SpaceSatellites.isSpace(type)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+                || XSatelliteRegistry.typeFor(stack) != type) return InteractionResult.PASS;
+        if (type == null || !SpaceSatellites.isSpace(type)) return InteractionResult.PASS;
 
         if (player.isShiftKeyDown()) {
             if (player instanceof ServerPlayer serverPlayer) SatelliteSettings.open(serverPlayer, hand);
             return InteractionResult.SUCCESS;
         }
 
-        if (!byHand(type) || !Orbit.inOrbit(level)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!byHand(type) || !Orbit.inOrbit(level)) return InteractionResult.PASS;
         if (level instanceof ServerLevel server) {
             var station = OrbitalStation.getStationFromPosition(server.getServer(), player.getBlockX(), player.getBlockZ());
             var target = server.getServer().getLevel(Orbit.levelOf(station.orbiting));
-            if (target == null) return InteractionResult.TRY_WITH_EMPTY_HAND;
+            if (target == null) return InteractionResult.PASS;
             Satellite.orbit(target, stack, ISatChip.getFreqS(stack), player.getX(), player.getY(), player.getZ());
             player.sendSystemMessage(Component.translatable("chat.ntmspace.satellite.launched"));
         }

@@ -4,7 +4,7 @@ import com.hbm.Constants;
 import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** S2C, on join: the server's {@code hbmMachines.json} values ({@code MachineDynConfig.values()}), for GUIs and renderers. */
 public record MachineConfigPayload(String json) implements GolemPayload {
@@ -17,7 +17,7 @@ public record MachineConfigPayload(String json) implements GolemPayload {
             buffer -> new MachineConfigPayload(buffer.readUtf(MAX_LENGTH)));
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

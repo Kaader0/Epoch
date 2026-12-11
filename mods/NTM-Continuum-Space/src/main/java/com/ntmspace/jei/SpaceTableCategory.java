@@ -15,7 +15,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 
@@ -120,7 +120,7 @@ public class SpaceTableCategory<T extends GenericRecipe> extends JEIUniversalHan
     }
 
     @Override
-    public void draw(T recipe, GuiGraphicsExtractor g, double mouseX, double mouseY) {
+    public void draw(T recipe, GuiGraphics g, double mouseX, double mouseY) {
         super.draw(recipe, g, mouseX, mouseY);
         if (!stats) return;
         // VacuumCircuitHandler.drawExtras

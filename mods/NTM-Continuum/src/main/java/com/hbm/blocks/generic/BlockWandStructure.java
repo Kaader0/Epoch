@@ -102,7 +102,7 @@ public class BlockWandStructure extends CompatBlock implements TickingBlock, ILo
     @Override
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player,
                                           InteractionHand hand, ItemStack held, BlockHitResult hit) {
-        if (!(level.getBlockEntity(pos) instanceof TileEntityWandStructure structure)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(level.getBlockEntity(pos) instanceof TileEntityWandStructure structure)) return InteractionResult.PASS;
 
         if (!player.isShiftKeyDown()) {
             Block block = ModStructureWandBlocks.getBlockFromStack(held);
@@ -128,7 +128,7 @@ public class BlockWandStructure extends CompatBlock implements TickingBlock, ILo
             return InteractionResult.SUCCESS;
         }
 
-        return InteractionResult.TRY_WITH_EMPTY_HAND;
+        return InteractionResult.PASS;
     }
 
     @Override

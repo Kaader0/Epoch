@@ -72,7 +72,7 @@ public class TileEntityPneumoStorageExporter extends TileEntityPneumaticMachineB
 
     private static ItemStack itemFromId(String id) {
         try {
-            Item item = BuiltInRegistries.ITEM.getValue(Ids.parse(id));
+            Item item = BuiltInRegistries.ITEM.get(Ids.parse(id));
             return item == null || item == Items.AIR ? ItemStack.EMPTY : new ItemStack(item);
         } catch (Exception e) {
             return ItemStack.EMPTY;

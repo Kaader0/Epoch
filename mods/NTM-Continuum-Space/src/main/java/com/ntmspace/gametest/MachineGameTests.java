@@ -231,7 +231,7 @@ public final class MachineGameTests {
     }
 
     private static net.minecraft.world.item.ItemStack stack(String id, int count) {
-        net.minecraft.world.item.Item item = net.minecraft.core.registries.BuiltInRegistries.ITEM.getValue(dev.golem.core.Ids.parse(id));
+        net.minecraft.world.item.Item item = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(dev.golem.core.Ids.parse(id));
         if (item == null || item == net.minecraft.world.item.Items.AIR) throw new IllegalStateException("no item " + id);
         return new net.minecraft.world.item.ItemStack(item, count);
     }

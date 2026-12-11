@@ -4,7 +4,7 @@ import dev.golem.core.data.CompatSquid;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.entity.AgeableMob;
 import net.minecraft.world.entity.EntityDimensions;
-import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.MobSpawnType;
 import dev.golem.core.data.DataIn;
 import dev.golem.core.data.DataOut;
 import dev.golem.core.data.SynchedData;
@@ -79,7 +79,7 @@ public class EntityDepthSquid extends CompatSquid implements IEntityEnumMulti {
     /** 1.7's squid had no age; hand 26.1's squid a group that never makes a baby (as HBM's plastic bag does). */
     @Override
     public @Nullable SpawnGroupData finalizeSpawn(ServerLevelAccessor level, DifficultyInstance difficulty,
-                                                  EntitySpawnReason reason, @Nullable SpawnGroupData data) {
+                                                  MobSpawnType reason, @Nullable SpawnGroupData data) {
         return super.finalizeSpawn(level, difficulty, reason, data != null ? data : new AgeableMob.AgeableMobGroupData(false));
     }
 
@@ -92,7 +92,7 @@ public class EntityDepthSquid extends CompatSquid implements IEntityEnumMulti {
 
     /** 1.7 {@code EntitySquid.getCanSpawnHere}: between y 45 and 63, exclusive. */
     @Override
-    public boolean checkSpawnRules(LevelAccessor level, EntitySpawnReason reason) {
+    public boolean checkSpawnRules(LevelAccessor level, MobSpawnType reason) {
         return getY() > 45.0D && getY() < 63.0D;
     }
 

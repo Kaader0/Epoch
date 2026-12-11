@@ -7,7 +7,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 
@@ -16,7 +16,7 @@ import net.minecraft.world.item.ItemStack;
  * renderModTable = renderOther(INVENTORY): the one Gun + Lever at the origin, for either configuration.
  */
 public final class MareslegAkimboWeaponRenderer extends WeaponRenderer {
-    private static final Identifier MODEL_ID=Ids.of("hbm","models/weapons/maresleg.obj");
+    private static final ResourceLocation MODEL_ID=Ids.of("hbm","models/weapons/maresleg.obj");
     private static final Surface BODY=Surface.cutout("hbm:textures/models/weapons/maresleg.png");
     private WavefrontObj model;
     private WavefrontObj model(){if(model==null)model=WavefrontObj.load(MODEL_ID);return model;}

@@ -5,8 +5,8 @@ package com.hbm.platform.neoforge;
 import com.hbm.client.HbmClientRegistrations;
 import com.hbm.packet.HbmPackets;
 //? if >=26.1 {
-import com.hbm.client.render.MachineItemModelRenderer;
-//?}
+/*import com.hbm.client.render.MachineItemModelRenderer;
+*///?}
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.world.entity.Entity;
@@ -19,9 +19,9 @@ import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
 import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
 import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 //? if >=26.1 {
-import net.neoforged.neoforge.client.event.RegisterSpecialModelRendererEvent;
-//?}
-import net.minecraft.resources.Identifier;
+/*import net.neoforged.neoforge.client.event.RegisterSpecialModelRendererEvent;
+*///?}
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * Client-only NeoForge setup. Isolated in its own class so it is never loaded on a dedicated server
@@ -75,7 +75,7 @@ public final class NeoForgeClientInit {
         // it the equivalent hook is a BEWLR hung off the item's client extensions, fed by the same item
         // definitions parsed on resource reload.
         //? if >=26.1 {
-        modBus.addListener((RegisterSpecialModelRendererEvent event) ->
+        /*modBus.addListener((RegisterSpecialModelRendererEvent event) ->
                 event.register(MachineItemModelRenderer.ID, MachineItemModelRenderer.Unbaked.MAP_CODEC));
         modBus.addListener((RegisterSpecialModelRendererEvent event) ->
                 event.register(com.hbm.client.jetpack.JetpackGliderItemModelRenderer.ID,
@@ -100,8 +100,8 @@ public final class NeoForgeClientInit {
         modBus.addListener((net.neoforged.neoforge.client.event.RegisterItemModelsEvent event) ->
                 event.register(com.hbm.client.jetpack.JetpackGliderItemModelRenderer.ID,
                         com.hbm.client.jetpack.JetpackGliderItemModelRenderer.Unbaked.MAP_CODEC));
-        //?} else {
-        /*modBus.addListener((net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent event) ->
+        *///?} else {
+        modBus.addListener((net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent event) ->
                 event.registerReloadListener(
                         (net.minecraft.server.packs.resources.ResourceManagerReloadListener)
                                 com.hbm.client.render.MachineItemModels::reload));
@@ -140,7 +140,7 @@ public final class NeoForgeClientInit {
                             .forEach(e -> event.registerItem(extension, e.getValue())));
             com.hbm.client.render.MachineItemNamespaces.bind(null);
         });
-        *///?}
+        //?}
     }
 }
 //?}

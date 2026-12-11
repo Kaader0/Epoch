@@ -48,6 +48,6 @@ public final class Gh243GameTests {
     }
 
     private static ItemStack stack(String path) {
-        return new ItemStack(BuiltInRegistries.ITEM.getValue(Ids.of(Constants.MOD_ID, path)));
+        return new ItemStack(BuiltInRegistries.ITEM.get(Ids.of(Constants.MOD_ID, path)));
     }
 }

@@ -10,8 +10,8 @@ import java.util.List;
 //?}
 
 //? if >=1.20.5 && <1.21.11 {
-/*import net.minecraft.world.item.component.DyedItemColor;
-*///?}
+import net.minecraft.world.item.component.DyedItemColor;
+//?}
 
 /**
  * The {@code custom_model_data} component, which changed shape completely between versions.
@@ -36,11 +36,11 @@ public final class ModelData {
     /** Tags a stack with a tint colour used by its model. */
     public static void setColor(ItemStack stack, int color) {
         //? if >=1.21.11 {
-        stack.set(DataComponents.CUSTOM_MODEL_DATA,
+        /*stack.set(DataComponents.CUSTOM_MODEL_DATA,
                 new CustomModelData(List.of(), List.of(), List.of(), List.of(color)));
-        //?} elif >=1.20.5 {
-        /*stack.set(DataComponents.DYED_COLOR, new DyedItemColor(color, false));
-        *///?} else {
+        *///?} elif >=1.20.5 {
+        stack.set(DataComponents.DYED_COLOR, new DyedItemColor(color, false));
+        //?} else {
         /*stack.getOrCreateTag().putInt(LEGACY_COLOR, color);
         *///?}
     }
@@ -55,15 +55,15 @@ public final class ModelData {
      */
     public static void setColors(ItemStack stack, int... colors) {
         //? if >=1.21.11 {
-        List<Integer> list = new java.util.ArrayList<>(colors.length);
+        /*List<Integer> list = new java.util.ArrayList<>(colors.length);
         for (int color : colors) list.add(color);
         stack.set(DataComponents.CUSTOM_MODEL_DATA,
                 new CustomModelData(List.of(), List.of(), List.of(), list));
-        //?} elif >=1.20.5 {
-        /*if (colors.length > 0) stack.set(DataComponents.DYED_COLOR, new DyedItemColor(colors[0], false));
+        *///?} elif >=1.20.5 {
+        if (colors.length > 0) stack.set(DataComponents.DYED_COLOR, new DyedItemColor(colors[0], false));
         net.minecraft.world.item.component.CustomData.update(DataComponents.CUSTOM_DATA, stack,
                 tag -> tag.putIntArray(LEGACY_COLORS, colors));
-        *///?} else {
+        //?} else {
         /*if (colors.length > 0) stack.getOrCreateTag().putInt(LEGACY_COLOR, colors[0]);
         stack.getOrCreateTag().putIntArray(LEGACY_COLORS, colors);
         *///?}
@@ -72,15 +72,15 @@ public final class ModelData {
     /** The colour at {@code index} set by {@link #setColors} (or {@link #setColor} for index 0), or the default. */
     public static int color(ItemStack stack, int index, int defaultColor) {
         //? if >=1.21.11 {
-        CustomModelData data = stack.get(DataComponents.CUSTOM_MODEL_DATA);
+        /*CustomModelData data = stack.get(DataComponents.CUSTOM_MODEL_DATA);
         return data == null || data.colors().size() <= index ? defaultColor : data.colors().get(index);
-        //?} elif >=1.20.5 {
-        /*if (index == 0) return color(stack, defaultColor);
+        *///?} elif >=1.20.5 {
+        if (index == 0) return color(stack, defaultColor);
         net.minecraft.world.item.component.CustomData custom = stack.get(DataComponents.CUSTOM_DATA);
         if (custom == null) return defaultColor;
         int[] colors = custom.copyTag().getIntArray(LEGACY_COLORS);
         return colors.length > index ? colors[index] : defaultColor;
-        *///?} else {
+        //?} else {
         /*if (index == 0) return color(stack, defaultColor);
         if (!stack.hasTag()) return defaultColor;
         int[] colors = stack.getTag().getIntArray(LEGACY_COLORS);
@@ -91,10 +91,10 @@ public final class ModelData {
     /** Removes the tint and model data created by {@link #setColor}. */
     public static void removeColor(ItemStack stack) {
         //? if >=1.21.11 {
-        stack.remove(DataComponents.CUSTOM_MODEL_DATA);
-        //?} elif >=1.20.5 {
-        /*stack.remove(DataComponents.DYED_COLOR);
-        *///?} else {
+        /*stack.remove(DataComponents.CUSTOM_MODEL_DATA);
+        *///?} elif >=1.20.5 {
+        stack.remove(DataComponents.DYED_COLOR);
+        //?} else {
         /*stack.removeTagKey(LEGACY_COLOR);
         *///?}
     }
@@ -102,14 +102,14 @@ public final class ModelData {
     /** Tags a stack with a tint colour plus a boolean flag (used for the molten-scrap model). */
     public static void setColorAndFlag(ItemStack stack, int color, boolean flag) {
         //? if >=1.21.11 {
-        stack.set(DataComponents.CUSTOM_MODEL_DATA,
+        /*stack.set(DataComponents.CUSTOM_MODEL_DATA,
                 new CustomModelData(List.of(), List.of(flag), List.of(), List.of(color)));
-        //?} elif >=1.20.5 {
-        /*// The flag keeps the integer index, which the model's overrides predicate selects on; the
+        *///?} elif >=1.20.5 {
+        // The flag keeps the integer index, which the model's overrides predicate selects on; the
         // colour goes to its own component so neither has to give way to the other.
         stack.set(DataComponents.CUSTOM_MODEL_DATA, new CustomModelData(flag ? 1 : 0));
         stack.set(DataComponents.DYED_COLOR, new DyedItemColor(color, false));
-        *///?} else {
+        //?} else {
         /*stack.getOrCreateTag().putInt("CustomModelData", flag ? 1 : 0);
         stack.getOrCreateTag().putInt(LEGACY_COLOR, color);
         *///?}
@@ -118,13 +118,13 @@ public final class ModelData {
     /** Reads back the boolean flag set by {@link #setColorAndFlag}. */
     public static boolean flag(ItemStack stack) {
         //? if >=1.21.11 {
-        CustomModelData data = stack.get(DataComponents.CUSTOM_MODEL_DATA);
+        /*CustomModelData data = stack.get(DataComponents.CUSTOM_MODEL_DATA);
         if (data == null) return false;
         return !data.flags().isEmpty() && Boolean.TRUE.equals(data.flags().get(0));
-        //?} elif >=1.20.5 {
-        /*CustomModelData data = stack.get(DataComponents.CUSTOM_MODEL_DATA);
+        *///?} elif >=1.20.5 {
+        CustomModelData data = stack.get(DataComponents.CUSTOM_MODEL_DATA);
         return data != null && data.value() == 1;
-        *///?} else {
+        //?} else {
         /*return stack.hasTag() && stack.getTag().getInt("CustomModelData") == 1;
         *///?}
     }
@@ -135,12 +135,12 @@ public final class ModelData {
      */
     public static int color(ItemStack stack, int defaultColor) {
         //? if >=1.21.11 {
-        CustomModelData data = stack.get(DataComponents.CUSTOM_MODEL_DATA);
+        /*CustomModelData data = stack.get(DataComponents.CUSTOM_MODEL_DATA);
         return data == null || data.colors().isEmpty() ? defaultColor : data.colors().get(0);
-        //?} elif >=1.20.5 {
-        /*DyedItemColor dyed = stack.get(DataComponents.DYED_COLOR);
+        *///?} elif >=1.20.5 {
+        DyedItemColor dyed = stack.get(DataComponents.DYED_COLOR);
         return dyed == null ? defaultColor : dyed.rgb();
-        *///?} else {
+        //?} else {
         /*return stack.hasTag() && stack.getTag().contains(LEGACY_COLOR, 3)
                 ? stack.getTag().getInt(LEGACY_COLOR) : defaultColor;
         *///?}

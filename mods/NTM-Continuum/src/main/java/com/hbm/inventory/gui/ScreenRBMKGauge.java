@@ -2,7 +2,7 @@ package com.hbm.inventory.gui;
 
 import com.hbm.tileentity.machine.rbmk.BlockEntityRBMKGauge;
 import dev.golem.core.gui.MouseInput;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.nbt.CompoundTag;
 
@@ -29,7 +29,7 @@ public final class ScreenRBMKGauge extends RBMKPanelScreen {
         }
     }
 
-    @Override protected void extractBackgroundCompat(GuiGraphicsExtractor g, int mouseX, int mouseY, float partial) {
+    @Override protected void extractBackgroundCompat(GuiGraphics g, int mouseX, int mouseY, float partial) {
         blit(g, 0, 0, 0, 0, xSize, ySize);
         for (int i = 0; i < GAUGES; i++) {
             if (active[i]) blit(g, 111, i * 36 + 54, 18, 204, 16, 16);

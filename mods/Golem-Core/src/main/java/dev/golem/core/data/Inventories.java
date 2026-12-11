@@ -33,11 +33,11 @@ public final class Inventories {
             return;
         }
         //? if >=1.21.11 {
-        ContainerHelper.saveAllItems(unwrap(out), stacks, alsoWhenEmpty);
-        //?} elif >=1.20.5 {
-        /*TagDataOut tagOut = (TagDataOut) out;
+        /*ContainerHelper.saveAllItems(unwrap(out), stacks, alsoWhenEmpty);
+        *///?} elif >=1.20.5 {
+        TagDataOut tagOut = (TagDataOut) out;
         ContainerHelper.saveAllItems(tagOut.tag(), stacks, alsoWhenEmpty, tagOut.registries());
-        *///?} else {
+        //?} else {
         /*ContainerHelper.saveAllItems(((TagDataOut) out).tag(), stacks, alsoWhenEmpty);
         *///?}
     }
@@ -49,11 +49,11 @@ public final class Inventories {
             return;
         }
         //? if >=1.21.11 {
-        ContainerHelper.loadAllItems(unwrap(in), stacks);
-        //?} elif >=1.20.5 {
-        /*TagDataIn tagIn = (TagDataIn) in;
+        /*ContainerHelper.loadAllItems(unwrap(in), stacks);
+        *///?} elif >=1.20.5 {
+        TagDataIn tagIn = (TagDataIn) in;
         ContainerHelper.loadAllItems(tagIn.tag(), stacks, tagIn.registries());
-        *///?} else {
+        //?} else {
         /*ContainerHelper.loadAllItems(((TagDataIn) in).tag(), stacks);
         *///?}
     }
@@ -61,10 +61,10 @@ public final class Inventories {
     /** Returns the live 36-slot main inventory, excluding equipment and offhand slots. */
     public static NonNullList<ItemStack> main(Inventory inventory) {
         //? if >=1.21.11 {
-        return inventory.getNonEquipmentItems();
-        //?} else {
-        /*return inventory.items;
-        *///?}
+        /*return inventory.getNonEquipmentItems();
+        *///?} else {
+        return inventory.items;
+        //?}
     }
 
     /**
@@ -95,12 +95,12 @@ public final class Inventories {
     public record PlayerSnapshot(List<ItemStack> slots, int selectedSlot) {}
 
     //? if >=1.21.11 {
-    private static net.minecraft.world.level.storage.ValueOutput unwrap(DataOut out) {
+    /*private static net.minecraft.world.level.storage.ValueOutput unwrap(DataOut out) {
         return ((ValueDataOut) out).delegate();
     }
 
     private static net.minecraft.world.level.storage.ValueInput unwrap(DataIn in) {
         return ((ValueDataIn) in).delegate();
     }
-    //?}
+    *///?}
 }

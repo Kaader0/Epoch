@@ -199,7 +199,7 @@ public final class EntityData<T> {
     // CompoundTag bridge for the backends that store a plain compound (Fabric, Forge)
 
     //? if >=1.21.11 {
-    public static DataIn dataIn(CompoundTag tag, HolderLookup.Provider registries) {
+    /*public static DataIn dataIn(CompoundTag tag, HolderLookup.Provider registries) {
         return new ValueDataIn(net.minecraft.world.level.storage.TagValueInput.create(
                 net.minecraft.util.ProblemReporter.DISCARDING, registries, tag));
     }
@@ -213,8 +213,8 @@ public final class EntityData<T> {
         writer.save(value, new ValueDataOut(output));
         return output.buildResult();
     }
-    //?} else {
-    /*public static DataIn dataIn(CompoundTag tag, HolderLookup.Provider registries) {
+    *///?} else {
+    public static DataIn dataIn(CompoundTag tag, HolderLookup.Provider registries) {
         return new TagDataIn(tag, registries);
     }
 
@@ -223,12 +223,12 @@ public final class EntityData<T> {
         writer.save(value, new TagDataOut(tag, registries));
         return tag;
     }
-    *///?}
+    //?}
 
     // NeoForge
 
     //? if neoforge && >=1.21.11 {
-    private net.neoforged.neoforge.attachment.IAttachmentSerializer<T> serializer() {
+    /*private net.neoforged.neoforge.attachment.IAttachmentSerializer<T> serializer() {
         return new net.neoforged.neoforge.attachment.IAttachmentSerializer<>() {
             @Override
             public T read(net.neoforged.neoforge.attachment.IAttachmentHolder target,
@@ -245,8 +245,8 @@ public final class EntityData<T> {
             }
         };
     }
-    //?} elif neoforge {
-    /*private net.neoforged.neoforge.attachment.IAttachmentSerializer<CompoundTag, T> serializer() {
+    *///?} elif neoforge {
+    private net.neoforged.neoforge.attachment.IAttachmentSerializer<CompoundTag, T> serializer() {
         return new net.neoforged.neoforge.attachment.IAttachmentSerializer<>() {
             @Override
             public T read(net.neoforged.neoforge.attachment.IAttachmentHolder target, CompoundTag tag,
@@ -262,7 +262,7 @@ public final class EntityData<T> {
             }
         };
     }
-    *///?}
+    //?}
 
     // Fabric
 

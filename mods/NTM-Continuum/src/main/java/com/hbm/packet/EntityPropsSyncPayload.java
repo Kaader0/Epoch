@@ -4,7 +4,7 @@ import com.hbm.Constants;
 import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * S2C payload syncing the local player's {@link com.hbm.entity.EntityHbmProps}: the 26.1 replacement
@@ -21,7 +21,7 @@ public record EntityPropsSyncPayload(byte[] data) implements GolemPayload {
             buffer -> new EntityPropsSyncPayload(buffer.readByteArray()));
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

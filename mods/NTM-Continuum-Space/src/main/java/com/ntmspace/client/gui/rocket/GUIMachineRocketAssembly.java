@@ -12,9 +12,9 @@ import dev.golem.core.gui.GuiDraw;
 import dev.golem.core.gui.MouseInput;
 import java.util.List;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 /**
@@ -27,7 +27,7 @@ import net.minecraft.world.entity.player.Inventory;
  */
 public class GUIMachineRocketAssembly extends CompatContainerScreen<ContainerMachineRocketAssembly> {
 
-    private static final Identifier TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_rocket_assembly.png");
+    private static final ResourceLocation TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_rocket_assembly.png");
 
     private final RocketPreview preview = new RocketPreview();
 
@@ -56,7 +56,7 @@ public class GUIMachineRocketAssembly extends CompatContainerScreen<ContainerMac
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 256, 256);
         TileEntityMachineRocketAssembly machine = menu.getAssembly();
         RocketStruct rocket = rocket();
@@ -103,7 +103,7 @@ public class GUIMachineRocketAssembly extends CompatContainerScreen<ContainerMac
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachineRocketAssembly machine = menu.getAssembly();
 
         if (checkClick(mouseX, mouseY, 17, 34, 18, 8)) {

@@ -9,12 +9,12 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 public interface HarnessMouseHandlerAccessor {
 
     //? if >=1.21.11 {
-    @Invoker("onButton")
+    /*@Invoker("onButton")
     void golem$onButton(long window, net.minecraft.client.input.MouseButtonInfo button, int action);
-    //?} else {
-    /*@Invoker("onPress")
+    *///?} else {
+    @Invoker("onPress")
     void golem$onPress(long window, int button, int action, int modifiers);
-    *///?}
+    //?}
 
     //? if >=26.3 {
     /*@Invoker("onMove")

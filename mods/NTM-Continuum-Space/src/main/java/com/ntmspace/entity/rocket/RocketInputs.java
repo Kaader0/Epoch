@@ -5,7 +5,7 @@ import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemNetwork;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * The pilot's jump key (1.7 {@code rider.isJumping}, which the server read from the vehicle input packet). The input
@@ -18,7 +18,7 @@ public final class RocketInputs {
 
     public record Jump() implements GolemPayload {
         @Override
-        public Identifier id() {
+        public ResourceLocation id() {
             return CODEC.id();
         }
     }

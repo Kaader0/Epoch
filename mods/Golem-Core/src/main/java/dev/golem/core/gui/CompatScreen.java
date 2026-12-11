@@ -10,13 +10,13 @@ import net.minecraft.client.gui.components.events.GuiEventListener;
 import net.minecraft.network.chat.Component;
 
 //? if >=1.21.11 {
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+/*import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.input.CharacterEvent;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
-//?} else {
-/*import net.minecraft.client.gui.GuiGraphicsExtractor;
-*///?}
+*///?} else {
+import net.minecraft.client.gui.GuiGraphics;
+//?}
 
 /**
  * A plain screen with the render and input hook names used by current Minecraft.
@@ -40,18 +40,18 @@ public abstract class CompatScreen extends Screen {
 
     protected void extractBackgroundCompat(
             //? if >=1.21.11 {
-            GuiGraphicsExtractor graphics,
-            //?} else {
-            /*GuiGraphicsExtractor graphics,
-            *///?}
+            /*GuiGraphics graphics,
+            *///?} else {
+            GuiGraphics graphics,
+            //?}
             int mouseX, int mouseY, float partialTick) {}
 
     protected void extractForegroundCompat(
             //? if >=1.21.11 {
-            GuiGraphicsExtractor graphics,
-            //?} else {
-            /*GuiGraphicsExtractor graphics,
-            *///?}
+            /*GuiGraphics graphics,
+            *///?} else {
+            GuiGraphics graphics,
+            //?}
             int mouseX, int mouseY, float partialTick) {}
 
     protected boolean mouseClickedCompat(MouseInput event, boolean doubleClick) { return false; }
@@ -78,19 +78,19 @@ public abstract class CompatScreen extends Screen {
     }
 
     //? if >=1.21.11 {
-    //? if >=26.1 {
-    @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    /*//? if >=26.1 {
+    /^@Override
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         if (this.menuBackground()) super.extractBackground(graphics, mouseX, mouseY, partialTick);
         this.extractBackgroundCompat(graphics, mouseX, mouseY, partialTick);
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         super.extractRenderState(graphics, mouseX, mouseY, partialTick);
         this.extractForegroundCompat(graphics, mouseX, mouseY, partialTick);
     }
-    //?}
+    ^///?}
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
@@ -140,8 +140,8 @@ public abstract class CompatScreen extends Screen {
         return this.mouseScrolledCompat(mouseX, mouseY, scrollX, scrollY)
                 || super.mouseScrolled(mouseX, mouseY, scrollX, scrollY);
     }
-    //?} else {
-    /*/^ The 1.21.11 MouseHandler rule: the same button, on the same screen, under 250 ms after the last handled click. ^/
+    *///?} else {
+    /* The 1.21.11 MouseHandler rule: the same button, on the same screen, under 250 ms after the last handled click. */
     private long lastClickMillis = Long.MIN_VALUE;
     private int lastClickButton = -1;
 
@@ -197,7 +197,7 @@ public abstract class CompatScreen extends Screen {
         this.updateFocusedEditBox();
         return handled;
     }
-    *///?}
+    //?}
 
     /**
      * The background goes in {@code renderBackground}, not ahead of {@code render}.
@@ -209,20 +209,20 @@ public abstract class CompatScreen extends Screen {
      * for the same reason. 1.20.1 has neither the blur nor the call, so it keeps the plain order.
      */
     //? if >=1.21 && <26.1 {
-    /*@Override
-    public void renderBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    @Override
+    public void renderBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         if (this.menuBackground()) super.renderBackground(graphics, mouseX, mouseY, partialTick);
         this.extractBackgroundCompat(graphics, mouseX, mouseY, partialTick);
     }
 
     @Override
-    public void render(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void render(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         super.render(graphics, mouseX, mouseY, partialTick);
         this.extractForegroundCompat(graphics, mouseX, mouseY, partialTick);
     }
-    *///?} elif <1.21 {
+    //?} elif <1.21 {
     /*@Override
-    public void render(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void render(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         this.extractBackgroundCompat(graphics, mouseX, mouseY, partialTick);
         super.render(graphics, mouseX, mouseY, partialTick);
         this.extractForegroundCompat(graphics, mouseX, mouseY, partialTick);
@@ -230,12 +230,12 @@ public abstract class CompatScreen extends Screen {
     *///?}
 
     //? if >=1.21 && <1.21.11 {
-    /*@Override
+    @Override
     public boolean mouseScrolled(double mouseX, double mouseY, double scrollX, double scrollY) {
         return this.mouseScrolledCompat(mouseX, mouseY, scrollX, scrollY)
                 || super.mouseScrolled(mouseX, mouseY, scrollX, scrollY);
     }
-    *///?} elif <1.21 {
+    //?} elif <1.21 {
     /*@Override
     public boolean mouseScrolled(double mouseX, double mouseY, double scrollDelta) {
         return this.mouseScrolledCompat(mouseX, mouseY, 0.0D, scrollDelta)

@@ -18,7 +18,7 @@ import com.hbm.config.RadiationConfig;
 import com.hbm.entity.EntityHbmProps;
 import com.hbm.entity.EntityHbmProps.ContaminationEffect;
 import com.hbm.lib.ModDamageSources;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.damagesource.DamageSource;
@@ -35,8 +35,8 @@ import net.minecraft.world.level.block.Blocks;
  */
 public class HbmLivingProps {
 
-    /** Identifier-keyed replacement for the old digamma AttributeModifier UUID. */
-    public static final Identifier DIGAMMA_ID = Ids.of(Constants.MOD_ID, "digamma");
+    /** ResourceLocation-keyed replacement for the old digamma AttributeModifier UUID. */
+    public static final ResourceLocation DIGAMMA_ID = Ids.of(Constants.MOD_ID, "digamma");
     public static final int maxAsbestos = 60 * 60 * 20;
     public static final int maxBlacklung = EntityHbmProps.MAX_BLACKLUNG;
 

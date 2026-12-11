@@ -5,7 +5,7 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * 1.7 {@code ModelBackTesla}: a {@code ModelArmorBase} whose body is the whole {@code mod_tesla} OBJ,
@@ -13,7 +13,7 @@ import net.minecraft.resources.Identifier;
  */
 public class BackTeslaRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/mod_tesla.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/mod_tesla.obj");
     private static final Surface SKIN = Surface.cutout("hbm:textures/models/armor/mod_tesla.png");
 
     @Override

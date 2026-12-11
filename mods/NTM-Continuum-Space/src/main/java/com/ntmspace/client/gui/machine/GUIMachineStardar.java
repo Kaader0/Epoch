@@ -30,11 +30,11 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.Optional;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.resources.language.I18n;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Inventory;
@@ -65,11 +65,11 @@ import org.jspecify.annotations.Nullable;
  */
 public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
 
-    private static final Identifier TEXTURE = Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_stardar.png");
-    private static final Identifier STARMAP = Ids.of(NtmSpace.MOD_ID, "textures/gui/starmap3.png");
+    private static final ResourceLocation TEXTURE = Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_stardar.png");
+    private static final ResourceLocation STARMAP = Ids.of(NtmSpace.MOD_ID, "textures/gui/starmap3.png");
     private static final Sky.Texture STARMAP_CANVAS = Sky.Texture.of(NtmSpace.MOD_ID, "textures/gui/starmap3.png");
     private static final Sky.Texture RINGS = Sky.Texture.of(NtmSpace.MOD_ID, "textures/misc/space/rings.png");
-    private static final Identifier GROUND_MAP = Ids.of(NtmSpace.MOD_ID, "dynamic/stardar_ground_map");
+    private static final ResourceLocation GROUND_MAP = Ids.of(NtmSpace.MOD_ID, "dynamic/stardar_ground_map");
 
     private static final int MAP_X = 9;
     private static final int MAP_Y = 9;
@@ -97,7 +97,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
     private static final int UV = 4096;
 
     /** 1.7 {@code hasTransparentPixels} per texture, shared by every screen. */
-    private static final Map<Identifier, Boolean> TEXTURE_ALPHA = new HashMap<>();
+    private static final Map<ResourceLocation, Boolean> TEXTURE_ALPHA = new HashMap<>();
 
     private final @Nullable TileEntityMachineStardar star;
     private int @Nullable [] uploadedHeightmap;
@@ -168,7 +168,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
     // ------------------------------------------------------------------------------------------------ drawing
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         lastMouseX = mouseX;
         lastMouseY = mouseY;
         updateLandingModeFromDrive();
@@ -189,7 +189,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         // 1.7 drew no title or inventory label, only the two status lines
         if (landingMode) {
             drawLandingForeground(graphics);
@@ -199,23 +199,23 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         tooltip(graphics, mouseX, mouseY, 129, 124, "gui.stardar.tooltip.focus_current_body");
         tooltip(graphics, mouseX, mouseY, 129, 143, "gui.stardar.tooltip.program_new_station");
         tooltip(graphics, mouseX, mouseY, 149, 143, "gui.stardar.tooltip.program_current_body");
     }
 
-    private void tooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY, int x, int y, String key) {
+    private void tooltip(GuiGraphics graphics, int mouseX, int mouseY, int x, int y, String key) {
         if (GuiUtil.hover(mouseX, mouseY, leftPos + x, topPos + y, 18, 18)) {
             GuiUtil.tooltip(graphics, font, List.of(Component.translatable(key)), mouseX, mouseY);
         }
     }
 
-    private void label(GuiGraphicsExtractor graphics, String text, int y, int color) {
+    private void label(GuiGraphics graphics, String text, int y, int color) {
         GuiDraw.text(graphics, font, text, 10, y, color, false);
     }
 
-    private void drawMapForeground(GuiGraphicsExtractor graphics) {
+    private void drawMapForeground(GuiGraphics graphics) {
         Body activeFocus = getRenderFocusBody();
         Body displayBody = hoveredBody != null ? hoveredBody.body : activeFocus;
 
@@ -245,7 +245,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
         }
     }
 
-    private void drawLandingForeground(GuiGraphicsExtractor graphics) {
+    private void drawLandingForeground(GuiGraphics graphics) {
         if (star == null || star.heightmap == null) {
             label(graphics, I18n.get("gui.stardar.label.loading_surface_map"), 148, 0x00FF00);
             return;
@@ -267,7 +267,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
     }
 
     /** The 14 x 14 cursor marker of the landing view (1.7 drew it in the foreground, inside the map's scissor). */
-    private void drawLandingMarker(GuiGraphicsExtractor graphics) {
+    private void drawLandingMarker(GuiGraphics graphics) {
         if (star == null || star.heightmap == null || !isMouseInsideMap(lastMouseX, lastMouseY)) return;
 
         // 1.7 Java remainder: snaps to the 2 px grid the map is drawn on
@@ -314,7 +314,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
         drawBodyTree(canvas, root, centerU, centerV, systemOrbitScale, worldTicks, dayTicks, Float.NaN, Float.NaN);
     }
 
-    private void drawSurfaceMap(GuiGraphicsExtractor graphics) {
+    private void drawSurfaceMap(GuiGraphics graphics) {
         updateSurfaceDrag(lastMouseX, lastMouseY);
 
         if (!leftDown) {
@@ -524,7 +524,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
 
         if (hasRings) drawBodyRingHalf(canvas, body, bodyScreenX, bodyScreenY, ringHalfWidth, ringHalfHeight, false);
 
-        Identifier texture = Ids.of(NtmSpace.MOD_ID, body.texture());
+        ResourceLocation texture = Ids.of(NtmSpace.MOD_ID, body.texture());
         Sky.Texture surface = Sky.Texture.of(NtmSpace.MOD_ID, body.texture());
         if (body.parent == null) {
             drawTexturedQuad(canvas, surface, bodyScreenX, bodyScreenY, drawSize, 0F);
@@ -568,7 +568,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
         return body.rings[1];
     }
 
-    private void drawQueuedBodyLabels(GuiGraphicsExtractor graphics) {
+    private void drawQueuedBodyLabels(GuiGraphics graphics) {
         if (renderedBodyLabels.isEmpty()) return;
 
         List<BodyLabelRenderInfo> sortedLabels = new ArrayList<>(renderedBodyLabels);
@@ -578,7 +578,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
         }
     }
 
-    private void drawBodyLabel(GuiGraphicsExtractor graphics, Body body, float anchorScreenX, float anchorScreenY) {
+    private void drawBodyLabel(GuiGraphics graphics, Body body, float anchorScreenX, float anchorScreenY) {
         if (!shouldShowBodyLabel(body)) return;
 
         String label = getBodyDisplayName(body);
@@ -637,7 +637,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
 
     // 1.7: "yeah no, radius checks and new trait just don't work. drop them transparency checks, planets won't have it
     // anyway, how bad it can be!"
-    private static boolean hasTransparentPixels(Identifier texture) {
+    private static boolean hasTransparentPixels(ResourceLocation texture) {
         Boolean cached = TEXTURE_ALPHA.get(texture);
         if (cached != null) return cached;
 
@@ -735,7 +735,7 @@ public class GUIMachineStardar extends CompatContainerScreen<ContainerStardar> {
     // ------------------------------------------------------------------------------------------------ primitives
 
     /** A textured quad with any float position, size and UV rectangle (1.7 {@code drawPartialTex}). */
-    private static void quad(GuiGraphicsExtractor graphics, Identifier texture, float x, float y, float w, float h,
+    private static void quad(GuiGraphics graphics, ResourceLocation texture, float x, float y, float w, float h,
                              float u0, float v0, float u1, float v1) {
         if (w <= 0F || h <= 0F) return;
         GuiDraw.pushMatrix(graphics);

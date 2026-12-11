@@ -5,24 +5,24 @@ import com.hbm.module.machine.ModuleMachineBase;
 import com.hbm.tileentity.machine.TileEntityMachineRockMill;
 import dev.golem.core.Ids;
 import dev.golem.core.gui.GuiDraw;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 import org.jspecify.annotations.Nullable;
 
 /** 1.7 {@code GUIMachineRockMill}, which draws the same selector, ghosts and LEDs as the processor screens. */
 public class GUIMachineRockMill extends GuiInfoContainerProcessor<ContainerMachineRockMill> {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/processing/gui_rockmill.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/processing/gui_rockmill.png");
 
     public GUIMachineRockMill(ContainerMachineRockMill menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title, 176, 220);
     }
 
     @Override public int[][] getSelectorPositions() { return new int[][] {{7, 89, 1}}; }
-    @Override public Identifier getTexture() { return TEXTURE; }
+    @Override public ResourceLocation getTexture() { return TEXTURE; }
 
     @Override
     protected ModuleMachineBase @Nullable [] processorModules() {
@@ -37,13 +37,13 @@ public class GUIMachineRockMill extends GuiInfoContainerProcessor<ContainerMachi
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         GuiDraw.text(graphics, this.font, this.title, 70 - this.font.width(this.title) / 2, 6, 4210752, false);
         GuiDraw.text(graphics, this.font, this.playerInventoryTitle, 8, this.imageHeight - 96 + 2, 4210752, false);
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0.0F, 0.0F, imageWidth, imageHeight, 256, 256);
 
         TileEntityMachineRockMill mill = this.menu.getMill();
@@ -65,7 +65,7 @@ public class GUIMachineRockMill extends GuiInfoContainerProcessor<ContainerMachi
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         super.extractOwnTooltip(graphics, mouseX, mouseY);
         TileEntityMachineRockMill mill = this.menu.getMill();
         if (mill == null) return;

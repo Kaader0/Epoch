@@ -4,11 +4,11 @@ package dev.golem.core.world;
 /*import net.minecraftforge.common.util.LazyOptional;
 *///?}
 //? if neoforge && >=1.21.11 {
-import net.neoforged.neoforge.transfer.energy.EnergyHandler;
-//?}
+/*import net.neoforged.neoforge.transfer.energy.EnergyHandler;
+*///?}
 //? if neoforge && >=1.21.11 {
-import net.neoforged.neoforge.transfer.transaction.SnapshotJournal;
-//?}
+/*import net.neoforged.neoforge.transfer.transaction.SnapshotJournal;
+*///?}
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -58,7 +58,7 @@ public final class EnergyExposure {
      */
     public static void expose(EnergySource source, Supplier<Block[]> blocks) {
         //? if neoforge && >=1.21.11 {
-        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent event) ->
                         event.registerBlock(net.neoforged.neoforge.capabilities.Capabilities.Energy.BLOCK,
                                 (level, pos, state, be, side) -> {
@@ -67,8 +67,8 @@ public final class EnergyExposure {
                                     return face == null ? null : new Journalled(face, server, pos.immutable(), side);
                                 },
                                 blocks.get()));
-        //?} elif neoforge {
-        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        *///?} elif neoforge {
+        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent event) ->
                         event.registerBlock(net.neoforged.neoforge.capabilities.Capabilities.EnergyStorage.BLOCK,
                                 (level, pos, state, be, side) -> {
@@ -77,7 +77,7 @@ public final class EnergyExposure {
                                     return face == null ? null : new Simulated(face, server, pos.immutable(), side);
                                 },
                                 blocks.get()));
-        *///?} elif forge {
+        //?} elif forge {
         /*java.util.List<java.util.Set<Block>> carriers = new java.util.ArrayList<>(1);
         // Forge refuses a second capability under one key on a block entity, and two sources may share a block.
         var key = dev.golem.core.Ids.of("golemcore", forgeKeys++ == 0 ? "energy" : "energy_" + (forgeKeys - 1));
@@ -99,10 +99,10 @@ public final class EnergyExposure {
     }
 
     //? if neoforge && >=1.21.11 {
-    /**
+    /*/^*
      * A handler whose every mutation is journalled, because 26.1 lets a caller open a transaction,
      * take energy, and then abort, at which point what we handed over has to come back.
-     */
+     ^/
     private static final class Journalled implements EnergyHandler {
         private static final EnergyJournalCache<Journal> JOURNALS = new EnergyJournalCache<>();
         private final Journal journal;
@@ -159,10 +159,10 @@ public final class EnergyExposure {
             return (int) owner.extractFe(level, pos, amount);
         }
     }
-    //?}
+    *///?}
 
     //? if neoforge && <1.21.11 {
-    /*private static final class Simulated implements net.neoforged.neoforge.energy.IEnergyStorage {
+    private static final class Simulated implements net.neoforged.neoforge.energy.IEnergyStorage {
 
         private final EnergySource source;
         private final ServerLevel level;
@@ -200,7 +200,7 @@ public final class EnergyExposure {
             return saturate(moved);
         }
     }
-    *///?}
+    //?}
 
     //? if forge {
     /*private static final class ForgeProvider implements net.minecraftforge.common.capabilities.ICapabilityProvider {
@@ -268,8 +268,8 @@ public final class EnergyExposure {
     *///?}
 
     //? if forgelike && <1.21.11 {
-    /*private static int saturate(long value) {
+    private static int saturate(long value) {
         return value > Integer.MAX_VALUE ? Integer.MAX_VALUE : (value < 0L ? 0 : (int) value);
     }
-    *///?}
+    //?}
 }

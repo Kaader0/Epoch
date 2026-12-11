@@ -51,7 +51,7 @@ public class BlockTransporterRocket extends BlockMultiblockMachine implements IF
     /** 1.7: any click opens the screen, except with the linker in hand (then the linker's use runs). */
     @Override
     protected InteractionResult useAtCore(BlockState state, Level level, BlockPos core, Player player, BlockHitResult hit) {
-        if (player.getMainHandItem().getItem() instanceof ItemTransporterLinker) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (player.getMainHandItem().getItem() instanceof ItemTransporterLinker) return InteractionResult.PASS;
         return super.useAtCore(state, level, core, player, hit);
     }
 

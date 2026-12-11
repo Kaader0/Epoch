@@ -5,7 +5,7 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * 1.7 {@code ModelArmorAJR} and {@code ModelArmorAJRO}: the same {@code AJR.obj}, four textures named by the
@@ -13,7 +13,7 @@ import net.minecraft.resources.Identifier;
  */
 public final class AJRArmorRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/ajr.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/ajr.obj");
 
     private final String set;
 

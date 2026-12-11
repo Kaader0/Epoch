@@ -30,18 +30,18 @@ public final class CompatEnchantments {
     /** The Fortune level on the loot context's tool, or zero when it has none. */
     public static int fortune(LootParams.Builder params) {
         //? if >=26.1 {
-        net.minecraft.world.item.ItemInstance tool = params.getOptionalParameter(LootContextParams.TOOL);
+        /*net.minecraft.world.item.ItemInstance tool = params.getOptionalParameter(LootContextParams.TOOL);
         if (tool == null || tool.count() <= 0) return 0;
         return EnchantmentHelper.getItemEnchantmentLevel(
                 params.getLevel().registryAccess().lookupOrThrow(Registries.ENCHANTMENT)
                         .getOrThrow(Enchantments.FORTUNE), tool);
-        //?} else if >=1.21.1 {
-        /*ItemStack tool = params.getOptionalParameter(LootContextParams.TOOL);
+        *///?} else if >=1.21.1 {
+        ItemStack tool = params.getOptionalParameter(LootContextParams.TOOL);
         if (tool == null || tool.getCount() <= 0) return 0;
         return EnchantmentHelper.getItemEnchantmentLevel(
                 params.getLevel().registryAccess().lookupOrThrow(Registries.ENCHANTMENT)
                         .getOrThrow(Enchantments.FORTUNE), tool);
-        *///?} else {
+        //?} else {
         /*ItemStack tool = params.getOptionalParameter(LootContextParams.TOOL);
         if (tool == null || tool.getCount() <= 0) return 0;
         return EnchantmentHelper.getItemEnchantmentLevel(Enchantments.BLOCK_FORTUNE, tool);
@@ -51,18 +51,18 @@ public final class CompatEnchantments {
     /** Whether the loot context's tool carries Silk Touch. */
     public static boolean silkTouch(LootParams.Builder params) {
         //? if >=26.1 {
-        net.minecraft.world.item.ItemInstance tool = params.getOptionalParameter(LootContextParams.TOOL);
+        /*net.minecraft.world.item.ItemInstance tool = params.getOptionalParameter(LootContextParams.TOOL);
         if (tool == null || tool.count() <= 0) return false;
         return EnchantmentHelper.getItemEnchantmentLevel(
                 params.getLevel().registryAccess().lookupOrThrow(Registries.ENCHANTMENT)
                         .getOrThrow(Enchantments.SILK_TOUCH), tool) > 0;
-        //?} else if >=1.21.1 {
-        /*ItemStack tool = params.getOptionalParameter(LootContextParams.TOOL);
+        *///?} else if >=1.21.1 {
+        ItemStack tool = params.getOptionalParameter(LootContextParams.TOOL);
         if (tool == null || tool.getCount() <= 0) return false;
         return EnchantmentHelper.getItemEnchantmentLevel(
                 params.getLevel().registryAccess().lookupOrThrow(Registries.ENCHANTMENT)
                         .getOrThrow(Enchantments.SILK_TOUCH), tool) > 0;
-        *///?} else {
+        //?} else {
         /*ItemStack tool = params.getOptionalParameter(LootContextParams.TOOL);
         if (tool == null || tool.getCount() <= 0) return false;
         return EnchantmentHelper.getItemEnchantmentLevel(Enchantments.SILK_TOUCH, tool) > 0;

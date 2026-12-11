@@ -113,13 +113,13 @@ public class BlockSpacePlushie extends BlockTrinket implements TickingBlock {
                                           ItemStack stack, BlockHitResult hit) {
         if (feed(level, pos, player, stack)) return InteractionResult.SUCCESS;
         // Butter is only for Teto: anyone else holding it passes, rather than squishing.
-        if (isButter(stack)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (isButter(stack)) return InteractionResult.PASS;
         return onUseWithoutItem(state, level, pos, player, hit);
     }
 
     @Override
     protected InteractionResult onUseWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {
-        return squish(level, pos) ? InteractionResult.SUCCESS : InteractionResult.TRY_WITH_EMPTY_HAND;
+        return squish(level, pos) ? InteractionResult.SUCCESS : InteractionResult.PASS;
     }
 
     /** The butter half of 1.7 {@code onBlockActivated}: a Teto fed butter becomes FAT TETO. Whether it happened. */

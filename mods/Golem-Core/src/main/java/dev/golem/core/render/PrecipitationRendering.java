@@ -11,8 +11,8 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
-//?}
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
+*///?}
 
 /**
  * Client half of {@link Precipitation}: installs each node's hook and draws a registered level's weather quads in
@@ -45,36 +45,36 @@ public final class PrecipitationRendering {
         if (hooked) return;
         hooked = true;
         //? if neoforge && >=1.21.11 {
-        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.client.event.RegisterCustomEnvironmentEffectRendererEvent event) ->
                         event.registerWeatherEffectRenderer(dev.golem.core.Ids.of(NAMESPACE, PATH),
                                 new net.neoforged.neoforge.client.CustomWeatherEffectRenderer() {
                                     //? if >=26.3 {
-                                    /*@Override
-                                    public void prepare(net.minecraft.client.renderer.state.level.LevelRenderState state,
-                                                        net.minecraft.client.renderer.state.level.WeatherRenderState weather,
+                                    /^@Override
+                                    public void prepare(net.minecraft.client.renderer.state.LevelRenderState state,
+                                                        net.minecraft.client.renderer.state.WeatherRenderState weather,
                                                         Vec3 camera) {
                                         prepareFrame(camera);
                                     }
 
                                     @Override
-                                    public boolean renderSnowAndRain(net.minecraft.client.renderer.state.level.LevelRenderState state,
-                                                                     net.minecraft.client.renderer.state.level.WeatherRenderState weather,
+                                    public boolean renderSnowAndRain(net.minecraft.client.renderer.state.LevelRenderState state,
+                                                                     net.minecraft.client.renderer.state.WeatherRenderState weather,
                                                                      Vec3 camera, com.mojang.blaze3d.systems.RenderPass pass) {
                                         return drawPending(pass);
                                     }
 
                                     @Override
-                                    public boolean renderSnowAndRainOit(net.minecraft.client.renderer.state.level.LevelRenderState state,
-                                                                        net.minecraft.client.renderer.state.level.WeatherRenderState weather,
+                                    public boolean renderSnowAndRainOit(net.minecraft.client.renderer.state.LevelRenderState state,
+                                                                        net.minecraft.client.renderer.state.WeatherRenderState weather,
                                                                         Vec3 camera, net.minecraft.client.renderer.oit.OitStage stage,
                                                                         com.mojang.blaze3d.systems.RenderPass pass) {
                                         return drawPendingOit(stage, pass);
                                     }
-                                    *///?} else {
+                                    ^///?} else {
                                     @Override
-                                    public boolean renderSnowAndRain(net.minecraft.client.renderer.state.level.LevelRenderState state,
-                                                                     net.minecraft.client.renderer.state.level.WeatherRenderState weather,
+                                    public boolean renderSnowAndRain(net.minecraft.client.renderer.state.LevelRenderState state,
+                                                                     net.minecraft.client.renderer.state.WeatherRenderState weather,
                                                                      //? if <26.2 {
                                                                      net.minecraft.client.renderer.MultiBufferSource buffers,
                                                                      //?}
@@ -83,7 +83,7 @@ public final class PrecipitationRendering {
                                     }
                                     //?}
                                 }));
-        //?}
+        *///?}
     }
 
     /** NeoForge 26.1's custom weather renderer id for Golem's ({@code golemcore:weather}). */
@@ -91,7 +91,7 @@ public final class PrecipitationRendering {
     public static final String PATH = "weather";
 
     //? if >=1.21.11 {
-    private static final java.util.Map<Boolean, com.mojang.blaze3d.pipeline.RenderPipeline> PIPELINES = new java.util.HashMap<>();
+    /*private static final java.util.Map<Boolean, com.mojang.blaze3d.pipeline.RenderPipeline> PIPELINES = new java.util.HashMap<>();
 
     private static com.mojang.blaze3d.pipeline.RenderPipeline pipeline(boolean depthWrite) {
         return PIPELINES.computeIfAbsent(depthWrite, write -> {
@@ -109,10 +109,10 @@ public final class PrecipitationRendering {
         });
     }
 
-    /**
+    /^*
      * 26.1: draws the client level's weather in place of vanilla's (inside vanilla's weather pass). False (vanilla draws)
      * when the level is not registered with {@link Precipitation}.
-     */
+     ^/
     public static boolean render(Vec3 camera) {
         Prepared prepared = prepare(camera);
         if (prepared == null) return false;
@@ -127,7 +127,7 @@ public final class PrecipitationRendering {
         return true;
     }
 
-    /** A frame's weather, uploaded and ready to draw into an open pass with its own pipeline or another. */
+    /^* A frame's weather, uploaded and ready to draw into an open pass with its own pipeline or another. ^/
     private record Prepared(int quads, com.mojang.blaze3d.pipeline.RenderPipeline pipeline,
                             java.util.function.BiConsumer<com.mojang.blaze3d.systems.RenderPass, com.mojang.blaze3d.pipeline.RenderPipeline> drawWith) {
         void draw(com.mojang.blaze3d.systems.RenderPass pass) {
@@ -137,10 +137,10 @@ public final class PrecipitationRendering {
 
     private static final Prepared EMPTY = new Prepared(0, null, (pass, pipeline) -> {});
 
-    /**
+    /^*
      * Uploads the frame's weather; null when the level is not registered with {@link Precipitation}. Uploads and first
      * texture loads go through the command encoder, which blaze3d refuses while a render pass is open.
-     */
+     ^/
     private static @org.jspecify.annotations.Nullable Prepared prepare(Vec3 camera) {
         ClientLevel level = Minecraft.getInstance().level;
         if (!Precipitation.has(level)) return null;
@@ -186,7 +186,7 @@ public final class PrecipitationRendering {
             Passes.pipeline(pass, drawn);
             com.mojang.blaze3d.systems.RenderSystem.bindDefaultUniforms(pass);
             pass.setUniform("DynamicTransforms", transforms);
-            Passes.texture(pass, "Sampler2", Minecraft.getInstance().gameRenderer.lightmap(),
+            Passes.texture(pass, "Sampler2", Minecraft.getInstance().gameRenderer.lightTexture().getTextureView(),
                     com.mojang.blaze3d.systems.RenderSystem.getSamplerCache().getClampToEdge(com.mojang.blaze3d.textures.FilterMode.LINEAR));
             pass.setIndexBuffer(indices, type);
             Passes.vertices(pass, vertices);
@@ -204,9 +204,9 @@ public final class PrecipitationRendering {
     }
 
     //? if >=26.3 {
-    /*private static @org.jspecify.annotations.Nullable Prepared pending;
+    /^private static @org.jspecify.annotations.Nullable Prepared pending;
 
-    /^* 26.3 hands the renderer vanilla's open weather pass; the upload happens in its prepare step. ^/
+    /^¹* 26.3 hands the renderer vanilla's open weather pass; the upload happens in its prepare step. ¹^/
     public static void prepareFrame(Vec3 camera) {
         pending = prepare(camera);
     }
@@ -223,7 +223,7 @@ public final class PrecipitationRendering {
 
     private static net.minecraft.client.renderer.oit.@org.jspecify.annotations.Nullable OitPipelineSet oit;
 
-    /^* Order-independent transparency draws weather once per stage, each with that stage's copy of the pipeline. ^/
+    /^¹* Order-independent transparency draws weather once per stage, each with that stage's copy of the pipeline. ¹^/
     public static boolean drawPendingOit(net.minecraft.client.renderer.oit.OitStage stage, com.mojang.blaze3d.systems.RenderPass pass) {
         Prepared prepared = pending;
         if (prepared == null) return false;
@@ -233,8 +233,8 @@ public final class PrecipitationRendering {
                 //? if neoforge {
                 var suffix = dev.golem.core.Ids.of("golemcore", "weather_tint");
                 //?} else {
-                /^var suffix = "golemcore_weather_tint";
-                ^///?}
+                /^¹var suffix = "golemcore_weather_tint";
+                ¹^///?}
                 oit = net.minecraft.client.renderer.oit.OitPipelineSet.builder(suffix,
                         com.mojang.blaze3d.pipeline.RenderPipeline.builder(net.minecraft.client.renderer.RenderPipelines.OIT_PARTICLE_SNIPPET)
                                 .withFragmentShader(dev.golem.core.Ids.of("golemcore", "core/weather_tint"))
@@ -246,9 +246,9 @@ public final class PrecipitationRendering {
         }
         return true;
     }
-    *///?}
-    //?} else {
-    /*private static net.minecraft.client.renderer.ShaderInstance shader;
+    ^///?}
+    *///?} else {
+    private static net.minecraft.client.renderer.ShaderInstance shader;
 
     private static net.minecraft.client.renderer.ShaderInstance shader() {
         if (shader == null) {
@@ -262,7 +262,7 @@ public final class PrecipitationRendering {
         return shader;
     }
 
-    /^* 1.7's {@code OpenGlHelper.glBlendFunc(770, 771, 1, 0)}, set again after every {@code apply()} (the 1.20.1 trap). ^/
+    /** 1.7's {@code OpenGlHelper.glBlendFunc(770, 771, 1, 0)}, set again after every {@code apply()} (the 1.20.1 trap). */
     private static void blend() {
         com.mojang.blaze3d.systems.RenderSystem.enableBlend();
         com.mojang.blaze3d.systems.RenderSystem.blendFuncSeparate(com.mojang.blaze3d.platform.GlStateManager.SourceFactor.SRC_ALPHA,
@@ -270,10 +270,10 @@ public final class PrecipitationRendering {
                 com.mojang.blaze3d.platform.GlStateManager.SourceFactor.ONE, com.mojang.blaze3d.platform.GlStateManager.DestFactor.ZERO);
     }
 
-    /^*
+    /**
      * 1.21.1 / 1.20.1: draws the client level's weather in place of vanilla's {@code renderSnowAndRain} (called where it
      * is, in its target and depth-mask state). False (vanilla draws) when the level is not registered.
-     ^/
+     */
     public static boolean renderLegacy(net.minecraft.client.renderer.LightTexture lightTexture, float partialTick, double camX,
                                        double camY, double camZ) {
         ClientLevel level = Minecraft.getInstance().level;
@@ -304,7 +304,7 @@ public final class PrecipitationRendering {
             com.mojang.blaze3d.vertex.MeshData mesh = builder.build();
             if (mesh != null) com.mojang.blaze3d.vertex.BufferUploader.drawWithShader(mesh);
             //?} else {
-            /^com.mojang.blaze3d.vertex.BufferBuilder builder = com.mojang.blaze3d.vertex.Tesselator.getInstance().getBuilder();
+            /*com.mojang.blaze3d.vertex.BufferBuilder builder = com.mojang.blaze3d.vertex.Tesselator.getInstance().getBuilder();
             builder.begin(VertexFormat.Mode.QUADS, com.mojang.blaze3d.vertex.DefaultVertexFormat.PARTICLE);
             for (int i = 0; i < count * 4; i++) {
                 int o = i * 10;
@@ -312,7 +312,7 @@ public final class PrecipitationRendering {
                         .color(v[o + 5], v[o + 6], v[o + 7], v[o + 8]).uv2((int) v[o + 9]).endVertex();
             }
             com.mojang.blaze3d.vertex.BufferUploader.drawWithShader(builder.end());
-            ^///?}
+            *///?}
             quads += count;
         }
         com.mojang.blaze3d.systems.RenderSystem.enableCull();
@@ -322,5 +322,5 @@ public final class PrecipitationRendering {
         Precipitation.countDrawn(quads);
         return true;
     }
-    *///?}
+    //?}
 }

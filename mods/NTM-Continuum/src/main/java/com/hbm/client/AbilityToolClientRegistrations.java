@@ -18,7 +18,7 @@ import dev.golem.core.gui.GuiDraw;
 import dev.golem.core.harness.HarnessQueryRegistry;
 import dev.golem.core.net.GolemNetwork;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.HashMap;
@@ -118,7 +118,7 @@ public final class AbilityToolClientRegistrations {
     }
 
     /** 1.7 {@code ItemToolAbility.renderHUD}: the area ability's icon, inverted like the crosshair. */
-    private static void renderAbilityHud(GuiGraphicsExtractor graphics) {
+    private static void renderAbilityHud(GuiGraphics graphics) {
         Minecraft mc = Minecraft.getInstance();
         if (mc.player == null || mc.options.hideGui || mc.screen != null) return;
 

@@ -2,7 +2,7 @@ package com.hbm.client.render.entity;
 
 import com.hbm.main.ResourceManager;
 import dev.golem.core.render.CompatRenderTypes;
-import net.minecraft.client.renderer.rendertype.RenderType;
+import net.minecraft.client.renderer.RenderType;
 
 /**
  * Render types for the nuke-cloud sphere shells (Fleija / Solinium / rainbow / death blast). The 1.7 renderers share

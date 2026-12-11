@@ -67,7 +67,7 @@ public final class HumanoidLayers {
                     attached++;
                 });
         *///?} elif neoforge && >=1.21.11 {
-        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.client.event.EntityRenderersEvent.AddLayers event) -> {
                     for (net.minecraft.world.entity.player.PlayerModelType skin : event.getSkins()) {
                         attach(event.getPlayerRenderer(skin), factory);
@@ -81,8 +81,8 @@ public final class HumanoidLayers {
                     }
                     report();
                 });
-        //?} elif neoforge {
-        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        *///?} elif neoforge {
+        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.client.event.EntityRenderersEvent.AddLayers event) -> {
                     for (net.minecraft.client.resources.PlayerSkin.Model skin : event.getSkins()) {
                         attach(event.getSkin(skin), factory);
@@ -93,7 +93,7 @@ public final class HumanoidLayers {
                     }
                     report();
                 });
-        *///?} elif forge {
+        //?} elif forge {
         /*dev.golem.core.platform.ForgeEntrypoint.modBus().addListener(
                 (net.minecraftforge.client.event.EntityRenderersEvent.AddLayers event) -> {
                     for (String skin : event.getSkins()) {

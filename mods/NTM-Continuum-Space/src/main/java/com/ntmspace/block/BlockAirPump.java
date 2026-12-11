@@ -78,9 +78,9 @@ public class BlockAirPump extends CompatBlock implements TickingBlock, ILookOver
     @Override
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand,
                                           ItemStack stack, BlockHitResult hit) {
-        if (!(stack.getItem() instanceof IItemFluidId identifier)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(stack.getItem() instanceof IItemFluidId identifier)) return InteractionResult.PASS;
         if (level.isClientSide()) return InteractionResult.SUCCESS;
-        if (!(level.getBlockEntity(pos) instanceof TileEntityAirPump pump)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(level.getBlockEntity(pos) instanceof TileEntityAirPump pump)) return InteractionResult.PASS;
 
         var type = identifier.getType(level, pos.getX(), pos.getY(), pos.getZ(), stack);
         AtmosphereText.retypeGaseous(type, player, pump.tank, pump);

@@ -130,7 +130,7 @@ public final class FloraBlocks {
      */
     public static final RegistryObject<BlockSpaceSapling> SAPLING_VINYL = REG.block("sapling_vinyl",
                     p -> new BlockSpaceSapling(p, PlantType.Sapling.VINYL, () -> saplingItem("sapling_vinyl")),
-                    p -> p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollision().randomTicks())
+                    p -> p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollission().randomTicks())
             .model(d -> d.models(Models.group().and("_vinyl",
                             Models.renderType(CUTOUT, Models.cross("ntmspace:blocks/sapling_vinyl"))))
                     .states(Variants.select("type", "vinyl", "_vinyl", "pvc", "_vinyl"))
@@ -139,7 +139,7 @@ public final class FloraBlocks {
     public static final RegistryObject<BlockItem> SAPLING_VINYL_ITEM = REG.blockItem(SAPLING_VINYL).tab(HbmTab.BLOCKS);
     public static final RegistryObject<BlockSpaceSapling> SAPLING_PVC = REG.block("sapling_pvc",
                     p -> new BlockSpaceSapling(p, PlantType.Sapling.PVC, () -> saplingItem("sapling_pvc")),
-                    p -> p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollision().randomTicks())
+                    p -> p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollission().randomTicks())
             .model(d -> d.models(Models.group().and("_pvc",
                             Models.renderType(CUTOUT, Models.cross("ntmspace:blocks/sapling_pvc"))))
                     .states(Variants.select("type", "vinyl", "_pvc", "pvc", "_pvc"))
@@ -149,7 +149,7 @@ public final class FloraBlocks {
 
     /** A split sapling's item by id (its drop and pick-block; avoids the item's forward reference). */
     private static Item saplingItem(String id) {
-        return BuiltInRegistries.ITEM.getValue(Ids.of(NtmSpace.MOD_ID, id));
+        return BuiltInRegistries.ITEM.get(Ids.of(NtmSpace.MOD_ID, id));
     }
 
     // ---------------------------------------------------------------- woods
@@ -293,7 +293,7 @@ public final class FloraBlocks {
 
     /** A {@code BlockCrop}: eight cross models over the 1.7 stage textures, by age; its own block item. */
     private static RegistryObject<BlockSpaceCrop> crop(CropKind kind) {        RegistryObject<BlockSpaceCrop> crop = REG.block(kind.id(), p -> new BlockSpaceCrop(p, kind),
-                        p -> p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollision().randomTicks())
+                        p -> p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollission().randomTicks())
                 .model(d -> {
                     Models.Group group = Models.group();
                     for (int age = 0; age <= 7; age++) {

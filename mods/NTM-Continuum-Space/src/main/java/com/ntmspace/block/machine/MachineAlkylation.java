@@ -81,10 +81,10 @@ public class MachineAlkylation extends BlockMultiblockMachine implements IEnergy
     @Override
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand,
                                           ItemStack stack, BlockHitResult hit) {
-        if (player.isShiftKeyDown() || !(stack.getItem() instanceof IItemFluidId ident)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (player.isShiftKeyDown() || !(stack.getItem() instanceof IItemFluidId ident)) return InteractionResult.PASS;
         if (level.isClientSide()) return InteractionResult.SUCCESS;
         BlockPos core = MultiblockSurface.coreOfAny(level, pos);
-        if (core == null || !(level.getBlockEntity(core) instanceof TileEntityMachineAlkylation alkylation)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (core == null || !(level.getBlockEntity(core) instanceof TileEntityMachineAlkylation alkylation)) return InteractionResult.PASS;
         FluidType type = ident.getType(level, core.getX(), core.getY(), core.getZ(), stack);
         alkylation.tanks[0].setTankType(type);
         alkylation.setChanged();

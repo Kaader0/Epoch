@@ -72,12 +72,12 @@ public final class Structures {
         if (!(level instanceof net.minecraft.server.level.WorldGenRegion region)) return java.util.List.of();
         net.minecraft.world.level.StructureManager manager = level.getLevel().structureManager().forWorldGenRegion(region);
         //? if >=1.21.11 {
-        net.minecraft.core.Registry<Structure> registry = manager.registryAccess()
-                .lookupOrThrow(net.minecraft.core.registries.Registries.STRUCTURE);
-        //?} else {
         /*net.minecraft.core.Registry<Structure> registry = manager.registryAccess()
+                .lookupOrThrow(net.minecraft.core.registries.Registries.STRUCTURE);
+        *///?} else {
+        net.minecraft.core.Registry<Structure> registry = manager.registryAccess()
                 .registryOrThrow(net.minecraft.core.registries.Registries.STRUCTURE);
-        *///?}
+        //?}
         //? if >=26.3 {
         /*return manager.startsForStructure(pos.x(), pos.z(), structure -> registry.wrapAsHolder(structure).is(tag));
         *///?} else {

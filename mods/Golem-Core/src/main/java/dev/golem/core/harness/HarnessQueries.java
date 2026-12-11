@@ -146,10 +146,10 @@ final class HarnessQueries {
         }
         json.add("slots", slots);
         //? if >=1.21.11 {
-        json.addProperty("selected", inventory.getSelectedSlot());
-        //?} else {
-        /*json.addProperty("selected", inventory.selected);
-        *///?}
+        /*json.addProperty("selected", inventory.getSelectedSlot());
+        *///?} else {
+        json.addProperty("selected", inventory.selected);
+        //?}
         json.addProperty("size", inventory.getContainerSize());
         if (minecraft.player.containerMenu != null) {
             json.add("carried", stack(minecraft.player.containerMenu.getCarried()));
@@ -290,7 +290,7 @@ final class HarnessQueries {
                 entry.addProperty("removed", be.isRemoved());
                 entry.addProperty("valid_state", be.getType().isValid(be.getBlockState()));
                 //? if >=1.21.11 {
-                entry.addProperty("in_global_set", minecraft.level.getGloballyRenderedBlockEntities().contains(be));
+                /*entry.addProperty("in_global_set", minecraft.level.getGloballyRenderedBlockEntities().contains(be));
                 // NeoForge's view of the list the level renderer draws from (Sodium replaces it with its section lists).
                 //? if neoforge {
                 boolean[] listed = {false};
@@ -306,7 +306,7 @@ final class HarnessQueries {
                     entry.addProperty("should_render", renderer instanceof dev.golem.core.render.gem.GemBER gem
                             ? gem.shouldRenderUntraced(be, camera) : renderer.shouldRender(be, camera));
                 }
-                //?}
+                *///?}
             }
             out.add(entry);
         }

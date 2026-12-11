@@ -39,10 +39,10 @@ public final class MouseInput {
         if (button < 0) return false;
         if (HarnessHooks.mouseHeld(button)) return true;
         //? if >=1.21.11 {
-        long window = net.minecraft.client.Minecraft.getInstance().getWindow().handle();
-        //?} else {
-        /*long window = net.minecraft.client.Minecraft.getInstance().getWindow().getWindow();
-        *///?}
+        /*long window = net.minecraft.client.Minecraft.getInstance().getWindow().handle();
+        *///?} else {
+        long window = net.minecraft.client.Minecraft.getInstance().getWindow().getWindow();
+        //?}
         //? if >=26.3 {
         /*return (org.lwjgl.sdl.SDLMouse.SDL_GetMouseState(null, null) & 1 << button - 1) != 0;
         *///?} else {

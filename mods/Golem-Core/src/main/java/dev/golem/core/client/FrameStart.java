@@ -21,9 +21,9 @@ public final class FrameStart {
         if (installed) return;
         installed = true;
         //? if neoforge && <26.1 {
-        /*net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
                 (net.neoforged.neoforge.client.event.RenderFrameEvent.Pre event) -> fire());
-        *///?} elif forge {
+        //?} elif forge {
         /*net.minecraftforge.common.MinecraftForge.EVENT_BUS.addListener(
                 (net.minecraftforge.event.TickEvent.RenderTickEvent event) -> {
                     if (event.phase == net.minecraftforge.event.TickEvent.Phase.START) fire();

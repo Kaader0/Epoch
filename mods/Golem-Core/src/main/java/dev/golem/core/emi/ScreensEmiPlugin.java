@@ -1,7 +1,7 @@
 package dev.golem.core.emi;
 
 //? if emi {
-/*import dev.emi.emi.api.EmiDragDropHandler;
+import dev.emi.emi.api.EmiDragDropHandler;
 import dev.emi.emi.api.EmiPlugin;
 import dev.emi.emi.api.EmiRegistry;
 import dev.emi.emi.api.stack.EmiIngredient;
@@ -13,11 +13,11 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.material.Fluid;
 
-/^*
+/**
  * Core's own EMI plugin: it asks the open screen, if it is a {@link ViewerScreen}, for exclusion areas and drop
  * targets, and feeds EMI the registered viewer plugins. EMI has no click areas. Found by its annotation on NeoForge and Forge and by the {@code emi} entrypoint on
  * Fabric.
- ^/
+ */
 //? if neoforge || forge {
 @dev.emi.emi.api.EmiEntrypoint
 //?}
@@ -93,4 +93,4 @@ public final class ScreensEmiPlugin implements EmiPlugin {
         });
     }
 }
-*///?}
+//?}

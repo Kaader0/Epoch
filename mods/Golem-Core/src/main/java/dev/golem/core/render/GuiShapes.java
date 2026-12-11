@@ -5,31 +5,31 @@ import com.mojang.blaze3d.vertex.VertexConsumer;
 import dev.golem.core.Ids;
 import java.util.concurrent.atomic.AtomicLong;
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.navigation.ScreenRectangle;
 import net.minecraft.client.gui.render.TextureSetup;
 import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.client.renderer.rendertype.RenderSetup;
 import net.minecraft.client.renderer.rendertype.RenderType;
-import net.minecraft.client.renderer.state.gui.GuiElementRenderState;
+import net.minecraft.client.gui.render.state.GuiElementRenderState;
 import org.joml.Matrix3x2f;
-//?} else {
-/*import com.mojang.blaze3d.systems.RenderSystem;
+*///?} else {
+import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.BufferBuilder;
 import com.mojang.blaze3d.vertex.BufferUploader;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.Tesselator;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.ShaderInstance;
 import org.joml.Matrix4f;
-*///?}
+//?}
 
 /**
  * Anti-aliased shapes for screens, drawn by a signed-distance fragment shader: a rectangle with a radius per corner,
@@ -48,27 +48,27 @@ public final class GuiShapes {
     private static final AtomicLong DRAWS = new AtomicLong();
 
     //? if >=1.21.11 {
-    private static final RenderPipeline PIPELINE = PipelineStates.depthOf(PipelineStates.vertices(
+    /*private static final RenderPipeline PIPELINE = PipelineStates.depthOf(PipelineStates.vertices(
             PipelineStates.blend(RenderPipeline.builder(RenderPipelines.MATRICES_PROJECTION_SNIPPET)
                     .withLocation(Ids.of("golemcore", "pipeline/gui_rounded_rect"))
                     .withVertexShader(Ids.parse("golemcore:core/golem_gui_rounded_rect"))
                     .withFragmentShader(Ids.parse("golemcore:core/golem_gui_rounded_rect")), BlendFunction.TRANSLUCENT),
-            DefaultVertexFormat.ENTITY, VertexFormat.Mode.QUADS), RenderPipelines.GUI).withCull(false).build();
+            DefaultVertexFormat.NEW_ENTITY, VertexFormat.Mode.QUADS), RenderPipelines.GUI).withCull(false).build();
     private static final RenderPipeline WORLD_PIPELINE = WorldPipelines.add(PipelineStates.depth(PipelineStates.vertices(
             PipelineStates.blend(RenderPipeline.builder(RenderPipelines.MATRICES_PROJECTION_SNIPPET)
                     .withLocation(Ids.of("golemcore", "pipeline/ui_rounded_rect"))
                     .withVertexShader(Ids.parse("golemcore:core/golem_ui_rounded_rect"))
                     .withFragmentShader(Ids.parse("golemcore:core/golem_ui_rounded_rect")), BlendFunction.TRANSLUCENT),
-            DefaultVertexFormat.ENTITY, VertexFormat.Mode.QUADS), PipelineStates.Depth.LESS_OR_EQUAL, false)
+            DefaultVertexFormat.NEW_ENTITY, VertexFormat.Mode.QUADS), PipelineStates.Depth.LESS_OR_EQUAL, false)
             .withCull(false).build());
     private static final RenderType WORLD_TYPE = RenderType.create("golem_ui_rounded_rect",
             RenderSetup.builder(WORLD_PIPELINE).createRenderSetup());
-    //?} else {
-    /*private static ShaderInstance legacyShader;
+    *///?} else {
+    private static ShaderInstance legacyShader;
     private static ShaderInstance worldShader;
     private static boolean reloadRegistered;
     private static RenderType worldType;
-    *///?}
+    //?}
 
     private GuiShapes() {}
 
@@ -77,7 +77,7 @@ public final class GuiShapes {
      * top-right, bottom-right, bottom-left (0 to 255, clamped to half the shorter side); the fill runs from {@code top}
      * to {@code bottom} ARGB; the stroke, up to 16 pixels, lies inside the edge.
      */
-    public static void roundedRect(GuiGraphicsExtractor graphics, float x0, float y0, float x1, float y1, float[] radii,
+    public static void roundedRect(GuiGraphics graphics, float x0, float y0, float x1, float y1, float[] radii,
                                    int top, int bottom, float strokeWidth, int strokeColor) {
         if (x1 <= x0 || y1 <= y0) return;
         if ((top >>> 24) == 0 && (bottom >>> 24) == 0 && ((strokeColor >>> 24) == 0 || strokeWidth <= 0F)) return;
@@ -89,12 +89,12 @@ public final class GuiShapes {
         float height = y1 - y0;
         Corner[] vertices = vertices((x1 - x0) / 2F, height / 2F, top, bottom);
         //? if >=1.21.11 {
-        Matrix3x2f pose = new Matrix3x2f(graphics.pose());
+        /*Matrix3x2f pose = new Matrix3x2f(graphics.pose());
         //? if neoforge {
         ScreenRectangle scissor = graphics.peekScissorStack();
         //?} else {
-        /*ScreenRectangle scissor = graphics.scissorStack.peek();
-        *///?}
+        /^ScreenRectangle scissor = graphics.scissorStack.peek();
+        ^///?}
         ScreenRectangle area = new ScreenRectangle((int) Math.floor(x0 - MARGIN), (int) Math.floor(y0 - MARGIN),
                 (int) Math.ceil(x1 - x0 + 2 * MARGIN) + 1, (int) Math.ceil(height + 2 * MARGIN) + 1).transformMaxBounds(pose);
         ScreenRectangle bounds = scissor != null ? scissor.intersection(area) : area;
@@ -102,14 +102,14 @@ public final class GuiShapes {
         //? if neoforge {
         graphics.submitGuiElementRenderState(state);
         //?} else {
-        /*//? if >=26.1 {
+        /^//? if >=26.1 {
         graphics.guiRenderState.addGuiElement(state);
         //?} else {
-        /^graphics.guiRenderState.submitGuiElement(state);
+        /^¹graphics.guiRenderState.submitGuiElement(state);
+        ¹^///?}
         ^///?}
-        *///?}
-        //?} else {
-        /*graphics.flush();
+        *///?} else {
+        graphics.flush();
         ShaderInstance shader = legacyShader();
         RenderSystem.setShader(() -> shader);
         RenderSystem.enableBlend();
@@ -118,7 +118,7 @@ public final class GuiShapes {
         Matrix4f pose = graphics.pose().last().pose();
         float cx = (x0 + x1) / 2F, cy = (y0 + y1) / 2F;
         //? if >=1.21 {
-        BufferBuilder builder = Tesselator.getInstance().begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.ENTITY);
+        BufferBuilder builder = Tesselator.getInstance().begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.NEW_ENTITY);
         for (Corner c : vertices) {
             builder.addVertex(pose, cx + c.dx(), cy + c.dy(), 0F).setColor(c.color()).setUv(c.dx(), c.dy())
                     .setOverlay(packedRadii).setLight(strokeColor).setNormal(normal, c.margin(), 0F);
@@ -126,16 +126,16 @@ public final class GuiShapes {
         com.mojang.blaze3d.vertex.MeshData mesh = builder.build();
         if (mesh != null) BufferUploader.drawWithShader(mesh);
         //?} else {
-        /^BufferBuilder builder = Tesselator.getInstance().getBuilder();
-        builder.begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.ENTITY);
+        /*BufferBuilder builder = Tesselator.getInstance().getBuilder();
+        builder.begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.NEW_ENTITY);
         for (Corner c : vertices) {
             builder.vertex(pose, cx + c.dx(), cy + c.dy(), 0F).color(c.color()).uv(c.dx(), c.dy())
                     .overlayCoords(packedRadii).uv2(strokeColor).normal(normal, c.margin(), 0F).endVertex();
         }
         BufferUploader.drawWithShader(builder.end());
-        ^///?}
-        RenderSystem.disableBlend();
         *///?}
+        RenderSystem.disableBlend();
+        //?}
     }
 
     /**
@@ -144,11 +144,11 @@ public final class GuiShapes {
      */
     public static RenderType worldType() {
         //? if >=1.21.11 {
-        return WORLD_TYPE;
-        //?} else {
-        /*if (worldType == null) worldType = WorldType.create();
+        /*return WORLD_TYPE;
+        *///?} else {
+        if (worldType == null) worldType = WorldType.create();
         return worldType;
-        *///?}
+        //?}
     }
 
     /**
@@ -246,7 +246,7 @@ public final class GuiShapes {
     }
 
     //? if >=1.21.11 {
-    private record State(Matrix3x2f pose, float cx, float cy, Corner[] vertices, int radii, int stroke,
+    /*private record State(Matrix3x2f pose, float cx, float cy, Corner[] vertices, int radii, int stroke,
                          float strokeNormal, ScreenRectangle scissorArea, ScreenRectangle bounds)
             implements GuiElementRenderState {
         @Override
@@ -267,8 +267,8 @@ public final class GuiShapes {
             return TextureSetup.noTexture();
         }
     }
-    //?} else {
-    /*private static ShaderInstance legacyShader() {
+    *///?} else {
+    private static ShaderInstance legacyShader() {
         if (!reloadRegistered) {
             reloadRegistered = true;
             dev.golem.core.client.ClientResourceReloads.register("golemcore", "gui_shapes", () -> {
@@ -281,7 +281,7 @@ public final class GuiShapes {
         if (legacyShader == null) {
             try {
                 legacyShader = ShaderLoader.load(Minecraft.getInstance().getResourceManager(),
-                        "golemcore:gui_rounded_rect_legacy", DefaultVertexFormat.ENTITY);
+                        "golemcore:gui_rounded_rect_legacy", DefaultVertexFormat.NEW_ENTITY);
             } catch (java.io.IOException exception) {
                 throw new IllegalStateException("Could not load the GUI rounded-rectangle shader", exception);
             }
@@ -294,7 +294,7 @@ public final class GuiShapes {
         if (worldShader == null) {
             try {
                 worldShader = ShaderLoader.load(Minecraft.getInstance().getResourceManager(),
-                        "golemcore:ui_rounded_rect_legacy", DefaultVertexFormat.ENTITY);
+                        "golemcore:ui_rounded_rect_legacy", DefaultVertexFormat.NEW_ENTITY);
             } catch (java.io.IOException exception) {
                 throw new IllegalStateException("Could not load the world rounded-rectangle shader", exception);
             }
@@ -302,12 +302,12 @@ public final class GuiShapes {
         return worldShader;
     }
 
-    /^* The state shards are protected on {@code RenderType}, hence the subclass. ^/
+    /** The state shards are protected on {@code RenderType}, hence the subclass. */
     private static final class WorldType extends RenderType {
         private WorldType() { super(null, null, null, 0, false, false, null, null); }
 
         static RenderType create() {
-            return RenderType.create("golem_ui_rounded_rect", DefaultVertexFormat.ENTITY, VertexFormat.Mode.QUADS, 256,
+            return RenderType.create("golem_ui_rounded_rect", DefaultVertexFormat.NEW_ENTITY, VertexFormat.Mode.QUADS, 256,
                     false, false, CompositeState.builder()
                             .setShaderState(new ShaderStateShard(GuiShapes::worldShader))
                             .setTransparencyState(TRANSLUCENT_TRANSPARENCY)
@@ -316,5 +316,5 @@ public final class GuiShapes {
                             .createCompositeState(false));
         }
     }
-    *///?}
+    //?}
 }

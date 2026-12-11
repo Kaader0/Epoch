@@ -77,7 +77,7 @@ public class BlockDynamicSlag extends CompatBlock implements TickingBlock {
         BlockPos below = pos.below();
 
         /* flow down: move the whole pile */
-        if (world.getBlockState(below).canBeReplaced() && y > world.getMinY()
+        if (world.getBlockState(below).canBeReplaced() && y > world.getMinBuildHeight()
                 && Protection.mayAlter(world, below, Protection.Source.NONE, Protection.Cause.FLUID)) {
             world.setBlockAndUpdate(below, this.defaultBlockState());
             if (world.getBlockEntity(below) instanceof TileEntitySlag tile) {

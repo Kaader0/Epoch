@@ -4,7 +4,7 @@ import com.hbm.client.model.WavefrontObj;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.ntmspace.entity.mob.EntityTankbot;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
@@ -24,7 +24,7 @@ public class RenderTankbot extends RenderObjMob<EntityTankbot> {
     }
 
     @Override
-    protected Identifier skin(EntityTankbot entity) {
+    protected ResourceLocation skin(EntityTankbot entity) {
         return SpaceMobModels.TANKBOT;
     }
 

@@ -6,7 +6,7 @@ import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemNetwork;
 import dev.golem.core.net.GolemPayload;
 import net.minecraft.core.BlockPos;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.Level;
 import org.jspecify.annotations.Nullable;
@@ -19,7 +19,7 @@ public final class StardarHeightmap {
             if (heights != null && heights.length != TileEntityMachineStardar.MAP_SIZE * TileEntityMachineStardar.MAP_SIZE)
                 throw new IllegalArgumentException("A StarDar map must contain 256 by 256 heights");
         }
-        @Override public Identifier id() { return CODEC.id(); }
+        @Override public ResourceLocation id() { return CODEC.id(); }
     }
     public static final GolemCodec<Payload> CODEC = GolemCodec.of(Payload.class,
             Ids.of(NtmSpace.MOD_ID, "stardar_heightmap"),

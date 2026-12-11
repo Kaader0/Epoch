@@ -8,11 +8,11 @@ import dev.golem.core.gui.GuiDraw;
 import dev.golem.core.gui.KeyInput;
 import dev.golem.core.gui.MouseInput;
 import dev.golem.core.net.GolemNetwork;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Inventory;
 
@@ -23,7 +23,7 @@ import net.minecraft.world.entity.player.Inventory;
  */
 public class GUICoreStabilizer extends GUIDFCBase<ContainerCoreStabilizer> {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/dfc/gui_stabilizer.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/dfc/gui_stabilizer.png");
 
     private EditBox field;
 
@@ -32,7 +32,7 @@ public class GUICoreStabilizer extends GUIDFCBase<ContainerCoreStabilizer> {
     }
 
     @Override
-    protected Identifier texture() {
+    protected ResourceLocation texture() {
         return TEXTURE;
     }
 
@@ -51,7 +51,7 @@ public class GUICoreStabilizer extends GUIDFCBase<ContainerCoreStabilizer> {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 256, 256);
 
         TileEntityCoreStabilizer stabilizer = menu.getStabilizer();
@@ -69,12 +69,12 @@ public class GUICoreStabilizer extends GUIDFCBase<ContainerCoreStabilizer> {
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         drawTitleAndInventory(graphics);
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityCoreStabilizer stabilizer = menu.getStabilizer();
         if (stabilizer == null) return;
         if (isHovering(35, 17, 16, 52, mouseX, mouseY)) {

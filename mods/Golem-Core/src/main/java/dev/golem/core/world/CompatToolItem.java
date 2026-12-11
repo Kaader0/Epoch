@@ -31,10 +31,10 @@ import net.minecraft.world.level.block.state.BlockState;
  */
 public class CompatToolItem extends
         //? if >=1.21.11 {
-        Item
-        //?} else {
-        /*net.minecraft.world.item.DiggerItem
-        *///?}
+        /*Item
+        *///?} else {
+        net.minecraft.world.item.DiggerItem
+        //?}
 {
     protected final ToolTier toolTier;
 
@@ -69,11 +69,11 @@ public class CompatToolItem extends
     public CompatToolItem(Item.Properties properties, ToolTier tier, List<TagKey<Block>> mineable,
                           float attackDamage, float attackSpeed, double movement) {
         //? if >=1.21.11 {
-        super(modernProperties(properties, tier, mineable, attackDamage, attackSpeed, movement));
-        //?} else if >=1.21.1 {
-        /*super(Tools.vanillaTier(tier), mineable.get(0), Tools.unbreakableIfWorn(properties, tier)
+        /*super(modernProperties(properties, tier, mineable, attackDamage, attackSpeed, movement));
+        *///?} else if >=1.21.1 {
+        super(Tools.vanillaTier(tier), mineable.get(0), Tools.unbreakableIfWorn(properties, tier)
                 .attributes(Tools.attributes(attackDamage, attackSpeed, movement)));
-        *///?} else {
+        //?} else {
         /*super(attackDamage - tier.attackDamageBonus(), attackSpeed, Tools.vanillaTier(tier), mineable.get(0),
                 properties);
         this.legacyDamage = attackDamage;
@@ -85,7 +85,7 @@ public class CompatToolItem extends
     }
 
     //? if >=1.21.11 {
-    private static Item.Properties modernProperties(Item.Properties properties, ToolTier tier,
+    /*private static Item.Properties modernProperties(Item.Properties properties, ToolTier tier,
                                                     List<TagKey<Block>> mineable, float attackDamage,
                                                     float attackSpeed, double movement) {
         net.minecraft.core.HolderGetter<Block> blocks = net.minecraft.core.registries.BuiltInRegistries
@@ -106,7 +106,7 @@ public class CompatToolItem extends
         if (tier.repairItems() != null) properties.repairable(tier.repairItems());
         return properties.attributes(Tools.attributes(attackDamage, attackSpeed, movement));
     }
-    //?}
+    *///?}
 
     public ToolTier toolTier() {
         return toolTier;
@@ -178,12 +178,12 @@ public class CompatToolItem extends
     *///?}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public void hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         compatHurtEnemy(stack, target, attacker);
     }
-    //?} else if >=1.21.1 {
-    /*@Override
+    *///?} else if >=1.21.1 {
+    @Override
     public boolean hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         compatHurtEnemy(stack, target, attacker);
         return true;
@@ -193,7 +193,7 @@ public class CompatToolItem extends
     public void postHurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         stack.hurtAndBreak(1, attacker, EquipmentSlot.MAINHAND);
     }
-    *///?} else {
+    //?} else {
     /*@Override
     public boolean hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         compatHurtEnemy(stack, target, attacker);
@@ -212,7 +212,7 @@ public class CompatToolItem extends
     *///?}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public void appendHoverText(ItemStack stack, Item.TooltipContext context,
                                 net.minecraft.world.item.component.TooltipDisplay display,
                                 java.util.function.Consumer<Component> tooltip, TooltipFlag flag) {
@@ -242,13 +242,13 @@ public class CompatToolItem extends
         return super.canDestroyBlock(stack, state, level, pos, user)
                 && compatCanDestroyBlock(stack, state, level, pos, user);
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public void appendHoverText(ItemStack stack,
                                 //? if >=1.21.1 {
                                 Item.TooltipContext context,
                                 //?} else {
-                                /^Level context,^/
+                                /*Level context,*/
                                 //?}
                                 List<Component> tooltip, TooltipFlag flag) {
         super.appendHoverText(stack, context, tooltip, flag);
@@ -275,5 +275,5 @@ public class CompatToolItem extends
     public boolean canAttackBlock(BlockState state, Level level, BlockPos pos, Player player) {
         return compatCanDestroyBlock(player.getMainHandItem(), state, level, pos, player);
     }
-    *///?}
+    //?}
 }

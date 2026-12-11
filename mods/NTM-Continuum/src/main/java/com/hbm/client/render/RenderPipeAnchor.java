@@ -19,7 +19,7 @@ import dev.golem.core.render.gem.Surface;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.phys.Vec3;
@@ -42,7 +42,7 @@ public class RenderPipeAnchor<T extends BlockEntity & TileEntityPipelineBase> ex
         public final List<Integer> colors = new ArrayList<>();
     }
 
-    private final Identifier tex;
+    private final ResourceLocation tex;
     private final WavefrontObj model = WavefrontObj.load(Ids.of(Constants.MOD_ID, "models/network/pipe_anchor.obj"));
 
     /** {@code texture} is the name under {@code textures/models/network/}: pipe_anchor, _exhaust or _pneumatic. */

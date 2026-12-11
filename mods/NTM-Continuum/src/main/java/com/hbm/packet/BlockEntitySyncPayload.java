@@ -5,7 +5,7 @@ import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
 import net.minecraft.core.BlockPos;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * Cross-loader S2C payload that carries a {@link BlockPos} plus a pre-serialized blob of bytes, the
@@ -27,7 +27,7 @@ public record BlockEntitySyncPayload(BlockPos pos, byte[] data) implements Golem
             buffer -> new BlockEntitySyncPayload(buffer.readBlockPos(), buffer.readByteArray()));
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

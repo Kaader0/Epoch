@@ -109,7 +109,7 @@ public final class Trigger {
     }
 
     //? if >=1.21.11 {
-    private static final class Impl extends net.minecraft.advancements.criterion.SimpleCriterionTrigger<Impl.Instance> {
+    /*private static final class Impl extends net.minecraft.advancements.criterion.SimpleCriterionTrigger<Impl.Instance> {
 
         Impl(Object id) {}
 
@@ -123,8 +123,8 @@ public final class Trigger {
         }
 
         //? if >=26.3 {
-        /*record Instance(java.util.Optional<net.minecraft.core.Holder<net.minecraft.world.level.storage.loot.predicates.LootItemCondition>> player,
-        *///?} else {
+        /^record Instance(java.util.Optional<net.minecraft.core.Holder<net.minecraft.world.level.storage.loot.predicates.LootItemCondition>> player,
+        ^///?} else {
         record Instance(java.util.Optional<net.minecraft.advancements.criterion.ContextAwarePredicate> player,
         //?}
                         List<String> kinds,
@@ -135,12 +135,12 @@ public final class Trigger {
             static final com.mojang.serialization.Codec<Instance> CODEC =
                     com.mojang.serialization.codecs.RecordCodecBuilder.create(i -> i.group(
                             //? if >=26.3 {
-                            /*com.mojang.serialization.Codec.withAlternative(
+                            /^com.mojang.serialization.Codec.withAlternative(
                                     net.minecraft.world.level.storage.loot.predicates.LootItemCondition.CODEC,
                                     net.minecraft.advancements.criterion.EntityPredicate.CODEC,
                                     net.minecraft.advancements.criterion.EntityPredicate::wrap)
                                     .optionalFieldOf("player").forGetter(Instance::player),
-                            *///?} else {
+                            ^///?} else {
                             net.minecraft.advancements.criterion.EntityPredicate.ADVANCEMENT_CODEC
                                     .optionalFieldOf("player").forGetter(Instance::player),
                             //?}
@@ -159,8 +159,8 @@ public final class Trigger {
             }
         }
     }
-    //?} elif >=1.20.5 {
-    /*private static final class Impl extends net.minecraft.advancements.critereon.SimpleCriterionTrigger<Impl.Instance> {
+    *///?} elif >=1.20.5 {
+    private static final class Impl extends net.minecraft.advancements.critereon.SimpleCriterionTrigger<Impl.Instance> {
 
         Impl(Object id) {}
 
@@ -198,7 +198,7 @@ public final class Trigger {
             }
         }
     }
-    *///?} else {
+    //?} else {
     /*private static final class Impl
             extends net.minecraft.advancements.critereon.SimpleCriterionTrigger<Impl.Instance> {
 

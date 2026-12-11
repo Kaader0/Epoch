@@ -158,7 +158,7 @@ public final class MissileGameTests {
         try {
             ticket.force(cx, cz);
             LongOpenHashSet next = new LongOpenHashSet();
-            next.add(ChunkPos.pack(cx + 1, cz));
+            next.add(ChunkPos.asLong(cx + 1, cz));
             ticket.setChunks(next);
 
             helper.assertFalse(ChunkLoadingManager.isForced(level, cx, cz),

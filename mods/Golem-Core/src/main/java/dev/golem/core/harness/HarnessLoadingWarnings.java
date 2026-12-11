@@ -20,10 +20,10 @@ final class HarnessLoadingWarnings {
                     && button.getMessage().getString().equals(proceed)) {
                 dev.golem.core.GolemCore.LOG.info("[harness] proceeding past mod loading warnings");
                 //? if >=1.21.11 {
-                button.onPress(new net.minecraft.client.input.KeyEvent(0, 0, 0));
-                //?} else {
-                /*button.onPress();
-                *///?}
+                /*button.onPress(new net.minecraft.client.input.KeyEvent(0, 0, 0));
+                *///?} else {
+                button.onPress();
+                //?}
                 return;
             }
         }

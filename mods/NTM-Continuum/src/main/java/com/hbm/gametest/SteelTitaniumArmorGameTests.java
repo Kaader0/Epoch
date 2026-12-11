@@ -8,7 +8,7 @@ import dev.golem.core.gametest.GameTestHelpers;
 import dev.golem.core.registry.RegistryObject;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.gametest.framework.GameTestHelper;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.player.Player;
@@ -42,7 +42,7 @@ public final class SteelTitaniumArmorGameTests {
     private static void assertPiece(GameTestHelper helper, RegistryObject<? extends Item> entry, String path,
             EquipmentSlot slot, int defense, int maxDamage) {
         Item item = entry.get();
-        Identifier expected = Ids.of("hbm", path);
+        ResourceLocation expected = Ids.of("hbm", path);
         helper.assertTrue(expected.equals(BuiltInRegistries.ITEM.getKey(item)), "Wrong armour id for " + path);
 
         ItemStack stack = new ItemStack(item);

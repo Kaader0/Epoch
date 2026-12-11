@@ -190,7 +190,7 @@ public final class RecipeContentGameTests {
     static final String[] CHEMICAL = {"chem.hydrogencoke", "chem.batteryschrabidium", "chem.meatprocessing"};
 
     private static Item item(String id) {
-        return BuiltInRegistries.ITEM.getValue(Ids.of("hbm", id));
+        return BuiltInRegistries.ITEM.get(Ids.of("hbm", id));
     }
 
     /** Registered, with a real output and every ingredient backed by at least one item (tags are loaded here). */

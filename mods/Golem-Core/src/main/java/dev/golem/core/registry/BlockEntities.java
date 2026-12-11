@@ -55,10 +55,10 @@ public final class BlockEntities {
         /*return net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder
                 .<T>create(factory::create, blocks).build();
         *///?} elif neoforge && >=1.21.11 {
-        return new BlockEntityType<>(factory::create, java.util.Set.of(blocks));
-        //?} elif neoforge {
-        /*return new BlockEntityType<T>(factory::create, java.util.Set.of(blocks), null);
-        *///?} elif forge {
+        /*return new BlockEntityType<>(factory::create, java.util.Set.of(blocks));
+        *///?} elif neoforge {
+        return new BlockEntityType<T>(factory::create, java.util.Set.of(blocks), null);
+        //?} elif forge {
         /*return BlockEntityType.Builder.of(factory::create, blocks).build(null);
         *///?}
     }
@@ -143,13 +143,13 @@ public final class BlockEntities {
     /** The block entity's custom data (no id/position), across the ValueOutput rewrite. */
     public static CompoundTag saveWithoutMetadata(BlockEntity blockEntity, HolderLookup.Provider registries) {
         //? if >=1.21.11 {
-        net.minecraft.world.level.storage.TagValueOutput output = net.minecraft.world.level.storage.TagValueOutput
+        /*net.minecraft.world.level.storage.TagValueOutput output = net.minecraft.world.level.storage.TagValueOutput
                 .createWithContext(net.minecraft.util.ProblemReporter.DISCARDING, registries);
         blockEntity.saveWithoutMetadata(output);
         return output.buildResult();
-        //?} elif >=1.20.5 {
-        /*return blockEntity.saveWithoutMetadata(registries);
-        *///?} else {
+        *///?} elif >=1.20.5 {
+        return blockEntity.saveWithoutMetadata(registries);
+        //?} else {
         /*return blockEntity.saveWithoutMetadata();
         *///?}
     }
@@ -157,11 +157,11 @@ public final class BlockEntities {
     /** Loads custom data plus the carried components into an existing block entity. */
     public static void loadWithComponents(BlockEntity blockEntity, CompoundTag tag, HolderLookup.Provider registries) {
         //? if >=1.21.11 {
-        blockEntity.loadWithComponents(net.minecraft.world.level.storage.TagValueInput.create(
+        /*blockEntity.loadWithComponents(net.minecraft.world.level.storage.TagValueInput.create(
                 net.minecraft.util.ProblemReporter.DISCARDING, registries, tag));
-        //?} elif >=1.20.5 {
-        /*blockEntity.loadWithComponents(tag, registries);
-        *///?} else {
+        *///?} elif >=1.20.5 {
+        blockEntity.loadWithComponents(tag, registries);
+        //?} else {
         /*blockEntity.load(tag);
         *///?}
     }
@@ -169,11 +169,11 @@ public final class BlockEntities {
     /** Loads custom data only (no components) into an existing block entity. */
     public static void loadCustomOnly(BlockEntity blockEntity, CompoundTag tag, HolderLookup.Provider registries) {
         //? if >=1.21.11 {
-        blockEntity.loadCustomOnly(net.minecraft.world.level.storage.TagValueInput.create(
+        /*blockEntity.loadCustomOnly(net.minecraft.world.level.storage.TagValueInput.create(
                 net.minecraft.util.ProblemReporter.DISCARDING, registries, tag));
-        //?} elif >=1.20.5 {
-        /*blockEntity.loadCustomOnly(tag, registries);
-        *///?} else {
+        *///?} elif >=1.20.5 {
+        blockEntity.loadCustomOnly(tag, registries);
+        //?} else {
         /*blockEntity.load(tag);
         *///?}
     }

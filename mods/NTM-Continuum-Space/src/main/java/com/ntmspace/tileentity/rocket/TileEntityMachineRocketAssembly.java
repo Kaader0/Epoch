@@ -147,7 +147,7 @@ public class TileEntityMachineRocketAssembly extends TileEntityMachineBase imple
 
         // Check headroom
         int maxHeight = Integer.MAX_VALUE;
-        for (int h = 1; y + h < level.getMaxY(); h++) {
+        for (int h = 1; y + h < level.getMaxBuildHeight(); h++) {
             BlockState above = level.getBlockState(new BlockPos(x, y + h, z));
             if (!above.canBeReplaced() && above.getBlock() != block) {
                 maxHeight = h;
@@ -175,7 +175,7 @@ public class TileEntityMachineRocketAssembly extends TileEntityMachineBase imple
                     raised.add(platform);
                 }
             }
-            spire = Math.min(targetHeight, level.getMaxY() - 1 - y);
+            spire = Math.min(targetHeight, level.getMaxBuildHeight() - 1 - y);
             platformFailed = false;
         } else {
             platformFailed = true;
@@ -202,7 +202,7 @@ public class TileEntityMachineRocketAssembly extends TileEntityMachineBase imple
     /** Every position a platform or spire may occupy, for the teardown. */
     public static void visitDynamicCells(Level level, BlockPos core, Consumer<BlockPos> visitor) {
         BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
-        for (int h = 1; core.getY() + h < level.getMaxY(); h++) {
+        for (int h = 1; core.getY() + h < level.getMaxBuildHeight(); h++) {
             for (int x = -4; x <= 4; x++) {
                 for (int z = -4; z <= 4; z++) {
                     visitor.accept(pos.set(core.getX() + x, core.getY() + h, core.getZ() + z));

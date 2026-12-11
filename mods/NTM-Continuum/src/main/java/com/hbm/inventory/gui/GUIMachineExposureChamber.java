@@ -7,9 +7,9 @@ import dev.golem.core.Ids;
 import dev.golem.core.gui.CompatContainerScreen;
 import dev.golem.core.gui.GuiDraw;
 
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 
@@ -17,7 +17,7 @@ import net.minecraft.world.entity.player.Inventory;
 public class GUIMachineExposureChamber extends CompatContainerScreen<ContainerMachineExposureChamber>
         implements IUpgradeInfoProviderSource {
 
-    private static final Identifier TEXTURE = Ids.of("hbm",
+    private static final ResourceLocation TEXTURE = Ids.of("hbm",
             "textures/gui/processing/gui_exposure_chamber.png");
 
     public GUIMachineExposureChamber(ContainerMachineExposureChamber menu, Inventory playerInventory, Component title) {
@@ -25,7 +25,7 @@ public class GUIMachineExposureChamber extends CompatContainerScreen<ContainerMa
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 256, 256);
         TileEntityMachineExposureChamber chamber = menu.getChamber();
         if (chamber == null) return;
@@ -56,7 +56,7 @@ public class GUIMachineExposureChamber extends CompatContainerScreen<ContainerMa
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachineExposureChamber chamber = menu.getChamber();
         if (chamber == null) return;
 
@@ -69,7 +69,7 @@ public class GUIMachineExposureChamber extends CompatContainerScreen<ContainerMa
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         GuiDraw.text(graphics, font, title, 70 - font.width(title) / 2, 6, 0x404040, false);
         GuiDraw.text(graphics, font, playerInventoryTitle, 8, imageHeight - 96 + 2, 0x404040, false);
     }

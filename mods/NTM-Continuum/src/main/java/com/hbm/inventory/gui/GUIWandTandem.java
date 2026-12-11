@@ -6,7 +6,7 @@ import dev.golem.core.gui.CompatScreen;
 import dev.golem.core.gui.GuiDraw;
 import dev.golem.core.gui.MouseInput;
 import dev.golem.core.net.GolemNetwork;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
@@ -44,12 +44,12 @@ public final class GUIWandTandem extends CompatScreen {
 
     /** 1.7 {@code drawDefaultBackground} in a world: the dark gradient over the scene. */
     @Override
-    protected void extractBackgroundCompat(GuiGraphicsExtractor g, int mouseX, int mouseY, float partialTick) {
+    protected void extractBackgroundCompat(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         GuiDraw.fillGradient(g, 0, 0, this.width, this.height, 0xC0101010, 0xD0101010);
     }
 
     @Override
-    protected void extractForegroundCompat(GuiGraphicsExtractor g, int mouseX, int mouseY, float partialTick) {
+    protected void extractForegroundCompat(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         GuiDraw.text(g, font, "Target pool:", this.width / 2 - 150, 37, 0xFFA0A0A0, true);
         GuiDraw.text(g, font, "Target name:", this.width / 2 + 10, 87, 0xFFA0A0A0, true);
         GuiDraw.text(g, font, "Joint type:", this.width / 2 + 60, 137, 0xFFA0A0A0, true);

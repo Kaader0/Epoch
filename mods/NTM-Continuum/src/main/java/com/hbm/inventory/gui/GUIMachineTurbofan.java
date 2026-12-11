@@ -6,17 +6,17 @@ import com.hbm.tileentity.machine.TileEntityMachineTurbofan;
 import dev.golem.core.Ids;
 import dev.golem.core.gui.CompatContainerScreen;
 import dev.golem.core.gui.GuiDraw;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 
 /** Screen for the turbofan: 1.7.10 {@code GUIMachineTurbofan} ({@code generators/gui_turbofan.png}, 176x203). */
 public class GUIMachineTurbofan extends CompatContainerScreen<ContainerMachineTurbofan>
         implements IUpgradeInfoProviderSource {
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/generators/gui_turbofan.png");
-    private static final Identifier BLOOD_GAUGE = Ids.of("hbm", "textures/gui/gauges/small_round.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/generators/gui_turbofan.png");
+    private static final ResourceLocation BLOOD_GAUGE = Ids.of("hbm", "textures/gui/gauges/small_round.png");
 
     public GUIMachineTurbofan(ContainerMachineTurbofan menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title, 176, 203);
@@ -24,13 +24,13 @@ public class GUIMachineTurbofan extends CompatContainerScreen<ContainerMachineTu
 
     /** 1.7: title centred on x=43 at y=6, inventory at (8, ySize-96+2), both 4210752. */
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         GuiDraw.text(graphics, font, title, 43 - font.width(title) / 2, 6, 4210752, false);
         GuiDraw.text(graphics, font, playerInventoryTitle, 8, imageHeight - 96 + 2, 4210752, false);
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 256, 256);
         TileEntityMachineTurbofan fan = menu.getFan();
         if (fan == null) return;
@@ -54,7 +54,7 @@ public class GUIMachineTurbofan extends CompatContainerScreen<ContainerMachineTu
         GuiUtil.tank(graphics, fan.tank, leftPos + 35, topPos + 69, 34, 52);
     }
 
-    @Override protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    @Override protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachineTurbofan fan = menu.getFan();
         if (fan == null) return;
         if (GuiUtil.hover(mouseX, mouseY, leftPos + 35, topPos + 17, 34, 52)) {

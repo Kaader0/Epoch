@@ -6,9 +6,9 @@ import dev.golem.core.render.CompatTesselator;
 import dev.golem.core.render.PipelineStates;
 import dev.golem.core.world.Skies;
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
 import net.minecraft.world.attribute.EnvironmentAttributes;
-//?}
+*///?}
 
 import dev.golem.core.hook.Hook;
 import java.util.List;
@@ -49,11 +49,11 @@ public final class Lightmaps {
     // port: Older nodes retain native brightness and classic lightmap cells for their rendering API.
     public static float skyInput(ClientLevel level, float partialTick) {
         //? if >=1.21.11 {
-        return Minecraft.getInstance().gameRenderer.getMainCamera().attributeProbe()
+        /*return Minecraft.getInstance().gameRenderer.getMainCamera().attributeProbe()
                 .getValue(EnvironmentAttributes.SKY_LIGHT_FACTOR, partialTick);
-        //?} else {
-        /*return level.getSkyDarken(partialTick);
-        *///?}
+        *///?} else {
+        return level.getSkyDarken(partialTick);
+        //?}
     }
 
     public interface Modifier {
@@ -207,7 +207,7 @@ public final class Lightmaps {
     // Per-version application
 
     //? if >=1.21.11 {
-    private static final com.mojang.blaze3d.pipeline.RenderPipeline PIPELINE =
+    /*private static final com.mojang.blaze3d.pipeline.RenderPipeline PIPELINE =
             PipelineStates.color(PipelineStates.vertices(com.mojang.blaze3d.pipeline.RenderPipeline.builder()
                     .withLocation(dev.golem.core.Ids.of("golemcore", "pipeline/lightmap_tint"))
                     .withVertexShader(dev.golem.core.Ids.of("golemcore", "core/lightmap_tint"))
@@ -217,7 +217,7 @@ public final class Lightmaps {
                     BlendFunction.ADDITIVE, true, false)
                     .withCull(false).build();
 
-    /** {@link #PIPELINE} without blending: the classic formula's cells replace vanilla's. */
+    /^* {@link #PIPELINE} without blending: the classic formula's cells replace vanilla's. ^/
     private static final com.mojang.blaze3d.pipeline.RenderPipeline CLASSIC_PIPELINE =
             PipelineStates.color(PipelineStates.vertices(com.mojang.blaze3d.pipeline.RenderPipeline.builder()
                     .withLocation(dev.golem.core.Ids.of("golemcore", "pipeline/lightmap_classic"))
@@ -228,11 +228,11 @@ public final class Lightmaps {
                     null, true, false)
                     .withCull(false).build();
 
-    /**
+    /^*
      * 26.1, after vanilla's light-map pass: for a {@link #classic} level the classic formula's 256 cells (with the
      * additions, clamped to 255 as before 26.1) drawn over vanilla's; otherwise one additive quad per changed cell, in
      * the light map's own 16 x 16.
-     */
+     ^/
     public static void apply(com.mojang.blaze3d.textures.GpuTextureView lightmap, Frame state) {
         ClientLevel level = Minecraft.getInstance().level;
         if (classic(level)) {
@@ -255,11 +255,11 @@ public final class Lightmaps {
         draw(lightmap, PIPELINE, add, true);
     }
 
-    /** The light-map factors vanilla used this frame; {@code blockFactor} is 26.1's (the flicker plus 1.4). */
+    /^* The light-map factors vanilla used this frame; {@code blockFactor} is 26.1's (the flicker plus 1.4). ^/
     public record Frame(float skyFactor, float blockFactor, float brightness, float darknessScale, float nightVision,
                         float bossDarkening) {}
 
-    /** One quad per cell of {@code add} (0..255 per channel; above 255 drawn as 255), skipping black cells if asked. */
+    /^* One quad per cell of {@code add} (0..255 per channel; above 255 drawn as 255), skipping black cells if asked. ^/
     private static void draw(com.mojang.blaze3d.textures.GpuTextureView lightmap,
             com.mojang.blaze3d.pipeline.RenderPipeline pipeline, int[] add, boolean skipBlack) {
         var builder = CompatTesselator.begin(
@@ -292,8 +292,8 @@ public final class Lightmaps {
             }
         }
     }
-    //?} else {
-    /*/^* Before 26.1, before the light map is uploaded: the additions made to its pixels (ABGR, red in the low byte). ^/
+    *///?} else {
+    /** Before 26.1, before the light map is uploaded: the additions made to its pixels (ABGR, red in the low byte). */
     public static void apply(com.mojang.blaze3d.platform.NativeImage pixels) {
         int[] add = additions();
         if (add == null) return;
@@ -309,5 +309,5 @@ public final class Lightmaps {
             }
         }
     }
-    *///?}
+    //?}
 }

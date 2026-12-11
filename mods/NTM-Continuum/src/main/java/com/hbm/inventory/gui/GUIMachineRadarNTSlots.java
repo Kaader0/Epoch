@@ -9,11 +9,11 @@ import dev.golem.core.gui.CompatContainerScreen;
 import dev.golem.core.gui.GuiDraw;
 import dev.golem.core.gui.MouseInput;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.resources.language.I18n;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.player.Inventory;
 
@@ -27,7 +27,7 @@ import java.util.Optional;
  */
 public class GUIMachineRadarNTSlots extends CompatContainerScreen<ContainerMachineRadarNT> {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/machine/gui_radar_link.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/machine/gui_radar_link.png");
 
     public GUIMachineRadarNTSlots(ContainerMachineRadarNT menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title, 176, 184);
@@ -51,21 +51,21 @@ public class GUIMachineRadarNTSlots extends CompatContainerScreen<ContainerMachi
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         if (checkClick(mouseX, mouseY, 5, 5, 8, 8)) {
             GuiDraw.tooltip(graphics, font, List.of(Component.literal(I18n.get("radar.toggleGui"))), Optional.empty(), mouseX, mouseY);
         }
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         String name = MainRegistry.polaroidID == 11 ? "Reda" : title.getString();
         GuiDraw.text(graphics, font, name, imageWidth / 2 - font.width(name) / 2, 6, 0xFF404040, false);
         GuiDraw.text(graphics, font, playerInventoryTitle, 8, imageHeight - 96 + 2, 0xFF404040, false);
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0, 0, imageWidth, imageHeight, 256, 256);
 
         TileEntityMachineRadarNT radar = menu.getRadar();

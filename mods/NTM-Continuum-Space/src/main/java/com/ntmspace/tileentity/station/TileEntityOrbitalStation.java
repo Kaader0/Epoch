@@ -321,7 +321,7 @@ public class TileEntityOrbitalStation extends TileEntityMachineBase implements I
         int count = buf.readVarInt();
         for (int i = 0; i < count; i++) {
             String id = buf.readUtf();
-            names.add(new ItemStack(BuiltInRegistries.ITEM.getValue(dev.golem.core.Ids.parse(id))).getHoverName().getString());
+            names.add(new ItemStack(BuiltInRegistries.ITEM.get(dev.golem.core.Ids.parse(id))).getHoverName().getString());
         }
         storedNames = names;
 

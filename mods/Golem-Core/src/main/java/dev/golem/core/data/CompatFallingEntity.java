@@ -10,11 +10,11 @@ import net.minecraft.network.syncher.SynchedEntityData;
 //?}
 
 //? if >=1.21.11 {
-import net.minecraft.world.level.storage.ValueInput;
+/*import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
-//?} else {
-/*import net.minecraft.nbt.CompoundTag;
-*///?}
+*///?} else {
+import net.minecraft.nbt.CompoundTag;
+//?}
 
 /**
  * Data/save bridge for custom entities that must retain FallingBlockEntity's vanilla renderer contract. Vanilla's own
@@ -55,7 +55,7 @@ public abstract class CompatFallingEntity extends FallingBlockEntity {
     *///?}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     protected void readAdditionalSaveData(ValueInput input) {
         super.readAdditionalSaveData(input);
         loadData(new ValueDataIn(input));
@@ -66,8 +66,8 @@ public abstract class CompatFallingEntity extends FallingBlockEntity {
         super.addAdditionalSaveData(output);
         saveData(new ValueDataOut(output));
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     protected void readAdditionalSaveData(CompoundTag tag) {
         super.readAdditionalSaveData(tag);
         loadData(new TagDataIn(tag, level().registryAccess()));
@@ -78,19 +78,19 @@ public abstract class CompatFallingEntity extends FallingBlockEntity {
         super.addAdditionalSaveData(tag);
         saveData(new TagDataOut(tag, level().registryAccess()));
     }
-    *///?}
+    //?}
 
     /** 26.1 {@code applyEffectsFromBlocks}; {@code checkInsideBlocks} before 1.21.2 (protected there, hence the facade). */
     protected final void compatApplyEffectsFromBlocks() {
         //? if >=1.21.11 {
-        applyEffectsFromBlocks();
-        //?} else {
-        /*checkInsideBlocks();
-        *///?}
+        /*applyEffectsFromBlocks();
+        *///?} else {
+        checkInsideBlocks();
+        //?}
     }
 
     //? if <1.21.11 {
-    /*public net.minecraft.world.entity.item.ItemEntity spawnAtLocation(ServerLevel level, net.minecraft.world.item.ItemStack stack) {
+    public net.minecraft.world.entity.item.ItemEntity spawnAtLocation(ServerLevel level, net.minecraft.world.item.ItemStack stack) {
         return super.spawnAtLocation(stack);
     }
 
@@ -101,7 +101,7 @@ public abstract class CompatFallingEntity extends FallingBlockEntity {
     public net.minecraft.world.entity.item.ItemEntity spawnAtLocation(ServerLevel level, net.minecraft.world.level.ItemLike item) {
         return super.spawnAtLocation(item);
     }
-    *///?}
+    //?}
 
     /** 1.21.1 {@code applyGravity}; the falling block's hand-rolled -0.04 before it. */
     protected final void compatApplyGravity() {

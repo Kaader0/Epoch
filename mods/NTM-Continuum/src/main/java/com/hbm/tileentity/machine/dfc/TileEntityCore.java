@@ -164,7 +164,7 @@ public class TileEntityCore extends TileEntityMachineBase implements MenuProvide
         EntityCloudFleijaRainbow cloud =
                 new EntityCloudFleijaRainbow(ModNtmEntities.CLOUD_RAINBOW.get(), level);
         cloud.setMaxAge(size);
-        cloud.snapTo(pos.getX(), pos.getY(), pos.getZ(), 0F, 0F);
+        cloud.moveTo(pos.getX(), pos.getY(), pos.getZ(), 0F, 0F);
         level.addFreshEntity(cloud);
     }
 

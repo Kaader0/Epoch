@@ -12,7 +12,7 @@ import com.hbm.particle.helper.ParticleCreators;
 import com.ntmspace.registry.PopulateBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
@@ -52,8 +52,8 @@ public class EntityCreeperFlesh extends EntityCreeperBase {
      * creeper is listed on the Laythe biomes and this keeps it to the tumor. The type's rule is vanilla's monster rule.
      */
     @Override
-    public boolean checkSpawnRules(LevelAccessor level, EntitySpawnReason reason) {
-        if (reason != EntitySpawnReason.NATURAL && reason != EntitySpawnReason.CHUNK_GENERATION) return true;
+    public boolean checkSpawnRules(LevelAccessor level, MobSpawnType reason) {
+        if (reason != MobSpawnType.NATURAL && reason != MobSpawnType.CHUNK_GENERATION) return true;
         BlockPos below = blockPosition().below();
         return level.getBlockState(below).is(PopulateBlocks.TUMOR.get()) && super.checkSpawnRules(level, reason);
     }

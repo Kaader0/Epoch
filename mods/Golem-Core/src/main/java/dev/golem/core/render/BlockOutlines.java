@@ -10,10 +10,10 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.MultiBufferSource;
 //?}
 //? if >=1.21.11 {
-import net.minecraft.client.renderer.rendertype.RenderType;
-//?} else {
-/*import net.minecraft.client.renderer.RenderType;
-*///?}
+/*import net.minecraft.client.renderer.rendertype.RenderType;
+*///?} else {
+import net.minecraft.client.renderer.RenderType;
+//?}
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.Mth;
 import net.minecraft.world.level.Level;
@@ -103,18 +103,18 @@ public final class BlockOutlines {
     private static void drawVanilla(Lines buffers, PoseStack pose, Level level, BlockPos pos, Vec3 camera,
                                     VoxelShape shape, boolean highContrast) {
         //? if >=1.21.11 {
-        if (highContrast) {
+        /*if (highContrast) {
             draw(pose, buffers, net.minecraft.client.renderer.rendertype.RenderTypes.secondaryBlockOutline(),
                     level, pos, camera, shape, 0xFF000000, 7F);
         }
         //? if >=26.1 {
-        float width = Minecraft.getInstance().gameRenderer.getGameRenderState().windowRenderState.appropriateLineWidth;
-        //?} else {
-        /*float width = Minecraft.getInstance().getWindow().getAppropriateLineWidth();
-        *///?}
-        //?} else {
-        /*float width = 0F; // the render type carries the width before 26.1
-        *///?}
+        /^float width = Minecraft.getInstance().gameRenderer.getGameRenderState().windowRenderState.appropriateLineWidth;
+        ^///?} else {
+        float width = Minecraft.getInstance().getWindow().getAppropriateLineWidth();
+        //?}
+        *///?} else {
+        float width = 0F; // the render type carries the width before 26.1
+        //?}
         draw(pose, buffers, CompatRenderTypes.lines(), level, pos, camera, shape,
                 highContrast ? HIGH_CONTRAST_COLOR : COLOR, width);
     }
@@ -137,7 +137,7 @@ public final class BlockOutlines {
         if (registered) return;
         registered = true;
         //? if neoforge && >=1.21.11 {
-        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
+        /*net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
                 (net.neoforged.neoforge.client.event.ExtractBlockOutlineRenderStateEvent event) -> {
                     if (suppressed()) {
                         event.setCanceled(true);
@@ -147,14 +147,14 @@ public final class BlockOutlines {
                     if (shape == null) return;
                     BlockPos pos = event.getBlockPos().immutable();
                     //? if >=26.2 {
-                    /*event.addCustomRenderer((state, collector, pose, levelState) -> {
+                    /^event.addCustomRenderer((state, collector, pose, levelState) -> {
                         Level level = Minecraft.getInstance().level;
                         if (level == null) return false;
                         drawVanilla(lines(collector), pose, level, pos, levelState.cameraRenderState.pos, shape,
                                 state.highContrast());
                         return true;
                     });
-                    *///?} else {
+                    ^///?} else {
                     event.addCustomRenderer((state, buffers, pose, translucentPass, levelState) -> {
                         Level level = Minecraft.getInstance().level;
                         if (level == null) return false;
@@ -167,7 +167,7 @@ public final class BlockOutlines {
                     });
                     //?}
                 });
-        //?} elif fabric && >=26.2 {
+        *///?} elif fabric && >=26.2 {
         /*net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BEFORE_BLOCK_OUTLINE
                 .register((context, outline) -> !suppressed() && !drawReplacement(lines(context.submitNodeCollector()),
                         context.poseStack(), outline.pos(), context.levelState().cameraRenderState.pos,
@@ -178,14 +178,14 @@ public final class BlockOutlines {
                         context.poseStack(), outline.pos(), context.levelState().cameraRenderState.pos,
                         outline.highContrast()));
         *///?} elif neoforge {
-        /*net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
                 (net.neoforged.neoforge.client.event.RenderHighlightEvent.Block event) -> {
                     if (suppressed() || drawReplacement(lines(event.getMultiBufferSource()), event.getPoseStack(),
                             event.getTarget().getBlockPos(), event.getCamera().getPosition(), false)) {
                         event.setCanceled(true);
                     }
                 });
-        *///?} elif forge {
+        //?} elif forge {
         /*net.minecraftforge.common.MinecraftForge.EVENT_BUS.addListener(
                 (net.minecraftforge.client.event.RenderHighlightEvent.Block event) -> {
                     if (suppressed() || drawReplacement(lines(event.getMultiBufferSource()), event.getPoseStack(),

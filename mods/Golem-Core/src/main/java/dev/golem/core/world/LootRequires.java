@@ -20,9 +20,9 @@ public final class LootRequires implements LootItemCondition {
             .xmap(LootRequires::new, condition -> condition.requires);
 
     //? if >=1.20.5 && <26.1 {
-    /*private static final net.minecraft.world.level.storage.loot.predicates.LootItemConditionType TYPE =
+    private static final net.minecraft.world.level.storage.loot.predicates.LootItemConditionType TYPE =
             new net.minecraft.world.level.storage.loot.predicates.LootItemConditionType(CODEC);
-    *///?} elif <1.20.5 {
+    //?} elif <1.20.5 {
     /*private static final net.minecraft.world.level.storage.loot.predicates.LootItemConditionType TYPE =
             new net.minecraft.world.level.storage.loot.predicates.LootItemConditionType(new Json());
     *///?}
@@ -40,10 +40,10 @@ public final class LootRequires implements LootItemCondition {
         if (registered) return;
         registered = true;
         //? if >=26.1 {
-        DeferredRegister.create(() -> Registries.LOOT_CONDITION_TYPE, GolemCore.MOD_ID).register("requires", () -> CODEC);
-        //?} else {
-        /*DeferredRegister.create(() -> Registries.LOOT_CONDITION_TYPE, GolemCore.MOD_ID).register("requires", () -> TYPE);
-        *///?}
+        /*DeferredRegister.create(() -> Registries.LOOT_CONDITION_TYPE, GolemCore.MOD_ID).register("requires", () -> CODEC);
+        *///?} else {
+        DeferredRegister.create(() -> Registries.LOOT_CONDITION_TYPE, GolemCore.MOD_ID).register("requires", () -> TYPE);
+        //?}
     }
 
     @Override
@@ -52,16 +52,16 @@ public final class LootRequires implements LootItemCondition {
     }
 
     //? if >=26.1 {
-    @Override
+    /*@Override
     public MapCodec<? extends LootItemCondition> codec() {
         return CODEC;
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public net.minecraft.world.level.storage.loot.predicates.LootItemConditionType getType() {
         return TYPE;
     }
-    *///?}
+    //?}
 
     //? if <1.20.5 {
     /*private static final class Json implements net.minecraft.world.level.storage.loot.Serializer<LootRequires> {

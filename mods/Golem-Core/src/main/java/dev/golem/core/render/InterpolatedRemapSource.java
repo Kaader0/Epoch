@@ -134,16 +134,16 @@ public final class InterpolatedRemapSource implements SpriteSource {
     }
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public MapCodec<? extends SpriteSource> codec() {
         return CODEC;
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public net.minecraft.client.renderer.texture.atlas.SpriteSourceType type() {
         return Sprites.remapSourceType();
     }
-    *///?}
+    //?}
 
     /**
      * One recoloured sprite, produced when the stitcher asks for it. The shared source image is
@@ -151,22 +151,22 @@ public final class InterpolatedRemapSource implements SpriteSource {
      */
     private record Remapped(LazyLoadedImage image, ColorRamp ramp, String id)
             //? if >=1.21.11 {
-            implements SpriteSource.DiscardableLoader {
-            //?} else {
-            /*implements SpriteSource.SpriteSupplier {
-            *///?}
+            /*implements SpriteSource.DiscardableLoader {
+            *///?} else {
+            implements SpriteSource.SpriteSupplier {
+            //?}
 
         //? if >=1.21.11 {
-        @Override
+        /*@Override
         public SpriteContents get(SpriteResourceLoader loader) {
             return contents();
         }
-        //?} elif >=1.21 {
-        /*@Override
+        *///?} elif >=1.21 {
+        @Override
         public SpriteContents apply(SpriteResourceLoader loader) {
             return contents();
         }
-        *///?} else {
+        //?} else {
         /*@Override
         public SpriteContents get() {
             return contents();
@@ -180,16 +180,16 @@ public final class InterpolatedRemapSource implements SpriteSource {
                 // every version below hands over the raw int, which is ABGR in memory. Feeding one
                 // version's operator to the other swaps red and blue, so gold comes out blue.
                 //? if >=1.21.11 {
-                var mapped = image.get().mappedCopy(ramp::applyArgb);
-                //?} else {
-                /*var mapped = image.get().mappedCopy(ramp.abgrOperator());
-                *///?}
-                //? if >=1.21.11 {
-                return new SpriteContents(Ids.parse(id), new FrameSize(mapped.getWidth(), mapped.getHeight()), mapped);
-                //?} elif >=1.21 {
-                /*return new SpriteContents(Ids.parse(id), new FrameSize(mapped.getWidth(), mapped.getHeight()), mapped,
-                        net.minecraft.server.packs.resources.ResourceMetadata.EMPTY);
+                /*var mapped = image.get().mappedCopy(ramp::applyArgb);
                 *///?} else {
+                var mapped = image.get().mappedCopy(ramp.abgrOperator());
+                //?}
+                //? if >=1.21.11 {
+                /*return new SpriteContents(Ids.parse(id), new FrameSize(mapped.getWidth(), mapped.getHeight()), mapped);
+                *///?} elif >=1.21 {
+                return new SpriteContents(Ids.parse(id), new FrameSize(mapped.getWidth(), mapped.getHeight()), mapped,
+                        net.minecraft.server.packs.resources.ResourceMetadata.EMPTY);
+                //?} else {
                 /*return new SpriteContents(Ids.parse(id), new FrameSize(mapped.getWidth(), mapped.getHeight()), mapped,
                         net.minecraft.client.resources.metadata.animation.AnimationMetadataSection.EMPTY);
                 *///?}

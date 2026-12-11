@@ -4,10 +4,10 @@ import java.util.function.BiConsumer;
 import java.util.function.Function;
 import net.minecraft.network.FriendlyByteBuf;
 //? if >=1.21.11 {
-import net.minecraft.resources.Identifier;
-//?} else {
-/*import net.minecraft.resources.ResourceLocation;
-*///?}
+/*import net.minecraft.resources.Identifier;
+*///?} else {
+import net.minecraft.resources.ResourceLocation;
+//?}
 //? if >=1.20.5 {
 import net.minecraft.network.codec.StreamCodec;
 //?}
@@ -23,20 +23,20 @@ public final class GolemCodec<P extends GolemPayload> {
     private final Class<P> payloadType;
     private final
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             id;
     private final BiConsumer<P, FriendlyByteBuf> encoder;
     private final Function<FriendlyByteBuf, P> decoder;
 
     private GolemCodec(Class<P> payloadType,
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             id, BiConsumer<P, FriendlyByteBuf> encoder,
             Function<FriendlyByteBuf, P> decoder) {
         this.payloadType = payloadType;
@@ -47,10 +47,10 @@ public final class GolemCodec<P extends GolemPayload> {
 
     public static <P extends GolemPayload> GolemCodec<P> of(Class<P> payloadType,
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             id,
             BiConsumer<P, FriendlyByteBuf> encoder, Function<FriendlyByteBuf, P> decoder) {
         return new GolemCodec<>(payloadType, id, encoder, decoder);
@@ -64,10 +64,10 @@ public final class GolemCodec<P extends GolemPayload> {
      */
     public static <P extends GolemPayload> GolemCodec<P> ofRegistry(Class<P> payloadType,
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             id,
             //? if >=1.20.5 {
             BiConsumer<P, net.minecraft.network.RegistryFriendlyByteBuf> encoder,
@@ -86,10 +86,10 @@ public final class GolemCodec<P extends GolemPayload> {
 
     public
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             id() {
         return id;
     }

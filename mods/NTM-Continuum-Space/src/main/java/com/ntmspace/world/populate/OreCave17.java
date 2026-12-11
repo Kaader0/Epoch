@@ -4,7 +4,7 @@ import dev.golem.core.Ids;
 import java.util.Optional;
 import java.util.function.Predicate;
 import net.minecraft.core.BlockPos;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.levelgen.RandomSupport;
@@ -93,7 +93,7 @@ public final class OreCave17 {
                          Optional<BlockState> stalactite, Optional<BlockState> stalagmite,
                          RuleTest replaceable,
                          double threshold, int rangeMult, int maxRange, int yLevel,
-                         Identifier domain, boolean exposedByFluid) {}
+                         ResourceLocation domain, boolean exposedByFluid) {}
 
     /** Legacy producers own their ore-hash seed rather than a named domain; their domain is absent. */
     public Config configuration(Block stone) {
@@ -123,7 +123,7 @@ public final class OreCave17 {
         return true;
     }
 
-    private static long identifierSalt(Identifier id) {
+    private static long identifierSalt(ResourceLocation id) {
         var hash = RandomSupport.seedFromHashOf(id.toString());
         return RandomSupport.mixStafford13(hash.seedLo() ^ Long.rotateLeft(hash.seedHi(), 29));
     }

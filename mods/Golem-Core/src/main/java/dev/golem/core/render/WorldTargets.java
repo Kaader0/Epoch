@@ -3,13 +3,13 @@ package dev.golem.core.render;
 import com.mojang.blaze3d.pipeline.RenderTarget;
 import net.minecraft.client.Minecraft;
 //? if >=1.21.11 {
-import org.jspecify.annotations.Nullable;
-//?} else {
-/*import org.jetbrains.annotations.Nullable;
-*///?}
-//? if >=1.21.11 && <26.3 {
-import net.minecraft.client.renderer.rendertype.OutputTarget;
+/*import org.jspecify.annotations.Nullable;
+*///?} else {
+import org.jetbrains.annotations.Nullable;
 //?}
+//? if >=1.21.11 && <26.3 {
+/*import net.minecraft.client.renderer.rendertype.OutputTarget;
+*///?}
 
 /**
  * The world's render targets. Fabulous splits translucent terrain and item entities into targets of their own; 26.3
@@ -47,13 +47,13 @@ public final class WorldTargets {
     }
 
     //? if >=1.21.11 {
-    /** Where weather draws: Fabulous' weather target, else the main target. */
+    /*/^* Where weather draws: Fabulous' weather target, else the main target. ^/
     public static RenderTarget weather() {
         //? if >=26.3 {
-        /*return Minecraft.getInstance().getMainRenderTarget();
-        *///?} else {
+        /^return Minecraft.getInstance().getMainRenderTarget();
+        ^///?} else {
         return OutputTarget.WEATHER_TARGET.getRenderTarget();
         //?}
     }
-    //?}
+    *///?}
 }

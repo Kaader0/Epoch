@@ -166,7 +166,7 @@ public class TileEntityWatz extends TileEntityMachineBase
         segments.add(te);
 
         // Accumulate the column downward. Upstream scans to y=0; a 26.1 world can start lower.
-        for (int y = pos.getY() - SEGMENT_HEIGHT; y >= level.getMinY(); y -= SEGMENT_HEIGHT) {
+        for (int y = pos.getY() - SEGMENT_HEIGHT; y >= level.getMinBuildHeight(); y -= SEGMENT_HEIGHT) {
             if (!(level.getBlockEntity(new BlockPos(pos.getX(), y, pos.getZ())) instanceof TileEntityWatz below)) break;
             segments.add(below);
         }

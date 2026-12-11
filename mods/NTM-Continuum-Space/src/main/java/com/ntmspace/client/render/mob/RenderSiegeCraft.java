@@ -21,7 +21,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.minecraft.world.phys.Vec3;
 import org.joml.Matrix3f;
@@ -37,8 +37,8 @@ import org.joml.Quaternionf;
  */
 public class RenderSiegeCraft extends CompatEntityRenderer<EntitySiegeCraft, RenderSiegeCraft.State> {
 
-    private static final Identifier WHITE = Ids.of("hbm", "textures/models/misc/white.png");
-    private static final Identifier GLINT = Ids.of(NtmSpace.MOD_ID, "textures/misc/glint_siege_craft.png");
+    private static final ResourceLocation WHITE = Ids.of("hbm", "textures/models/misc/white.png");
+    private static final ResourceLocation GLINT = Ids.of(NtmSpace.MOD_ID, "textures/misc/glint_siege_craft.png");
 
     private static WavefrontObj model;
 
@@ -155,6 +155,6 @@ public class RenderSiegeCraft extends CompatEntityRenderer<EntitySiegeCraft, Ren
         Vec3 lockon = Vec3.ZERO;
         int age;
         float glintClock;
-        Identifier skin;
+        ResourceLocation skin;
     }
 }

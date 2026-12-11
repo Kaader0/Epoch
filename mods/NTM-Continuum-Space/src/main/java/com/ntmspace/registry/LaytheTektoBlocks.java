@@ -252,7 +252,7 @@ public final class LaytheTektoBlocks {
      * when sheared. Its multipart blockstate and model are authored ({@code gradle/dejson-authored.txt}).
      */
     public static final RegistryObject<BlockVinylVine> VINYL_VINE = REG.block("vinyl_vine", BlockVinylVine::new,
-                    p -> p.strength(1.0F, 1.0F).sound(SoundType.VINE).noCollision().noOcclusion().replaceable().randomTicks())
+                    p -> p.strength(1.0F, 1.0F).sound(SoundType.VINE).noCollission().noOcclusion().replaceable().randomTicks())
             .loot(Loot.nothing());
     public static final RegistryObject<BlockItem> VINYL_VINE_ITEM = REG.blockItem(VINYL_VINE)
             .icon(d -> d.models(Models.generated("ntmspace:blocks/vine"))).tab(HbmTab.BLOCKS);
@@ -265,7 +265,7 @@ public final class LaytheTektoBlocks {
 
     /** The 1.7 plants: hardness 0, grass sound, no collision. */
     private static BlockBehaviour.Properties plant(BlockBehaviour.Properties p) {
-        return p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollision();
+        return p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollission();
     }
 
     private static BlockBehaviour.Properties log(BlockBehaviour.Properties p) {

@@ -5,8 +5,8 @@ import dev.golem.core.Ids;
 import dev.golem.core.client.Hud;
 import dev.golem.core.gui.GuiDraw;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.resources.Identifier;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Player;
 
 /**
@@ -19,14 +19,14 @@ public final class ForkHud {
 
     private ForkHud() {}
 
-    private static final Identifier FLASHBANG = Ids.of("ntmspace", "textures/misc/overlay_flashbang.png");
-    private static final Identifier TAINT_BAR = Ids.of("ntmspace", "textures/misc/overlay_taint_bar.png");
+    private static final ResourceLocation FLASHBANG = Ids.of("ntmspace", "textures/misc/overlay_flashbang.png");
+    private static final ResourceLocation TAINT_BAR = Ids.of("ntmspace", "textures/misc/overlay_taint_bar.png");
 
     public static void init() {
         Hud.addBeforeChat("ntmspace", "fork_effects", ForkHud::render);
     }
 
-    private static void render(GuiGraphicsExtractor graphics) {
+    private static void render(GuiGraphics graphics) {
         Minecraft mc = Minecraft.getInstance();
         Player player = mc.player;
         if (player == null || mc.options.hideGui) return;

@@ -8,7 +8,7 @@ import com.mojang.math.Axis;
 import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 
 /** OBJ renderers for the Gen-3 Henry, heavy revolver, and Hangman .44 guns. */
@@ -35,7 +35,7 @@ public final class Sedna44WeaponRenderer extends WeaponRenderer {
     }
 
     private final Variant variant;
-    private final Identifier modelId;
+    private final ResourceLocation modelId;
     private static final Surface SCOPE = Surface.cutout("hbm:textures/misc/scope_44.png");
 
     private final Surface body;

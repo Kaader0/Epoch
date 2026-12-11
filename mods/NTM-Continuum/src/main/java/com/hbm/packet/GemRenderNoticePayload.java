@@ -4,7 +4,7 @@ import com.hbm.Constants;
 import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * S2C, on every join of a world: the client says in chat that GemRender is missing, if it is. Only the
@@ -16,7 +16,7 @@ public record GemRenderNoticePayload() implements GolemPayload {
             Ids.of(Constants.MOD_ID, "gemrender_notice"), (payload, buffer) -> {}, buffer -> new GemRenderNoticePayload());
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

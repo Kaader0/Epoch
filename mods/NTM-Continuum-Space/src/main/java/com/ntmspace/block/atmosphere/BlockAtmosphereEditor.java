@@ -79,9 +79,9 @@ public class BlockAtmosphereEditor extends CompatBlock implements TickingBlock, 
     @Override
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand,
                                           ItemStack stack, BlockHitResult hit) {
-        if (!(stack.getItem() instanceof IItemFluidId identifier)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(stack.getItem() instanceof IItemFluidId identifier)) return InteractionResult.PASS;
         if (level.isClientSide()) return InteractionResult.SUCCESS;
-        if (!(level.getBlockEntity(pos) instanceof TileEntityAtmosphereEditor editor)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(level.getBlockEntity(pos) instanceof TileEntityAtmosphereEditor editor)) return InteractionResult.PASS;
         FluidType type = identifier.getType(level, pos.getX(), pos.getY(), pos.getZ(), stack);
         editor.fluid = type;
         editor.setChanged();
@@ -93,6 +93,6 @@ public class BlockAtmosphereEditor extends CompatBlock implements TickingBlock, 
     /** Nothing to open (1.7 answered true on the client only; a side-dependent answer is not ported). */
     @Override
     protected InteractionResult onUseWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {
-        return InteractionResult.TRY_WITH_EMPTY_HAND;
+        return InteractionResult.PASS;
     }
 }

@@ -31,32 +31,32 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class MixinCamera {
 
     //? if >=1.21.1 && <26.1 {
-    /*@Invoker("move")
+    @Invoker("move")
     protected abstract void golem$move(float x, float y, float z);
-    *///?} else if <1.21.1 {
+    //?} else if <1.21.1 {
     /*@Invoker("move")
     protected abstract void golem$move(double x, double y, double z);
     *///?}
 
     //? if >=26.1 {
-    @org.spongepowered.asm.mixin.injection.ModifyArg(method = "alignWithEntity",
+    /*@org.spongepowered.asm.mixin.injection.ModifyArg(method = "alignWithEntity",
             at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Camera;getMaxZoom(F)F"))
     private float golem$thirdPersonDistance(float distance) {
         return CameraHooks.thirdPersonDistance(((net.minecraft.client.Camera) (Object) this).entity(), distance);
     }
-    //?} elif >=1.21.11 {
+    *///?} elif >=1.21.11 {
     /*@org.spongepowered.asm.mixin.injection.ModifyArg(method = "setup",
             at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Camera;getMaxZoom(F)F"))
     private float golem$thirdPersonDistance(float distance) {
         return CameraHooks.thirdPersonDistance(((net.minecraft.client.Camera) (Object) this).entity(), distance);
     }
     *///?} elif >=1.21.1 {
-    /*@org.spongepowered.asm.mixin.injection.ModifyArg(method = "setup",
+    @org.spongepowered.asm.mixin.injection.ModifyArg(method = "setup",
             at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Camera;getMaxZoom(F)F"))
     private float golem$thirdPersonDistance(float distance) {
         return CameraHooks.thirdPersonDistance(((net.minecraft.client.Camera) (Object) this).getEntity(), distance);
     }
-    *///?} else {
+    //?} else {
     /*@org.spongepowered.asm.mixin.injection.ModifyArg(method = "setup",
             at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Camera;getMaxZoom(D)D"))
     private double golem$thirdPersonDistance(double distance) {
@@ -68,14 +68,14 @@ public abstract class MixinCamera {
     protected abstract void setRotation(float yRot, float xRot);
 
     //? if >=26.1 {
-    @Inject(method = "alignWithEntity", at = @At("TAIL"))
+    /*@Inject(method = "alignWithEntity", at = @At("TAIL"))
     private void golem$pitchOffset(float partialTick, CallbackInfo ci) {
         net.minecraft.client.Camera camera = (net.minecraft.client.Camera) (Object) this;
         float pitch = CameraHooks.pitchOffset(camera.entity());
         float yaw = CameraHooks.yawOffset(camera.entity());
         if (pitch != 0F || yaw != 0F) setRotation(camera.yRot() + yaw, camera.xRot() + pitch);
     }
-    //?} elif >=1.21.11 {
+    *///?} elif >=1.21.11 {
     /*@Inject(method = "setup", at = @At("TAIL"))
     private void golem$pitchOffset(net.minecraft.world.level.Level level, Entity entity, boolean detached,
             boolean mirror, float partialTick, CallbackInfo ci) {
@@ -85,7 +85,7 @@ public abstract class MixinCamera {
         if (pitch != 0F || yaw != 0F) setRotation(camera.yRot() + yaw, camera.xRot() + pitch);
     }
     *///?} else {
-    /*@Inject(method = "setup", at = @At("TAIL"))
+    @Inject(method = "setup", at = @At("TAIL"))
     private void golem$pitchOffset(net.minecraft.world.level.BlockGetter level, Entity entity, boolean detached,
             boolean mirror, float partialTick, CallbackInfo ci) {
         net.minecraft.client.Camera camera = (net.minecraft.client.Camera) (Object) this;
@@ -93,16 +93,16 @@ public abstract class MixinCamera {
         float yaw = CameraHooks.yawOffset(entity);
         if (pitch != 0F || yaw != 0F) setRotation(camera.getYRot() + yaw, camera.getXRot() + pitch);
     }
-    *///?}
+    //?}
 
     //? if >=26.1 {
-    @Inject(method = "extractRenderState", at = @At("TAIL"))
+    /*@Inject(method = "extractRenderState", at = @At("TAIL"))
     //? if >=26.3 {
-    /*private void golem$adjustRenderState(net.minecraft.client.renderer.state.level.CameraRenderState state,
+    /^private void golem$adjustRenderState(net.minecraft.client.renderer.state.CameraRenderState state,
             net.minecraft.client.DeltaTracker deltaTracker, CallbackInfo ci) {
         float partialTick = state.cameraEntityPartialTicks;
-    *///?} else {
-    private void golem$adjustRenderState(net.minecraft.client.renderer.state.level.CameraRenderState state,
+    ^///?} else {
+    private void golem$adjustRenderState(net.minecraft.client.renderer.state.CameraRenderState state,
             float partialTick, CallbackInfo ci) {
     //?}
         net.minecraft.client.Camera camera = (net.minecraft.client.Camera) (Object) this;
@@ -111,7 +111,7 @@ public abstract class MixinCamera {
             state.pos = state.pos.add(0D, -1.22D, 0D);
         }
     }
-    //?} elif >=1.21.11 {
+    *///?} elif >=1.21.11 {
     /*@Inject(method = "setup", at = @At("TAIL"))
     private void golem$adjustThirdPerson(net.minecraft.world.level.Level level, Entity entity,
             boolean detached, boolean mirror, float partialTick, CallbackInfo ci) {
@@ -120,7 +120,7 @@ public abstract class MixinCamera {
         }
     }
     *///?} else {
-    /*
+    
     @Inject(method = "setup", at = @At("TAIL"))
     private void golem$adjustThirdPerson(net.minecraft.world.level.BlockGetter level, Entity entity,
             boolean detached, boolean mirror, float partialTick, CallbackInfo ci) {
@@ -128,9 +128,9 @@ public abstract class MixinCamera {
             //? if >=1.21.1 {
             golem$move(0F, -1.22F, 0F);
             //?} else {
-            /^golem$move(0D, -1.22D, 0D);^/
+            /*golem$move(0D, -1.22D, 0D);*/
             //?}
         }
     }
-    *///?}
+    //?}
 }

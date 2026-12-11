@@ -12,7 +12,7 @@ import mezz.jei.api.registration.IRecipeCategoryRegistration;
 import mezz.jei.api.registration.IRecipeRegistration;
 import mezz.jei.api.registration.IRecipeTransferRegistration;
 import mezz.jei.api.registration.ISubtypeRegistration;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * The Forge-like {@code @JeiPlugin} entrypoint, shared by NeoForge and Forge. Thin by design, all
@@ -34,10 +34,10 @@ import net.minecraft.resources.Identifier;
 @JeiPlugin
 public class HbmJeiPluginForgelike implements IModPlugin {
 
-    private static final Identifier UID = dev.golem.core.Ids.of(Constants.MOD_ID, "jei_plugin");
+    private static final ResourceLocation UID = dev.golem.core.Ids.of(Constants.MOD_ID, "jei_plugin");
 
     @Override
-    public Identifier getPluginUid() {
+    public ResourceLocation getPluginUid() {
         return UID;
     }
 

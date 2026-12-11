@@ -2,7 +2,7 @@ package com.hbm.client.render;
 
 import dev.golem.core.render.CompatItemRenderState;
 import dev.golem.core.render.CompatRenderState;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import org.jspecify.annotations.Nullable;
 
 /** Render state for {@link BatterySocketRenderer}: facing yaw + the inserted battery's part/texture. */
@@ -19,5 +19,5 @@ public class BatterySocketRenderState extends CompatRenderState {
     /** The OBJ part to draw for the inserted item ("Battery" / "Capacitor"), or null if empty. */
     public @Nullable String batteryPart;
     /** Texture for that part, or null if no battery is inserted. */
-    public @Nullable Identifier batteryTexture;
+    public @Nullable ResourceLocation batteryTexture;
 }

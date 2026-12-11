@@ -33,11 +33,11 @@ public class ItemLoxTank extends CompatItem {
     protected InteractionResult compatUse(Level level, Player player, InteractionHand hand) {
         if (level.isClientSide()) return InteractionResult.SUCCESS;
         var helmet = player.getItemBySlot(EquipmentSlot.HEAD);
-        if (!ArmorModHandler.hasMods(helmet)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!ArmorModHandler.hasMods(helmet)) return InteractionResult.PASS;
         var tankStack = ArmorModHandler.pryMod(helmet, ArmorModHandler.plate_only);
         if (!(tankStack.getItem() instanceof IFillableItem fillable)
-                || !fillable.acceptsFluid(Fluids.OXYGEN, tankStack)) return InteractionResult.TRY_WITH_EMPTY_HAND;
-        if (fillable.tryFill(Fluids.OXYGEN, CHARGE, tankStack) >= CHARGE) return InteractionResult.TRY_WITH_EMPTY_HAND;
+                || !fillable.acceptsFluid(Fluids.OXYGEN, tankStack)) return InteractionResult.PASS;
+        if (fillable.tryFill(Fluids.OXYGEN, CHARGE, tankStack) >= CHARGE) return InteractionResult.PASS;
 
         ArmorModHandler.applyMod(helmet, tankStack);
         var stack = player.getItemInHand(hand);

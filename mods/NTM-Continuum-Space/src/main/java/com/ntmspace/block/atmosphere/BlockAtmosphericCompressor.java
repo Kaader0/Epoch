@@ -61,7 +61,7 @@ public class BlockAtmosphericCompressor extends MachineDeuteriumTower implements
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand,
                                           ItemStack stack, BlockHitResult hit) {
         if (player.isShiftKeyDown() || !(stack.getItem() instanceof IItemFluidId identifier)) {
-            return InteractionResult.TRY_WITH_EMPTY_HAND;
+            return InteractionResult.PASS;
         }
         if (level.isClientSide()) return InteractionResult.SUCCESS;
         if (!(MultiblockSurface.coreEntity(level, pos) instanceof TileEntityAtmosphericCompressor compressor)) {

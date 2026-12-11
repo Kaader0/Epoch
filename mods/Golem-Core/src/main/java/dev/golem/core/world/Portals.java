@@ -18,10 +18,10 @@ public final class Portals {
         /*portal = net.minecraftforge.event.ForgeEventFactory.onTrySpawnPortal(level, pos, portal);
          *///?}
         //? if >=1.21.11 {
-        portal.ifPresent(shape -> shape.createPortalBlocks(level));
-        //?} else {
-        /*portal.ifPresent(PortalShape::createPortalBlocks);
-         *///?}
+        /*portal.ifPresent(shape -> shape.createPortalBlocks(level));
+        *///?} else {
+        portal.ifPresent(PortalShape::createPortalBlocks);
+         //?}
         return portal.isPresent();
     }
 }

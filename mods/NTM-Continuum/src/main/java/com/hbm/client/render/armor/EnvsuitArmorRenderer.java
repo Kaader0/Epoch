@@ -5,7 +5,7 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * 1.7 {@code ModelArmorEnvsuit}: the helmet is alpha-blended; its {@code Lamps} copy the head pose and are drawn
@@ -14,7 +14,7 @@ import net.minecraft.resources.Identifier;
  */
 public final class EnvsuitArmorRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/envsuit.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/envsuit.obj");
 
     private static final Surface HELMET = Surface.translucent("hbm:textures/armor/envsuit_helmet.png");
     private static final Surface LAMPS = Surface.emissive("hbm:textures/models/misc/white.png");

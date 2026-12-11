@@ -258,7 +258,7 @@ public final class RecipeChangeMetalGameTests {
     }
 
     private static void item(List<String> errors, String item, String want) {
-        List<Mats.MaterialStack> got = MaterialDistribution.items().get(BuiltInRegistries.ITEM.getValue(Ids.parse(item)));
+        List<Mats.MaterialStack> got = MaterialDistribution.items().get(BuiltInRegistries.ITEM.get(Ids.parse(item)));
         String desc = got == null ? "none" : describe(got.toArray(Mats.MaterialStack[]::new));
         if (!desc.equals(want)) errors.add("material of " + item + " is " + desc + ", want " + want);
     }
@@ -272,7 +272,7 @@ public final class RecipeChangeMetalGameTests {
     // ---------------------------------------------------------------- helpers
 
     private static ItemStack stack(String id, int count) {
-        Item item = BuiltInRegistries.ITEM.getValue(Ids.parse(id));
+        Item item = BuiltInRegistries.ITEM.get(Ids.parse(id));
         return item == null || item == Items.AIR ? ItemStack.EMPTY : new ItemStack(item, count);
     }
 

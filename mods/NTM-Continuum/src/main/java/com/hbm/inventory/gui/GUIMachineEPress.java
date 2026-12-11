@@ -6,9 +6,9 @@ import dev.golem.core.gui.CompatContainerScreen;
 import dev.golem.core.gui.GuiDraw;
 import com.hbm.inventory.container.ContainerMachineEPress;
 import com.hbm.tileentity.machine.TileEntityMachineEPress;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 import java.util.Optional;
@@ -20,14 +20,14 @@ import java.util.Optional;
  */
 public class GUIMachineEPress extends CompatContainerScreen<ContainerMachineEPress> implements IUpgradeInfoProviderSource {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/processing/gui_electric_press.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/processing/gui_electric_press.png");
 
     public GUIMachineEPress(ContainerMachineEPress menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title, 176, 186);
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, this.leftPos, this.topPos, 0.0F, 0.0F, this.imageWidth, this.imageHeight, 256, 256);
 
         TileEntityMachineEPress press = this.menu.getPress();
@@ -44,14 +44,14 @@ public class GUIMachineEPress extends CompatContainerScreen<ContainerMachineEPre
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         // 1.7 centres the title on x=89, not xSize/2.
         GuiDraw.text(graphics, this.font, this.title, 89 - this.font.width(this.title) / 2, 6, 4210752, false);
         GuiDraw.text(graphics, this.font, Component.translatable("container.inventory"), 8, this.imageHeight - 96 + 2, 4210752, false);
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachineEPress press = this.menu.getPress();
         if (press == null) return;
         if (this.isHovering(152, 52 - 34, 16, 34, mouseX, mouseY)) {

@@ -65,11 +65,11 @@ public class CompatItem extends Item implements HeldItemState {
     /** Calls the vanilla item implementation without exposing its return-type split to callers. */
     protected final InteractionResult compatVanillaUse(Level level, Player player, InteractionHand hand) {
         //? if >=1.21.11 {
-        return super.use(level, player, hand);
-        //?} else {
-        /*net.minecraft.world.InteractionResultHolder<ItemStack> result = super.use(level, player, hand);
+        /*return super.use(level, player, hand);
+        *///?} else {
+        net.minecraft.world.InteractionResultHolder<ItemStack> result = super.use(level, player, hand);
         return result.getResult();
-        *///?}
+        //?}
     }
 
     /** Receives the successful melee-hit hook used by syringe-like items. */
@@ -127,16 +127,16 @@ public class CompatItem extends Item implements HeldItemState {
     }
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public void hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         compatHurtEnemy(stack, target, attacker);
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public boolean hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         return compatHurtEnemy(stack, target, attacker);
     }
-    *///?}
+    //?}
 
     //? if >=1.20.5 {
     @Override
@@ -152,7 +152,7 @@ public class CompatItem extends Item implements HeldItemState {
     *///?}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public net.minecraft.world.item.ItemUseAnimation getUseAnimation(ItemStack stack) {
         return switch (compatUseAnimation(stack)) {
             case NONE -> net.minecraft.world.item.ItemUseAnimation.NONE;
@@ -166,8 +166,8 @@ public class CompatItem extends Item implements HeldItemState {
     public boolean releaseUsing(ItemStack stack, Level level, LivingEntity entity, int timeLeft) {
         return compatReleaseUsing(stack, level, entity, timeLeft);
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public net.minecraft.world.item.UseAnim getUseAnimation(ItemStack stack) {
         return switch (compatUseAnimation(stack)) {
             case NONE -> net.minecraft.world.item.UseAnim.NONE;
@@ -181,10 +181,10 @@ public class CompatItem extends Item implements HeldItemState {
     public void releaseUsing(ItemStack stack, Level level, LivingEntity entity, int timeLeft) {
         compatReleaseUsing(stack, level, entity, timeLeft);
     }
-    *///?}
+    //?}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public void appendHoverText(ItemStack stack, Item.TooltipContext context,
                                 net.minecraft.world.item.component.TooltipDisplay display,
                                 java.util.function.Consumer<Component> tooltip, TooltipFlag flag) {
@@ -195,14 +195,14 @@ public class CompatItem extends Item implements HeldItemState {
             @Override public void add(int index, Component component) { tooltip.accept(component); }
         }, flag);
     }
-    //?} else if >=1.21.1 {
-    /*@Override
+    *///?} else if >=1.21.1 {
+    @Override
     public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltip,
                                 TooltipFlag flag) {
         super.appendHoverText(stack, context, tooltip, flag);
         appendCompatHoverText(stack, CompatTooltipContext.INSTANCE, tooltip, flag);
     }
-    *///?} else {
+    //?} else {
     /*@Override
     public void appendHoverText(ItemStack stack, net.minecraft.world.level.Level level, List<Component> tooltip,
                                 TooltipFlag flag) {
@@ -212,7 +212,7 @@ public class CompatItem extends Item implements HeldItemState {
     *///?}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public InteractionResult use(Level level, Player player, InteractionHand hand) {
         return compatUse(level, player, hand);
     }
@@ -230,8 +230,8 @@ public class CompatItem extends Item implements HeldItemState {
                                    net.minecraft.world.entity.LivingEntity user) {
         return compatCanDestroyBlock(stack, state, level, pos, user);
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public net.minecraft.world.InteractionResultHolder<ItemStack> use(Level level, Player player,
                                                                         InteractionHand hand) {
         InteractionResult result = compatUse(level, player, hand);
@@ -253,5 +253,5 @@ public class CompatItem extends Item implements HeldItemState {
                                   net.minecraft.core.BlockPos pos, Player player) {
         return compatCanDestroyBlock(player.getMainHandItem(), state, level, pos, player);
     }
-    *///?}
+    //?}
 }

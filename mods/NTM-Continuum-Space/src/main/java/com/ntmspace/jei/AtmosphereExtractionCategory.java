@@ -17,9 +17,9 @@ import dev.golem.core.viewer.Role;
 import dev.golem.core.viewer.SlotLayout;
 import java.util.ArrayList;
 import java.util.List;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.material.Fluid;
 
@@ -32,7 +32,7 @@ public final class AtmosphereExtractionCategory extends HbmRecipeCategory<Atmosp
                 new ItemStack(AtmosphereMachines.ATMO_VENT.get()), "gui_nei.png");
     }
 
-    public Identifier id() {
+    public ResourceLocation id() {
         return Ids.parse(type().id());
     }
 
@@ -70,7 +70,7 @@ public final class AtmosphereExtractionCategory extends HbmRecipeCategory<Atmosp
     }
 
     @Override
-    public void draw(Recipe recipe, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
+    public void draw(Recipe recipe, GuiGraphics graphics, double mouseX, double mouseY) {
         super.draw(recipe, graphics, mouseX, mouseY);
         float scroll = (System.currentTimeMillis() % 4000) / 4000F;
         GuiDraw.blitUv(graphics, Ids.of(NtmSpace.MOD_ID, recipe.body().texture()), 32, 12, 32, 32,
@@ -79,6 +79,6 @@ public final class AtmosphereExtractionCategory extends HbmRecipeCategory<Atmosp
         text(graphics, name, 48 - textWidth(name) / 2, 50, 0xFF000000);
     }
 
-    public record Recipe(Identifier id, SolarSystem.Body body, List<Fluid> fluids, List<Double> pressures) {}
+    public record Recipe(ResourceLocation id, SolarSystem.Body body, List<Fluid> fluids, List<Double> pressures) {}
 }
 //?}

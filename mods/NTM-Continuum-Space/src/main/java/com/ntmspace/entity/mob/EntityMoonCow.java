@@ -11,7 +11,7 @@ import dev.golem.core.data.CompatCow;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.AgeableMob;
-import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
@@ -32,7 +32,7 @@ public class EntityMoonCow extends CompatCow implements IRadiationImmune {
 
     @Override
     public @Nullable EntityMoonCow getBreedOffspring(ServerLevel level, AgeableMob partner) {
-        return dev.golem.core.registry.Entities.create(SpaceMobs.MOON_COW.get(), level, EntitySpawnReason.BREEDING);
+        return dev.golem.core.registry.Entities.create(SpaceMobs.MOON_COW.get(), level, MobSpawnType.BREEDING);
     }
 
     /** 1.7: muffled by the helmet. */
@@ -47,11 +47,11 @@ public class EntityMoonCow extends CompatCow implements IRadiationImmune {
      * {@code performWorldGenSpawning}, which never asked this; the biome's spawning chance is 0.008) - kept as found.
      */
     @Override
-    public boolean checkSpawnRules(LevelAccessor level, EntitySpawnReason reason) {
+    public boolean checkSpawnRules(LevelAccessor level, MobSpawnType reason) {
         if (!SpaceConfig.enableMunCows && level.getBiome(blockPosition()).is(
                 ResourceKey.create(Registries.BIOME,
                         Ids.of("ntmspace", "mun")))) return false;
-        if (reason == EntitySpawnReason.NATURAL) {
+        if (reason == MobSpawnType.NATURAL) {
             BlockPos pos = blockPosition();
             return level.getBlockState(pos.below()).is(Blocks.GRASS_BLOCK) && level.getRawBrightness(pos, 0) > 8;
         }

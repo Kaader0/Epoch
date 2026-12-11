@@ -9,10 +9,10 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 //? if >=1.21.11 {
-import net.minecraft.world.attribute.BedRule;
+/*import net.minecraft.world.attribute.BedRule;
 import net.minecraft.world.attribute.EnvironmentAttributeSystem;
 import net.minecraft.world.attribute.EnvironmentAttributes;
-//?}
+*///?}
 
 /**
  * Live world rules. Each rule gets vanilla's answer at the block and returns the one to use. On 26.1 they are
@@ -46,7 +46,7 @@ public final class WorldAttributes {
             return allowed == vanilla ? InteractionResult.PASS : allowed ? InteractionResult.SUCCESS : InteractionResult.FAIL;
         });
         *///?} elif neoforge && <1.21.11 {
-        /*net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(
                 (net.neoforged.neoforge.event.entity.player.CanPlayerSleepEvent event) -> {
                     var problem = event.getProblem();
                     if (problem != null && problem != Player.BedSleepingProblem.NOT_POSSIBLE_NOW) return;
@@ -74,7 +74,7 @@ public final class WorldAttributes {
                             player.level().dimensionType().natural() && problem == null);
                     if (allowed != (problem == null)) event.setContinueSleeping(allowed);
                 });
-        *///?} elif forge {
+        //?} elif forge {
         /*net.minecraftforge.common.MinecraftForge.EVENT_BUS.addListener(
                 (net.minecraftforge.event.entity.player.SleepingTimeCheckEvent event) -> {
                     var player = event.getEntity();
@@ -98,7 +98,7 @@ public final class WorldAttributes {
     }
 
     //? if >=1.21.11 {
-    public static final Hook<BiConsumer<Level, EnvironmentAttributeSystem.Builder>> LAYERS = Hook.notifying();
+    /*public static final Hook<BiConsumer<Level, EnvironmentAttributeSystem.Builder>> LAYERS = Hook.notifying();
 
     public static void apply(Level level, EnvironmentAttributeSystem.Builder attributes) {
         attributes.addPositionalLayer(EnvironmentAttributes.MONSTERS_BURN,
@@ -110,15 +110,15 @@ public final class WorldAttributes {
             boolean spawn = BED_SPAWN.invoker().apply(level, block, baseSpawn);
             if (sleep == baseSleep && spawn == baseSpawn) return rule;
             //? if >=26.3 {
-            /*return new BedRule(sleep ? BedRule.Rule.ALWAYS : BedRule.Rule.NEVER,
+            /^return new BedRule(sleep ? BedRule.Rule.ALWAYS : BedRule.Rule.NEVER,
                     spawn ? BedRule.Rule.ALWAYS : BedRule.Rule.NEVER, rule.destroyOnUse(), rule.destroyOnLeave(),
                     rule.errorMessage());
-            *///?} else {
+            ^///?} else {
             return new BedRule(sleep ? BedRule.Rule.ALWAYS : BedRule.Rule.NEVER,
                     spawn ? BedRule.Rule.ALWAYS : BedRule.Rule.NEVER, rule.explodes(), rule.errorMessage());
             //?}
         });
         for (var listener : LAYERS) listener.accept(level, attributes);
     }
-    //?}
+    *///?}
 }

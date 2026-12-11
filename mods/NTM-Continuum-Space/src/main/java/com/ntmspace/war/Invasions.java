@@ -17,7 +17,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.Difficulty;
-import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.levelgen.FlatLevelSource;
 import org.jspecify.annotations.Nullable;
@@ -105,8 +105,8 @@ public final class Invasions {
         if (waveFactor > 0.2F) waveFactor = 0.2F;
 
         if (rand.nextFloat() < bigUfoChance) {
-            EntitySiegeCraft bigUfo = Entities.create(WarContent.SIEGE_CRAFT.get(), level, EntitySpawnReason.EVENT);
-            bigUfo.snapTo(spawnX, spawnY, spawnZ, rand.nextFloat() * 360.0F, 0.0F);
+            EntitySiegeCraft bigUfo = Entities.create(WarContent.SIEGE_CRAFT.get(), level, MobSpawnType.EVENT);
+            bigUfo.moveTo(spawnX, spawnY, spawnZ, rand.nextFloat() * 360.0F, 0.0F);
 
             float bigRoll = rand.nextFloat();
             SiegeTier chosen = (bigRoll < 0.5F - waveFactor) ? SiegeTier.STONE : SiegeTier.IRON;
@@ -115,8 +115,8 @@ public final class Invasions {
             return level.addFreshEntity(bigUfo) ? bigUfo : null;
         }
 
-        EntitySiegeUFO smallUfo = Entities.create(SpaceMobs.SIEGE_UFO.get(), level, EntitySpawnReason.EVENT);
-        smallUfo.snapTo(spawnX, spawnY, spawnZ, rand.nextFloat() * 360.0F, 0.0F);
+        EntitySiegeUFO smallUfo = Entities.create(SpaceMobs.SIEGE_UFO.get(), level, MobSpawnType.EVENT);
+        smallUfo.moveTo(spawnX, spawnY, spawnZ, rand.nextFloat() * 360.0F, 0.0F);
         smallUfo.setTier(smallTier(rand.nextFloat(), waveFactor));
         return level.addFreshEntity(smallUfo) ? smallUfo : null;
     }
@@ -141,13 +141,13 @@ public final class Invasions {
         ServerPlayer player = players.get(rand.nextInt(players.size()));
         // Keep the player-selection draw when the hostile boss must wait for Peaceful to end.
         if (level.getDifficulty() == Difficulty.PEACEFUL) return null;
-        EntityUFO entity = Entities.create(ModNtmEntities.UFO.get(), level, EntitySpawnReason.EVENT);
+        EntityUFO entity = Entities.create(ModNtmEntities.UFO.get(), level, MobSpawnType.EVENT);
         if (entity == null) return null;
         entity.scanCooldown = 100;
-        entity.snapTo(player.getX(), player.getY() + 50, player.getZ(), Mth.wrapDegrees(rand.nextFloat() * 360.0F), 0.0F);
+        entity.moveTo(player.getX(), player.getY() + 50, player.getZ(), Mth.wrapDegrees(rand.nextFloat() * 360.0F), 0.0F);
         entity.setYHeadRot(entity.getYRot());
         entity.setYBodyRot(entity.getYRot());
-        entity.finalizeSpawn(level, level.getCurrentDifficultyAt(BlockPos.containing(entity.position())), EntitySpawnReason.EVENT, null);
+        entity.finalizeSpawn(level, level.getCurrentDifficultyAt(BlockPos.containing(entity.position())), MobSpawnType.EVENT, null);
         return level.addFreshEntity(entity) ? entity : null;
     }
 

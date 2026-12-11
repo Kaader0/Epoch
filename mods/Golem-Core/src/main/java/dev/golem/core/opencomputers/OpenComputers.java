@@ -1,7 +1,7 @@
 package dev.golem.core.opencomputers;
 
 //? if opencomputers {
-/*import dev.golem.core.Ids;
+import dev.golem.core.Ids;
 import dev.golem.core.computer.ComputerComponent;
 import dev.golem.core.computer.Computers;
 import dev.golem.core.computer.ComputerPorts;
@@ -34,12 +34,12 @@ import net.neoforged.neoforge.capabilities.BlockCapability;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import org.jspecify.annotations.Nullable;
 
-/^*
+/**
  * Serves {@link ComputerComponent}s to OpenComputers: Rebooted. Cables and computer cases reach a block entity through
  * OC's {@code sided_environment} block capability, one node per component, joined to a network of its own so a cable
  * can connect to it. An Adapter reaches any position, folded cells included, through a {@link DriverBlock}, and owns
  * the environment it gets.
- ^/
+ */
 public final class OpenComputers {
 
     private static final BlockCapability<SidedEnvironment, Direction> SIDED_ENVIRONMENT =
@@ -79,7 +79,7 @@ public final class OpenComputers {
         });
     }
 
-    /^* The component names OC's node at {@code from} (a cable, case or adapter) reaches. For tests and probes. ^/
+    /** The component names OC's node at {@code from} (a cable, case or adapter) reaches. For tests and probes. */
     public static List<String> reachable(ServerLevel level, BlockPos from) {
         List<String> names = new ArrayList<>();
         if (level.getBlockEntity(from) instanceof Environment host && host.node() != null) {
@@ -88,7 +88,7 @@ public final class OpenComputers {
         return names;
     }
 
-    /^* Calls {@code method} on the component named {@code name} through OC's own callback path. ^/
+    /** Calls {@code method} on the component named {@code name} through OC's own callback path. */
     public static @Nullable Object[] call(ServerLevel level, BlockPos from, String name, String method,
                                           Object... arguments) throws Exception {
         if (level.getBlockEntity(from) instanceof Environment host && host.node() != null) {
@@ -140,4 +140,4 @@ public final class OpenComputers {
         }
     }
 }
-*///?}
+//?}

@@ -1,18 +1,18 @@
 package dev.golem.core.render;
 
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.client.renderer.rendertype.RenderSetup;
 import net.minecraft.client.renderer.rendertype.RenderType;
-//?} else {
-/*import com.mojang.blaze3d.vertex.DefaultVertexFormat;
+*///?} else {
+import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.renderer.RenderType;
-*///?}
+//?}
 
 /**
  * Textureless SRC_ALPHA/ONE_MINUS_SRC_ALPHA smoke ribbons, with depth writes disabled, and the same sheets drawn
@@ -22,7 +22,7 @@ public final class WeaponSmokeRenderType {
     private WeaponSmokeRenderType() {}
 
     //? if >=1.21.11 {
-    private static final RenderPipeline PIPELINE = WorldPipelines.add(PipelineStates.depth(PipelineStates.blend(PipelineStates.vertices(RenderPipeline.builder(RenderPipelines.MATRICES_FOG_SNIPPET)
+    /*private static final RenderPipeline PIPELINE = WorldPipelines.add(PipelineStates.depth(PipelineStates.blend(PipelineStates.vertices(RenderPipeline.builder(RenderPipelines.MATRICES_FOG_SNIPPET)
             .withLocation("pipeline/golem_weapon_smoke")
             .withVertexShader("core/rendertype_lightning")
             .withFragmentShader("core/rendertype_lightning")
@@ -45,8 +45,8 @@ public final class WeaponSmokeRenderType {
 
     private static final RenderType FOGLESS = RenderType.create("golem_translucent_fogless",
             RenderSetup.builder(FOGLESS_PIPELINE).createRenderSetup());
-    //?} else {
-    /*private static final RenderType TYPE = Factory.smoke();
+    *///?} else {
+    private static final RenderType TYPE = Factory.smoke();
     private static final RenderType FOGLESS = Factory.fogless();
 
     private static final class Factory extends RenderType {
@@ -72,7 +72,7 @@ public final class WeaponSmokeRenderType {
                             .createCompositeState(false));
         }
     }
-    *///?}
+    //?}
 
     public static RenderType get() {
         return TYPE;

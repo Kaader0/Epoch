@@ -113,13 +113,13 @@ public final class ForkGameTests3 {
         if (stone.test(Blocks.DIRT.defaultBlockState())) errors.add("the vein miner stops at dirt");
         // hbm-space's immunity: only the ocelot (and the cat) lost it
         var level = helper.getLevel();
-        if (ContaminationUtil.isRadImmune(new net.minecraft.world.entity.animal.feline.Ocelot(EntityType.OCELOT, level))) {
+        if (ContaminationUtil.isRadImmune(new net.minecraft.world.entity.animal.Ocelot(EntityType.OCELOT, level))) {
             errors.add("the ocelot is still immune");
         }
-        if (ContaminationUtil.isRadImmune(new net.minecraft.world.entity.animal.feline.Cat(EntityType.CAT, level))) {
+        if (ContaminationUtil.isRadImmune(new net.minecraft.world.entity.animal.Cat(EntityType.CAT, level))) {
             errors.add("the cat is still immune");
         }
-        if (!ContaminationUtil.isRadImmune(new net.minecraft.world.entity.monster.zombie.Zombie(EntityType.ZOMBIE, level))) {
+        if (!ContaminationUtil.isRadImmune(new net.minecraft.world.entity.monster.Zombie(EntityType.ZOMBIE, level))) {
             errors.add("the zombie lost its immunity");
         }
         if (!"Coilgun, Leadburster, Congo Lake models, and the 737".equals(BobbleType.PEEP.contribution)

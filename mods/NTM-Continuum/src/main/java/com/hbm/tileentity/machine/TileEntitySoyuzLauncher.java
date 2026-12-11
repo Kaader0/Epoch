@@ -191,7 +191,7 @@ public class TileEntitySoyuzLauncher extends TileEntityMachineBase
         EntityRocketSoyuz soyuz = new EntityRocketSoyuz(ModNtmEntities.SOYUZ.get(), level);
         soyuz.setSkin(Math.max(0, rocketType()));
         soyuz.mode = this.mode;
-        soyuz.snapTo(pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, 0F, 0F);
+        soyuz.moveTo(pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, 0F, 0F);
         level.addFreshEntity(soyuz);
 
         level.playSound(null, pos, ModSounds.SOYUZ_TAKEOFF.get(), SoundSource.BLOCKS, 100F, 1.1F);

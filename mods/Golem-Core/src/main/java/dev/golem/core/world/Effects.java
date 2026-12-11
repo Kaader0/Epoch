@@ -39,51 +39,51 @@ public final class Effects {
      */
     public static Object strength() {
         //? if >=1.21.2 {
-        return net.minecraft.world.effect.MobEffects.STRENGTH;
-        //?} else {
-        /*return net.minecraft.world.effect.MobEffects.DAMAGE_BOOST;
-        *///?}
+        /*return net.minecraft.world.effect.MobEffects.STRENGTH;
+        *///?} else {
+        return net.minecraft.world.effect.MobEffects.DAMAGE_BOOST;
+        //?}
     }
 
     public static Object resistance() {
         //? if >=1.21.2 {
-        return net.minecraft.world.effect.MobEffects.RESISTANCE;
-        //?} else {
-        /*return net.minecraft.world.effect.MobEffects.DAMAGE_RESISTANCE;
-        *///?}
+        /*return net.minecraft.world.effect.MobEffects.RESISTANCE;
+        *///?} else {
+        return net.minecraft.world.effect.MobEffects.DAMAGE_RESISTANCE;
+        //?}
     }
 
     public static Object speed() {
         //? if >=1.21.2 {
-        return net.minecraft.world.effect.MobEffects.SPEED;
-        //?} else {
-        /*return net.minecraft.world.effect.MobEffects.MOVEMENT_SPEED;
-        *///?}
+        /*return net.minecraft.world.effect.MobEffects.SPEED;
+        *///?} else {
+        return net.minecraft.world.effect.MobEffects.MOVEMENT_SPEED;
+        //?}
     }
 
     public static Object haste() {
         //? if >=1.21.2 {
-        return net.minecraft.world.effect.MobEffects.HASTE;
-        //?} else {
-        /*return net.minecraft.world.effect.MobEffects.DIG_SPEED;
-        *///?}
+        /*return net.minecraft.world.effect.MobEffects.HASTE;
+        *///?} else {
+        return net.minecraft.world.effect.MobEffects.DIG_SPEED;
+        //?}
     }
 
     public static Object jumpBoost() {
         //? if >=1.21.2 {
-        return net.minecraft.world.effect.MobEffects.JUMP_BOOST;
-        //?} else {
-        /*return net.minecraft.world.effect.MobEffects.JUMP;
-        *///?}
+        /*return net.minecraft.world.effect.MobEffects.JUMP_BOOST;
+        *///?} else {
+        return net.minecraft.world.effect.MobEffects.JUMP;
+        //?}
     }
 
     /** Instant health: {@code INSTANT_HEALTH} on 1.21.2 and later, {@code HEAL} before. */
     public static Object instantHealth() {
         //? if >=1.21.2 {
-        return net.minecraft.world.effect.MobEffects.INSTANT_HEALTH;
-        //?} else {
-        /*return net.minecraft.world.effect.MobEffects.HEAL;
-        *///?}
+        /*return net.minecraft.world.effect.MobEffects.INSTANT_HEALTH;
+        *///?} else {
+        return net.minecraft.world.effect.MobEffects.HEAL;
+        //?}
     }
 
     public static MobEffectInstance instance(Object effect, int duration, int amplifier) {

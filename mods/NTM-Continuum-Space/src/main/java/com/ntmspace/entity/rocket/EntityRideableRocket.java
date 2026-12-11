@@ -768,25 +768,25 @@ public class EntityRideableRocket extends CompatEntity implements StationDock, I
 
     @Override
     protected InteractionResult onInteract(Player player, InteractionHand hand) {
-        if (!canRide() || level().isClientSide()) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!canRide() || level().isClientSide()) return InteractionResult.PASS;
 
         if (player.isSecondaryUseActive()) {
-            if (!player.getItemInHand(hand).isEmpty()) return InteractionResult.TRY_WITH_EMPTY_HAND;
+            if (!player.getItemInHand(hand).isEmpty()) return InteractionResult.PASS;
             var capsule = BlockPos.containing(getX(), getY() + getBbHeight() - 1.0, getZ());
             var core = MultiblockSurface.coreOfAny(level(), capsule);
-            if (core == null) return InteractionResult.TRY_WITH_EMPTY_HAND;
+            if (core == null) return InteractionResult.PASS;
             var machine = level().getBlockEntity(core);
             var docked = machine instanceof TileEntityOrbitalStation port ? port.getDocked()
                     : machine instanceof TileEntityOrbitalStationLauncher launcher
                     ? launcher.getDocked() : null;
-            if (docked != this) return InteractionResult.TRY_WITH_EMPTY_HAND;
+            if (docked != this) return InteractionResult.PASS;
             return Compat.useBlockWithoutItem(level().getBlockState(core), level(), player,
                     new BlockHitResult(Vec3.atCenterOf(core), Direction.UP, core, false));
         }
 
         var rider = getFirstPassenger();
-        if (rider == null) return player.startRiding(this) ? InteractionResult.SUCCESS : InteractionResult.TRY_WITH_EMPTY_HAND;
-        return rider == player ? InteractionResult.SUCCESS : InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (rider == null) return player.startRiding(this) ? InteractionResult.SUCCESS : InteractionResult.PASS;
+        return rider == player ? InteractionResult.SUCCESS : InteractionResult.PASS;
     }
 
     /** The capsule dummy's click and hit, forwarded (1.7 {@code parent.interactFirst} / {@code attackEntityFrom}). */

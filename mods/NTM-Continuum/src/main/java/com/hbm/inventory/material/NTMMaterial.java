@@ -7,7 +7,7 @@ import com.hbm.inventory.RecipesCommon.TagStack;
 import dev.golem.core.Ids;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 

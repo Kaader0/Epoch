@@ -46,11 +46,11 @@ public final class StardarSensorLink {
         }
 
         if (block instanceof MachineDishControl) {
-            if (ItemReactorSensor.getTarget(stack) == null) return InteractionResult.TRY_WITH_EMPTY_HAND;
+            if (ItemReactorSensor.getTarget(stack) == null) return InteractionResult.PASS;
 
             // Get Core
             BlockPos core = MultiblockSurface.coreOfAny(level, pos);
-            if (core == null || !(level.getBlockEntity(core) instanceof TileEntityDishControl control)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+            if (core == null || !(level.getBlockEntity(core) instanceof TileEntityDishControl control)) return InteractionResult.PASS;
 
             // 1.7 reports success whether or not the link took
             if (!level.isClientSide()) {

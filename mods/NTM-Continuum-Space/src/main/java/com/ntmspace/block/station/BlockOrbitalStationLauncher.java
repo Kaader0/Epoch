@@ -51,15 +51,15 @@ public class BlockOrbitalStationLauncher extends BlockOrbitalStation {
 
     @Override
     protected InteractionResult useAtCore(BlockState state, Level level, BlockPos corePos, Player player, BlockHitResult hit) {
-        if (!Orbit.inOrbit(level)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!Orbit.inOrbit(level)) return InteractionResult.PASS;
 
         // If activating the side blocks, ignore, to allow placing
         BlockPos clicked = hit.getBlockPos();
         if (Math.abs(corePos.getX() - clicked.getX()) >= 2 || Math.abs(corePos.getZ() - clicked.getZ()) >= 2) {
-            return InteractionResult.TRY_WITH_EMPTY_HAND;
+            return InteractionResult.PASS;
         }
 
-        if (!(level.getBlockEntity(corePos) instanceof TileEntityOrbitalStationLauncher station)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(level.getBlockEntity(corePos) instanceof TileEntityOrbitalStationLauncher station)) return InteractionResult.PASS;
 
         if (level.isClientSide()) return InteractionResult.SUCCESS;
 
@@ -75,8 +75,8 @@ public class BlockOrbitalStationLauncher extends BlockOrbitalStation {
 
     /** 1.7 {@code standardOpenBehavior}: the multiblock's menu. */
     private InteractionResult openMenu(BlockState state, Level level, BlockPos corePos, Player player, BlockHitResult hit) {
-        if (!(level.getBlockEntity(corePos) instanceof net.minecraft.world.MenuProvider menu)) return InteractionResult.TRY_WITH_EMPTY_HAND;
-        if (!(player instanceof net.minecraft.server.level.ServerPlayer serverPlayer)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(level.getBlockEntity(corePos) instanceof net.minecraft.world.MenuProvider menu)) return InteractionResult.PASS;
+        if (!(player instanceof net.minecraft.server.level.ServerPlayer serverPlayer)) return InteractionResult.PASS;
         dev.golem.core.gui.Menus.openWithPos(serverPlayer, menu, corePos);
         return InteractionResult.SUCCESS;
     }

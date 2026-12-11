@@ -74,7 +74,7 @@ public class SpaceMachineChungus extends MachineChungus implements IBlockExplode
     /** 1.7: {@code if(entity != null && !entity.damaged)} around the lever; a damaged turbine swallows the click. */
     @Override
     protected InteractionResult onUseWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {
-        if (!player.isShiftKeyDown() && DamagedMachines.damaged(level, pos) != null) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!player.isShiftKeyDown() && DamagedMachines.damaged(level, pos) != null) return InteractionResult.PASS;
         return super.onUseWithoutItem(state, level, pos, player, hit);
     }
 

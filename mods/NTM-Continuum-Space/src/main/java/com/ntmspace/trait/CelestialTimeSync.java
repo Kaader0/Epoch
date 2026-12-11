@@ -7,7 +7,7 @@ import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemNetwork;
 import dev.golem.core.net.GolemPayload;
 import dev.golem.core.platform.Lifecycle;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 
@@ -24,7 +24,7 @@ public final class CelestialTimeSync {
         public Payload {
             if (multiplier < 1) throw new IllegalArgumentException("Invalid celestial time multiplier: " + multiplier);
         }
-        @Override public Identifier id() { return CODEC.id(); }
+        @Override public ResourceLocation id() { return CODEC.id(); }
     }
 
     public static final GolemCodec<Payload> CODEC = GolemCodec.of(Payload.class,

@@ -31,7 +31,7 @@ public final class ClientResourceReloads {
                 });
         *///?} elif neoforge {
         //? if >=1.21.11 {
-        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.client.event.AddClientReloadListenersEvent event) ->
                         event.addListener(Ids.of(namespace, path),
                                 new net.minecraft.server.packs.resources.ResourceManagerReloadListener() {
@@ -41,13 +41,13 @@ public final class ClientResourceReloads {
                                         callback.run();
                                     }
                                 }));
-        //?} else {
-        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        *///?} else {
+        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent event) ->
                         event.registerReloadListener(
                                 (net.minecraft.server.packs.resources.ResourceManagerReloadListener) resources ->
                                         callback.run()));
-        *///?}
+        //?}
         //?} elif forge {
         /*dev.golem.core.platform.ForgeEntrypoint.modBus().addListener(
                 (net.minecraftforge.client.event.RegisterClientReloadListenersEvent event) ->

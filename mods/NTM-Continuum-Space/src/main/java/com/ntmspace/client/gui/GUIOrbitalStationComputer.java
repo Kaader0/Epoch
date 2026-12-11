@@ -9,12 +9,12 @@ import dev.golem.core.gui.GuiDraw;
 import dev.golem.core.gui.MouseInput;
 import dev.golem.core.net.GolemNetwork;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.player.Inventory;
 
@@ -25,7 +25,7 @@ import net.minecraft.world.entity.player.Inventory;
  */
 public final class GUIOrbitalStationComputer extends CompatContainerScreen<ContainerOrbitalStationComputer> {
 
-    private static final Identifier TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_ship_computer.png");
+    private static final ResourceLocation TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_ship_computer.png");
 
     private EditBox stationName;
 
@@ -49,7 +49,7 @@ public final class GUIOrbitalStationComputer extends CompatContainerScreen<Conta
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 256, 256);
         if (OrbitalStation.clientStation.gravityMultiplier > 0) {
             GuiDraw.blit(graphics, TEXTURE, leftPos + 36, topPos + 84, imageWidth, 0F, 29, 5, 256, 256);
@@ -57,7 +57,7 @@ public final class GUIOrbitalStationComputer extends CompatContainerScreen<Conta
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {}
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {}
 
     @Override
     protected boolean mouseClicked(MouseInput event, boolean doubleClick) {

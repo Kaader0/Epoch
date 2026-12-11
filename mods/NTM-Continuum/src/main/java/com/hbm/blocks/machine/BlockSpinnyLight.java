@@ -107,7 +107,7 @@ public class BlockSpinnyLight extends CompatBlock implements EntityBlock {
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player,
                                           InteractionHand hand, ItemStack held, BlockHitResult hit) {
         DyeColor color = dyeOf(held);
-        if (color == null) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (color == null) return InteractionResult.PASS;
         if (!level.isClientSide() && level.getBlockEntity(pos) instanceof TileEntitySpinnyLight light) {
             light.setColor(color);
             if (!player.getAbilities().instabuild) held.shrink(1);

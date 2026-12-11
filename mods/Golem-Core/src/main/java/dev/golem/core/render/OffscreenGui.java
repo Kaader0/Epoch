@@ -9,12 +9,12 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.function.Consumer;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.renderer.texture.AbstractTexture;
 //? if >=1.21.11 {
-import dev.golem.core.mixin.GameRendererAccess;
-import net.minecraft.client.renderer.state.gui.GuiRenderState;
-//?}
+/*import dev.golem.core.mixin.GameRendererAccess;
+import net.minecraft.client.gui.render.state.GuiRenderState;
+*///?}
 
 /**
  * GUI drawing rendered into a texture instead of the screen, for a surface that is not a screen: a panel in the world
@@ -25,7 +25,7 @@ import net.minecraft.client.renderer.state.gui.GuiRenderState;
  */
 public final class OffscreenGui {
 
-    private record Request(int width, int height, Consumer<GuiGraphicsExtractor> drawing) {}
+    private record Request(int width, int height, Consumer<GuiGraphics> drawing) {}
 
     private static final class Surface {
         final String texture;
@@ -54,7 +54,7 @@ public final class OffscreenGui {
      * Asks for {@code drawing}, {@code width} by {@code height} GUI pixels, under the key {@code key}, and returns the id
      * of the texture holding the last finished drawing for that key, or null before the first one is done.
      */
-    public static String draw(String key, int width, int height, Consumer<GuiGraphicsExtractor> drawing) {
+    public static String draw(String key, int width, int height, Consumer<GuiGraphics> drawing) {
         install();
         PENDING.put(key, new Request(width, height, drawing));
         Surface surface = SURFACES.computeIfAbsent(key, k -> new Surface("golemcore:offscreen/" + Integer.toHexString(k.hashCode())));
@@ -106,10 +106,10 @@ public final class OffscreenGui {
 
     private static int guiScale() {
         //? if >=26.1 {
-        return Minecraft.getInstance().gameRenderer.getGameRenderState().windowRenderState.guiScale;
-        //?} else {
-        /*return (int) Minecraft.getInstance().getWindow().getGuiScale();
-        *///?}
+        /*return Minecraft.getInstance().gameRenderer.getGameRenderState().windowRenderState.guiScale;
+        *///?} else {
+        return (int) Minecraft.getInstance().getWindow().getGuiScale();
+        //?}
     }
 
     private static void render(Surface surface, Request request) {
@@ -122,52 +122,52 @@ public final class OffscreenGui {
                 surface.target.destroyBuffers();
             }
             //? if >=1.21.11 {
-            surface.target = Passes.target(surface.texture, width, height, false);
-            //?} else {
-            /*surface.target = new com.mojang.blaze3d.pipeline.TextureTarget(width, height, false, Minecraft.ON_OSX);
-            *///?}
+            /*surface.target = Passes.target(surface.texture, width, height, false);
+            *///?} else {
+            surface.target = new com.mojang.blaze3d.pipeline.TextureTarget(width, height, false, Minecraft.ON_OSX);
+            //?}
             minecraft.getTextureManager().register(Ids.parse(surface.texture), new TargetTexture(surface.target));
         }
         //? if >=1.21.11 {
-        RenderTarget target = surface.target;
+        /*RenderTarget target = surface.target;
         var colour = target.getColorTexture();
         // Transparent: JOML's no-argument Vector4f is opaque black.
         //? if >=26.2 {
-        /*com.mojang.blaze3d.systems.RenderSystem.getDevice().createCommandEncoder().clearColorTexture(colour, new org.joml.Vector4f(0F));
-        *///?} else {
+        /^com.mojang.blaze3d.systems.RenderSystem.getDevice().createCommandEncoder().clearColorTexture(colour, new org.joml.Vector4f(0F));
+        ^///?} else {
         com.mojang.blaze3d.systems.RenderSystem.getDevice().createCommandEncoder().clearColorTexture(colour, 0);
         //?}
         GuiRenderState state;
         //? if >=26.1 {
-        state = minecraft.gameRenderer.getGameRenderState().guiRenderState;
+        /^state = minecraft.gameRenderer.getGameRenderState().guiRenderState;
         net.minecraft.client.renderer.state.WindowRenderState window = minecraft.gameRenderer.getGameRenderState().windowRenderState;
         int savedWidth = window.width, savedHeight = window.height;
         window.width = width;
         window.height = height;
-        //?} else {
-        /*state = ((GameRendererAccess) minecraft.gameRenderer).golem$guiRenderState();
-        *///?}
-        request.drawing().accept(new GuiGraphicsExtractor(minecraft, state, -1000, -1000));
+        ^///?} else {
+        state = ((GameRendererAccess) minecraft.gameRenderer).golem$guiRenderState();
+        //?}
+        request.drawing().accept(new GuiGraphics(minecraft, state, -1000, -1000));
         drawingInto = target;
         drawingWidth = width;
         drawingHeight = height;
         try {
             GameRendererAccess renderer = (GameRendererAccess) minecraft.gameRenderer;
             //? if >=26.2 {
-            /*renderer.golem$guiRenderer().render();
-            *///?} else {
+            /^renderer.golem$guiRenderer().render();
+            ^///?} else {
             renderer.golem$guiRenderer().render(renderer.golem$fogRenderer()
                     .getBuffer(net.minecraft.client.renderer.fog.FogRenderer.FogMode.NONE));
             //?}
         } finally {
             drawingInto = null;
             //? if >=26.1 {
-            window.width = savedWidth;
+            /^window.width = savedWidth;
             window.height = savedHeight;
-            //?}
+            ^///?}
         }
-        //?} else {
-        /*RenderTarget target = surface.target;
+        *///?} else {
+        RenderTarget target = surface.target;
         target.setClearColor(0F, 0F, 0F, 0F);
         target.clear(Minecraft.ON_OSX);
         target.bindWrite(true);
@@ -181,34 +181,34 @@ public final class OffscreenGui {
         view.translation(0F, 0F, -11000F);
         com.mojang.blaze3d.systems.RenderSystem.applyModelViewMatrix();
         //?} else {
-        /^com.mojang.blaze3d.vertex.PoseStack view = com.mojang.blaze3d.systems.RenderSystem.getModelViewStack();
+        /*com.mojang.blaze3d.vertex.PoseStack view = com.mojang.blaze3d.systems.RenderSystem.getModelViewStack();
         view.pushPose();
         view.setIdentity();
         view.translate(0F, 0F, -11000F);
         com.mojang.blaze3d.systems.RenderSystem.applyModelViewMatrix();
-        ^///?}
+        *///?}
         try {
-            GuiGraphicsExtractor graphics = new TargetGraphics(minecraft, scale, height);
+            GuiGraphics graphics = new TargetGraphics(minecraft, scale, height);
             request.drawing().accept(graphics);
             graphics.flush();
         } finally {
             //? if >=1.21 {
             view.popMatrix();
             //?} else {
-            /^view.popPose();
-            ^///?}
+            /*view.popPose();
+            *///?}
             com.mojang.blaze3d.systems.RenderSystem.applyModelViewMatrix();
             com.mojang.blaze3d.systems.RenderSystem.setProjectionMatrix(projection, sorting);
             minecraft.getMainRenderTarget().bindWrite(true);
         }
-        *///?}
+        //?}
         surface.drawn = true;
         drawn++;
     }
 
     //? if <1.21.11 {
-    /*/^* GUI graphics whose clips are cut in the target's pixels: vanilla's take the window's size and miss it. ^/
-    private static final class TargetGraphics extends GuiGraphicsExtractor {
+    /** GUI graphics whose clips are cut in the target's pixels: vanilla's take the window's size and miss it. */
+    private static final class TargetGraphics extends GuiGraphics {
         private final int scale, height;
         private final java.util.ArrayDeque<int[]> clips = new java.util.ArrayDeque<>();
 
@@ -246,34 +246,34 @@ public final class OffscreenGui {
                     Math.max(0, clip[2] - clip[0]) * scale, Math.max(0, clip[3] - clip[1]) * scale);
         }
     }
-    *///?}
+    //?}
 
     /** The target's colour texture under a texture id; the target owns it, so releasing the id frees nothing. */
     private static final class TargetTexture extends AbstractTexture {
 
         TargetTexture(RenderTarget target) {
             //? if >=1.21.11 {
-            this.texture = target.getColorTexture();
+            /*this.texture = target.getColorTexture();
             this.textureView = target.getColorTextureView();
-            //?} else {
-            /*this.id = target.getColorTextureId();
-            *///?}
+            *///?} else {
+            this.id = target.getColorTextureId();
+            //?}
         }
 
         //? if >=1.21.11 {
-        @Override
+        /*@Override
         public void close() {
             texture = null;
             textureView = null;
         }
-        //?} else {
-        /*@Override
+        *///?} else {
+        @Override
         public void load(net.minecraft.server.packs.resources.ResourceManager manager) {}
 
         @Override
         public void releaseId() {
             id = -1;
         }
-        *///?}
+        //?}
     }
 }

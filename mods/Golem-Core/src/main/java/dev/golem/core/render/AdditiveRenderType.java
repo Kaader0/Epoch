@@ -1,18 +1,18 @@
 package dev.golem.core.render;
 
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.client.renderer.rendertype.RenderSetup;
 import net.minecraft.client.renderer.rendertype.RenderType;
-//?} else {
-/*import com.mojang.blaze3d.vertex.DefaultVertexFormat;
+*///?} else {
+import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.renderer.RenderType;
-*///?}
+//?}
 
 /**
  * The untextured additive pass old renderers drew with {@code glDisable(GL_TEXTURE_2D)},
@@ -28,7 +28,7 @@ final class AdditiveRenderType {
     private AdditiveRenderType() {}
 
     //? if >=1.21.11 {
-    private static final RenderType QUADS = create("golem_additive", VertexFormat.Mode.QUADS, false, true);
+    /*private static final RenderType QUADS = create("golem_additive", VertexFormat.Mode.QUADS, false, true);
     private static final RenderType TRIANGLES = create("golem_additive_triangles", VertexFormat.Mode.TRIANGLES, false, true);
     private static final RenderType QUADS_DEPTH = create("golem_additive_depth", VertexFormat.Mode.QUADS, true, true);
     private static final RenderType TRIANGLES_FOGLESS =
@@ -48,8 +48,8 @@ final class AdditiveRenderType {
                 .build());
         return RenderType.create(name, RenderSetup.builder(pipeline).createRenderSetup());
     }
-    //?} else {
-    /*private static final RenderType QUADS = Factory.additive("golem_additive", VertexFormat.Mode.QUADS, false, true);
+    *///?} else {
+    private static final RenderType QUADS = Factory.additive("golem_additive", VertexFormat.Mode.QUADS, false, true);
     private static final RenderType TRIANGLES = Factory.additive("golem_additive_triangles", VertexFormat.Mode.TRIANGLES, false, true);
     private static final RenderType QUADS_DEPTH = Factory.additive("golem_additive_depth", VertexFormat.Mode.QUADS, true, true);
     private static final RenderType TRIANGLES_FOGLESS =
@@ -99,9 +99,9 @@ final class AdditiveRenderType {
         }
 
         //? if <1.21 {
-        /^private static final ShaderStateShard ADDITIVE_SHADER =
+        /*private static final ShaderStateShard ADDITIVE_SHADER =
                 new ShaderStateShard(() -> additiveShader("rendertype_lightning"));
-        ^///?} else {
+        *///?} else {
         private static final ShaderStateShard ADDITIVE_SHADER = RENDERTYPE_LIGHTNING_SHADER;
         //?}
         private static final ShaderStateShard FOGLESS_SHADER = new ShaderStateShard(() -> additiveShader("position_color"));
@@ -116,7 +116,7 @@ final class AdditiveRenderType {
                             .createCompositeState(false));
         }
 
-        /^ 26.1's DRAGON_RAYS: triangles, additive, culled, no depth write. Legacy lightning is quads and writes depth. ^/
+        /* 26.1's DRAGON_RAYS: triangles, additive, culled, no depth write. Legacy lightning is quads and writes depth. */
         private static RenderType legacyDragonRays() {
             return create("golem_dragon_rays", DefaultVertexFormat.POSITION_COLOR, VertexFormat.Mode.TRIANGLES, 1536,
                     false, false, CompositeState.builder()
@@ -130,7 +130,7 @@ final class AdditiveRenderType {
     static RenderType dragonRays() {
         return DRAGON_RAYS;
     }
-    *///?}
+    //?}
 
     static RenderType quads() {
         return QUADS;

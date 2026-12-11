@@ -9,7 +9,7 @@ import com.hbm.items.machine.ItemStamp.StampType;
 import com.hbm.items.machine.ModStampItems;
 import dev.golem.core.registry.RegistryObject;
 import dev.golem.core.viewer.ViewerType;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -62,7 +62,7 @@ public class PressRecipeHandler extends HbmRecipeCategory<PressRecipes.PressReci
     }
 
     @Override
-    public void draw(PressRecipes.PressRecipe recipe, GuiGraphicsExtractor g, double mouseX, double mouseY) {
+    public void draw(PressRecipes.PressRecipe recipe, GuiGraphics g, double mouseX, double mouseY) {
         super.draw(recipe, g, mouseX, mouseY);
         progress.draw(g, 47, 24);
     }

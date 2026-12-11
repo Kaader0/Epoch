@@ -35,24 +35,24 @@ public final class ItemStacks {
     private ItemStacks() {}
     public static boolean hasUseRemainder(ItemStack stack) {
         //? if >=1.21.2 {
-        return stack.has(DataComponents.USE_REMAINDER);
-        //?} else {
-        /*return false;
-         *///?}
+        /*return stack.has(DataComponents.USE_REMAINDER);
+        *///?} else {
+        return false;
+         //?}
     }
 
     /** Stored block-entity data belongs only to its registered type. */
     public static @Nullable CompoundTag blockEntityData(ItemStack stack, BlockEntityType<?> type) {
         //? if >=1.21.11 {
-        var data = stack.get(DataComponents.BLOCK_ENTITY_DATA);
-        return data == null || data.type() != type ? null : data.getUnsafe();
-        //?} elif >=1.20.5 {
         /*var data = stack.get(DataComponents.BLOCK_ENTITY_DATA);
+        return data == null || data.type() != type ? null : data.getUnsafe();
+        *///?} elif >=1.20.5 {
+        var data = stack.get(DataComponents.BLOCK_ENTITY_DATA);
         if (data == null) return null;
         var tag = data.getUnsafe();
         return Tags.getStringOr(tag, "id", "").equals(
                 BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(type).toString()) ? tag : null;
-        *///?} else {
+        //?} else {
         /*var tag = BlockItem.getBlockEntityData(stack);
         return tag != null && Tags.getStringOr(tag, "id", "").equals(
                 BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(type).toString()) ? tag : null;
@@ -133,7 +133,7 @@ public final class ItemStacks {
             if (!net.minecraft.core.registries.BuiltInRegistries.ITEM.containsKey(Ids.parse(node))) {
                 return com.mojang.serialization.DataResult.error(() -> "Unknown item: " + id);
             }
-            return com.mojang.serialization.DataResult.success(net.minecraft.core.registries.BuiltInRegistries.ITEM.getValue(Ids.parse(node)));
+            return com.mojang.serialization.DataResult.success(net.minecraft.core.registries.BuiltInRegistries.ITEM.get(Ids.parse(node)));
         }, item -> Ids.canonicalItemId(net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(item).toString()));
     }
 
@@ -271,14 +271,14 @@ public final class ItemStacks {
     /** Tests an item registry id without exposing the registry lookup spelling to consumers. */
     public static boolean matchesItemId(ItemStack stack, String id) {
         if (stack == null || stack.isEmpty()) return false;
-        return stack.is(net.minecraft.core.registries.BuiltInRegistries.ITEM.getValue(Ids.parse(id)));
+        return stack.is(net.minecraft.core.registries.BuiltInRegistries.ITEM.get(Ids.parse(id)));
     }
 
     /** Tests one integer component, or its namespaced legacy NBT representation on 1.20.1. */
     public static boolean matchesIntComponent(ItemStack stack, String key, int value) {
         //? if >=1.21.1 {
         net.minecraft.core.component.DataComponentType<?> type =
-                net.minecraft.core.registries.BuiltInRegistries.DATA_COMPONENT_TYPE.getValue(Ids.parse(key));
+                net.minecraft.core.registries.BuiltInRegistries.DATA_COMPONENT_TYPE.get(Ids.parse(key));
         return type != null && stack.has(type) && Integer.valueOf(value).equals(stack.get(type));
         //?} else {
         /*return stack.hasTag() && stack.getTag().contains(key, 3) && stack.getTag().getInt(key) == value;
@@ -294,7 +294,7 @@ public final class ItemStacks {
     public static boolean matchesStringComponent(ItemStack stack, String key, String value) {
         //? if >=1.21.1 {
         net.minecraft.core.component.DataComponentType type =
-                net.minecraft.core.registries.BuiltInRegistries.DATA_COMPONENT_TYPE.getValue(Ids.parse(key));
+                net.minecraft.core.registries.BuiltInRegistries.DATA_COMPONENT_TYPE.get(Ids.parse(key));
         if (type == null || !stack.has(type) || type.codec() == null) return false;
         Object held = stack.get(type);
         java.util.Optional<com.google.gson.JsonElement> json = ((com.mojang.serialization.Codec<Object>) type.codec())
@@ -310,7 +310,7 @@ public final class ItemStacks {
     public static boolean matchesAbsentComponent(ItemStack stack, String key) {
         //? if >=1.21.1 {
         net.minecraft.core.component.DataComponentType<?> type =
-                net.minecraft.core.registries.BuiltInRegistries.DATA_COMPONENT_TYPE.getValue(Ids.parse(key));
+                net.minecraft.core.registries.BuiltInRegistries.DATA_COMPONENT_TYPE.get(Ids.parse(key));
         return type != null && !stack.has(type);
         //?} else {
         /*return !stack.hasTag() || !stack.getTag().contains(key);
@@ -644,10 +644,10 @@ public final class ItemStacks {
     /** Runs the vanilla crafted-item callback despite its level parameter changing across versions. */
     public static void onCraftedBy(ItemStack stack, Player player, int count) {
         //? if >=1.21.11 {
-        stack.onCraftedBy(player, count);
-        //?} else {
-        /*stack.onCraftedBy(player.level(), player, count);
-        *///?}
+        /*stack.onCraftedBy(player, count);
+        *///?} else {
+        stack.onCraftedBy(player.level(), player, count);
+        //?}
     }
 
     /** Encodes a possibly-empty stack using the native format for the target version. */
@@ -989,12 +989,12 @@ public final class ItemStacks {
     public static ItemStack playerHead(Player player) {
         ItemStack head = new ItemStack(net.minecraft.world.item.Items.PLAYER_HEAD);
         //? if >=1.21.11 {
-        head.set(net.minecraft.core.component.DataComponents.PROFILE,
-                net.minecraft.world.item.component.ResolvableProfile.createResolved(player.getGameProfile()));
-        //?} else if >=1.21.1 {
         /*head.set(net.minecraft.core.component.DataComponents.PROFILE,
+                net.minecraft.world.item.component.ResolvableProfile.createResolved(player.getGameProfile()));
+        *///?} else if >=1.21.1 {
+        head.set(net.minecraft.core.component.DataComponents.PROFILE,
                 new net.minecraft.world.item.component.ResolvableProfile(player.getGameProfile()));
-        *///?} else {
+        //?} else {
         /*head.getOrCreateTag().putString("SkullOwner", player.getGameProfile().getName());
         *///?}
         return head;

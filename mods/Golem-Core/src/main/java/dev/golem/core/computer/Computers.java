@@ -26,10 +26,10 @@ public final class Computers {
     /** Whether OpenComputers: Rebooted is loaded on a node this layer serves it on. */
     public static boolean openComputers() {
         //? if opencomputers {
-        /*return Platform.isModLoaded(OPENCOMPUTERS);
-        *///?} else {
-        return false;
-        //?}
+        return Platform.isModLoaded(OPENCOMPUTERS);
+        //?} else {
+        /*return false;
+        *///?}
     }
 
     /** Asks {@code ports} for a component on the blocks {@code carriers} accepts. Call once from common init. */
@@ -38,15 +38,15 @@ public final class Computers {
         PeripheralExposure.exposeBlocks(ports, carriers);
         //?}
         //? if opencomputers {
-        /*if (openComputers()) dev.golem.core.opencomputers.OpenComputers.expose(ports, carriers);
-        *///?}
+        if (openComputers()) dev.golem.core.opencomputers.OpenComputers.expose(ports, carriers);
+        //?}
     }
 
     /** The component names OpenComputers' node at {@code from} (a cable, case or adapter) reaches; for tests. */
     public static List<String> openComputersReach(ServerLevel level, BlockPos from) {
         //? if opencomputers {
-        /*if (openComputers()) return dev.golem.core.opencomputers.OpenComputers.reachable(level, from);
-        *///?}
+        if (openComputers()) return dev.golem.core.opencomputers.OpenComputers.reachable(level, from);
+        //?}
         return List.of();
     }
 
@@ -54,10 +54,10 @@ public final class Computers {
     public static @Nullable Object[] openComputersCall(ServerLevel level, BlockPos from, String component,
                                                        String method, Object... arguments) throws Exception {
         //? if opencomputers {
-        /*if (openComputers()) {
+        if (openComputers()) {
             return dev.golem.core.opencomputers.OpenComputers.call(level, from, component, method, arguments);
         }
-        *///?}
+        //?}
         throw new IllegalStateException("OpenComputers is not loaded");
     }
 }

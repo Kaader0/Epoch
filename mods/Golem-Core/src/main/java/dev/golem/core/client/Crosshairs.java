@@ -1,10 +1,10 @@
 package dev.golem.core.client;
 
 //? if >=1.21.11 {
-import net.minecraft.client.gui.GuiGraphicsExtractor;
-//?} else {
-/*import net.minecraft.client.gui.GuiGraphicsExtractor;
-*///?}
+/*import net.minecraft.client.gui.GuiGraphics;
+*///?} else {
+import net.minecraft.client.gui.GuiGraphics;
+//?}
 
 /** Replaces the vanilla crosshair only when a registered renderer claims the current frame. */
 public final class Crosshairs {
@@ -15,10 +15,10 @@ public final class Crosshairs {
     public interface Renderer {
         boolean render(
                 //? if >=1.21.11 {
-                GuiGraphicsExtractor graphics
-                //?} else {
-                /*GuiGraphicsExtractor graphics
-                *///?}
+                /*GuiGraphics graphics
+                *///?} else {
+                GuiGraphics graphics
+                //?}
         );
     }
 
@@ -62,10 +62,10 @@ public final class Crosshairs {
     /** Called by loader events and the legacy Fabric mixin. */
     public static boolean render(
             //? if >=1.21.11 {
-            GuiGraphicsExtractor graphics
-            //?} else {
-            /*GuiGraphicsExtractor graphics
-            *///?}
+            /*GuiGraphics graphics
+            *///?} else {
+            GuiGraphics graphics
+            //?}
     ) {
         return renderer.render(graphics);
     }

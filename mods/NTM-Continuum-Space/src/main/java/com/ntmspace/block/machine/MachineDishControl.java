@@ -39,13 +39,13 @@ public class MachineDishControl extends BlockMultiblockMachine {
     @Override
     protected InteractionResult useAtCore(BlockState state, Level level, BlockPos core, Player player, BlockHitResult hit) {
         if (level.isClientSide()) return InteractionResult.SUCCESS;
-        if (player.isShiftKeyDown()) return InteractionResult.TRY_WITH_EMPTY_HAND;
-        if (!(level.getBlockEntity(core) instanceof TileEntityDishControl control)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (player.isShiftKeyDown()) return InteractionResult.PASS;
+        if (!(level.getBlockEntity(core) instanceof TileEntityDishControl control)) return InteractionResult.PASS;
 
         // Check if a dish was not assigned
         if (!control.isLinked) {
             player.sendSystemMessage(prefix().append(Component.literal("Dish not linked!").withStyle(ChatFormatting.RED)));
-            return InteractionResult.TRY_WITH_EMPTY_HAND;
+            return InteractionResult.PASS;
         }
 
         // also check that you're still pointing at a stardar...
@@ -53,7 +53,7 @@ public class MachineDishControl extends BlockMultiblockMachine {
         if (!(level.getBlockState(link).getBlock() instanceof MachineStardar)
                 || !(level.getBlockEntity(link) instanceof TileEntityMachineStardar stardar)) {
             player.sendSystemMessage(prefix().append(Component.literal("Missing control target!").withStyle(ChatFormatting.RED)));
-            return InteractionResult.TRY_WITH_EMPTY_HAND;
+            return InteractionResult.PASS;
         }
 
         // Trigger the StarDar UI to open

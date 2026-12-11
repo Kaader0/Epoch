@@ -3,7 +3,7 @@ package dev.golem.core.mixin;
 import dev.golem.core.client.Clouds;
 
 //? if >=1.21.11 {
-import dev.golem.core.world.Skies;
+/*import dev.golem.core.world.Skies;
 import net.minecraft.world.attribute.EnvironmentAttributeSystem;
 import net.minecraft.world.attribute.EnvironmentAttributes;
 import net.minecraft.world.level.Level;
@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-/**
+/^*
  * 26.1's half of {@link Skies#addModifier}: one time-based layer per sky attribute, appended after the level's
  * default layers (dimension, biome, timelines, weather) on both the server and the client level.
  *
@@ -31,12 +31,12 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  * selects Golem's {@code CustomCloudsRenderer}. A shared dimension type cannot carry that NeoForge-only attribute
  * (Fabric rejects the file), so a layer is the only place to set it. Both return their input for every other level.
  * {@link dev.golem.core.client.Precipitation} and {@code neoforge:visual/custom_weather_effects} work the same way.
- */
+ ^/
 @Mixin(EnvironmentAttributeSystem.class)
 public abstract class MixinEnvironmentSkyLayers {
 
     //? if >=26.3 {
-    /*/^* A colour channel rounded to 8 bits, as the packed colours before 26.3 held it. ^/
+    /^/^¹* A colour channel rounded to 8 bits, as the packed colours before 26.3 held it. ¹^/
     @org.spongepowered.asm.mixin.Unique
     private static int golem$channel(float value) {
         return net.minecraft.util.Mth.clamp(Math.round(value * 255F), 0, 255);
@@ -52,12 +52,12 @@ public abstract class MixinEnvironmentSkyLayers {
         return net.minecraft.util.ARGB.color(golem$channel(color.w()), golem$channel(color.x()), golem$channel(color.y()),
                 golem$channel(color.z()));
     }
-    *///?}
+    ^///?}
 
     //? if >=26.3 {
-    /*@Inject(method = "addDynamicLayers(Lnet/minecraft/world/attribute/EnvironmentAttributeSystem$Builder;Lnet/minecraft/world/level/Level;)V",
+    /^@Inject(method = "addDynamicLayers(Lnet/minecraft/world/attribute/EnvironmentAttributeSystem$Builder;Lnet/minecraft/world/level/Level;)V",
             at = @At("TAIL"))
-    *///?} else {
+    ^///?} else {
     @Inject(method = "addDefaultLayers(Lnet/minecraft/world/attribute/EnvironmentAttributeSystem$Builder;Lnet/minecraft/world/level/Level;)V",
             at = @At("TAIL"))
     //?}
@@ -70,7 +70,7 @@ public abstract class MixinEnvironmentSkyLayers {
             return 4F + 11F * Skies.daylight(level, daylight);
         });
         //? if >=26.3 {
-        /*builder.addPositionalLayer(EnvironmentAttributes.SKY_COLOR, (value, pos, biomes) -> Skies.active(level)
+        /^builder.addPositionalLayer(EnvironmentAttributes.SKY_COLOR, (value, pos, biomes) -> Skies.active(level)
                 ? net.minecraft.util.ARGB.vector3fFromRGB24(Skies.argb(golem$rgb(value), c -> Skies.skyColor(level, c, pos, 0.0F)))
                 : value);
         builder.addPositionalLayer(EnvironmentAttributes.FOG_COLOR, (value, pos, biomes) -> Skies.active(level)
@@ -78,7 +78,7 @@ public abstract class MixinEnvironmentSkyLayers {
                 : value);
         builder.addTimeBasedLayer(EnvironmentAttributes.CLOUD_COLOR, (value, tick) -> Skies.active(level)
                 ? net.minecraft.util.ARGB.vector4fFromARGB32(Skies.cloudColorArgb(level, golem$argb(value))) : value);
-        *///?} else {
+        ^///?} else {
         builder.addPositionalLayer(EnvironmentAttributes.SKY_COLOR, (value, pos, biomes) ->
                 Skies.active(level) ? Skies.argb(value, c -> Skies.skyColor(level, c, pos, 0.0F)) : value);
         builder.addPositionalLayer(EnvironmentAttributes.FOG_COLOR, (value, pos, biomes) ->
@@ -92,11 +92,11 @@ public abstract class MixinEnvironmentSkyLayers {
         builder.addTimeBasedLayer(EnvironmentAttributes.SKY_LIGHT_FACTOR, (value, tick) ->
                 Skies.active(level) ? Skies.skyLightFactor(level, value) : value);
         //? if >=26.3 {
-        /*builder.addTimeBasedLayer(EnvironmentAttributes.SKY_LIGHT_COLOR, (value, tick) -> Skies.active(level)
+        /^builder.addTimeBasedLayer(EnvironmentAttributes.SKY_LIGHT_COLOR, (value, tick) -> Skies.active(level)
                 ? net.minecraft.util.ARGB.vector3fFromRGB24(Skies.skyLightColor(level, golem$rgb(value))) : value);
         builder.addTimeBasedLayer(EnvironmentAttributes.SUNRISE_SUNSET_COLOR, (value, tick) -> Skies.active(level)
                 ? net.minecraft.util.ARGB.vector4fFromARGB32(Skies.sunriseArgb(level, golem$argb(value))) : value);
-        *///?} else {
+        ^///?} else {
         builder.addTimeBasedLayer(EnvironmentAttributes.SKY_LIGHT_COLOR, (value, tick) ->
                 Skies.active(level) ? Skies.skyLightColor(level, value) : value);
         builder.addTimeBasedLayer(EnvironmentAttributes.SUNRISE_SUNSET_COLOR, (value, tick) ->
@@ -105,9 +105,9 @@ public abstract class MixinEnvironmentSkyLayers {
         // dev.golem.core.client.Clouds: vanilla adds its cloud pass only for an opaque cloud colour; a registered
         // level's own layers need the pass while it has any (and none while it has none).
         //? if >=26.3 {
-        /*builder.addTimeBasedLayer(EnvironmentAttributes.CLOUD_COLOR, (value, tick) -> net.minecraft.util.ARGB.vector4fFromARGB32(
+        /^builder.addTimeBasedLayer(EnvironmentAttributes.CLOUD_COLOR, (value, tick) -> net.minecraft.util.ARGB.vector4fFromARGB32(
                 dev.golem.core.client.Clouds.cloudColorAttribute(level, golem$argb(value))));
-        *///?} else {
+        ^///?} else {
         builder.addTimeBasedLayer(EnvironmentAttributes.CLOUD_COLOR, (value, tick) ->
                 dev.golem.core.client.Clouds.cloudColorAttribute(level, value));
         //?}
@@ -125,9 +125,9 @@ public abstract class MixinEnvironmentSkyLayers {
         //?}
     }
 }
-//?} else {
-/*public final class MixinEnvironmentSkyLayers {
+*///?} else {
+public final class MixinEnvironmentSkyLayers {
     // Empty below 26.1, where there are no environment attributes; see MixinLevelSkyDarken and MixinClientLevelSky.
     private MixinEnvironmentSkyLayers() {}
 }
-*///?}
+//?}

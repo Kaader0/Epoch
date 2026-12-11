@@ -17,7 +17,7 @@ import dev.golem.core.render.SubmitSink;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.GemBER;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.Vec3;
@@ -42,8 +42,8 @@ public final class RenderSpacePlushie extends GemBER<BlockSpacePlushie.Plushie, 
         public double misery;
     }
 
-    private static final Identifier[] TEXTURE = new Identifier[Type.VALUES.length];
-    private static final Identifier[] BLUSH = new Identifier[Type.VALUES.length];
+    private static final ResourceLocation[] TEXTURE = new ResourceLocation[Type.VALUES.length];
+    private static final ResourceLocation[] BLUSH = new ResourceLocation[Type.VALUES.length];
 
     static {
         for (Type type : Type.VALUES) {
@@ -97,7 +97,7 @@ public final class RenderSpacePlushie extends GemBER<BlockSpacePlushie.Plushie, 
     /** 1.7 {@code renderPlushie(type, squishTimer)}. */
     void renderPlushie(PoseStack pose, SubmitSink sink, Type type, int squishTimer, int light) {
         WavefrontObj model = models[type.ordinal()];
-        Identifier texture = squishTimer > 6 ? BLUSH[type.ordinal()] : TEXTURE[type.ordinal()];
+        ResourceLocation texture = squishTimer > 6 ? BLUSH[type.ordinal()] : TEXTURE[type.ordinal()];
         sink.submitCustomGeometry(pose, CompatRenderTypes.entityCutoutCull(texture),
                 (p, b) -> model.renderAll(p, b, light, OverlayTexture.NO_OVERLAY));
     }

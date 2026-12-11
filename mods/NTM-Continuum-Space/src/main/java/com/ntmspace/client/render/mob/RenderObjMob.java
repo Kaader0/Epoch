@@ -14,7 +14,7 @@ import net.minecraft.client.model.geom.builders.LayerDefinition;
 import net.minecraft.client.model.geom.builders.MeshDefinition;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Mob;
 
@@ -39,7 +39,7 @@ public abstract class RenderObjMob<T extends Mob> extends CompatMobRenderer<T, R
     }
 
     /** The skin of this frame (1.7 {@code getEntityTexture}). */
-    protected abstract Identifier skin(T entity);
+    protected abstract ResourceLocation skin(T entity);
 
     /** Anything else the model reads, beyond what the living state carries. */
     protected void extractMore(T entity, State state, float partialTicks) {}
@@ -54,7 +54,7 @@ public abstract class RenderObjMob<T extends Mob> extends CompatMobRenderer<T, R
     }
 
     @Override
-    protected Identifier texture(State state) {
+    protected ResourceLocation texture(State state) {
         return state.skin;
     }
 
@@ -107,11 +107,11 @@ public abstract class RenderObjMob<T extends Mob> extends CompatMobRenderer<T, R
     public static final class Parts {
         private final SubmitSink sink;
         private final PoseStack poseStack;
-        private final Identifier texture;
+        private final ResourceLocation texture;
         private final int light;
         private final int overlay;
 
-        Parts(SubmitSink sink, PoseStack poseStack, Identifier texture, int light, int overlay) {
+        Parts(SubmitSink sink, PoseStack poseStack, ResourceLocation texture, int light, int overlay) {
             this.sink = sink;
             this.poseStack = poseStack;
             this.texture = texture;
@@ -125,7 +125,7 @@ public abstract class RenderObjMob<T extends Mob> extends CompatMobRenderer<T, R
         }
 
         /** One part with another sheet (1.7 rebound the texture between parts). */
-        public void part(WavefrontObj model, String name, Identifier texture) {
+        public void part(WavefrontObj model, String name, ResourceLocation texture) {
             int light = this.light;
             int overlay = this.overlay;
             this.sink.submitCustomGeometry(this.poseStack, CompatRenderTypes.entityCutoutNoCull(texture),
@@ -134,7 +134,7 @@ public abstract class RenderObjMob<T extends Mob> extends CompatMobRenderer<T, R
     }
 
     public static final class State extends CompatLivingRenderState {
-        public Identifier skin;
+        public ResourceLocation skin;
         /** The squid's interpolated tentacle angle (radians) and body pitch (degrees). */
         public float tentacleAngle;
         public float squidPitch;

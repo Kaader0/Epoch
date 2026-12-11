@@ -16,7 +16,7 @@ import com.ntmspace.world.CelestialBodies;
 import dev.golem.core.hook.Verdict;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.animal.fish.WaterAnimal;
+import net.minecraft.world.entity.animal.WaterAnimal;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
 

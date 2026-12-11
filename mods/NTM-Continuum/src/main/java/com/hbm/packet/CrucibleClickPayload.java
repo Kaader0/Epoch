@@ -5,7 +5,7 @@ import com.hbm.items.weapon.ItemCrucible;
 import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 
 /**
@@ -24,7 +24,7 @@ public record CrucibleClickPayload(boolean clicked) implements GolemPayload {
     }
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

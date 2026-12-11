@@ -9,9 +9,9 @@ import com.hbm.inventory.container.ContainerMachineGasFlare;
 import com.hbm.tileentity.machine.oil.TileEntityMachineGasFlare;
 import dev.golem.core.gui.MouseInput;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 import java.util.List;
@@ -24,7 +24,7 @@ import java.util.List;
  */
 public class GUIMachineGasFlare extends CompatContainerScreen<ContainerMachineGasFlare> implements IUpgradeInfoProviderSource {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/generators/gui_flare_stack.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/generators/gui_flare_stack.png");
 
     public GUIMachineGasFlare(ContainerMachineGasFlare menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title, 176, 203);
@@ -32,13 +32,13 @@ public class GUIMachineGasFlare extends CompatContainerScreen<ContainerMachineGa
 
     /** 1.7 draws no machine title (commented out there), so only the inventory label at (8, ySize-96+2). */
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int xm, int ym) {
+    protected void renderLabels(GuiGraphics graphics, int xm, int ym) {
         GuiDraw.text(graphics, this.font, this.playerInventoryTitle, 8, this.imageHeight - 96 + 2, 4210752, false);
     }
 
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, this.leftPos, this.topPos, 0.0F, 0.0F, this.imageWidth, this.imageHeight, 256, 256);
 
         TileEntityMachineGasFlare te = this.menu.getFlare();
@@ -59,7 +59,7 @@ public class GUIMachineGasFlare extends CompatContainerScreen<ContainerMachineGa
 
     /** 1.7 {@code drawScreen}: valve and ignition hints, then tank and energy info. */
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachineGasFlare te = this.menu.getFlare();
         if (te == null) return;
         int gl = this.leftPos, gt = this.topPos;

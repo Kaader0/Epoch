@@ -183,35 +183,35 @@ final class HarnessInput {
         int scancode = org.lwjgl.glfw.GLFW.glfwGetKeyScancode(key);
         //?}
         //? if >=1.21.11 {
-        ((HarnessKeyboardHandlerAccessor) minecraft.keyboardHandler).golem$keyPress(window, action,
+        /*((HarnessKeyboardHandlerAccessor) minecraft.keyboardHandler).golem$keyPress(window, action,
                 new net.minecraft.client.input.KeyEvent(key, scancode, mods));
-        //?} else {
-        /*minecraft.keyboardHandler.keyPress(window, key, scancode, action, mods);
-        *///?}
+        *///?} else {
+        minecraft.keyboardHandler.keyPress(window, key, scancode, action, mods);
+        //?}
     }
 
     static void charTyped(Minecraft minecraft, int codepoint, int mods) {
         long window = HarnessWindow.handle(minecraft);
         //? if >=26.1 {
-        ((HarnessKeyboardHandlerAccessor) minecraft.keyboardHandler).golem$charTyped(window,
+        /*((HarnessKeyboardHandlerAccessor) minecraft.keyboardHandler).golem$charTyped(window,
                 new net.minecraft.client.input.CharacterEvent(codepoint));
-        //?} elif >=1.21.11 {
+        *///?} elif >=1.21.11 {
         /*((HarnessKeyboardHandlerAccessor) minecraft.keyboardHandler).golem$charTyped(window,
                 new net.minecraft.client.input.CharacterEvent(codepoint, mods));
         *///?} else {
-        /*((HarnessKeyboardHandlerAccessor) minecraft.keyboardHandler).golem$charTyped(window, codepoint, mods);
-        *///?}
+        ((HarnessKeyboardHandlerAccessor) minecraft.keyboardHandler).golem$charTyped(window, codepoint, mods);
+        //?}
     }
 
     static void mouseButton(Minecraft minecraft, int button, boolean down, int mods) {
         long window = HarnessWindow.handle(minecraft);
         int action = down ? InputConstants.PRESS : InputConstants.RELEASE;
         //? if >=1.21.11 {
-        ((HarnessMouseHandlerAccessor) minecraft.mouseHandler).golem$onButton(window,
+        /*((HarnessMouseHandlerAccessor) minecraft.mouseHandler).golem$onButton(window,
                 new net.minecraft.client.input.MouseButtonInfo(button, mods), action);
-        //?} else {
-        /*((HarnessMouseHandlerAccessor) minecraft.mouseHandler).golem$onPress(window, button, action, mods);
-        *///?}
+        *///?} else {
+        ((HarnessMouseHandlerAccessor) minecraft.mouseHandler).golem$onPress(window, button, action, mods);
+        //?}
     }
 
     /** Moves the cursor to GUI-scaled coordinates (the space screens and slots are laid out in). */

@@ -30,7 +30,7 @@ public final class ItemExposure {
     /** Call once, while the mod bus is still accepting listeners. */
     public static void exposeContents(Predicate<Block> carriers, ContentsAt contents) {
         //? if neoforge && >=1.21.11 {
-        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent event) -> {
                     Block[] blocks = net.minecraft.core.registries.BuiltInRegistries.BLOCK.stream().filter(carriers)
                             .toArray(Block[]::new);
@@ -41,8 +41,8 @@ public final class ItemExposure {
                                 return container == null ? null : new View(container);
                             }, blocks);
                 });
-        //?} elif neoforge {
-        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        *///?} elif neoforge {
+        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent event) -> {
                     Block[] blocks = net.minecraft.core.registries.BuiltInRegistries.BLOCK.stream().filter(carriers)
                             .toArray(Block[]::new);
@@ -53,7 +53,7 @@ public final class ItemExposure {
                                 return container == null ? null : new View(container);
                             }, blocks);
                 });
-        *///?}
+        //?}
     }
 
     /**
@@ -66,7 +66,7 @@ public final class ItemExposure {
      */
     public static void exposeAutomation(Predicate<Block> carriers, ContentsAt automation) {
         //? if neoforge && >=1.21.11 {
-        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent event) -> {
                     Block[] blocks = net.minecraft.core.registries.BuiltInRegistries.BLOCK.stream().filter(carriers)
                             .toArray(Block[]::new);
@@ -82,8 +82,8 @@ public final class ItemExposure {
                                 return container == be ? sided : new FaceView(worldly, worldly.getSlotsForFace(side), sided);
                             }, blocks);
                 });
-        //?} elif neoforge {
-        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        *///?} elif neoforge {
+        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent event) -> {
                     Block[] blocks = net.minecraft.core.registries.BuiltInRegistries.BLOCK.stream().filter(carriers)
                             .toArray(Block[]::new);
@@ -98,7 +98,7 @@ public final class ItemExposure {
                                 return container == be ? sided : new FaceView(worldly, worldly.getSlotsForFace(side), sided);
                             }, blocks);
                 });
-        *///?} elif forge {
+        //?} elif forge {
         /*net.minecraftforge.common.MinecraftForge.EVENT_BUS.addGenericListener(BlockEntity.class,
                 (net.minecraftforge.event.AttachCapabilitiesEvent<BlockEntity> event) -> {
                     BlockEntity be = event.getObject();
@@ -115,7 +115,7 @@ public final class ItemExposure {
     public static @Nullable List<ItemStack> extract(Level level, BlockPos pos, Direction side, int max) {
         List<ItemStack> out = new ArrayList<>();
         //? if neoforge && >=1.21.11 {
-        var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.Item.BLOCK, pos, side);
+        /*var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.Item.BLOCK, pos, side);
         if (handler == null) return null;
         try (var tx = net.neoforged.neoforge.transfer.transaction.Transaction.openRoot()) {
             int left = max;
@@ -128,8 +128,8 @@ public final class ItemExposure {
             }
             tx.commit();
         }
-        //?} elif neoforge {
-        /*var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, pos, side);
+        *///?} elif neoforge {
+        var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, pos, side);
         if (handler == null) return null;
         int left = max;
         for (int i = 0; i < handler.getSlots() && left > 0; i++) {
@@ -137,7 +137,7 @@ public final class ItemExposure {
             if (!got.isEmpty()) out.add(got);
             left -= got.getCount();
         }
-        *///?} elif forge {
+        //?} elif forge {
         /*BlockEntity be = level.getBlockEntity(pos);
         var handler = be == null ? null
                 : be.getCapability(net.minecraftforge.common.capabilities.ForgeCapabilities.ITEM_HANDLER, side).resolve().orElse(null);
@@ -170,7 +170,7 @@ public final class ItemExposure {
     /** Puts {@code stack} in through the item capability on {@code side}; how many went in, -1 where nothing answers. For tests. */
     public static int insert(Level level, BlockPos pos, Direction side, ItemStack stack) {
         //? if neoforge && >=1.21.11 {
-        var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.Item.BLOCK, pos, side);
+        /*var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.Item.BLOCK, pos, side);
         if (handler == null) return -1;
         int moved = 0;
         try (var tx = net.neoforged.neoforge.transfer.transaction.Transaction.openRoot()) {
@@ -181,11 +181,11 @@ public final class ItemExposure {
             tx.commit();
         }
         return moved;
-        //?} elif neoforge {
-        /*var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, pos, side);
+        *///?} elif neoforge {
+        var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, pos, side);
         if (handler == null) return -1;
         return stack.getCount() - net.neoforged.neoforge.items.ItemHandlerHelper.insertItem(handler, stack.copy(), false).getCount();
-        *///?} elif forge {
+        //?} elif forge {
         /*BlockEntity be = level.getBlockEntity(pos);
         var handler = be == null ? null
                 : be.getCapability(net.minecraftforge.common.capabilities.ForgeCapabilities.ITEM_HANDLER, side).resolve().orElse(null);
@@ -227,22 +227,22 @@ public final class ItemExposure {
     public static @Nullable List<ItemStack> read(Level level, BlockPos pos, @Nullable Direction side) {
         List<ItemStack> stacks = new ArrayList<>();
         //? if neoforge && >=1.21.11 {
-        var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.Item.BLOCK, pos, side);
+        /*var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.Item.BLOCK, pos, side);
         if (handler == null) return null;
         for (int i = 0; i < handler.size(); i++) {
             var resource = handler.getResource(i);
             if (!resource.isEmpty()) stacks.add(resource.toStack((int) handler.getAmountAsLong(i)));
         }
         return stacks;
-        //?} elif neoforge {
-        /*var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, pos, side);
+        *///?} elif neoforge {
+        var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, pos, side);
         if (handler == null) return null;
         for (int i = 0; i < handler.getSlots(); i++) {
             ItemStack stack = handler.getStackInSlot(i);
             if (!stack.isEmpty()) stacks.add(stack.copy());
         }
         return stacks;
-        *///?} else {
+        //?} else {
         /*return null;
         *///?}
     }
@@ -259,7 +259,7 @@ public final class ItemExposure {
         List<ItemStack> stacks = new ArrayList<>();
         int moved = 0;
         //? if neoforge && >=1.21.11 {
-        var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.Item.BLOCK, pos, side);
+        /*var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.Item.BLOCK, pos, side);
         if (handler == null) return null;
         try (var tx = net.neoforged.neoforge.transfer.transaction.Transaction.openRoot()) {
             for (int i = 0; i < handler.size(); i++) {
@@ -272,8 +272,8 @@ public final class ItemExposure {
             tx.commit();
         }
         return new Probe(stacks, moved);
-        //?} elif neoforge {
-        /*var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, pos, side);
+        *///?} elif neoforge {
+        var handler = level.getCapability(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, pos, side);
         if (handler == null) return null;
         for (int i = 0; i < handler.getSlots(); i++) {
             ItemStack stack = handler.getStackInSlot(i);
@@ -285,13 +285,13 @@ public final class ItemExposure {
             moved += offer.getCount() - handler.insertItem(i, offer, false).getCount();
         }
         return new Probe(stacks, moved);
-        *///?} else {
+        //?} else {
         /*return null;
         *///?}
     }
 
     //? if neoforge && >=1.21.11 {
-    private record View(Container container)
+    /*private record View(Container container)
             implements net.neoforged.neoforge.transfer.ResourceHandler<net.neoforged.neoforge.transfer.item.ItemResource> {
 
         @Override public int size() { return container.getContainerSize(); }
@@ -326,7 +326,7 @@ public final class ItemExposure {
         }
     }
 
-    /** Every slot of {@code container} for reading; moves only through {@code sided}, the face's own slots. */
+    /^* Every slot of {@code container} for reading; moves only through {@code sided}, the face's own slots. ^/
     private record FaceView(net.minecraft.world.WorldlyContainer container, int[] faceSlots,
                             net.neoforged.neoforge.transfer.item.WorldlyContainerWrapper sided)
             implements net.neoforged.neoforge.transfer.ResourceHandler<net.neoforged.neoforge.transfer.item.ItemResource> {
@@ -371,10 +371,10 @@ public final class ItemExposure {
             return face < 0 ? 0 : sided.extract(face, resource, amount, transaction);
         }
     }
-    //?}
+    *///?}
 
     //? if neoforge && <1.21.11 {
-    /*private record View(Container container) implements net.neoforged.neoforge.items.IItemHandler {
+    private record View(Container container) implements net.neoforged.neoforge.items.IItemHandler {
 
         @Override public int getSlots() { return container.getContainerSize(); }
 
@@ -444,5 +444,5 @@ public final class ItemExposure {
             return face >= 0 && sided.isItemValid(face, stack);
         }
     }
-    *///?}
+    //?}
 }

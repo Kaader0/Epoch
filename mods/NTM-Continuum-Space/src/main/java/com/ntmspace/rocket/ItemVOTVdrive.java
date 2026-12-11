@@ -215,7 +215,7 @@ public class ItemVOTVdrive extends ItemEnumMulti {
         Destination destination = getDestination(stack);
 
         if (destination.body == DriveBody.ORBIT) {
-            if (Orbit.inOrbit(level)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+            if (Orbit.inOrbit(level)) return InteractionResult.PASS;
 
             if (!level.isClientSide() && level.getServer() != null) {
                 OrbitalStation station = OrbitalStation.getStation(level.getServer(), destination.x, destination.z);
@@ -231,7 +231,7 @@ public class ItemVOTVdrive extends ItemEnumMulti {
         }
 
         boolean onDestination = level.dimension().equals(destination.body.level());
-        if (!onDestination) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!onDestination) return InteractionResult.PASS;
 
         setCoordinates(stack, x, z);
         setProcessed(stack, true);
