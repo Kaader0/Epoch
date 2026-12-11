@@ -17,6 +17,8 @@ MODS=(
   "NTM-Continuum|mods/NTM-Continuum|:1.21.1-neoforge:build|versions/1.21.1-neoforge/build/libs"
   "NTM-Continuum-Space|mods/NTM-Continuum-Space|:1.21.1-neoforge:build|versions/1.21.1-neoforge/build/libs"
   "SuperbWarfare|mods/SuperbWarfare|build|build/libs"
+  "DragonRise-Reforge|mods/DragonRise-Reforge|build|build/libs"   # compiles against SuperbWarfare's jar: keep after it
+  "TFC-Ore-Washing|mods/TFC-Ore-Washing|build|build/libs"
   "smallships|mods/smallships|:neoforge:build|neoforge/build/libs"
   "ImmersiveRailroading|mods/ImmersiveRailroading|build|build/libs"
 )
