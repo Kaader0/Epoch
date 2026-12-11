@@ -54,7 +54,8 @@ Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on 
 3. **File > Project Structure > SDK**: download or pick a **JDK 21** (any vendor).
 4. IntelliJ links epoch-core and every mod as Gradle projects by itself (from `.idea/gradle.xml`). The first
    sync takes a while: it downloads Minecraft and every mod's libraries.
-5. Put the addon jars (Patchouli, Astikor Carts TFC, Corpse, ...) in `addons/`.
+5. Put the addon jars in `addons/`. **Patchouli** is required (TFC needs it):
+   [Patchouli-1.21.1-93-NEOFORGE.jar](https://modrinth.com/mod/patchouli). Others (Astikor Carts TFC, Corpse, ...) as we add them.
 6. Pick **Epoch Client** in the run menu (top right) and press Run, or the bug icon to debug.
 
 **Epoch Client** rebuilds only the mods you changed, copies every mod and addon into `epoch-core/run/mods`, starts
