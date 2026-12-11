@@ -37,20 +37,20 @@ public abstract class MixinBlockUse {
     }
 
     //? if >=1.21.2 {
-    @Inject(method = "useItemOn", at = @At("RETURN"))
+    /*@Inject(method = "useItemOn", at = @At("RETURN"))
     private void golem$acceptedItemUse(ItemStack stack, Level level, Player player, InteractionHand hand,
                                       BlockHitResult hit, CallbackInfoReturnable<InteractionResult> callback) {
         if (callback.getReturnValue().consumesAction() && !BlockUses.AFTER.isEmpty()) {
             BlockUses.accepted(level, hit.getBlockPos(), (BlockState) (Object) this, player);
         }
     }
-    //?} elif >=1.20.5 {
-    /*@Inject(method = "useItemOn", at = @At("RETURN"))
+    *///?} elif >=1.20.5 {
+    @Inject(method = "useItemOn", at = @At("RETURN"))
     private void golem$acceptedItemUse(ItemStack stack, Level level, Player player, InteractionHand hand,
                                       BlockHitResult hit, CallbackInfoReturnable<net.minecraft.world.ItemInteractionResult> callback) {
         if (callback.getReturnValue().consumesAction() && !BlockUses.AFTER.isEmpty()) {
             BlockUses.accepted(level, hit.getBlockPos(), (BlockState) (Object) this, player);
         }
     }
-    *///?}
+    //?}
 }

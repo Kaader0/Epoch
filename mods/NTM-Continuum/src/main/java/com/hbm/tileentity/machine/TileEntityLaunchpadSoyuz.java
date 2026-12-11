@@ -520,7 +520,7 @@ public class TileEntityLaunchpadSoyuz extends TileEntityMachineBase
         EntityRocketSoyuz soyuz = new EntityRocketSoyuz(ModNtmEntities.SOYUZ.get(), level);
         soyuz.setSkin(this.loadedType);
         soyuz.mode = this.cargoMode ? 1 : 0;
-        soyuz.snapTo(pos.x, pos.y + 4, pos.z, 0F, 0F);
+        soyuz.moveTo(pos.x, pos.y + 4, pos.z, 0F, 0F);
         level.addFreshEntity(soyuz);
 
         tanks[0].setFill(tanks[0].getFill() - 100_000);

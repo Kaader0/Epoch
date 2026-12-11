@@ -15,7 +15,7 @@ final class DepthMerge {
     private DepthMerge() {}
 
     //? if >=1.21.11 {
-    private static final com.mojang.blaze3d.pipeline.RenderPipeline PIPELINE =
+    /*private static final com.mojang.blaze3d.pipeline.RenderPipeline PIPELINE =
             PipelineStates.color(PipelineStates.depth(PipelineStates.vertices(com.mojang.blaze3d.pipeline.RenderPipeline.builder()
                     .withLocation(dev.golem.core.Ids.of("golemcore", "pipeline/depth_merge"))
                     .withVertexShader(dev.golem.core.Ids.of("golemcore", "core/depth_merge"))
@@ -24,16 +24,16 @@ final class DepthMerge {
                     , DefaultVertexFormat.POSITION, VertexFormat.Mode.TRIANGLES),
                     PipelineStates.Depth.ALWAYS, true), null, false, false)
                     .withCull(false).build();
-    //?} else {
-    /*private static net.minecraft.client.renderer.ShaderInstance shader;
-    *///?}
+    *///?} else {
+    private static net.minecraft.client.renderer.ShaderInstance shader;
+    //?}
 
     static void close() {
         reported = false;
         //? if <1.21.11 {
-        /*if (shader != null) shader.close();
+        if (shader != null) shader.close();
         shader = null;
-        *///?}
+        //?}
     }
 
     static void merge(RenderTarget output, RenderTarget main, RenderTarget terrain, RenderTarget entities) {
@@ -51,7 +51,7 @@ final class DepthMerge {
             return;
         }
         //? if >=1.21.11 {
-        var builder = CompatTesselator.begin(VertexFormat.Mode.TRIANGLES, DefaultVertexFormat.POSITION);
+        /*var builder = CompatTesselator.begin(VertexFormat.Mode.TRIANGLES, DefaultVertexFormat.POSITION);
         builder.addVertex(-1F, -1F, 0F);
         builder.addVertex(3F, -1F, 0F);
         builder.addVertex(-1F, 3F, 0F);
@@ -68,9 +68,9 @@ final class DepthMerge {
                 Passes.draw(pass, 3);
             }
         }
-        //?} else {
-        /*mergeLegacy(output, main, terrain, entities);
-        *///?}
+        *///?} else {
+        mergeLegacy(output, main, terrain, entities);
+        //?}
         if (!reported) {
             reported = true;
             GolemCore.LOG.debug("World depth merge active: main + terrain + entities ({}x{})", output.width, output.height);
@@ -78,7 +78,7 @@ final class DepthMerge {
     }
 
     //? if <1.21.11 {
-    /*private static void mergeLegacy(RenderTarget output, RenderTarget main, RenderTarget terrain, RenderTarget entities) {
+    private static void mergeLegacy(RenderTarget output, RenderTarget main, RenderTarget terrain, RenderTarget entities) {
         try (var stack = org.lwjgl.system.MemoryStack.stackPush()) {
             var viewport = stack.mallocInt(4);
             var colorMask = stack.malloc(4);
@@ -125,13 +125,13 @@ final class DepthMerge {
                 builder.addVertex(-1F, 3F, 0F);
                 com.mojang.blaze3d.vertex.BufferUploader.draw(builder.buildOrThrow());
                 //?} else {
-                /^var builder = Tesselator.getInstance().getBuilder();
+                /*var builder = Tesselator.getInstance().getBuilder();
                 builder.begin(VertexFormat.Mode.TRIANGLES, DefaultVertexFormat.POSITION);
                 builder.vertex(-1F, -1F, 0F).endVertex();
                 builder.vertex(3F, -1F, 0F).endVertex();
                 builder.vertex(-1F, 3F, 0F).endVertex();
                 com.mojang.blaze3d.vertex.BufferUploader.draw(builder.end());
-                ^///?}
+                *///?}
             } catch (java.io.IOException exception) {
                 throw new IllegalStateException("Could not load world depth merge shader", exception);
             } finally {
@@ -151,5 +151,5 @@ final class DepthMerge {
             }
         }
     }
-    *///?}
+    //?}
 }

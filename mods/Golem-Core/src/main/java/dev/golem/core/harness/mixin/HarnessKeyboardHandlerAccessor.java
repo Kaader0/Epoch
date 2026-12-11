@@ -9,13 +9,13 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 public interface HarnessKeyboardHandlerAccessor {
 
     //? if >=1.21.11 {
-    @Invoker("keyPress")
+    /*@Invoker("keyPress")
     void golem$keyPress(long window, int action, net.minecraft.client.input.KeyEvent event);
 
     @Invoker("charTyped")
     void golem$charTyped(long window, net.minecraft.client.input.CharacterEvent event);
-    //?} else {
-    /*@Invoker("charTyped")
+    *///?} else {
+    @Invoker("charTyped")
     void golem$charTyped(long window, int codepoint, int modifiers);
-    *///?}
+    //?}
 }

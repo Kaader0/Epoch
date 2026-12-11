@@ -32,12 +32,12 @@ final class HarnessWorld {
     static void leave(Minecraft minecraft) {
         if (minecraft.level == null) return;
         //? if >=1.21.11 {
-        minecraft.disconnectFromWorld(net.minecraft.client.multiplayer.ClientLevel.DEFAULT_QUIT_MESSAGE);
-        //?} elif >=1.21 {
-        /*minecraft.level.disconnect();
+        /*minecraft.disconnectFromWorld(net.minecraft.client.multiplayer.ClientLevel.DEFAULT_QUIT_MESSAGE);
+        *///?} elif >=1.21 {
+        minecraft.level.disconnect();
         minecraft.disconnect();
         minecraft.setScreen(new TitleScreen());
-        *///?} else {
+        //?} else {
         /*minecraft.level.disconnect();
         minecraft.clearLevel();
         minecraft.setScreen(new TitleScreen());
@@ -112,10 +112,10 @@ final class HarnessWorld {
                     if (mc.getOverlay() != null) return null;
                     opened = true;
                     //? if >=1.21.11 {
-                    CreateWorldScreen.openFresh(mc, () -> mc.setScreen(new TitleScreen()));
-                    //?} else {
-                    /*CreateWorldScreen.openFresh(mc, new TitleScreen());
-                    *///?}
+                    /*CreateWorldScreen.openFresh(mc, () -> mc.setScreen(new TitleScreen()));
+                    *///?} else {
+                    CreateWorldScreen.openFresh(mc, new TitleScreen());
+                    //?}
                     return null;
                 }
                 if (!submitted) {

@@ -241,18 +241,18 @@ public final class RecipeTables {
         @SuppressWarnings("unchecked")
         private void collect(RecipeManager manager, List<Entry<T>> rows) {
             //? if >=1.21.11 {
-            for (RecipeHolder<?> holder : manager.getRecipes()) {
+            /*for (RecipeHolder<?> holder : manager.getRecipes()) {
                 if (holder.value() instanceof TableRecipe<?> recipe && recipe.table == this) {
                     rows.add(new Entry<>(Ids.keyId(holder.id()).toString(), (T) recipe.value));
                 }
             }
-            //?} elif >=1.20.5 {
-            /*for (RecipeHolder<?> holder : manager.getRecipes()) {
+            *///?} elif >=1.20.5 {
+            for (RecipeHolder<?> holder : manager.getRecipes()) {
                 if (holder.value() instanceof TableRecipe<?> recipe && recipe.table == this) {
                     rows.add(new Entry<>(holder.id().toString(), (T) recipe.value));
                 }
             }
-            *///?} else {
+            //?} else {
             /*for (Recipe<?> any : manager.getRecipes()) {
                 if (any instanceof TableRecipe<?> recipe && recipe.table == this) {
                     rows.add(new Entry<>(recipe.getId().toString(), (T) recipe.value));
@@ -391,7 +391,7 @@ public final class RecipeTables {
         if (removed.isEmpty()) return;
         int dropped = 0;
         //? if >=1.21.11 {
-        List<RecipeHolder<?>> kept = new ArrayList<>();
+        /*List<RecipeHolder<?>> kept = new ArrayList<>();
         for (RecipeHolder<?> holder : manager.getRecipes()) {
             if (removed.contains(Ids.keyId(holder.id()).toString())) dropped++;
             else kept.add(holder);
@@ -402,25 +402,25 @@ public final class RecipeTables {
         // the server's own load does.
         // 26.3 builds the map from the recipe registry; the list form is NeoForge's (also widened, with learnableRecipes).
         //? if >=26.3 {
-        /*//? if neoforge {
+        /^//? if neoforge {
         manager.recipes = net.minecraft.world.item.crafting.RecipeMap.createClient(kept);
         //?} else {
-        /^manager.recipes = recipeMap(kept);
-        ^///?}
+        /^¹manager.recipes = recipeMap(kept);
+        ¹^///?}
         manager.learnableRecipes = kept.stream().filter(r -> !r.value().isSpecial()).toList();
-        *///?} else {
+        ^///?} else {
         manager.recipes = net.minecraft.world.item.crafting.RecipeMap.create(kept);
         //?}
         manager.finalizeRecipeLoading(server.getWorldData().enabledFeatures());
-        //?} elif >=1.20.5 {
-        /*List<RecipeHolder<?>> kept = new ArrayList<>();
+        *///?} elif >=1.20.5 {
+        List<RecipeHolder<?>> kept = new ArrayList<>();
         for (RecipeHolder<?> holder : manager.getRecipes()) {
             if (removed.contains(holder.id().toString())) dropped++;
             else kept.add(holder);
         }
         if (dropped == 0) return;
         manager.replaceRecipes(kept);
-        *///?} else {
+        //?} else {
         /*List<Recipe<?>> kept = new ArrayList<>();
         for (Recipe<?> recipe : manager.getRecipes()) {
             if (removed.contains(recipe.getId().toString())) dropped++;
@@ -488,17 +488,17 @@ public final class RecipeTables {
         }
 
         //? if >=1.21.11 {
-        @Override
+        /*@Override
         public boolean matches(RecipeInput input, Level level) {
             return false;
         }
 
         @Override
         //? if >=26.1 {
-        public ItemStack assemble(RecipeInput input) {
-        //?} else {
-        /*public ItemStack assemble(RecipeInput input, HolderLookup.Provider registries) {
-        *///?}
+        /^public ItemStack assemble(RecipeInput input) {
+        ^///?} else {
+        public ItemStack assemble(RecipeInput input, HolderLookup.Provider registries) {
+        //?}
             return ItemStack.EMPTY;
         }
 
@@ -521,8 +521,8 @@ public final class RecipeTables {
         public net.minecraft.world.item.crafting.RecipeBookCategory recipeBookCategory() {
             return net.minecraft.world.item.crafting.RecipeBookCategories.CRAFTING_MISC;
         }
-        //?} elif >=1.20.5 {
-        /*@Override
+        *///?} elif >=1.20.5 {
+        @Override
         public boolean matches(RecipeInput input, Level level) {
             return false;
         }
@@ -541,7 +541,7 @@ public final class RecipeTables {
         public ItemStack getResultItem(HolderLookup.Provider registries) {
             return ItemStack.EMPTY;
         }
-        *///?} else {
+        //?} else {
         /*@Override
         public boolean matches(Container input, Level level) {
             return false;
@@ -579,9 +579,9 @@ public final class RecipeTables {
                         table.fromJson(JsonParser.parseString(buffer.readUtf(262144)), buffer.registryAccess())));
         //?}
         //? if >=1.21.11 {
-        return CustomRecipes.serializerOf(codec, stream);
-        //?} elif >=1.20.5 {
-        /*MapCodec<TableRecipe<T>> mapCodec = codec;
+        /*return CustomRecipes.serializerOf(codec, stream);
+        *///?} elif >=1.20.5 {
+        MapCodec<TableRecipe<T>> mapCodec = codec;
         return new RecipeSerializer<TableRecipe<T>>() {
             @Override
             public MapCodec<TableRecipe<T>> codec() {
@@ -593,7 +593,7 @@ public final class RecipeTables {
                 return stream;
             }
         };
-        *///?} else {
+        //?} else {
         /*return new RecipeSerializer<TableRecipe<T>>() {
             @Override
             public TableRecipe<T> fromJson(net.minecraft.resources.ResourceLocation id, com.google.gson.JsonObject json) {
@@ -637,10 +637,10 @@ public final class RecipeTables {
         @Override
         public
                 //? if >=1.21.11 {
-                net.minecraft.resources.Identifier
-                //?} else {
-                /*net.minecraft.resources.ResourceLocation
-                *///?}
+                /*net.minecraft.resources.Identifier
+                *///?} else {
+                net.minecraft.resources.ResourceLocation
+                //?}
                 id() {
             return CODEC.id();
         }

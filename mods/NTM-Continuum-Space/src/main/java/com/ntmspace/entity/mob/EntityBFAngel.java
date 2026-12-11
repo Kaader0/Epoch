@@ -237,7 +237,7 @@ public class EntityBFAngel extends CompatMob implements Enemy, IRadiationImmune 
         if (this.beamTimer > 0) {
             this.beamTimer--;
 
-            int iy = level.getMinY(); // 1.7: 0, the world's floor
+            int iy = level.getMinBuildHeight(); // 1.7: 0, the world's floor
 
             if (iy < getY()) {
                 AABB column = new AABB(getX(), iy, getZ(), getX(), getY(), getZ()).inflate(5, 0, 5);

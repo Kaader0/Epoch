@@ -27,7 +27,7 @@ final class WorldFluidsClient {
 
     static void install() {
         //? if neoforge && >=26.1 {
-        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.client.event.RegisterFluidModelsEvent event) -> {
                     for (WorldFluids.Handle handle : WorldFluids.declared()) {
                         WorldFluids.Spec spec = handle.spec();
@@ -37,8 +37,8 @@ final class WorldFluidsClient {
                                 null, tint), handle.source(), handle.flowing());
                     }
                 });
-        //?} elif neoforge {
-        /*dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
+        *///?} elif neoforge {
+        dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent event) -> {
                     for (WorldFluids.Handle handle : WorldFluids.declared()) {
                         event.registerFluidType(extensions(handle::spec), handle.type.get());
@@ -46,7 +46,7 @@ final class WorldFluidsClient {
                 });
         dev.golem.core.platform.NeoForgeEntrypoint.modBus().addListener(
                 (net.neoforged.fml.event.lifecycle.FMLClientSetupEvent event) -> event.enqueueWork(WorldFluidsClient::layers));
-        *///?} elif forge {
+        //?} elif forge {
         /*dev.golem.core.platform.ForgeEntrypoint.modBus().addListener(
                 (net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent event) -> event.enqueueWork(WorldFluidsClient::layers));
         *///?} elif fabric && >=26.1 {
@@ -106,10 +106,10 @@ final class WorldFluidsClient {
     }
 
     //? if >=26.1 {
-    private static net.minecraft.client.resources.model.sprite.Material material(String sprite, boolean translucent) {
-        return new net.minecraft.client.resources.model.sprite.Material(Ids.parse(sprite), translucent);
+    /*private static net.minecraft.client.resources.model.Material material(String sprite, boolean translucent) {
+        return new net.minecraft.client.resources.model.Material(Ids.parse(sprite), translucent);
     }
-    //?}
+    *///?}
 
     //? if forgelike && >=1.21.11 && <26.1 {
     /*private static void layers() {
@@ -120,14 +120,14 @@ final class WorldFluidsClient {
         }
     }
     *///?} elif forgelike && <26.1 {
-    /*private static void layers() {
+    private static void layers() {
         for (WorldFluids.Handle handle : WorldFluids.declared()) {
             if (!handle.spec().translucent()) continue;
             net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(handle.source(), net.minecraft.client.renderer.RenderType.translucent());
             net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(handle.flowing(), net.minecraft.client.renderer.RenderType.translucent());
         }
     }
-    *///?}
+    //?}
 
     //? if neoforge && >=1.21.11 && <26.1 {
     /*static net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions extensions(java.util.function.Supplier<WorldFluids.Spec> spec) {
@@ -138,14 +138,14 @@ final class WorldFluidsClient {
         };
     }
     *///?} elif neoforge && <26.1 {
-    /*static net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions extensions(java.util.function.Supplier<WorldFluids.Spec> spec) {
+    static net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions extensions(java.util.function.Supplier<WorldFluids.Spec> spec) {
         return new net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions() {
             @Override public net.minecraft.resources.ResourceLocation getStillTexture() { return Ids.parse(spec.get().stillSprite()); }
             @Override public net.minecraft.resources.ResourceLocation getFlowingTexture() { return Ids.parse(spec.get().flowingSprite()); }
             @Override public int getTintColor() { return spec.get().tint(); }
         };
     }
-    *///?} elif forge {
+    //?} elif forge {
     /*static net.minecraftforge.client.extensions.common.IClientFluidTypeExtensions extensions(java.util.function.Supplier<WorldFluids.Spec> spec) {
         return new net.minecraftforge.client.extensions.common.IClientFluidTypeExtensions() {
             @Override public net.minecraft.resources.ResourceLocation getStillTexture() { return Ids.parse(spec.get().stillSprite()); }

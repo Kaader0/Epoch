@@ -7,7 +7,7 @@ import com.hbm.inventory.ModBombs2Menus;
 import com.hbm.client.render.BombObjRenderer;
 import com.hbm.client.render.HbmBlockEntityRenderers;
 import dev.golem.core.Ids;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import com.hbm.client.render.RenderNukeFstbmb;
 import com.hbm.inventory.gui.GUINukeCustom;
 import com.hbm.inventory.gui.GUINukeFleija;
@@ -51,11 +51,11 @@ public final class Bombs2ClientRegistrations {
         HbmBlockEntityRenderers.regGem(sink, ModBombs2BlockEntities.NUKE_FSTBMB.get(), RenderNukeFstbmb::new);
     }
 
-    private static Identifier obj(String file) {
+    private static ResourceLocation obj(String file) {
         return Ids.of(Constants.MOD_ID, "models/bombs/" + file);
     }
 
-    private static Identifier tex(String file) {
+    private static ResourceLocation tex(String file) {
         return Ids.of(Constants.MOD_ID, "textures/models/bombs/" + file);
     }
 }

@@ -16,7 +16,7 @@ import dev.golem.core.Ids;
 import java.util.List;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
@@ -49,7 +49,7 @@ import net.minecraft.world.phys.AABB;
 public final class AntimatterBalefire {
 
     /** The crater variant name, saved on the balefire entity. */
-    public static final Identifier ID = Ids.of(NtmSpace.MOD_ID, "antimatter");
+    public static final ResourceLocation ID = Ids.of(NtmSpace.MOD_ID, "antimatter");
     static final ExplosionBalefire.Variant CRATER = new Crater();
 
     private AntimatterBalefire() {}

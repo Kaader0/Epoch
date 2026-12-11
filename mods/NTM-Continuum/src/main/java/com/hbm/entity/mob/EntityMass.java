@@ -143,7 +143,7 @@ public class EntityMass extends CompatPathfinderMob implements Enemy, IResistanc
         else if (getZ() < homeZ - range) moveDir = Direction.SOUTH;
 
         // 1.7 turned back up below y 0, the bottom of its world
-        if (getY() < level.getMinY()) moveDir = Direction.UP;
+        if (getY() < level.getMinBuildHeight()) moveDir = Direction.UP;
 
         if (moveDir == null) {
             setDeltaMovement(Vec3.ZERO);
@@ -159,7 +159,7 @@ public class EntityMass extends CompatPathfinderMob implements Enemy, IResistanc
             for (int i = x - 1; i <= x + 1; i++) {
                 for (int j = y - 1; j <= y + 1; j++) {
                     for (int k = z - 1; k <= z + 1; k++) {
-                        if (j > level.getMinY()) level.destroyBlock(new BlockPos(i, j, k), false);
+                        if (j > level.getMinBuildHeight()) level.destroyBlock(new BlockPos(i, j, k), false);
                     }
                 }
             }

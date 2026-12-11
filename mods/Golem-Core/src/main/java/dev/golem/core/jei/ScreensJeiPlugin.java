@@ -48,10 +48,10 @@ public final class ScreensJeiPlugin implements IModPlugin {
 
     @Override
     //? if >=1.21.11 {
-    public net.minecraft.resources.Identifier getPluginUid() {
-    //?} else {
-    /*public net.minecraft.resources.ResourceLocation getPluginUid() {
-    *///?}
+    /*public net.minecraft.resources.Identifier getPluginUid() {
+    *///?} else {
+    public net.minecraft.resources.ResourceLocation getPluginUid() {
+    //?}
         return Ids.of("golemcore", "screens");
     }
 

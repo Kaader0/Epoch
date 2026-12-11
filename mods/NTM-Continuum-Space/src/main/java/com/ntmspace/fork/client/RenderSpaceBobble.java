@@ -16,7 +16,7 @@ import dev.golem.core.render.SubmitSink;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.GemBER;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.Vec3;
@@ -37,7 +37,7 @@ public final class RenderSpaceBobble extends GemBER<BlockSpaceBobble.Bobble, Ren
         public long time;
     }
 
-    private static final Identifier[] SKINS = new Identifier[Type.VALUES.length];
+    private static final ResourceLocation[] SKINS = new ResourceLocation[Type.VALUES.length];
 
     static {
         for (Type type : Type.VALUES) SKINS[type.ordinal()] = Ids.of("ntmspace", "textures/models/trinkets/" + type.texture + ".png");
@@ -78,7 +78,7 @@ public final class RenderSpaceBobble extends GemBER<BlockSpaceBobble.Bobble, Ren
 
     /** 1.7 {@code renderBobble(type)}. */
     static void renderBobble(PoseStack pose, SubmitSink sink, Type type, long time, int light) {
-        Identifier skin = SKINS[type.ordinal()];
+        ResourceLocation skin = SKINS[type.ordinal()];
         boolean guy = type != Type.MRKIMKIMORA;
         RenderBobble.renderFigure(pose, sink, skin, type.skinLayers, guy, type.label, time, light);
         if (!guy) {

@@ -24,7 +24,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
@@ -91,7 +91,7 @@ public class ItemTransporterLinker extends CompatItem {
         Player player = context.getPlayer();
         // 1.7 CompatExternal.getCoreFromPos
         BlockEntity tile = MultiblockSurface.coreEntity(level, context.getClickedPos());
-        if (!(tile instanceof TileEntityTransporterBase transporter) || player == null) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(tile instanceof TileEntityTransporterBase transporter) || player == null) return InteractionResult.PASS;
 
         if (player.isShiftKeyDown()) {
             if (!level.isClientSide()) {
@@ -178,7 +178,7 @@ public class ItemTransporterLinker extends CompatItem {
 
         public final String name;
         /** 1.7 {@code planet}: the texture of the body the level belongs to, {@code ntmspace:textures/misc/space/<body>.png}. */
-        public final Identifier planet;
+        public final ResourceLocation planet;
         public @Nullable TransporterInfo linkedTo;
 
         public final String dimension;
@@ -240,7 +240,7 @@ public class ItemTransporterLinker extends CompatItem {
     /** 1.7 {@code TransporterLinkerPacket}: the held linker's transporters, to its holder. */
     public record Payload(List<TransporterInfo> transporters) implements GolemPayload {
         @Override
-        public Identifier id() {
+        public ResourceLocation id() {
             return CODEC.id();
         }
     }

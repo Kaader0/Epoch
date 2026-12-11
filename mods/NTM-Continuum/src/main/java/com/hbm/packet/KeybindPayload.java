@@ -4,7 +4,7 @@ import com.hbm.Constants;
 import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * C2S: one of HBM's keybinds changed state.
@@ -25,7 +25,7 @@ public record KeybindPayload(int keybind, boolean state) implements GolemPayload
             buffer -> new KeybindPayload(buffer.readVarInt(), buffer.readBoolean()));
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

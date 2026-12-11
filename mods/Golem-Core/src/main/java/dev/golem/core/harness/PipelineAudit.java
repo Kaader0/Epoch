@@ -1,7 +1,7 @@
 package dev.golem.core.harness;
 
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.RenderPipeline;
+/*import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.systems.RenderSystem;
 import dev.golem.core.GolemCore;
 import dev.golem.core.client.ClientTicks;
@@ -21,10 +21,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Stream;
 
-/**
+/^*
  * Development: {@code -Dgolem.pipelineAudit=true} compiles every static pipeline of Core's render classes once a
  * world is loaded (shaders are reloaded by then) and logs each the device rejects, so an error shows without drawing.
- */
+ ^/
 final class PipelineAudit {
 
     private static boolean done;
@@ -41,8 +41,8 @@ final class PipelineAudit {
             int failed = 0;
             for (RenderPipeline pipeline : pipelines) {
                 //? if >=26.3 {
-                /*boolean valid = RenderSystem.getCompiledPipelineNullable(pipeline) != null;
-                *///?} else {
+                /^boolean valid = RenderSystem.getCompiledPipelineNullable(pipeline) != null;
+                ^///?} else {
                 boolean valid = RenderSystem.getDevice().precompilePipeline(pipeline).isValid();
                 //?}
                 if (!valid) {
@@ -89,10 +89,10 @@ final class PipelineAudit {
         }
     }
 }
-//?} else {
-/*final class PipelineAudit {
+*///?} else {
+final class PipelineAudit {
     private PipelineAudit() {}
 
     static void installIfRequested() {}
 }
-*///?}
+//?}

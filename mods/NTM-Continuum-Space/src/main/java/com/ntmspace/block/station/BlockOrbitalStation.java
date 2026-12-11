@@ -135,16 +135,16 @@ public class BlockOrbitalStation extends BlockMultiblockMachine implements IFlui
 
     @Override
     protected InteractionResult useAtCore(BlockState state, Level level, BlockPos corePos, Player player, BlockHitResult hit) {
-        if (!Orbit.inOrbit(level)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!Orbit.inOrbit(level)) return InteractionResult.PASS;
 
         // If activating the side blocks, ignore, to allow placing
         BlockPos clicked = hit.getBlockPos();
         if (Math.abs(corePos.getX() - clicked.getX()) >= 2 || Math.abs(corePos.getZ() - clicked.getZ()) >= 2) {
-            return InteractionResult.TRY_WITH_EMPTY_HAND;
+            return InteractionResult.PASS;
         }
 
         if (level.isClientSide()) return InteractionResult.SUCCESS;
-        if (!(level.getBlockEntity(corePos) instanceof TileEntityOrbitalStation station)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(level.getBlockEntity(corePos) instanceof TileEntityOrbitalStation station)) return InteractionResult.PASS;
 
         var craft = station.getDocked();
         if (station.hasStoredItems()) {

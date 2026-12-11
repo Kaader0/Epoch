@@ -14,9 +14,9 @@ import dev.golem.core.render.CompatEntityRenderer;
 import dev.golem.core.render.CompatRenderTypes;
 import dev.golem.core.render.SubmitSink;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
-import net.minecraft.client.renderer.rendertype.RenderType;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.minecraft.world.BossEvent;
 
@@ -30,7 +30,7 @@ public class RenderBOTPrime<T extends EntityWormBaseNT> extends CompatEntityRend
     private final WavefrontObj mesh;
     private final RenderType type;
 
-    private RenderBOTPrime(EntityRendererProvider.Context context, WavefrontObj mesh, Identifier texture) {
+    private RenderBOTPrime(EntityRendererProvider.Context context, WavefrontObj mesh, ResourceLocation texture) {
         super(context);
         this.mesh = mesh;
         this.type = CompatRenderTypes.entityCutoutNoCull(texture);

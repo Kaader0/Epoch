@@ -2,20 +2,20 @@ package dev.golem.core.render;
 
 import com.mojang.blaze3d.vertex.VertexFormat;
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import net.minecraft.client.particle.SingleQuadParticle;
 import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.client.renderer.texture.TextureAtlas;
-//?} else {
-/*import com.mojang.blaze3d.platform.GlStateManager;
+*///?} else {
+import com.mojang.blaze3d.platform.GlStateManager;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.particle.ParticleRenderType;
 import net.minecraft.client.renderer.ShaderInstance;
 import net.minecraft.client.renderer.texture.TextureAtlas;
-*///?}
+//?}
 
 /**
  * The particle layers of {@link CompatParticle#keepFaintFragments()}: blended over the particle atlas, depth tested but
@@ -35,7 +35,7 @@ final class FaintParticleLayers {
     private FaintParticleLayers() {}
 
     //? if >=1.21.11 {
-    private static final RenderPipeline TRANSLUCENT_PIPELINE = WorldPipelines.add(PipelineStates.depth(PipelineStates.blend(RenderPipeline.builder(RenderPipelines.PARTICLE_SNIPPET)
+    /*private static final RenderPipeline TRANSLUCENT_PIPELINE = WorldPipelines.add(PipelineStates.depth(PipelineStates.blend(RenderPipeline.builder(RenderPipelines.PARTICLE_SNIPPET)
             .withLocation("pipeline/golem_particle_faint")
             .withFragmentShader(dev.golem.core.Ids.parse("golemcore:core/particle_faint")), BlendFunction.TRANSLUCENT),
             PipelineStates.Depth.LESS_OR_EQUAL, false)
@@ -58,8 +58,8 @@ final class FaintParticleLayers {
             new SingleQuadParticle.Layer(true, TextureAtlas.LOCATION_PARTICLES, ADDITIVE_PIPELINE);
     static final SingleQuadParticle.Layer FOGLESS_ADDITIVE =
             new SingleQuadParticle.Layer(true, TextureAtlas.LOCATION_PARTICLES, FOGLESS_ADDITIVE_PIPELINE);
-    //?} else {
-    /*private static final String[] SHADERS = {"golemcore:particle_faint", "golemcore:particle_faint",
+    *///?} else {
+    private static final String[] SHADERS = {"golemcore:particle_faint", "golemcore:particle_faint",
             "golemcore:particle_fogless"};
     private static final ShaderInstance[] LOADED = new ShaderInstance[SHADERS.length];
     private static boolean reloadRegistered;
@@ -113,7 +113,7 @@ final class FaintParticleLayers {
                 return tesselator.begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.PARTICLE);
             }
             //?} else {
-            /^@Override
+            /*@Override
             public void begin(com.mojang.blaze3d.vertex.BufferBuilder buffer,
                     net.minecraft.client.renderer.texture.TextureManager textureManager) {
                 setup();
@@ -127,7 +127,7 @@ final class FaintParticleLayers {
                 RenderSystem.depthMask(true);
                 RenderSystem.disableBlend();
             }
-            ^///?}
+            *///?}
 
             private void setup() {
                 if (dev.golem.core.client.ShaderPacks.inUse()) {
@@ -148,5 +148,5 @@ final class FaintParticleLayers {
             }
         };
     }
-    *///?}
+    //?}
 }

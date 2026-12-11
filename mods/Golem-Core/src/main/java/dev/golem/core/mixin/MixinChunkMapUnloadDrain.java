@@ -1,7 +1,7 @@
 package dev.golem.core.mixin;
 
 //? if >=1.21.1 && <1.21.11 {
-/*import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import java.util.Queue;
 import net.minecraft.server.level.ChunkMap;
@@ -13,14 +13,14 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-/^*
+/**
  * 1.21.1 hangs on world exit: a chunk whose generation task still waits for its FULL step on the server thread requeues
  * its unload at once, and {@code stopServer} drains the queue without a time limit, so the server thread never runs
  * that step. Each call runs only the unloads queued when it started; a requeued one waits for the next call.
  *
  * <p>Why a mixin (AGENTS.md section 7): the drain loop is private to {@code ChunkMap.processUnloads}, no loader event
  * runs inside it, and widening it changes nothing. One HEAD {@code @Inject} and one {@code @WrapOperation} on its poll.
- ^/
+ */
 @Mixin(ChunkMap.class)
 public abstract class MixinChunkMapUnloadDrain {
 
@@ -41,4 +41,4 @@ public abstract class MixinChunkMapUnloadDrain {
         return original.call(queue);
     }
 }
-*///?}
+//?}

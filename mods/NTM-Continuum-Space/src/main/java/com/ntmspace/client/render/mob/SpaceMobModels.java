@@ -3,7 +3,7 @@ package com.ntmspace.client.render.mob;
 import com.hbm.client.model.WavefrontObj;
 import com.ntmspace.NtmSpace;
 import dev.golem.core.Ids;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * The OBJ meshes and skins of hbm-space's mobs ({@code ResourceManager} there), copied byte for byte from hbm-space
@@ -18,7 +18,7 @@ public final class SpaceMobModels {
         return WavefrontObj.load(Ids.of(NtmSpace.MOD_ID, "models/mobs/" + path));
     }
 
-    public static Identifier texture(String name) {
+    public static ResourceLocation texture(String name) {
         return Ids.of(NtmSpace.MOD_ID, "textures/entity/" + name + ".png");
     }
 
@@ -78,17 +78,17 @@ public final class SpaceMobModels {
         return miniUfo;
     }
 
-    public static final Identifier MOON_COW = texture("moon_cow");
-    public static final Identifier SCUTTERFISH = texture("scutterfish");
-    public static final Identifier TANKBOT = texture("robtex");
-    public static final Identifier BEHEMOTH_BODY = texture("wm_body");
-    public static final Identifier BEHEMOTH_EYE = texture("wm_eye");
-    public static final Identifier BEHEMOTH_HELMET = texture("wm_helmet");
-    public static final Identifier BEHEMOTH_LEG = texture("wm_leg");
-    public static final Identifier BEHEMOTH_KNEE = texture("wm_knee");
-    public static final Identifier BEHEMOTH_HIP = texture("wm_hip");
-    public static final Identifier BFANGEL = texture("bfa_body");
-    public static final Identifier CREEPER_FLESH = texture("creeper_flesh");
+    public static final ResourceLocation MOON_COW = texture("moon_cow");
+    public static final ResourceLocation SCUTTERFISH = texture("scutterfish");
+    public static final ResourceLocation TANKBOT = texture("robtex");
+    public static final ResourceLocation BEHEMOTH_BODY = texture("wm_body");
+    public static final ResourceLocation BEHEMOTH_EYE = texture("wm_eye");
+    public static final ResourceLocation BEHEMOTH_HELMET = texture("wm_helmet");
+    public static final ResourceLocation BEHEMOTH_LEG = texture("wm_leg");
+    public static final ResourceLocation BEHEMOTH_KNEE = texture("wm_knee");
+    public static final ResourceLocation BEHEMOTH_HIP = texture("wm_hip");
+    public static final ResourceLocation BFANGEL = texture("bfa_body");
+    public static final ResourceLocation CREEPER_FLESH = texture("creeper_flesh");
     /** hbm-space's {@code ModelMoonCow} helmet: HBM's boron glass. */
-    public static final Identifier GLASS_BORON = Ids.of("hbm", "textures/blocks/glass_boron.png");
+    public static final ResourceLocation GLASS_BORON = Ids.of("hbm", "textures/blocks/glass_boron.png");
 }

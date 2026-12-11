@@ -111,10 +111,10 @@ public abstract class CompatChunkGenerator extends ChunkGenerator {
      */
     protected static void set(ChunkAccess chunk, BlockPos.MutableBlockPos pos, BlockState state) {
         //? if >=1.21.11 {
-        chunk.setBlockState(pos, state);
-        //?} else {
-        /*chunk.setBlockState(pos, state, false);
-        *///?}
+        /*chunk.setBlockState(pos, state);
+        *///?} else {
+        chunk.setBlockState(pos, state, false);
+        //?}
         if (state.hasBlockEntity()) {
             net.minecraft.nbt.CompoundTag pending = new net.minecraft.nbt.CompoundTag();
             pending.putString("id", "DUMMY");
@@ -161,19 +161,19 @@ public abstract class CompatChunkGenerator extends ChunkGenerator {
     // 1.21.2 dropped the carving step (only air carvers remain); before it the method ran once per step.
     //? if >=26.3 {
     //?} elif >=1.21.2 {
-    @Override
+    /*@Override
     public final void applyCarvers(WorldGenRegion region, long seed, RandomState randomState, BiomeManager biomeManager,
                                    StructureManager structureManager, ChunkAccess chunk) {
         carve(region, chunk);
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public final void applyCarvers(WorldGenRegion region, long seed, RandomState randomState, BiomeManager biomeManager,
             StructureManager structureManager, ChunkAccess chunk,
             net.minecraft.world.level.levelgen.GenerationStep.Carving step) {
         if (step == net.minecraft.world.level.levelgen.GenerationStep.Carving.AIR) carve(region, chunk);
     }
-    *///?}
+    //?}
 
     //? if <26.3 {
     @Override

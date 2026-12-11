@@ -4,9 +4,9 @@ import com.hbm.inventory.container.ContainerCore;
 import com.hbm.tileentity.machine.dfc.TileEntityCore;
 import dev.golem.core.Ids;
 import dev.golem.core.gui.GuiDraw;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 import java.util.List;
@@ -18,19 +18,19 @@ import java.util.List;
  */
 public class GUICore extends GUIDFCBase<ContainerCore> {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/dfc/gui_core.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/dfc/gui_core.png");
 
     public GUICore(ContainerCore menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title, 176, 166);
     }
 
     @Override
-    protected Identifier texture() {
+    protected ResourceLocation texture() {
         return TEXTURE;
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 256, 256);
 
         TileEntityCore core = menu.getCore();
@@ -47,12 +47,12 @@ public class GUICore extends GUIDFCBase<ContainerCore> {
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         drawTitleAndInventory(graphics);
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityCore core = menu.getCore();
         if (core == null) return;
 

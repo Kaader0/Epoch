@@ -23,11 +23,9 @@ stonecutter {
             version("$version-$it", version).buildscript = "build.$it.gradle.kts"
         }
 
-        match("26.1", "fabric", "neoforge")
-        match("1.21.1", "fabric", "neoforge")
-        match("1.20.1", "fabric", "forge")
+        match("1.21.1", "neoforge")
 
-        vcsVersion = "26.1-neoforge"
+        vcsVersion = "1.21.1-neoforge"
     }
 }
 
@@ -37,7 +35,7 @@ rootProject.name = "ntmspace"
 // are picked up with no publish cycle (Maven publishing of both comes later). Each node's artifact is substituted by
 // the project of the same node, spelled out because the artifact names (<id>-<loader>-<mc>) differ from the project
 // names (<mc>-<loader>).
-val nodes = listOf("26.1-fabric", "26.1-neoforge", "1.21.1-fabric", "1.21.1-neoforge", "1.20.1-fabric", "1.20.1-forge")
+val nodes = listOf("1.21.1-neoforge")
 
 includeBuild("../Golem-Core") {
     dependencySubstitution {

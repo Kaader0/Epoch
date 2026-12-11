@@ -95,7 +95,7 @@ public final class GolemWire {
     }
 
     //? if >=1.21.11 {
-    private static Integer probePacketId() {
+    /*private static Integer probePacketId() {
         int[] found = {-1};
         net.minecraft.network.protocol.game.GameProtocols.CLIENTBOUND_TEMPLATE.details().listPackets(
                 (type, networkId) -> {
@@ -105,8 +105,8 @@ public final class GolemWire {
                 });
         return found[0] < 0 ? null : found[0];
     }
-    //?} elif >=1.20.5 {
-    /*private static Integer probePacketId() {
+    *///?} elif >=1.20.5 {
+    private static Integer probePacketId() {
         int[] found = {-1};
         net.minecraft.network.protocol.game.GameProtocols.CLIENTBOUND_TEMPLATE.listPackets(
                 (type, networkId) -> {
@@ -116,7 +116,7 @@ public final class GolemWire {
                 });
         return found[0] < 0 ? null : found[0];
     }
-    *///?} else {
+    //?} else {
     /*private static Integer probePacketId() {
         ByteBuf empty = Unpooled.buffer(0);
         try {
@@ -257,13 +257,13 @@ public final class GolemWire {
         try {
             FriendlyByteBuf writer = new FriendlyByteBuf(scratch);
             //? if >=1.21.11 {
-            writer.writeIdentifier(codec.id());
-            //?} elif forge && <1.20.5 {
+            /*writer.writeIdentifier(codec.id());
+            *///?} elif forge && <1.20.5 {
             /*writer.writeResourceLocation(GolemNetwork.forgeChannel());
             scratch.writeByte(GolemNetwork.forgeDiscriminator(codec) & 0xff);
             *///?} else {
-            /*writer.writeResourceLocation(codec.id());
-            *///?}
+            writer.writeResourceLocation(codec.id());
+            //?}
             byte[] prefix = new byte[scratch.readableBytes()];
             scratch.readBytes(prefix);
             return prefix;

@@ -85,9 +85,9 @@ final class Translucency {
         reportedFast = false;
         reportedFabulous = false;
         //? if <1.21.11 {
-        /*if (shader != null) shader.close();
+        if (shader != null) shader.close();
         shader = null;
-        *///?}
+        //?}
     }
 
     /** Just before translucent terrain in Fast/Fancy. */
@@ -97,10 +97,10 @@ final class Translucency {
         copyColour(main, under);
         under.copyDepthFrom(main);
         //? if >=1.21.11 {
-        alphaPass(main, CLEAR_ALPHA);
-        //?} else {
-        /*clearAlpha(main);
-        *///?}
+        /*alphaPass(main, CLEAR_ALPHA);
+        *///?} else {
+        clearAlpha(main);
+        //?}
         cleared = true;
     }
 
@@ -131,10 +131,10 @@ final class Translucency {
 
     private static void restoreAlpha(RenderTarget main) {
         //? if >=1.21.11 {
-        alphaPass(main, RESTORE_ALPHA);
-        //?} else {
-        /*restoreAlphaLegacy(main);
-        *///?}
+        /*alphaPass(main, RESTORE_ALPHA);
+        *///?} else {
+        restoreAlphaLegacy(main);
+        //?}
     }
 
     private static void ensureTargets(RenderTarget main) {
@@ -142,21 +142,21 @@ final class Translucency {
             if (under != null) under.destroyBuffers();
             if (cover != null) cover.destroyBuffers();
             //? if >=1.21.11 {
-            under = Passes.target("golem_translucency_under", main.width, main.height, true);
+            /*under = Passes.target("golem_translucency_under", main.width, main.height, true);
             cover = Passes.target("golem_translucency_cover", main.width, main.height, false);
-            //?} else {
-            /*under = new TextureTarget(main.width, main.height, true, Minecraft.ON_OSX);
+            *///?} else {
+            under = new TextureTarget(main.width, main.height, true, Minecraft.ON_OSX);
             cover = new TextureTarget(main.width, main.height, false, Minecraft.ON_OSX);
-            *///?}
+            //?}
         }
     }
 
     //? if >=1.21.11 {
-    /**
+    /*/^*
      * The textures a scene-warp shader samples: what lay under the translucent layer, its coverage (alpha) and the
      * world depth after translucency. Without this frame's capture the first two are the scene copy itself, so a
      * shader that picks between them, or composites one over the other, sees no difference.
-     */
+     ^/
     static net.minecraft.resources.Identifier underTexture() {
         return View.UNDER.register();
     }
@@ -202,11 +202,11 @@ final class Translucency {
         }
     }
 
-    /** Alpha := 0 (the sampled alpha is multiplied by zero). */
+    /^* Alpha := 0 (the sampled alpha is multiplied by zero). ^/
     private static final com.mojang.blaze3d.pipeline.RenderPipeline CLEAR_ALPHA = alphaPipeline("clear",
             PipelineStates.blendFunction(PipelineStates.Factor.ZERO, PipelineStates.Factor.ONE,
                     PipelineStates.Factor.ZERO, PipelineStates.Factor.ZERO));
-    /** Alpha := coverage + before·(1 - coverage), the saved alpha drawn under the target's own. */
+    /^* Alpha := coverage + before·(1 - coverage), the saved alpha drawn under the target's own. ^/
     private static final com.mojang.blaze3d.pipeline.RenderPipeline RESTORE_ALPHA = alphaPipeline("restore",
             PipelineStates.blendFunction(PipelineStates.Factor.ZERO, PipelineStates.Factor.ONE,
                     PipelineStates.Factor.ONE_MINUS_DST_ALPHA, PipelineStates.Factor.ONE));
@@ -244,8 +244,8 @@ final class Translucency {
         RenderSystem.getDevice().createCommandEncoder().copyTextureToTexture(source.getColorTexture(),
                 target.getColorTexture(), 0, 0, 0, 0, 0, source.width, source.height);
     }
-    //?} else {
-    /*private static net.minecraft.client.renderer.ShaderInstance shader;
+    *///?} else {
+    private static net.minecraft.client.renderer.ShaderInstance shader;
 
     static int underTextureId() {
         return active ? under.getColorTextureId() : HeatDistortionRenderType.sceneTextureId();
@@ -342,13 +342,13 @@ final class Translucency {
                 builder.addVertex(-1F, 3F, 0F);
                 com.mojang.blaze3d.vertex.BufferUploader.draw(builder.buildOrThrow());
                 //?} else {
-                /^var builder = Tesselator.getInstance().getBuilder();
+                /*var builder = Tesselator.getInstance().getBuilder();
                 builder.begin(VertexFormat.Mode.TRIANGLES, DefaultVertexFormat.POSITION);
                 builder.vertex(-1F, -1F, 0F).endVertex();
                 builder.vertex(3F, -1F, 0F).endVertex();
                 builder.vertex(-1F, 3F, 0F).endVertex();
                 com.mojang.blaze3d.vertex.BufferUploader.draw(builder.end());
-                ^///?}
+                *///?}
             } catch (java.io.IOException exception) {
                 throw new IllegalStateException("Could not load translucency alpha shader", exception);
             } finally {
@@ -367,5 +367,5 @@ final class Translucency {
             }
         }
     }
-    *///?}
+    //?}
 }

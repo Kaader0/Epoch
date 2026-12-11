@@ -5,11 +5,11 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.TicketType;
 import net.minecraft.world.level.ChunkPos;
 //? if >=1.21 && <1.21.11 {
-/*import net.minecraft.world.level.portal.DimensionTransition;
-*///?}
-//? if >=1.21.11 {
-import net.minecraft.world.level.portal.TeleportTransition;
+import net.minecraft.world.level.portal.DimensionTransition;
 //?}
+//? if >=1.21.11 {
+/*import net.minecraft.world.level.portal.TeleportTransition;
+*///?}
 import net.minecraft.world.phys.Vec3;
 
 import net.minecraft.server.level.ServerLevel;
@@ -39,10 +39,10 @@ public final class Teleports {
      */
     public static boolean toLevel(Entity entity, ServerLevel level, double x, double y, double z) {
         //? if >=1.21.11 {
-        return entity.teleportTo(level, x, y, z, java.util.Set.of(), entity.getYRot(), entity.getXRot(), true);
-        //?} else {
-        /*return entity.teleportTo(level, x, y, z, java.util.Set.of(), entity.getYRot(), entity.getXRot());
-        *///?}
+        /*return entity.teleportTo(level, x, y, z, java.util.Set.of(), entity.getYRot(), entity.getXRot(), true);
+        *///?} else {
+        return entity.teleportTo(level, x, y, z, java.util.Set.of(), entity.getYRot(), entity.getXRot());
+        //?}
     }
 
     /**
@@ -53,10 +53,10 @@ public final class Teleports {
      */
     public static boolean remount(Entity passenger, Entity vehicle) {
         //? if >=1.21.11 {
-        return passenger.startRiding(vehicle, true, true);
-        //?} else {
-        /*return passenger.startRiding(vehicle, true);
-        *///?}
+        /*return passenger.startRiding(vehicle, true, true);
+        *///?} else {
+        return passenger.startRiding(vehicle, true);
+        //?}
     }
 
     /** Whether callers must queue cross-level moves: below 1.21.1 vanilla has no passenger transition. */
@@ -75,14 +75,14 @@ public final class Teleports {
     public static boolean transferRoot(Entity root, ServerLevel target, Vec3 pos,
                                        Consumer<Entity> afterPassengers) {
         //? if >=1.21.11 {
-        root.teleport(new TeleportTransition(target, pos, root.getDeltaMovement(),
+        /*root.teleport(new TeleportTransition(target, pos, root.getDeltaMovement(),
                 root.getYRot(), root.getXRot(), afterPassengers::accept));
         return true;
-        //?} elif >=1.21.1 {
-        /*root.changeDimension(new DimensionTransition(target, pos, root.getDeltaMovement(),
+        *///?} elif >=1.21.1 {
+        root.changeDimension(new DimensionTransition(target, pos, root.getDeltaMovement(),
                 root.getYRot(), root.getXRot(), afterPassengers::accept));
         return true;
-        *///?} else {
+        //?} else {
         /*return false;
         *///?}
     }
@@ -90,14 +90,14 @@ public final class Teleports {
     /** Cross-level move that keeps velocity and leaves a portal ticket at the arrival. */
     public static void transferWithTicket(Entity entity, ServerLevel destination, Vec3 pos) {
         //? if >=1.21.11 {
-        entity.teleport(new TeleportTransition(destination, pos, entity.getDeltaMovement(),
+        /*entity.teleport(new TeleportTransition(destination, pos, entity.getDeltaMovement(),
                 entity.getYRot(), entity.getXRot(),
                 TeleportTransition.PLACE_PORTAL_TICKET));
-        //?} elif >=1.21.1 {
-        /*entity.changeDimension(new DimensionTransition(destination, pos, entity.getDeltaMovement(),
+        *///?} elif >=1.21.1 {
+        entity.changeDimension(new DimensionTransition(destination, pos, entity.getDeltaMovement(),
                 entity.getYRot(), entity.getXRot(),
                 DimensionTransition.PLACE_PORTAL_TICKET));
-        *///?} else {
+        //?} else {
         /*var arrival = BlockPos.containing(pos.x, pos.y, pos.z);
         destination.getChunk(arrival);
         if (toLevel(entity, destination, pos.x, pos.y, pos.z)) {
@@ -113,9 +113,9 @@ public final class Teleports {
      */
     public static net.minecraft.core.BlockPos worldSpawn(net.minecraft.server.MinecraftServer server) {
         //? if >=1.21.11 {
-        return server.overworld().getRespawnData().globalPos().pos();
-        //?} else {
-        /*return server.overworld().getSharedSpawnPos();
-        *///?}
+        /*return server.overworld().getRespawnData().globalPos().pos();
+        *///?} else {
+        return server.overworld().getSharedSpawnPos();
+        //?}
     }
 }

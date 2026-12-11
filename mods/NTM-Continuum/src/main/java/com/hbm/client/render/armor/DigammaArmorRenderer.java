@@ -5,7 +5,7 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * 1.7 {@code ModelArmorDigamma}: Fau's suit. The {@code Cassette} copies the body's pose and is drawn with
@@ -14,7 +14,7 @@ import net.minecraft.resources.Identifier;
  */
 public final class DigammaArmorRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/fau.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/fau.obj");
 
     private static final Surface HELMET = skin("fau_helmet");
     private static final Surface CHEST = skin("fau_chest");

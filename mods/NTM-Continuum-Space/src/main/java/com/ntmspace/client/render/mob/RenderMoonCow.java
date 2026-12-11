@@ -19,7 +19,7 @@ import net.minecraft.client.model.geom.builders.MeshDefinition;
 import net.minecraft.client.model.geom.builders.PartDefinition;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 
 /**
@@ -41,7 +41,7 @@ public class RenderMoonCow extends CompatMobRenderer<EntityMoonCow, RenderMoonCo
     }
 
     @Override
-    protected Identifier texture(State state) {
+    protected ResourceLocation texture(State state) {
         return SpaceMobModels.MOON_COW;
     }
 

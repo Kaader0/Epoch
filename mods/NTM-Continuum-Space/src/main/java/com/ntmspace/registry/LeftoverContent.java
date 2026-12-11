@@ -221,7 +221,7 @@ public final class LeftoverContent {
     private static RegistryObject<BlockWildFlower> flower(String id, String drop) {
         String texture = NS + ":blocks/plant_flower." + id.substring("plant_flower_".length());
         return REG.block(id, BlockWildFlower::new,
-                        p -> p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollision())
+                        p -> p.strength(0.0F).sound(SoundType.GRASS).noOcclusion().noCollission())
                 .model(d -> d.models(Models.renderType(CUTOUT, Models.cross(texture))).states(Variants.simple())
                         .item(Models.generated(texture)))
                 .loot(Loot.only(drop));

@@ -7,7 +7,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 import org.joml.Matrix4f;
@@ -17,7 +17,7 @@ import org.joml.Vector3f;
 /** Day And Night's two independently animated break-action revolvers. */
 public final class DaniWeaponRenderer extends WeaponRenderer {
 
-    private static final Identifier MODEL = Ids.of("hbm", "models/weapons/bio_revolver.obj");
+    private static final ResourceLocation MODEL = Ids.of("hbm", "models/weapons/bio_revolver.obj");
     private static final Surface CELESTIAL = Surface.cutout("hbm:textures/models/weapons/dani_celestial.png");
     private static final Surface LUNAR = Surface.cutout("hbm:textures/models/weapons/dani_lunar.png");
     private static final String[] PARTS = {"Grip", "Barrel", "Latch", "Drum", "Hammer"};

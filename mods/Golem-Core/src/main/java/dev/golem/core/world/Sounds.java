@@ -7,10 +7,10 @@ import net.minecraft.network.protocol.game.ClientboundSoundEntityPacket;
 import net.minecraft.network.protocol.game.ClientboundSoundPacket;
 
 //? if >=1.21.11 {
-import net.minecraft.resources.Identifier;
-//?} else {
-/*import net.minecraft.resources.ResourceLocation;
-*///?}
+/*import net.minecraft.resources.Identifier;
+*///?} else {
+import net.minecraft.resources.ResourceLocation;
+//?}
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.server.level.ServerLevel;
@@ -26,16 +26,16 @@ public final class Sounds {
 
     public static SoundEvent get(
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             id) {
         //? if >=1.21.11 {
-        return net.minecraft.core.registries.BuiltInRegistries.SOUND_EVENT.getValue(id);
-        //?} else {
-        /*return net.minecraft.core.registries.BuiltInRegistries.SOUND_EVENT.get(id);
-        *///?}
+        /*return net.minecraft.core.registries.BuiltInRegistries.SOUND_EVENT.getValue(id);
+        *///?} else {
+        return net.minecraft.core.registries.BuiltInRegistries.SOUND_EVENT.get(id);
+        //?}
     }
 
     /** Public equipment noise: ENTITY_ACTION replaced the frequency-four ENTITY_ROAR event after 1.20.1. */

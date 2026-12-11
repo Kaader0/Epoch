@@ -11,7 +11,7 @@ import dev.golem.core.render.HumanoidPose;
 import dev.golem.core.render.Poses;
 import dev.golem.core.render.SubmitSink;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 
 /**
@@ -21,19 +21,19 @@ import net.minecraft.world.item.ItemStack;
  */
 public final class JetpackModularRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/jetpack_modular.obj");
-    private static final Identifier BASE = tex("jetpack_base");
-    private static final Identifier TANK = tex("jetpack_tank");
-    private static final Identifier THRUSTER = tex("jetpack_thruster");
-    private static final Identifier THRUSTER_LARGE = tex("jetpack_thruster_large");
-    private static final Identifier STABILIZER = tex("jetpack_stabilizer");
-    private static final Identifier WINGS = tex("jetpack_wings");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/jetpack_modular.obj");
+    private static final ResourceLocation BASE = tex("jetpack_base");
+    private static final ResourceLocation TANK = tex("jetpack_tank");
+    private static final ResourceLocation THRUSTER = tex("jetpack_thruster");
+    private static final ResourceLocation THRUSTER_LARGE = tex("jetpack_thruster_large");
+    private static final ResourceLocation STABILIZER = tex("jetpack_stabilizer");
+    private static final ResourceLocation WINGS = tex("jetpack_wings");
 
     private static WavefrontObj model;
 
     private JetpackModularRenderer() {}
 
-    private static Identifier tex(String name) {
+    private static ResourceLocation tex(String name) {
         return Ids.of("hbm", "textures/models/jetpack/" + name + ".png");
     }
 
@@ -93,7 +93,7 @@ public final class JetpackModularRenderer {
         pose.popPose();
     }
 
-    private static void part(PoseStack pose, SubmitSink sink, Identifier texture, String name, int light) {
+    private static void part(PoseStack pose, SubmitSink sink, ResourceLocation texture, String name, int light) {
         WavefrontObj obj = model();
         sink.submitCustomGeometry(pose, CompatRenderTypes.entityCutoutNoCull(texture),
                 (p, buffer) -> obj.renderPart(name, p, buffer, light, OverlayTexture.NO_OVERLAY));

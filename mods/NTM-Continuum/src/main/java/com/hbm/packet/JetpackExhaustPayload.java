@@ -4,7 +4,7 @@ import com.hbm.Constants;
 import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** S2C exhaust cue for the old remote jetpack plume effects. */
 public record JetpackExhaustPayload(int playerId, int mode) implements GolemPayload {
@@ -18,7 +18,7 @@ public record JetpackExhaustPayload(int playerId, int mode) implements GolemPayl
             buffer -> new JetpackExhaustPayload(buffer.readInt(), buffer.readByte()));
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

@@ -7,7 +7,7 @@ import dev.golem.core.net.GolemPayload;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * A liveness probe, and the mod's one off-thread handler.
@@ -34,7 +34,7 @@ public record NetworkProbePayload(long nonce, long sentAtMillis) implements Gole
     private static final int MAX_SEEN = 256;
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 

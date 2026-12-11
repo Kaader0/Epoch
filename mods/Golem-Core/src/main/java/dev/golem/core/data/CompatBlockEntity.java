@@ -13,12 +13,12 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 
 //? if >=1.21.11 {
-import net.minecraft.world.level.storage.ValueInput;
+/*import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
-//?} else {
-/*import net.minecraft.core.HolderLookup;
+*///?} else {
+import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
-*///?}
+//?}
 
 /**
  * Block entity base that persists through {@link DataIn}/{@link DataOut} on every version.
@@ -167,15 +167,15 @@ public abstract class CompatBlockEntity extends BlockEntity {
      * Call this from drop handling instead of vanilla's version-specific method.
      */
     //? if >=1.21.11 {
-    public final void saveToItemCompat(ItemStack stack) {
+    /*public final void saveToItemCompat(ItemStack stack) {
         stack.applyComponents(collectComponents());
     }
-    //?}
+    *///?}
     //? if >=1.21.1 && <1.21.11 {
-    /*public final void saveToItemCompat(ItemStack stack) {
+    public final void saveToItemCompat(ItemStack stack) {
         saveToItem(stack, level.registryAccess());
     }
-    *///?}
+    //?}
     //? if <1.21.1 {
     /*public final void saveToItemCompat(ItemStack stack) {
         saveToItem(stack);
@@ -183,7 +183,7 @@ public abstract class CompatBlockEntity extends BlockEntity {
     *///?}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     protected void applyImplicitComponents(net.minecraft.core.component.DataComponentGetter components) {
         super.applyImplicitComponents(components);
         NonNullList<ItemStack> items = carriedItems();
@@ -232,8 +232,8 @@ public abstract class CompatBlockEntity extends BlockEntity {
         super.removeComponentsFromTag(output);
         removeSavedComponents(new ValueDataOut(output));
     }
-    //?} elif >=1.20.5 {
-    /*@Override
+    *///?} elif >=1.20.5 {
+    @Override
     protected void applyImplicitComponents(BlockEntity.DataComponentInput components) {
         super.applyImplicitComponents(components);
         NonNullList<ItemStack> items = carriedItems();
@@ -276,7 +276,7 @@ public abstract class CompatBlockEntity extends BlockEntity {
         super.saveAdditional(tag, registries);
         saveAll(new TagDataOut(tag, registries));
     }
-    *///?} else {
+    //?} else {
     /*@Override
     public void load(CompoundTag tag) {
         super.load(tag);
@@ -303,7 +303,7 @@ public abstract class CompatBlockEntity extends BlockEntity {
 
     //? if <1.21.11 {
     
-    /*/^*
+    /**
      * Side effects of this block entity being removed, dropping an inventory, most of the time.
      *
      * <p>26.1 declares this on {@code BlockEntity} and calls it itself; the default drops the contents of a
@@ -313,11 +313,11 @@ public abstract class CompatBlockEntity extends BlockEntity {
      *
      * <p>This declares the method so overrides bind, with 26.1's default. It does nothing until
      * {@code dev.golem.core.world.Compat.preRemoveSideEffects} calls it from the block's removal hook.
-     ^/
+     */
     public void preRemoveSideEffects(net.minecraft.core.BlockPos pos, net.minecraft.world.level.block.state.BlockState state) {
         if (this instanceof net.minecraft.world.Container container && this.level != null) {
             net.minecraft.world.Containers.dropContents(this.level, pos, container);
         }
     }
-    *///?}
+    //?}
 }

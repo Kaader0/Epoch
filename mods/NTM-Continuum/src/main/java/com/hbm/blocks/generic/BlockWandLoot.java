@@ -132,7 +132,7 @@ public class BlockWandLoot extends CompatBlock implements TickingBlock, ILookOve
     @Override
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player,
                                           InteractionHand hand, ItemStack held, BlockHitResult hit) {
-        if (!(level.getBlockEntity(pos) instanceof TileEntityWandLoot loot)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(level.getBlockEntity(pos) instanceof TileEntityWandLoot loot)) return InteractionResult.PASS;
 
         if (!player.isShiftKeyDown()) {
             Block block = getLootableBlock(level, held);
@@ -158,7 +158,7 @@ public class BlockWandLoot extends CompatBlock implements TickingBlock, ILookOve
             loot.setChanged();
         }
 
-        return InteractionResult.TRY_WITH_EMPTY_HAND;
+        return InteractionResult.PASS;
     }
 
     /** 1.7: the loot pile, or any block whose tile entity is an inventory. */

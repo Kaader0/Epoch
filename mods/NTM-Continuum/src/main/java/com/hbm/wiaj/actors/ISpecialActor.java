@@ -5,7 +5,7 @@ import com.hbm.wiaj.WorldInAJar;
 import com.mojang.blaze3d.vertex.PoseStack;
 import dev.golem.core.render.CameraInfo;
 import dev.golem.core.render.SubmitSink;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.nbt.CompoundTag;
 
 /**
@@ -19,7 +19,7 @@ import net.minecraft.nbt.CompoundTag;
 public interface ISpecialActor {
 
     /** Draws things in the foreground like text boxes */
-    public void drawForegroundComponent(GuiGraphicsExtractor graphics, int w, int h, int ticks, float interp);
+    public void drawForegroundComponent(GuiGraphics graphics, int w, int h, int ticks, float interp);
     /** Draws things in the background, fitted to the world renderer like TESRs */
     public void drawBackgroundComponent(WorldInAJar world, PoseStack pose, SubmitSink sink, CameraInfo camera, int ticks, float interp);
     /** Update ticks to emulate serverside ticking */

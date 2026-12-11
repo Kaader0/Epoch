@@ -10,10 +10,10 @@ import java.util.Arrays;
 import java.util.function.Consumer;
 
 //? if >=1.21.11 {
-import net.minecraft.client.renderer.rendertype.RenderType;
-//?} else {
-/*import net.minecraft.client.renderer.RenderType;
-*///?}
+/*import net.minecraft.client.renderer.rendertype.RenderType;
+*///?} else {
+import net.minecraft.client.renderer.RenderType;
+//?}
 
 /** A sink that draws nothing and keeps every custom-geometry vertex position, in the sink's own space. */
 public final class GeometryPoints implements SubmitSink {
@@ -83,8 +83,8 @@ public final class GeometryPoints implements SubmitSink {
         @Override public VertexConsumer setNormal(float x, float y, float z) { return this; }
         //?}
         //? if >=1.21.11 {
-        @Override public VertexConsumer setLineWidth(float width) { return this; }
-        //?}
+        /*@Override public VertexConsumer setLineWidth(float width) { return this; }
+        *///?}
         //? if <1.21 {
         /*@Override public VertexConsumer vertex(double x, double y, double z) { add((float) x, (float) y, (float) z); return this; }
         @Override public VertexConsumer vertex(org.joml.Matrix4f matrix, float x, float y, float z) {

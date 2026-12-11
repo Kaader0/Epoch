@@ -43,7 +43,7 @@ public abstract class CompatCustomRecipe implements CraftingRecipe {
     }
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public boolean showNotification() {
         return false;
     }
@@ -57,12 +57,12 @@ public abstract class CompatCustomRecipe implements CraftingRecipe {
     public net.minecraft.world.item.crafting.PlacementInfo placementInfo() {
         return net.minecraft.world.item.crafting.PlacementInfo.NOT_PLACEABLE;
     }
-    //?} else if >=1.21.1 {
-    /*@Override
+    *///?} else if >=1.21.1 {
+    @Override
     public ItemStack getResultItem(net.minecraft.core.HolderLookup.Provider registries) {
         return ItemStack.EMPTY;
     }
-    *///?} else {
+    //?} else {
     /*@Override
     public net.minecraft.resources.ResourceLocation getId() {
         return id;
@@ -119,11 +119,11 @@ public abstract class CompatCustomRecipe implements CraftingRecipe {
     protected abstract RecipeSerializer<?> serializer();
 
     //? if <1.21.11 {
-    /*@Override
+    @Override
     public boolean canCraftInDimensions(int width, int height) {
         return true;
     }
-    *///?}
+    //?}
 
     //? if >=1.21.1 {
     protected static List<ItemStack> items(CraftingInput input) {
@@ -138,16 +138,16 @@ public abstract class CompatCustomRecipe implements CraftingRecipe {
     }
 
     //? if >=26.1 {
-    @Override
+    /*@Override
     public final ItemStack assemble(CraftingInput input) {
         return assembleGrid(input.width(), input.height(), items(input));
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public final ItemStack assemble(CraftingInput input, net.minecraft.core.HolderLookup.Provider registries) {
         return assembleGrid(input.width(), input.height(), items(input));
     }
-    *///?}
+    //?}
     //?} else {
     /*private static List<ItemStack> items(CraftingContainer input) {
         List<ItemStack> stacks = new ArrayList<>(input.getContainerSize());

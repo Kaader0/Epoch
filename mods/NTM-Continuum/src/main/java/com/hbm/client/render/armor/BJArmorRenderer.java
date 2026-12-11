@@ -5,12 +5,12 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** BJ suit model, including the common body/limb passes; its Jetpack group is owned by JetpackRenderLayer. */
 public final class BJArmorRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/bj.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/bj.obj");
 
     private static final Surface HELMET = skin("bj_eyepatch");
     private static final Surface CHEST = skin("bj_chest");

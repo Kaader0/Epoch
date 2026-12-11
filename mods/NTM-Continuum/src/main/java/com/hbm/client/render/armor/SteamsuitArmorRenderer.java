@@ -5,12 +5,12 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** 1.7 {@code ModelArmorDesh}: {@code steamsuit.obj}, the steam suit's four textures, boots on the leg bones (smooth shading is the OBJ normals). */
 public final class SteamsuitArmorRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/steamsuit.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/steamsuit.obj");
 
     private static final Surface HELMET = skin("steamsuit_helmet");
     private static final Surface CHEST = skin("steamsuit_chest");

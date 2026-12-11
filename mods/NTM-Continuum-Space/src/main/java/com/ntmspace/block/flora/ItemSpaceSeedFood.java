@@ -48,11 +48,11 @@ public class ItemSpaceSeedFood extends BlockItem {
         BlockPos pos = context.getClickedPos();
         Player player = context.getPlayer();
         ItemStack stack = context.getItemInHand();
-        if (context.getClickedFace() != Direction.UP) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (context.getClickedFace() != Direction.UP) return InteractionResult.PASS;
         if (player != null && (!player.mayUseItemAt(pos, Direction.UP, stack) || !player.mayUseItemAt(pos.above(), Direction.UP, stack))) {
-            return InteractionResult.TRY_WITH_EMPTY_HAND;
+            return InteractionResult.PASS;
         }
-        if (!isSeedGround(level.getBlockState(pos)) || !level.isEmptyBlock(pos.above())) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!isSeedGround(level.getBlockState(pos)) || !level.isEmptyBlock(pos.above())) return InteractionResult.PASS;
         if (!level.isClientSide()) {
             level.setBlock(pos.above(), getBlock().defaultBlockState(), 3);
             if (player == null || !player.isCreative()) stack.shrink(1);

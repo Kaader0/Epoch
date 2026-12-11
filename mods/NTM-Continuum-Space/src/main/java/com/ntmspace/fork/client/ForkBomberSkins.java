@@ -9,9 +9,9 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.CompatRenderTypes;
 import dev.golem.core.render.SubmitSink;
 import java.util.Random;
-import net.minecraft.client.renderer.rendertype.RenderType;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * hbm-space {@code RenderBomber}'s two new airframes, as HBM bomber skins (ADDON-API-INVENTORY C-25), after HBM's
@@ -29,9 +29,9 @@ public final class ForkBomberSkins {
 
     private ForkBomberSkins() {}
 
-    private static final Identifier AIRLINER_TEX = Ids.of("ntmspace", "textures/models/airlinerplaceholder.png");
-    private static final Identifier B2X_TEX = Ids.of("ntmspace", "textures/entity/b_2.png");
-    private static final Identifier TRAIL_TEX = Ids.of("ntmspace", "textures/models/xenon_trail.png");
+    private static final ResourceLocation AIRLINER_TEX = Ids.of("ntmspace", "textures/models/airlinerplaceholder.png");
+    private static final ResourceLocation B2X_TEX = Ids.of("ntmspace", "textures/entity/b_2.png");
+    private static final ResourceLocation TRAIL_TEX = Ids.of("ntmspace", "textures/models/xenon_trail.png");
     private static final int TRAIL_COLOR = 0xFF000000 | (int) (0.25 * 255) << 16 | (int) (0.88 * 255) << 8 | (int) (0.82 * 255);
 
     private static WavefrontObj airliner;

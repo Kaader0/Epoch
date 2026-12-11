@@ -20,7 +20,7 @@ public final class SkyColumns {
     public static int scan(ChunkAccess chunk, int x, int z) {
         var pos = new BlockPos.MutableBlockPos(x, 0, z);
         BlockState above = Blocks.AIR.defaultBlockState();
-        for (var y = chunk.getHeight(Heightmap.Types.WORLD_SURFACE, x & 15, z & 15); y >= chunk.getMinY(); y--) {
+        for (var y = chunk.getHeight(Heightmap.Types.WORLD_SURFACE, x & 15, z & 15); y >= chunk.getMinBuildHeight(); y--) {
             var state = chunk.getBlockState(pos.setY(y));
             if (LightLevels.stopsSkylight(chunk, pos, above, state)) return y + 1;
             above = state;

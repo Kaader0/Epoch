@@ -129,18 +129,18 @@ public final class VanillaHud {
      */
     public static void airBubble(
             //? if >=1.21.11 {
-            net.minecraft.client.gui.GuiGraphicsExtractor graphics,
-            //?} else {
-            /*net.minecraft.client.gui.GuiGraphicsExtractor graphics,
-            *///?}
+            /*net.minecraft.client.gui.GuiGraphics graphics,
+            *///?} else {
+            net.minecraft.client.gui.GuiGraphics graphics,
+            //?}
             int x, int y, boolean bursting) {
         //? if >=1.21.11 {
-        graphics.blitSprite(net.minecraft.client.renderer.RenderPipelines.GUI_TEXTURED,
+        /*graphics.blitSprite(net.minecraft.client.renderer.RenderPipelines.GUI_TEXTURED,
                 net.minecraft.resources.Identifier.withDefaultNamespace(bursting ? "hud/air_bursting" : "hud/air"), x, y, 9, 9);
-        //?} elif >=1.21 {
-        /*graphics.blitSprite(net.minecraft.resources.ResourceLocation.withDefaultNamespace(
+        *///?} elif >=1.21 {
+        graphics.blitSprite(net.minecraft.resources.ResourceLocation.withDefaultNamespace(
                 bursting ? "hud/air_bursting" : "hud/air"), x, y, 9, 9);
-        *///?} else {
+        //?} else {
         /*graphics.blit(new net.minecraft.resources.ResourceLocation("textures/gui/icons.png"), x, y, bursting ? 25 : 16, 18, 9, 9);
         *///?}
     }

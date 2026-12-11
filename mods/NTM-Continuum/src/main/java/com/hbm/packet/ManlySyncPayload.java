@@ -5,7 +5,7 @@ import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
 import java.util.List;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** S2C: the Astolfized players in the receiver's level, 1.7's {@code PermaSyncHandler.boykissers}, sent on change. */
 public record ManlySyncPayload(List<Integer> ids) implements GolemPayload {
@@ -23,7 +23,7 @@ public record ManlySyncPayload(List<Integer> ids) implements GolemPayload {
             });
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

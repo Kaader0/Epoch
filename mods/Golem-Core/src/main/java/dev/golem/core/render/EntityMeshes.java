@@ -13,10 +13,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 //? if >=1.21.11 {
-import net.minecraft.resources.Identifier;
-//?} else {
-/*import net.minecraft.resources.ResourceLocation;
-*///?}
+/*import net.minecraft.resources.Identifier;
+*///?} else {
+import net.minecraft.resources.ResourceLocation;
+//?}
 
 /**
  * The posed cubes of a living entity's main model, in the entity's own space; legacy HBM's
@@ -52,10 +52,10 @@ public final class EntityMeshes {
      */
     public record Mesh(
             //? if >=1.21.11 {
-            Identifier texture,
-            //?} else {
-            /*ResourceLocation texture,
-            *///?}
+            /*Identifier texture,
+            *///?} else {
+            ResourceLocation texture,
+            //?}
             List<float[]> cubes) {}
 
     /** The entity's posed main model, or {@code null} when its renderer is not a living-entity renderer. */
@@ -67,18 +67,18 @@ public final class EntityMeshes {
         Recorder recorder = new Recorder();
         PoseStack pose = new PoseStack();
         //? if >=1.21.11 {
-        net.minecraft.client.renderer.entity.state.LivingEntityRenderState state =
+        /*net.minecraft.client.renderer.entity.state.LivingEntityRenderState state =
                 (net.minecraft.client.renderer.entity.state.LivingEntityRenderState) living.createRenderState(entity, partialTick);
         Collector collector = new Collector(living.getModel(), recorder);
-        living.submit(state, pose, collector, new net.minecraft.client.renderer.state.level.CameraRenderState());
+        living.submit(state, pose, collector, new net.minecraft.client.renderer.state.CameraRenderState());
         Identifier texture = living.getTextureLocation(state);
-        //?} else {
-        /*float yaw = net.minecraft.util.Mth.lerp(partialTick, entity.yRotO, entity.getYRot());
+        *///?} else {
+        float yaw = net.minecraft.util.Mth.lerp(partialTick, entity.yRotO, entity.getYRot());
         int light = minecraft.getEntityRenderDispatcher().getPackedLightCoords(entity, partialTick);
         ResourceLocation texture = living.getTextureLocation(entity);
         Buffers buffers = new Buffers(recorder, texture);
         living.render(entity, yaw, partialTick, pose, buffers, light);
-        *///?}
+        //?}
         return new Mesh(texture, recorder.cubes());
     }
 
@@ -165,9 +165,9 @@ public final class EntityMeshes {
         @Override public void unsetDefaultColor() {}
         *///?}
         //? if >=1.21.11 {
-        @Override public VertexConsumer setColor(int color) { return this; }
+        /*@Override public VertexConsumer setColor(int color) { return this; }
         @Override public VertexConsumer setLineWidth(float width) { return this; }
-        //?}
+        *///?}
     }
 
     /** Discards whatever a renderer draws besides its model (layers, name tags, outlines). */
@@ -194,16 +194,16 @@ public final class EntityMeshes {
         @Override public void unsetDefaultColor() {}
         *///?}
         //? if >=1.21.11 {
-        @Override public VertexConsumer setColor(int color) { return this; }
+        /*@Override public VertexConsumer setColor(int color) { return this; }
         @Override public VertexConsumer setLineWidth(float width) { return this; }
-        //?}
+        *///?}
     };
 
     //? if >=1.21.11 {
-    /**
+    /*/^*
      * Records the renderer's main-model submission. The model is posed and drawn at once, exactly as the feature
      * renderer would draw it later ({@code setupAnim} then {@code renderToBuffer}).
-     */
+     ^/
     @SuppressWarnings({"rawtypes", "unchecked"})
     private static final class Collector implements net.minecraft.client.renderer.SubmitNodeCollector {
         private final Object model;
@@ -221,7 +221,7 @@ public final class EntityMeshes {
         }
 
         //? if >=26.3 {
-        /*@Override
+        /^@Override
         public <S> void submitModel(net.minecraft.client.model.Model<? super S> model, S state, PoseStack poseStack,
                                     net.minecraft.client.renderer.rendertype.RenderType renderType, int lightCoords,
                                     int overlayCoords, int tintedColor,
@@ -237,7 +237,7 @@ public final class EntityMeshes {
 
         @Override public void submitTextBackground(PoseStack poseStack, float x0, float y0, float x1, float y1, int color,
                                                    net.minecraft.client.gui.Font.DisplayMode displayMode, int lightCoords) {}
-        *///?} else {
+        ^///?} else {
         @Override
         public <S> void submitModel(net.minecraft.client.model.Model<? super S> model, S state, PoseStack poseStack,
                                     net.minecraft.client.renderer.rendertype.RenderType renderType, int lightCoords,
@@ -260,14 +260,14 @@ public final class EntityMeshes {
         @Override public void submitShadow(PoseStack poseStack, float radius,
                                            List<net.minecraft.client.renderer.entity.state.EntityRenderState.ShadowPiece> pieces) {}
         //? if >=26.2 {
-        /*@Override public void submitNameTag(PoseStack poseStack, net.minecraft.world.phys.@Nullable Vec3 attachment, int offset,
+        /^@Override public void submitNameTag(PoseStack poseStack, net.minecraft.world.phys.@Nullable Vec3 attachment, int offset,
                                             net.minecraft.network.chat.Component name, boolean seeThrough, int lightCoords,
-                                            net.minecraft.client.renderer.state.level.CameraRenderState camera) {}
-        *///?} else {
+                                            net.minecraft.client.renderer.state.CameraRenderState camera) {}
+        ^///?} else {
         @Override public void submitNameTag(PoseStack poseStack, net.minecraft.world.phys.@Nullable Vec3 attachment, int offset,
                                             net.minecraft.network.chat.Component name, boolean seeThrough, int lightCoords,
                                             double distanceToCameraSq,
-                                            net.minecraft.client.renderer.state.level.CameraRenderState camera) {}
+                                            net.minecraft.client.renderer.state.CameraRenderState camera) {}
         //?}
         @Override public void submitText(PoseStack poseStack, float x, float y, net.minecraft.util.FormattedCharSequence string,
                                          boolean dropShadow, net.minecraft.client.gui.Font.DisplayMode displayMode,
@@ -278,27 +278,27 @@ public final class EntityMeshes {
         @Override public void submitLeash(PoseStack poseStack,
                                           net.minecraft.client.renderer.entity.state.EntityRenderState.LeashState leashState) {}
         //? if >=26.2 {
-        /*@Override public void submitMovingBlock(PoseStack poseStack,
+        /^@Override public void submitMovingBlock(PoseStack poseStack,
                                                 net.minecraft.client.renderer.block.MovingBlockRenderState state,
                                                 int outlineColor) {}
         //? if >=26.3 {
-        /^@Override public void submitBreakingBlockModel(PoseStack poseStack,
-                                                       List<net.minecraft.client.renderer.block.dispatch.BlockStateModelPart> parts,
+        /^¹@Override public void submitBreakingBlockModel(PoseStack poseStack,
+                                                       List<net.minecraft.client.renderer.block.model.BlockStateModelPart> parts,
                                                        int progress, boolean isBlockTranslucent) {}
-        ^///?} else {
+        ¹^///?} else {
         @Override public void submitBreakingBlockModel(PoseStack poseStack,
-                                                       List<net.minecraft.client.renderer.block.dispatch.BlockStateModelPart> parts,
+                                                       List<net.minecraft.client.renderer.block.model.BlockStateModelPart> parts,
                                                        int progress) {}
         //?}
         @Override public void submitShapeOutline(PoseStack poseStack, net.minecraft.world.phys.shapes.VoxelShape shape,
                                                  net.minecraft.client.renderer.rendertype.RenderType renderType, int color,
                                                  float width, boolean afterTerrain) {}
         @Override public void submitQuadParticleGroup(
-                net.minecraft.client.renderer.state.level.QuadParticleRenderState particles) {}
+                net.minecraft.client.renderer.state.QuadParticleRenderState particles) {}
         @Override public void submitGizmoPrimitives(net.minecraft.client.renderer.gizmos.DrawableGizmoPrimitives.Group group,
-                                                    net.minecraft.client.renderer.state.level.CameraRenderState camera,
+                                                    net.minecraft.client.renderer.state.CameraRenderState camera,
                                                     boolean onTop) {}
-        *///?} else {
+        ^///?} else {
         @Override public void submitModelPart(net.minecraft.client.model.geom.ModelPart modelPart, PoseStack poseStack,
                                               net.minecraft.client.renderer.rendertype.RenderType renderType, int lightCoords,
                                               int overlayCoords,
@@ -311,49 +311,49 @@ public final class EntityMeshes {
         @Override public void submitParticleGroup(ParticleGroupRenderer particleGroupRenderer) {}
         //?}
         //? if >=26.1 && <26.2 {
-        @Override public void submitBreakingBlockModel(PoseStack poseStack,
-                                                       net.minecraft.client.renderer.block.dispatch.BlockStateModel model,
+        /^@Override public void submitBreakingBlockModel(PoseStack poseStack,
+                                                       net.minecraft.client.renderer.block.model.BlockStateModel model,
                                                        long seed, int progress) {}
-        //?}
+        ^///?}
         //? if >=26.1 {
-        @Override public void submitBlockModel(PoseStack poseStack, net.minecraft.client.renderer.rendertype.RenderType renderType,
-                                               List<net.minecraft.client.renderer.block.dispatch.BlockStateModelPart> parts,
+        /^@Override public void submitBlockModel(PoseStack poseStack, net.minecraft.client.renderer.rendertype.RenderType renderType,
+                                               List<net.minecraft.client.renderer.block.model.BlockStateModelPart> parts,
                                                int[] tintLayers, int lightCoords, int overlayCoords, int outlineColor) {}
         //? if >=26.3 {
-        /*@Override public void submitItem(PoseStack poseStack, net.minecraft.world.item.ItemDisplayContext displayContext,
+        /^¹@Override public void submitItem(PoseStack poseStack, net.minecraft.world.item.ItemDisplayContext displayContext,
                                          int lightCoords, int overlayCoords, int outlineColor, int[] tintLayers,
                                          net.minecraft.client.resources.model.geometry.ItemQuads quads,
                                          net.minecraft.client.renderer.item.ItemStackRenderState.FoilType foilType) {}
-        *///?} else {
+        ¹^///?} else {
         @Override public void submitItem(PoseStack poseStack, net.minecraft.world.item.ItemDisplayContext displayContext,
                                          int lightCoords, int overlayCoords, int outlineColor, int[] tintLayers,
-                                         List<net.minecraft.client.resources.model.geometry.BakedQuad> quads,
+                                         List<net.minecraft.client.renderer.block.model.BakedQuad> quads,
                                          net.minecraft.client.renderer.item.ItemStackRenderState.FoilType foilType) {}
         //?}
-        //?} else {
-        /*@Override public void submitBlock(PoseStack poseStack, net.minecraft.world.level.block.state.BlockState state,
+        ^///?} else {
+        @Override public void submitBlock(PoseStack poseStack, net.minecraft.world.level.block.state.BlockState state,
                                           int lightCoords, int overlayCoords, int outlineColor) {}
         @Override public void submitBlockModel(PoseStack poseStack, net.minecraft.client.renderer.rendertype.RenderType renderType,
-                                               net.minecraft.client.renderer.block.dispatch.BlockStateModel model,
+                                               net.minecraft.client.renderer.block.model.BlockStateModel model,
                                                float red, float green, float blue, int lightCoords, int overlayCoords,
                                                int outlineColor) {}
         @Override public void submitItem(PoseStack poseStack, net.minecraft.world.item.ItemDisplayContext displayContext,
                                          int lightCoords, int overlayCoords, int outlineColor, int[] tintLayers,
-                                         List<net.minecraft.client.resources.model.geometry.BakedQuad> quads,
+                                         List<net.minecraft.client.renderer.block.model.BakedQuad> quads,
                                          net.minecraft.client.renderer.rendertype.RenderType renderType,
                                          net.minecraft.client.renderer.item.ItemStackRenderState.FoilType foilType) {}
-        *///?}
+        //?}
         @Override public void submitCustomGeometry(PoseStack poseStack, net.minecraft.client.renderer.rendertype.RenderType renderType,
                                                    CustomGeometryRenderer customGeometryRenderer) {}
     }
-    //?} else {
-    /*/^*
+    *///?} else {
+    /**
      * Hands the model's buffer to the recorder and every other one to the sink. The model's buffer is the first one
      * whose render type uses the entity's own texture: every type {@code LivingEntityRenderer.getRenderType} picks
      * (cutout, translucent, outline when glowing) names it, while armor, held items and most layers use other
      * textures. A skipped body (invisible mob) or a {@code RenderLivingEvent.Pre} listener that draws first is
      * therefore not taken for the model, as in 26.1's model-identity match.
-     ^/
+     */
     private static final class Buffers implements net.minecraft.client.renderer.MultiBufferSource {
         private final Recorder recorder;
         private final String texture;
@@ -371,5 +371,5 @@ public final class EntityMeshes {
             return recorder;
         }
     }
-    *///?}
+    //?}
 }

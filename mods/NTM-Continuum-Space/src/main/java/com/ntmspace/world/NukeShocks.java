@@ -13,7 +13,7 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -46,7 +46,7 @@ public final class NukeShocks {
 
     public record Payload(Map<String, List<Shock>> shocks) implements GolemPayload {
         @Override
-        public Identifier id() {
+        public ResourceLocation id() {
             return CODEC.id();
         }
     }

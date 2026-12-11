@@ -267,7 +267,7 @@ public class TileEntityForceField extends TileEntityMachineBase implements IEner
         double my = -vec.y * shell;
         double mz = -vec.z * shell;
 
-        entity.snapTo(cx + mx, cy + my, cz + mz, 0, 0);
+        entity.moveTo(cx + mx, cy + my, cz + mz, 0, 0);
 
         Vec3 motion = entity.getDeltaMovement();
         double mo = motion.length();

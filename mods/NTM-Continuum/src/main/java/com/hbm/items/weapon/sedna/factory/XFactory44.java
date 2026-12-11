@@ -135,7 +135,7 @@ public final class XFactory44 {
         m44_equestrian_mn7 = BulletConfigs.register("m44_equestrian_mn7", new BulletConfig()
                 .setItem(ModAmmoItems.m44_equestrian).setDamage(0F).setOnImpact(LAMBDA_TORPEDO));
         rebar = BulletConfigs.register("rebar", new BulletConfig()
-                .setItem(() -> BuiltInRegistries.ITEM.getValue(Ids.of("hbm", "bolt_steel")))
+                .setItem(() -> BuiltInRegistries.ITEM.get(Ids.of("hbm", "bolt_steel")))
                 .setupDamageClass(DamageClass.EXPLOSIVE).setThresholdNegation(35F).setArmorPiercing(0.5F)
                 .setHeadshot(2.5F).setCorrupted(true));
     }

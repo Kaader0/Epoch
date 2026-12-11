@@ -1,7 +1,7 @@
 package dev.golem.core.fluid;
 
 //? if neoforge && <1.21.11 {
-/*import java.util.function.Predicate;
+import java.util.function.Predicate;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -243,4 +243,4 @@ final class NeoLegacyFluids {
         }
     }
 }
-*///?}
+//?}

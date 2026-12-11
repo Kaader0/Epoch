@@ -22,7 +22,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
@@ -224,7 +224,7 @@ public class TileEntityMachineStardar extends TileEntityMachineBase implements M
     }
 
     /** Programs a body's dimension; only this body's ground may use the machine's own coordinates. */
-    public void setTarget(Identifier target, boolean here) {
+    public void setTarget(ResourceLocation target, boolean here) {
         for (var body : DriveBody.values()) {
             if (Ids.keyId(body.level()).equals(target)) {
                 processDrive(body.key(), worldPosition.getX(), worldPosition.getZ(), here);

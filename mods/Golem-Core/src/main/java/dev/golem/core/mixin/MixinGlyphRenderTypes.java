@@ -25,10 +25,10 @@ public class MixinGlyphRenderTypes {
     //?}
     private static void golem$intensity(
             //? if >=1.21.11 {
-            net.minecraft.resources.Identifier
-            //?} else {
-            /*net.minecraft.resources.ResourceLocation
-            *///?}
+            /*net.minecraft.resources.Identifier
+            *///?} else {
+            net.minecraft.resources.ResourceLocation
+            //?}
             texture, CallbackInfoReturnable<GlyphRenderTypes> callback) {
         GlyphRenderTypes types = callback.getReturnValue();
         TextQuads.sheet(types.normal(), types.seeThrough(), types.polygonOffset(), texture.toString(), true);
@@ -37,10 +37,10 @@ public class MixinGlyphRenderTypes {
     @Inject(method = "createForColorTexture", at = @At("RETURN"))
     private static void golem$color(
             //? if >=1.21.11 {
-            net.minecraft.resources.Identifier
-            //?} else {
-            /*net.minecraft.resources.ResourceLocation
-            *///?}
+            /*net.minecraft.resources.Identifier
+            *///?} else {
+            net.minecraft.resources.ResourceLocation
+            //?}
             texture, CallbackInfoReturnable<GlyphRenderTypes> callback) {
         GlyphRenderTypes types = callback.getReturnValue();
         TextQuads.sheet(types.normal(), types.seeThrough(), types.polygonOffset(), texture.toString(), false);

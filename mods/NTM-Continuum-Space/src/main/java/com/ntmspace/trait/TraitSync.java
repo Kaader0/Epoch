@@ -13,7 +13,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import net.minecraft.network.RegistryFriendlyByteBuf;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 
@@ -29,7 +29,7 @@ public final class TraitSync {
 
     public record Payload(Map<String, Map<Class<? extends CelestialBodyTrait>, CelestialBodyTrait>> traits) implements GolemPayload {
         @Override
-        public Identifier id() {
+        public ResourceLocation id() {
             return CODEC.id();
         }
     }

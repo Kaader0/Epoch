@@ -4,7 +4,7 @@ import com.hbm.Constants;
 import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * S2C: the pollution of the region the player stands in (soot, poison, heavy metal, fallout), 1.7's "POLLUTION" block of
@@ -24,7 +24,7 @@ public record PollutionSyncPayload(float soot, float poison, float heavyMetal, f
             buffer -> new PollutionSyncPayload(buffer.readFloat(), buffer.readFloat(), buffer.readFloat(), buffer.readFloat()));
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

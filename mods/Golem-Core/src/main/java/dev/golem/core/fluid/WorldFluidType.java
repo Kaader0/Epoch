@@ -33,8 +33,8 @@ final class WorldFluidType extends net.neoforged.neoforge.fluids.FluidType {
             case WATER -> p = p.canSwim(true).canDrown(true).canExtinguish(true).canPushEntity(true).supportsBoating(true)
                     .canHydrate(true).fallDistanceModifier(0.0F).motionScale(0.014D)
                     //? if >=1.21.11 {
-                    .isWaterLike(true)
-                    //?}
+                    /*.isWaterLike(true)
+                    *///?}
                     .sound(net.neoforged.neoforge.common.SoundActions.BUCKET_FILL, SoundEvents.BUCKET_FILL)
                     .sound(net.neoforged.neoforge.common.SoundActions.BUCKET_EMPTY, SoundEvents.BUCKET_EMPTY);
             case LAVA -> p = p.canSwim(false).canDrown(false).canExtinguish(false).canPushEntity(true)
@@ -61,16 +61,16 @@ final class WorldFluidType extends net.neoforged.neoforge.fluids.FluidType {
     }
 
     //? if >=26.1 {
-    @Override
+    /*@Override
     public boolean move(LivingEntity entity, Vec3 movementVector, double gravity) {
         return FluidMotion.move(handle.spec.physics(), entity, movementVector, gravity, entity.getFluidTypeHeight(this));
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public boolean move(net.minecraft.world.level.material.FluidState state, LivingEntity entity, Vec3 movementVector, double gravity) {
         return FluidMotion.move(handle.spec.physics(), entity, movementVector, gravity, entity.getFluidTypeHeight(this));
     }
-    *///?}
+    //?}
 }
 //?} elif forge {
 /*import net.minecraft.network.chat.Component;

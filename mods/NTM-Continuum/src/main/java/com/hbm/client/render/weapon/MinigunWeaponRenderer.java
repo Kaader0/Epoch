@@ -7,12 +7,12 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 
 /** Exact Gem port of 1.7 ItemRenderMinigun, including the Lacunae skin and the half-length barrels of Bullet Hell. */
 public final class MinigunWeaponRenderer extends WeaponRenderer {
-    private static final Identifier MODEL_ID=Ids.of("hbm","models/weapons/minigun.obj");
+    private static final ResourceLocation MODEL_ID=Ids.of("hbm","models/weapons/minigun.obj");
     private final Surface body;
     private final boolean shortened;
     private WavefrontObj model;

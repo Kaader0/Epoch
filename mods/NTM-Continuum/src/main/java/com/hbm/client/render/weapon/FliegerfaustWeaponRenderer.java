@@ -7,12 +7,12 @@ import com.mojang.math.Axis;
 import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 
 /** Gem port of 1.7 ItemRenderFliegerfaust. The drum shows every rocket except while UNLOADING runs. */
 public final class FliegerfaustWeaponRenderer extends WeaponRenderer {
-    private static final Identifier MODEL_ID = Ids.of("hbm", "models/weapons/fliegerfaust.obj");
+    private static final ResourceLocation MODEL_ID = Ids.of("hbm", "models/weapons/fliegerfaust.obj");
     private static final Surface BODY = Surface.cutout("hbm:textures/models/weapons/fliegerfaust.png");
     private WavefrontObj model;
 

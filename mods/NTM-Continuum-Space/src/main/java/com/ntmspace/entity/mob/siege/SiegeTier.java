@@ -122,7 +122,7 @@ public class SiegeTier {
     /** Fresh copies of this tier's drops, resolved only after item registration. */
     public List<ItemStack> dropItems() {
         var out = new ArrayList<ItemStack>();
-        for (var drop : this.drops) out.add(new ItemStack(BuiltInRegistries.ITEM.getValue(Ids.parse(drop.itemId())), drop.count()));
+        for (var drop : this.drops) out.add(new ItemStack(BuiltInRegistries.ITEM.get(Ids.parse(drop.itemId())), drop.count()));
         return out;
     }
 

@@ -5,12 +5,12 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** 1.7 {@code ModelArmorHEV}: {@code hev.obj}, helmet/chest/arm/leg textures, boots on the leg bones. */
 public final class HEVArmorRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/hev.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/hev.obj");
 
     private static final Surface HELMET = skin("hev_helmet");
     private static final Surface CHEST = skin("hev_chest");

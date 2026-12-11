@@ -9,12 +9,12 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 
 /** Exact Gem port of 1.7 ItemRenderCongoLake. */
 public final class CongoLakeWeaponRenderer extends WeaponRenderer {
-    private static final Identifier MODEL_ID=Ids.of("hbm","models/weapons/congolake.obj");
+    private static final ResourceLocation MODEL_ID=Ids.of("hbm","models/weapons/congolake.obj");
     private static final Surface BODY=Surface.cutout("hbm:textures/models/weapons/congolake.png");
     private static final Surface CASING=Surface.cutout("hbm:textures/particle/casings.png");
     private WavefrontObj model;

@@ -278,7 +278,7 @@ public final class AtmosphereGameTests {
     }
 
     private static Item item(String id) {
-        return BuiltInRegistries.ITEM.getValue(Ids.parse(id));
+        return BuiltInRegistries.ITEM.get(Ids.parse(id));
     }
 
     /** A hollow 5 x 5 x 5 stone box around {@code centre}: 27 air blocks inside. */

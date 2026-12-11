@@ -1,7 +1,7 @@
 package dev.golem.core.render;
 
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
@@ -12,15 +12,15 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.util.Util;
 
 import java.util.function.Function;
-//?} else {
-/*import com.mojang.blaze3d.vertex.DefaultVertexFormat;
+*///?} else {
+import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.Util;
 
 import java.util.function.Function;
-*///?}
+//?}
 
 /**
  * The render type for a self-lit glow drawn over solid geometry (plasma, beams, flames), with the state a 1.7
@@ -53,7 +53,7 @@ public final class PlasmaGlowRenderType {
     }
 
     //? if >=1.21.11 {
-    private static final RenderPipeline PIPELINE = WorldPipelines.add(PipelineStates.depth(PipelineStates.vertices(PipelineStates.blend(RenderPipeline.builder(RenderPipelines.MATRICES_FOG_SNIPPET)
+    /*private static final RenderPipeline PIPELINE = WorldPipelines.add(PipelineStates.depth(PipelineStates.vertices(PipelineStates.blend(RenderPipeline.builder(RenderPipelines.MATRICES_FOG_SNIPPET)
             .withLocation("pipeline/golem_plasma_glow")
             .withVertexShader("core/entity")
             .withFragmentShader("core/entity")
@@ -61,7 +61,7 @@ public final class PlasmaGlowRenderType {
             .withShaderDefine("NO_OVERLAY")
             .withShaderDefine("NO_CARDINAL_LIGHTING")
             .withSampler("Sampler0"), BlendFunction.LIGHTNING)
-            , DefaultVertexFormat.ENTITY, VertexFormat.Mode.QUADS),
+            , DefaultVertexFormat.NEW_ENTITY, VertexFormat.Mode.QUADS),
             // Depth test as normal, depth WRITE off.
             PipelineStates.Depth.LESS_OR_EQUAL, false)
             .withCull(false)
@@ -80,7 +80,7 @@ public final class PlasmaGlowRenderType {
             .withShaderDefine("NO_OVERLAY")
             .withShaderDefine("NO_CARDINAL_LIGHTING")
             .withSampler("Sampler0"), BlendFunction.LIGHTNING)
-            , DefaultVertexFormat.ENTITY, VertexFormat.Mode.QUADS))
+            , DefaultVertexFormat.NEW_ENTITY, VertexFormat.Mode.QUADS))
             .withCull(false)
             .build(), RenderPipelines.ENTITY_TRANSLUCENT_EMISSIVE);
 
@@ -96,16 +96,16 @@ public final class PlasmaGlowRenderType {
     public static RenderType ofSeeThrough(Identifier texture) {
         return SEE_THROUGH.apply(texture);
     }
-    //?} else {
-    /*/^*
+    *///?} else {
+    /**
      * Pre-26.1 there is no pipeline object; the same state is a {@code CompositeState}. {@code create}
      * is protected on {@code RenderType}, hence the subclass.
-     ^/
+     */
     private static final class Factory extends RenderType {
         private Factory() { super(null, null, null, 0, false, false, null, null); }
 
         //? if <1.21 {
-        /^private static net.minecraft.client.renderer.ShaderInstance shader;
+        /*private static net.minecraft.client.renderer.ShaderInstance shader;
         private static boolean reloadRegistered;
 
         private static void registerReloads() {
@@ -126,7 +126,7 @@ public final class PlasmaGlowRenderType {
                 final class GlowShader extends net.minecraft.client.renderer.ShaderInstance {
                     GlowShader() throws java.io.IOException {
                         super(net.minecraft.client.Minecraft.getInstance().getResourceManager(),
-                                "rendertype_entity_translucent_emissive", DefaultVertexFormat.ENTITY);
+                                "rendertype_entity_translucent_emissive", DefaultVertexFormat.NEW_ENTITY);
                     }
 
                     @Override
@@ -154,7 +154,7 @@ public final class PlasmaGlowRenderType {
             return dev.golem.core.client.ShaderPacks.inUse()
                     ? net.minecraft.client.renderer.GameRenderer.getRendertypeEntityTranslucentEmissiveShader() : shader();
         }
-        ^///?}
+        *///?}
 
         static RenderType glow(ResourceLocation texture) {
             return glow(texture, false);
@@ -162,11 +162,11 @@ public final class PlasmaGlowRenderType {
 
         static RenderType glow(ResourceLocation texture, boolean seeThrough) {
             return create(seeThrough ? "golem_plasma_glow_see_through" : "golem_plasma_glow",
-                    DefaultVertexFormat.ENTITY, VertexFormat.Mode.QUADS, 256, false, true,
+                    DefaultVertexFormat.NEW_ENTITY, VertexFormat.Mode.QUADS, 256, false, true,
                     CompositeState.builder()
                             //? if <1.21 {
-                            /^.setShaderState(new ShaderStateShard(Factory::program))
-                            ^///?} else {
+                            /*.setShaderState(new ShaderStateShard(Factory::program))
+                            *///?} else {
                             .setShaderState(RENDERTYPE_ENTITY_TRANSLUCENT_EMISSIVE_SHADER)
                             //?}
                             .setTextureState(new TextureStateShard(texture, false, false))
@@ -192,5 +192,5 @@ public final class PlasmaGlowRenderType {
     public static RenderType ofSeeThrough(ResourceLocation texture) {
         return SEE_THROUGH.apply(texture);
     }
-    *///?}
+    //?}
 }

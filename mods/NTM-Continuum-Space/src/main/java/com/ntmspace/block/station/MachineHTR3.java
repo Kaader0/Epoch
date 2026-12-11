@@ -89,8 +89,8 @@ public class MachineHTR3 extends BlockMultiblockMachine implements IFluidConnect
         if (level.isClientSide() || player.isShiftKeyDown()) return InteractionResult.SUCCESS;
 
         ItemStack held = player.getMainHandItem();
-        if (!(held.getItem() instanceof IItemFluidId identifier)) return InteractionResult.TRY_WITH_EMPTY_HAND;
-        if (!(level.getBlockEntity(core) instanceof TileEntityMachineHTR3 htr3)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(held.getItem() instanceof IItemFluidId identifier)) return InteractionResult.PASS;
+        if (!(level.getBlockEntity(core) instanceof TileEntityMachineHTR3 htr3)) return InteractionResult.PASS;
 
         FluidType type = identifier.getType(level, core.getX(), core.getY(), core.getZ(), held);
         FT_Heatable heatable = type.getTrait(FT_Heatable.class);

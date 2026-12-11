@@ -6,7 +6,7 @@ import com.hbm.inventory.recipes.anvil.AnvilRecipes;
 import com.hbm.inventory.recipes.anvil.AnvilSmithingRecipe;
 import dev.golem.core.viewer.ViewerType;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 
@@ -43,7 +43,7 @@ public class AnvilSmithingRecipeHandler extends HbmRecipeCategory<AnvilSmithingR
     }
 
     @Override
-    public void draw(AnvilSmithingRecipe recipe, GuiGraphicsExtractor g, double mouseX, double mouseY) {
+    public void draw(AnvilSmithingRecipe recipe, GuiGraphics g, double mouseX, double mouseY) {
         super.draw(recipe, g, mouseX, mouseY);
         text(g, "Tier " + recipe.tier, 52, 43);
     }

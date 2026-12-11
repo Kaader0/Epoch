@@ -81,13 +81,13 @@ public final class Tools {
     }
 
     //? if >=1.21.11 {
-    /** A 26.1 tool material for a tier; enchantability is clamped because 26.1 rejects zero. */
+    /*/^* A 26.1 tool material for a tier; enchantability is clamped because 26.1 rejects zero. ^/
     public static net.minecraft.world.item.ToolMaterial material(ToolTier tier) {
         return new net.minecraft.world.item.ToolMaterial(incorrectFor(tier.level()), tier.uses(), tier.speed(),
                 tier.attackDamageBonus(), Math.max(1, tier.enchantability()), repairTag(tier));
     }
-    //?} else {
-    /*public static net.minecraft.world.item.Tier vanillaTier(ToolTier tier) {
+    *///?} else {
+    public static net.minecraft.world.item.Tier vanillaTier(ToolTier tier) {
         return new net.minecraft.world.item.Tier() {
             @Override public int getUses() { return tier.uses(); }
             @Override public float getSpeed() { return tier.speed(); }
@@ -95,7 +95,7 @@ public final class Tools {
             //? if >=1.21.1 {
             @Override public TagKey<Block> getIncorrectBlocksForDrops() { return incorrectFor(tier.level()); }
             //?} else {
-            /^@Override public int getLevel() { return tier.level(); }^/
+            /*@Override public int getLevel() { return tier.level(); }*/
             //?}
             @Override public int getEnchantmentValue() { return tier.enchantability(); }
             @Override public net.minecraft.world.item.crafting.Ingredient getRepairIngredient() {
@@ -104,7 +104,7 @@ public final class Tools {
             }
         };
     }
-    *///?}
+    //?}
 
     static TagKey<Item> repairTag(ToolTier tier) {
         return tier.repairItems() != null ? tier.repairItems()
@@ -120,14 +120,14 @@ public final class Tools {
     static Item.Properties unbreakableIfWorn(Item.Properties properties, ToolTier tier) {
         if (tier.uses() > 0) return properties;
         //? if >=1.21.11 {
-        return properties.component(net.minecraft.core.component.DataComponents.UNBREAKABLE, net.minecraft.util.Unit.INSTANCE)
+        /*return properties.component(net.minecraft.core.component.DataComponents.UNBREAKABLE, net.minecraft.util.Unit.INSTANCE)
                 .component(net.minecraft.core.component.DataComponents.TOOLTIP_DISPLAY,
                         net.minecraft.world.item.component.TooltipDisplay.DEFAULT
                                 .withHidden(net.minecraft.core.component.DataComponents.UNBREAKABLE, true));
-        //?} else if >=1.21.1 {
-        /*return properties.component(net.minecraft.core.component.DataComponents.UNBREAKABLE,
+        *///?} else if >=1.21.1 {
+        return properties.component(net.minecraft.core.component.DataComponents.UNBREAKABLE,
                 new net.minecraft.world.item.component.Unbreakable(false));
-        *///?} else {
+        //?} else {
         /*return properties;
         *///?}
     }

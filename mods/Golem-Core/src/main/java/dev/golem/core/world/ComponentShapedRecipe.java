@@ -87,10 +87,10 @@ public class ComponentShapedRecipe extends CompatCustomRecipe {
     }
 
     //? if >=1.21.11 {
-    public final net.minecraft.world.item.ItemStackTemplate resultTemplate() {
+    /*public final dev.golem.core.world.StackTemplate resultTemplate() {
         return result.template();
     }
-    //?}
+    *///?}
 
     @Override
     public boolean isSpecial() {
@@ -200,7 +200,7 @@ public class ComponentShapedRecipe extends CompatCustomRecipe {
     *///?}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public net.minecraft.world.item.crafting.PlacementInfo placementInfo() {
         return net.minecraft.world.item.crafting.PlacementInfo.createFromOptionals(ingredients.stream()
                 .map(ingredient -> ingredient.isEmpty()
@@ -220,10 +220,10 @@ public class ComponentShapedRecipe extends CompatCustomRecipe {
                 ItemStackSpec.slot(resultTemplate()),
                 new net.minecraft.world.item.crafting.display.SlotDisplay.ItemSlotDisplay(Items.CRAFTING_TABLE)));
     }
-    //?}
+    *///?}
 
     //? if <1.21.11 {
-    /*@Override
+    @Override
     public boolean canCraftInDimensions(int gridWidth, int gridHeight) {
         return width <= gridWidth && height <= gridHeight;
     }
@@ -234,14 +234,14 @@ public class ComponentShapedRecipe extends CompatCustomRecipe {
         for (ComponentIngredient ingredient : ingredients) copy.add(ingredient.displayIngredient());
         return copy;
     }
-    *///?}
+    //?}
 
     //? if >=1.21.1 && <1.21.11 {
-    /*@Override
+    @Override
     public ItemStack getResultItem(net.minecraft.core.HolderLookup.Provider registries) {
         return result.create();
     }
-    *///?}
+    //?}
 
     //? if <1.21.1 {
     /*@Override

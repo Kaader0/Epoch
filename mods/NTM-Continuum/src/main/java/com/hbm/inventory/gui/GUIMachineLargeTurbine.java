@@ -6,9 +6,9 @@ import dev.golem.core.gui.GuiDraw;
 import com.hbm.inventory.container.ContainerMachineLargeTurbine;
 import com.hbm.inventory.fluid.Fluids;
 import com.hbm.tileentity.machine.TileEntityMachineLargeTurbine;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 /**
@@ -19,7 +19,7 @@ import net.minecraft.world.entity.player.Inventory;
  */
 public class GUIMachineLargeTurbine extends CompatContainerScreen<ContainerMachineLargeTurbine> {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/generators/gui_turbine_large.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/generators/gui_turbine_large.png");
 
     public GUIMachineLargeTurbine(ContainerMachineLargeTurbine menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title, 176, 168);
@@ -27,13 +27,13 @@ public class GUIMachineLargeTurbine extends CompatContainerScreen<ContainerMachi
 
     /** 1.7: centred title at y=6, inventory at (8, ySize-96+2), both 4210752. */
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         GuiDraw.text(graphics, this.font, this.title, this.imageWidth / 2 - this.font.width(this.title) / 2, 6, 4210752, false);
         GuiDraw.text(graphics, this.font, this.playerInventoryTitle, 8, this.imageHeight - 96 + 2, 4210752, false);
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, this.leftPos, this.topPos, 0.0F, 0.0F, this.imageWidth, this.imageHeight, 256, 256);
 
         TileEntityMachineLargeTurbine te = this.menu.getTurbine();
@@ -57,7 +57,7 @@ public class GUIMachineLargeTurbine extends CompatContainerScreen<ContainerMachi
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachineLargeTurbine te = this.menu.getTurbine();
         if (te == null) return;
         int gl = this.leftPos, gt = this.topPos;

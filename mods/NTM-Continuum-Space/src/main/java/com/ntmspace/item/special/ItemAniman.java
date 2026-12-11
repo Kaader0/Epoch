@@ -37,7 +37,7 @@ public class ItemAniman extends CompatItem {
     @Override
     protected InteractionResult compatUse(Level level, Player player, InteractionHand hand) {
         if (com.hbm.config.VersatileConfig.hasPotionSickness(player)) {
-            return InteractionResult.TRY_WITH_EMPTY_HAND;
+            return InteractionResult.PASS;
         }
         return compatVanillaUse(level, player, hand);
     }

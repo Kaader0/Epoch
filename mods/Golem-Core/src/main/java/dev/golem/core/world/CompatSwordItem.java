@@ -26,10 +26,10 @@ import net.minecraft.world.level.Level;
  */
 public class CompatSwordItem extends
         //? if >=1.21.11 {
-        net.minecraft.world.item.Item
-        //?} else {
-        /*net.minecraft.world.item.SwordItem
-        *///?}
+        /*net.minecraft.world.item.Item
+        *///?} else {
+        net.minecraft.world.item.SwordItem
+        //?}
 {
     private final boolean wearsOnHit;
 
@@ -65,15 +65,15 @@ public class CompatSwordItem extends
                            int durability, float attackDamage, float attackSpeed,
                            net.minecraft.tags.TagKey<net.minecraft.world.item.Item> repairTag) {
         //? if >=1.21.11 {
-        super(properties.sword(steelMaterial(durability, repairTag), attackDamage, attackSpeed)
+        /*super(properties.sword(steelMaterial(durability, repairTag), attackDamage, attackSpeed)
                 .durability(durability)
                 .repairable(repairTag));
-        //?} else if >=1.21.1 {
-        /*super(steelTier(durability, repairTag),
+        *///?} else if >=1.21.1 {
+        super(steelTier(durability, repairTag),
                 properties.durability(durability).attributes(
                         net.minecraft.world.item.SwordItem.createAttributes(
                                 steelTier(durability, repairTag), (int) attackDamage, attackSpeed)));
-        *///?} else {
+        //?} else {
         /*super(steelTier(durability, repairTag), (int) attackDamage, attackSpeed,
                 properties.durability(durability));
         this.absoluteAttributes = false;
@@ -97,11 +97,11 @@ public class CompatSwordItem extends
     public CompatSwordItem(net.minecraft.world.item.Item.Properties properties, ToolTier tier,
                            float attackDamage, float attackSpeed, double movement, boolean wearsOnHit) {
         //? if >=1.21.11 {
-        super(modernSword(properties, tier, attackDamage, attackSpeed, movement, wearsOnHit));
-        //?} else if >=1.21.1 {
-        /*super(Tools.vanillaTier(tier), Tools.unbreakableIfWorn(properties, tier)
+        /*super(modernSword(properties, tier, attackDamage, attackSpeed, movement, wearsOnHit));
+        *///?} else if >=1.21.1 {
+        super(Tools.vanillaTier(tier), Tools.unbreakableIfWorn(properties, tier)
                 .attributes(Tools.attributes(attackDamage, attackSpeed, movement)));
-        *///?} else {
+        //?} else {
         /*super(Tools.vanillaTier(tier), 0, attackSpeed, properties);
         this.absoluteAttributes = true;
         this.legacyDamage = attackDamage;
@@ -112,7 +112,7 @@ public class CompatSwordItem extends
     }
 
     //? if >=1.21.11 {
-    private static Item.Properties modernSword(Item.Properties properties, ToolTier tier, float attackDamage,
+    /*private static Item.Properties modernSword(Item.Properties properties, ToolTier tier, float attackDamage,
                                                float attackSpeed, double movement, boolean wearsOnHit) {
         net.minecraft.core.HolderGetter<net.minecraft.world.level.block.Block> blocks =
                 net.minecraft.core.registries.BuiltInRegistries.acquireBootstrapRegistrationLookup(
@@ -136,15 +136,15 @@ public class CompatSwordItem extends
         return properties.attributes(Tools.attributes(attackDamage, attackSpeed, movement));
     }
 
-    /** The 1.7 steel tool material: level 3, 750 uses, speed 8, damage bonus 2, ench 10. */
+    /^* The 1.7 steel tool material: level 3, 750 uses, speed 8, damage bonus 2, ench 10. ^/
     private static net.minecraft.world.item.ToolMaterial steelMaterial(
             int durability, net.minecraft.tags.TagKey<net.minecraft.world.item.Item> repairTag) {
         return new net.minecraft.world.item.ToolMaterial(
                 net.minecraft.tags.BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
                 durability, 8.0F, 2.0F, 10, repairTag);
     }
-    //?} else {
-    /*private static net.minecraft.world.item.Tier steelTier(
+    *///?} else {
+    private static net.minecraft.world.item.Tier steelTier(
             int durability, net.minecraft.tags.TagKey<net.minecraft.world.item.Item> repairTag) {
         return new net.minecraft.world.item.Tier() {
             @Override public int getUses() { return durability; }
@@ -156,7 +156,7 @@ public class CompatSwordItem extends
                 return net.minecraft.tags.BlockTags.INCORRECT_FOR_DIAMOND_TOOL;
             }
             //?} else {
-            /^@Override public int getLevel() { return 3; }^/
+            /*@Override public int getLevel() { return 3; }*/
             //?}
             @Override public int getEnchantmentValue() { return 10; }
             @Override public net.minecraft.world.item.crafting.Ingredient getRepairIngredient() {
@@ -164,7 +164,7 @@ public class CompatSwordItem extends
             }
         };
     }
-    *///?}
+    //?}
 
     /** Receives the successful melee-hit hook; the sword loses one durability as vanilla does. */
     protected void compatHurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
@@ -186,7 +186,7 @@ public class CompatSwordItem extends
     }
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public void hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         compatHurtEnemy(stack, target, attacker);
     }
@@ -215,15 +215,15 @@ public class CompatSwordItem extends
         compatInventoryTick(stack, level, owner, slot,
                 slot == EquipmentSlot.MAINHAND || slot == EquipmentSlot.OFFHAND);
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public boolean hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
         compatHurtEnemy(stack, target, attacker);
         //? if >=1.21.1 {
         return super.hurtEnemy(stack, target, attacker);
         //?} else {
-        /^return wearsOnHit ? super.hurtEnemy(stack, target, attacker) : true;
-        ^///?}
+        /*return wearsOnHit ? super.hurtEnemy(stack, target, attacker) : true;
+        *///?}
     }
 
     //? if >=1.21.1 {
@@ -238,7 +238,7 @@ public class CompatSwordItem extends
                                 //? if >=1.21.1 {
                                 Item.TooltipContext context,
                                 //?} else {
-                                /^Level context,^/
+                                /*Level context,*/
                                 //?}
                                 List<Component> tooltip, TooltipFlag flag) {
         super.appendHoverText(stack, context, tooltip, flag);
@@ -260,7 +260,7 @@ public class CompatSwordItem extends
             compatInventoryTick(stack, serverLevel, owner, null, selected);
         }
     }
-    *///?}
+    //?}
 
     //? if <1.21.1 {
     /*@Override

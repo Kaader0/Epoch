@@ -4,9 +4,9 @@ import com.hbm.inventory.container.MenuRBMKOutgasser;
 import com.hbm.tileentity.machine.rbmk.BlockEntityRBMKOutgasser;
 import dev.golem.core.Ids;
 import dev.golem.core.gui.GuiDraw;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 /**
@@ -16,11 +16,11 @@ import net.minecraft.world.entity.player.Inventory;
  * {@link RBMKContainerScreen#extractLabels}, which draws exactly 1.7's title and "Inventory" strings.
  */
 public final class ScreenRBMKOutgasser extends RBMKContainerScreen<MenuRBMKOutgasser> {
-    private static final Identifier TEX = Ids.of("hbm", "textures/gui/reactors/gui_rbmk_outgasser.png");
+    private static final ResourceLocation TEX = Ids.of("hbm", "textures/gui/reactors/gui_rbmk_outgasser.png");
 
     public ScreenRBMKOutgasser(MenuRBMKOutgasser menu, Inventory inventory, Component title) { super(menu, inventory, title, 176, 186); }
 
-    @Override public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    @Override public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         texture(graphics, TEX);
         BlockEntityRBMKOutgasser outgasser = menu.blockEntity();
         if (outgasser == null) return;
@@ -30,7 +30,7 @@ public final class ScreenRBMKOutgasser extends RBMKContainerScreen<MenuRBMKOutga
         if (gas > 0) GuiDraw.blit(graphics, TEX, leftPos + 115, topPos + 66 - gas, 188, 42 - gas, 10, gas, 256, 256);
     }
 
-    @Override protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    @Override protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         BlockEntityRBMKOutgasser outgasser = menu.blockEntity();
         if (outgasser == null) return;
         // 1.7 FluidTank.renderTankInfo hit test: x <= mouse < x + w, y < mouse <= y + h.

@@ -14,10 +14,10 @@ import dev.golem.core.gui.MouseInput;
 import dev.golem.core.net.GolemNetwork;
 import java.util.List;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 /**
@@ -31,7 +31,7 @@ import net.minecraft.world.entity.player.Inventory;
  */
 public class GUIOrbitalStationLauncher extends CompatContainerScreen<ContainerOrbitalStationLauncher> {
 
-    private static final Identifier TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_orbital_launcher.png");
+    private static final ResourceLocation TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/machine/gui_orbital_launcher.png");
 
     private final RocketPreview preview = new RocketPreview();
 
@@ -60,7 +60,7 @@ public class GUIOrbitalStationLauncher extends CompatContainerScreen<ContainerOr
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 256, 256);
         TileEntityOrbitalStationLauncher machine = menu.getLauncher();
         RocketStruct rocket = rocket();
@@ -117,7 +117,7 @@ public class GUIOrbitalStationLauncher extends CompatContainerScreen<ContainerOr
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         if (checkClick(mouseX, mouseY, 17, 34, 18, 8)) {
             GuiDraw.blit(graphics, TEXTURE, 17, 34, imageWidth, 36F, 18, 8, 256, 256);
         }

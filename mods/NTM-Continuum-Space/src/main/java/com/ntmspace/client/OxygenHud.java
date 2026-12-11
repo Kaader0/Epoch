@@ -7,7 +7,7 @@ import dev.golem.core.client.Hud;
 import dev.golem.core.client.VanillaHud;
 import dev.golem.core.gui.GuiDraw;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -44,7 +44,7 @@ public final class OxygenHud {
         return Breathing.getOxy(player) < Breathing.FULL_BREATH || !Breathing.getOxygenTank(player).isEmpty();
     }
 
-    private static void render(GuiGraphicsExtractor graphics) {
+    private static void render(GuiGraphics graphics) {
         Minecraft mc = Minecraft.getInstance();
         Player player = mc.player;
         if (player == null || mc.options.hideGui || player.isCreative() || player.isSpectator()) return;

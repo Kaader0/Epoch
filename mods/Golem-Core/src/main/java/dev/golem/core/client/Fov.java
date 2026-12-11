@@ -90,9 +90,9 @@ public final class Fov {
     public static float current() {
         Minecraft minecraft = Minecraft.getInstance();
         //? if >=26.1 {
-        return minecraft.gameRenderer.getMainCamera().getFov();
-        //?} else {
-        /*if (!recording) {
+        /*return minecraft.gameRenderer.getMainCamera().getFov();
+        *///?} else {
+        if (!recording) {
             recording = true;
             //? if neoforge {
             net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,
@@ -100,15 +100,15 @@ public final class Fov {
                         if (event.usedConfiguredFov()) record(event.getFOV());
                     });
             //?} elif forge {
-            /^net.minecraftforge.common.MinecraftForge.EVENT_BUS.addListener(net.minecraftforge.eventbus.api.EventPriority.LOWEST,
+            /*net.minecraftforge.common.MinecraftForge.EVENT_BUS.addListener(net.minecraftforge.eventbus.api.EventPriority.LOWEST,
                     (net.minecraftforge.client.event.ViewportEvent.ComputeFov event) -> {
                         if (event.usedConfiguredFov()) record(event.getFOV());
                     });
-            ^///?}
+            *///?}
         }
         float fov = lastWorldFov;
         return Float.isNaN(fov) ? minecraft.options.fov().get().floatValue() : fov;
-        *///?}
+        //?}
     }
 
     /** Records the level FOV vanilla computed this frame (before 26.1; see {@link #current}). */

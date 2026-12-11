@@ -1,7 +1,7 @@
 package dev.golem.core.mixin;
 
 //? if >=1.21.11 {
-import dev.golem.core.render.WorldEffects;
+/*import dev.golem.core.render.WorldEffects;
 import net.minecraft.client.renderer.LevelRenderer;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -14,8 +14,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(LevelRenderer.class)
 public class MixinWorldEffects {
     //? if >=26.2 {
-    /*private static final String RENDER_LEVEL = "render";
-    *///?} else {
+    /^private static final String RENDER_LEVEL = "render";
+    ^///?} else {
     private static final String RENDER_LEVEL = "renderLevel";
     //?}
 
@@ -25,13 +25,13 @@ public class MixinWorldEffects {
     }
 
     //? if <26.1 {
-    /*// 1.21.11 keeps the culling frustum in a renderLevel local; 26.1's camera holds it.
+    // 1.21.11 keeps the culling frustum in a renderLevel local; 26.1's camera holds it.
     @Inject(method = "prepareCullFrustum", at = @At("RETURN"))
     private void golem$cullFrustum(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<
             net.minecraft.client.renderer.culling.Frustum> cir) {
         dev.golem.core.render.Frustums.capture(cir.getReturnValue());
     }
-    *///?}
+    //?}
 
     @Inject(method = RENDER_LEVEL, at = @At(value = "INVOKE",
             target = "Lnet/minecraft/client/renderer/LevelTargetBundle;clear()V"))
@@ -50,4 +50,4 @@ public class MixinWorldEffects {
         WorldEffects.end();
     }
 }
-//?}
+*///?}

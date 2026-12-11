@@ -94,7 +94,7 @@ public class MachineAtmosphericEmitter extends BlockMultiblockMachine implements
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand,
                                           ItemStack stack, BlockHitResult hit) {
         // as HBM's drain (same 1.7 click code): only an identifier is used here
-        if (!(stack.getItem() instanceof IItemFluidId identifier)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(stack.getItem() instanceof IItemFluidId identifier)) return InteractionResult.PASS;
         if (level.isClientSide() || player.isShiftKeyDown()) return InteractionResult.SUCCESS;
         if (!(MultiblockSurface.coreEntity(level, pos) instanceof TileEntityAtmosphericEmitter emitter)) {
             return InteractionResult.SUCCESS;
@@ -107,7 +107,7 @@ public class MachineAtmosphericEmitter extends BlockMultiblockMachine implements
 
     @Override
     protected InteractionResult onUseWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {
-        return level.isClientSide() || player.isShiftKeyDown() ? InteractionResult.SUCCESS : InteractionResult.TRY_WITH_EMPTY_HAND;
+        return level.isClientSide() || player.isShiftKeyDown() ? InteractionResult.SUCCESS : InteractionResult.PASS;
     }
 
     @Override

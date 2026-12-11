@@ -16,7 +16,7 @@
 // authored file is left in a generated folder (it would be merged with or override the generated rows); fewer means rows
 // never reached this node. Logs "generatedData: packed N generated file(s) in M folder(s)".
 
-val generatedDataGenerator = findProperty("golem.build.generatedData.generator")?.toString() ?: ":26.1-neoforge:runGenerateData"
+val generatedDataGenerator = findProperty("golem.build.generatedData.generator")?.toString() ?: ":1.21.1-neoforge:runGenerateData" // Epoch: only the 1.21.1 NeoForge node exists
 val generatedDataRoot = findProperty("golem.build.generatedData.root")?.toString()?.let {
     rootProject.layout.projectDirectory.dir(it)
 } ?: rootProject.layout.buildDirectory.dir("generated/data").get()

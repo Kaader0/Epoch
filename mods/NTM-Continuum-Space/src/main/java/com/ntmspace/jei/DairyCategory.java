@@ -12,8 +12,8 @@ import dev.golem.core.viewer.Drawable;
 import dev.golem.core.viewer.Role;
 import dev.golem.core.viewer.SlotLayout;
 import java.util.List;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.resources.Identifier;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.material.Fluid;
 
@@ -28,7 +28,7 @@ public final class DairyCategory extends HbmRecipeCategory<DairyCategory.Recipe>
                 new ItemStack(SpaceMachines.MACHINE_MILK_REFORMER.get()), "gui_nei.png");
     }
 
-    public Identifier id() {
+    public ResourceLocation id() {
         return Ids.parse(type().id());
     }
 
@@ -53,11 +53,11 @@ public final class DairyCategory extends HbmRecipeCategory<DairyCategory.Recipe>
     }
 
     @Override
-    public void draw(Recipe recipe, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
+    public void draw(Recipe recipe, GuiGraphics graphics, double mouseX, double mouseY) {
         super.draw(recipe, graphics, mouseX, mouseY);
         machinePill.draw(graphics, 74, 14);
     }
 
-    public record Recipe(Identifier id, Fluid input, int inputAmount, List<Fluid> outputs, int[] outputAmounts) {}
+    public record Recipe(ResourceLocation id, Fluid input, int inputAmount, List<Fluid> outputs, int[] outputAmounts) {}
 }
 //?}

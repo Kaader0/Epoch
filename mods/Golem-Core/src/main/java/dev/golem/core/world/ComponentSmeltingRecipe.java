@@ -18,14 +18,14 @@ public final class ComponentSmeltingRecipe extends SmeltingRecipe {
     protected ComponentSmeltingRecipe(String namespace, String path, ComponentIngredient ingredient, ItemStackSpec result,
                                       float experience, int cookingTime) {
         //? if >=26.1 {
-        super(new net.minecraft.world.item.crafting.Recipe.CommonInfo(true),
+        /*super(new net.minecraft.world.item.crafting.Recipe.CommonInfo(true),
                 new net.minecraft.world.item.crafting.AbstractCookingRecipe.CookingBookInfo(
                         net.minecraft.world.item.crafting.CookingBookCategory.MISC, ""),
                 ingredient.displayIngredient(), result.template(), experience, cookingTime);
-        //?} else if >=1.21.1 {
-        /*super("", net.minecraft.world.item.crafting.CookingBookCategory.MISC,
+        *///?} else if >=1.21.1 {
+        super("", net.minecraft.world.item.crafting.CookingBookCategory.MISC,
                 ingredient.displayIngredient(), result.create(), experience, cookingTime);
-        *///?} else {
+        //?} else {
         /*super(new net.minecraft.resources.ResourceLocation(namespace, path), "",
                 net.minecraft.world.item.crafting.CookingBookCategory.MISC,
                 ingredient.displayIngredient(), result.create(), experience, cookingTime);
@@ -39,14 +39,14 @@ public final class ComponentSmeltingRecipe extends SmeltingRecipe {
     }
 
     //? if >=1.21.11 {
-    public net.minecraft.world.item.ItemStackTemplate resultTemplate() {
+    /*public dev.golem.core.world.StackTemplate resultTemplate() {
         return resultSpec.template();
     }
-    //?} else {
-    /*public ItemStack result() {
+    *///?} else {
+    public ItemStack result() {
         return resultSpec.create();
     }
-    *///?}
+    //?}
 
     //? if >=1.21.1 {
     @Override

@@ -149,7 +149,7 @@ public class MachineDysonLauncher extends BlockMultiblockMachine implements ILoo
     @Override
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand,
                                           ItemStack stack, BlockHitResult hit) {
-        if (stack.isEmpty()) return InteractionResult.TRY_WITH_EMPTY_HAND; // the empty hand: useAtCore
+        if (stack.isEmpty()) return InteractionResult.PASS; // the empty hand: useAtCore
         return interact(level, pos, player, stack);
     }
 

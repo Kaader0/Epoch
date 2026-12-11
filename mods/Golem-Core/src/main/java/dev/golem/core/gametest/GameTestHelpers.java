@@ -43,8 +43,8 @@ import net.minecraft.server.network.CommonListenerCookie;
 //?}
 
 //? if <1.21.11 {
-/*import net.minecraft.gametest.framework.GameTestAssertException;
-*///?}
+import net.minecraft.gametest.framework.GameTestAssertException;
+//?}
 
 /**
  * {@code GameTestHelper} calls whose shape changed between the two test frameworks.
@@ -92,15 +92,15 @@ public final class GameTestHelpers {
      */
     public static <T extends BlockEntity> T blockEntity(GameTestHelper helper, BlockPos pos, Class<T> type) {
         //? if >=1.21.11 {
-        return helper.getBlockEntity(pos, type);
-        //?} else {
-        /*BlockEntity be = helper.getBlockEntity(pos);
+        /*return helper.getBlockEntity(pos, type);
+        *///?} else {
+        BlockEntity be = helper.getBlockEntity(pos);
         if (!type.isInstance(be)) {
             throw new GameTestAssertException("Expected " + type.getSimpleName() + " at " + pos
                     + " but found " + (be == null ? "nothing" : be.getClass().getSimpleName()));
         }
         return type.cast(be);
-        *///?}
+        //?}
     }
 
     /** Creates the test player despite the GameTest helper's era-specific overload. */
@@ -154,14 +154,14 @@ public final class GameTestHelpers {
     /** Saves {@code source} as a world save would and loads the result into {@code target}, its id and UUID included. */
     public static void copyPersistentData(Entity source, Entity target) {
         //? if >=1.21.11 {
-        var out = net.minecraft.world.level.storage.TagValueOutput.createWithContext(
+        /*var out = net.minecraft.world.level.storage.TagValueOutput.createWithContext(
                 net.minecraft.util.ProblemReporter.DISCARDING, source.level().registryAccess());
         source.saveWithoutId(out);
         target.load(net.minecraft.world.level.storage.TagValueInput.create(
                 net.minecraft.util.ProblemReporter.DISCARDING, target.level().registryAccess(), out.buildResult()));
-        //?} else {
-        /*target.load(source.saveWithoutId(new net.minecraft.nbt.CompoundTag()));
-        *///?}
+        *///?} else {
+        target.load(source.saveWithoutId(new net.minecraft.nbt.CompoundTag()));
+        //?}
     }
 
     /** Creates an owned server-player fixture with a real listener and an in-memory outbound connection. */
@@ -203,15 +203,15 @@ public final class GameTestHelpers {
         try {
             if (readVarInt(buffer) != dev.golem.core.net.GolemWire.packetId()) return null;
             //? if >=1.21.11 {
-            return new FriendlyByteBuf(buffer).readIdentifier().toString();
-            //?} elif forge {
+            /*return new FriendlyByteBuf(buffer).readIdentifier().toString();
+            *///?} elif forge {
             /*var reader = new FriendlyByteBuf(buffer);
             var channel = reader.readResourceLocation();
             if (!channel.equals(GolemNetwork.forgeChannel())) return channel.toString();
             return GolemNetwork.forgePayloadId(reader.readByte() & 0xff);
             *///?} else {
-            /*return new FriendlyByteBuf(buffer).readResourceLocation().toString();
-            *///?}
+            return new FriendlyByteBuf(buffer).readResourceLocation().toString();
+            //?}
         } catch (RuntimeException malformed) {
             return null;
         }
@@ -227,10 +227,10 @@ public final class GameTestHelpers {
         readVarInt(buffer);
         FriendlyByteBuf reader = new FriendlyByteBuf(buffer);
         //? if >=1.21.11 {
-        reader.readIdentifier();
-        //?} else {
-        /*reader.readResourceLocation();
-        *///?}
+        /*reader.readIdentifier();
+        *///?} else {
+        reader.readResourceLocation();
+        //?}
         //? if forge && <1.20.5 {
         /*reader.readByte();
         *///?}
@@ -327,10 +327,10 @@ public final class GameTestHelpers {
 
     private static long chunkKey(int chunkX, int chunkZ) {
         //? if >=26.1 {
-        return net.minecraft.world.level.ChunkPos.pack(chunkX, chunkZ);
-        //?} else {
-        /*return net.minecraft.world.level.ChunkPos.asLong(chunkX, chunkZ);
-        *///?}
+        /*return net.minecraft.world.level.ChunkPos.pack(chunkX, chunkZ);
+        *///?} else {
+        return net.minecraft.world.level.ChunkPos.asLong(chunkX, chunkZ);
+        //?}
     }
 
     public static MockServerPlayer mockServerPlayer(GameTestHelper helper) {
@@ -368,10 +368,10 @@ public final class GameTestHelpers {
     public static void setOp(ServerPlayer player, boolean op) {
         PlayerList players = player.level().getServer().getPlayerList();
         //? if >=1.21.11 {
-        net.minecraft.server.players.NameAndId id = new net.minecraft.server.players.NameAndId(player.getGameProfile());
-        //?} else {
-        /*GameProfile id = player.getGameProfile();
-        *///?}
+        /*net.minecraft.server.players.NameAndId id = new net.minecraft.server.players.NameAndId(player.getGameProfile());
+        *///?} else {
+        GameProfile id = player.getGameProfile();
+        //?}
         if (op) players.op(id);
         else players.deop(id);
     }

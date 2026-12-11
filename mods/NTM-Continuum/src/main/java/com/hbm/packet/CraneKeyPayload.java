@@ -4,7 +4,7 @@ import com.hbm.Constants;
 import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** C2S edge update for one RBMK crane control key. */
 public record CraneKeyPayload(int key, boolean pressed) implements GolemPayload {
@@ -16,5 +16,5 @@ public record CraneKeyPayload(int key, boolean pressed) implements GolemPayload 
             },
             buffer -> new CraneKeyPayload(buffer.readVarInt(), buffer.readBoolean()));
 
-    @Override public Identifier id() { return CODEC.id(); }
+    @Override public ResourceLocation id() { return CODEC.id(); }
 }

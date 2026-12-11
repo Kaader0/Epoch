@@ -1,27 +1,27 @@
 package dev.golem.core.gui;
 
 //? if >=1.21.11 {
-import com.mojang.blaze3d.platform.Lighting;
+/*import com.mojang.blaze3d.platform.Lighting;
 import com.mojang.blaze3d.vertex.PoseStack;
 import dev.golem.core.render.VanillaSubmitSink;
 //? if >=26.3 {
-/*import dev.golem.core.render.Passes;
-*///?}
+/^import dev.golem.core.render.Passes;
+^///?}
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.navigation.ScreenRectangle;
 import net.minecraft.client.gui.render.pip.PictureInPictureRenderer;
 //? if >=26.2 {
-/*import net.minecraft.client.renderer.SubmitNodeCollector;
-*///?} else {
+/^import net.minecraft.client.renderer.SubmitNodeCollector;
+^///?} else {
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.feature.FeatureRenderDispatcher;
 //?}
-import net.minecraft.client.renderer.state.gui.pip.PictureInPictureRenderState;
-import net.minecraft.client.renderer.state.level.CameraRenderState;
+import net.minecraft.client.gui.render.state.pip.PictureInPictureRenderState;
+import net.minecraft.client.renderer.state.CameraRenderState;
 import org.jspecify.annotations.Nullable;
 
-/**
+/^*
  * The picture-in-picture renderer behind {@link GuiScenes} on 26.1.
  *
  * <p>It is vanilla's {@code GuiEntityRenderer} without the entity: the offscreen target, the orthographic
@@ -37,10 +37,10 @@ import org.jspecify.annotations.Nullable;
  * frame would both show the last render. Scenes therefore take one of {@link #SLOTS} state classes, each with
  * its own renderer and texture, in draw order. Scenes beyond {@link #SLOTS} in a frame reuse slots and show a
  * later scene's picture.
- */
+ ^/
 final class GuiSceneRenderer extends PictureInPictureRenderer<GuiSceneRenderer.State> {
 
-    /** Distinct scenes one frame can show; each is one more offscreen texture (sized to its scene). */
+    /^* Distinct scenes one frame can show; each is one more offscreen texture (sized to its scene). ^/
     static final int SLOTS = 4;
 
     static sealed class State implements PictureInPictureRenderState permits Slot0, Slot1, Slot2, Slot3 {
@@ -49,7 +49,7 @@ final class GuiSceneRenderer extends PictureInPictureRenderer<GuiSceneRenderer.S
         private final @Nullable ScreenRectangle scissor;
         private final @Nullable ScreenRectangle bounds;
 
-        /** {@code scissor} is the clip in force, so a scene inside a scrolled panel is cut as older nodes cut it. */
+        /^* {@code scissor} is the clip in force, so a scene inside a scrolled panel is cut as older nodes cut it. ^/
         State(GuiScenes.Scene scene, int x0, int y0, int x1, int y1, @Nullable ScreenRectangle scissor) {
             this.scene = scene;
             this.x0 = x0;
@@ -86,24 +86,24 @@ final class GuiSceneRenderer extends PictureInPictureRenderer<GuiSceneRenderer.S
     private static final java.util.List<Class<? extends State>> SLOT_CLASSES =
             java.util.List.of(Slot0.class, Slot1.class, Slot2.class, Slot3.class);
 
-    /** The extractor the last scene was submitted through: a new one means a new frame, so slots restart at 0. */
-    private static java.lang.ref.WeakReference<GuiGraphicsExtractor> frame = new java.lang.ref.WeakReference<>(null);
+    /^* The extractor the last scene was submitted through: a new one means a new frame, so slots restart at 0. ^/
+    private static java.lang.ref.WeakReference<GuiGraphics> frame = new java.lang.ref.WeakReference<>(null);
     private static int nextSlot;
 
     private final Class<? extends State> stateClass;
 
     //? if >=26.2 {
-    /*GuiSceneRenderer(Class<? extends State> stateClass) {
+    /^GuiSceneRenderer(Class<? extends State> stateClass) {
         this.stateClass = stateClass;
     }
-    *///?} else {
+    ^///?} else {
     GuiSceneRenderer(MultiBufferSource.BufferSource bufferSource, Class<? extends State> stateClass) {
         super(bufferSource);
         this.stateClass = stateClass;
     }
     //?}
 
-    /** Adds the loader registration, one renderer per slot; the renderer list is built once, with the game renderer. */
+    /^* Adds the loader registration, one renderer per slot; the renderer list is built once, with the game renderer. ^/
     @SuppressWarnings({"unchecked", "rawtypes"})
     static void register() {
         //? if neoforge {
@@ -111,30 +111,30 @@ final class GuiSceneRenderer extends PictureInPictureRenderer<GuiSceneRenderer.S
                 (net.neoforged.neoforge.client.event.RegisterPictureInPictureRenderersEvent event) -> {
                     for (Class<? extends State> slot : SLOT_CLASSES) {
                         //? if >=26.2 {
-                        /*event.register((Class) slot, () -> new GuiSceneRenderer(slot));
-                        *///?} else {
+                        /^event.register((Class) slot, () -> new GuiSceneRenderer(slot));
+                        ^///?} else {
                         event.register((Class) slot, bufferSource -> new GuiSceneRenderer(bufferSource, slot));
                         //?}
                     }
                 });
         //?} elif fabric {
-        /*for (Class<? extends State> slot : SLOT_CLASSES) {
+        /^for (Class<? extends State> slot : SLOT_CLASSES) {
             //? if >=26.2 {
-            /^net.fabricmc.fabric.api.client.rendering.v1.PictureInPictureRendererRegistry.register(
+            /^¹net.fabricmc.fabric.api.client.rendering.v1.PictureInPictureRendererRegistry.register(
                     context -> new GuiSceneRenderer(slot));
-            ^///?} elif >=26.1 {
+            ¹^///?} elif >=26.1 {
             net.fabricmc.fabric.api.client.rendering.v1.PictureInPictureRendererRegistry.register(
                     context -> new GuiSceneRenderer(context.bufferSource(), slot));
             //?} else {
-            /^net.fabricmc.fabric.api.client.rendering.v1.SpecialGuiElementRegistry.register(
+            /^¹net.fabricmc.fabric.api.client.rendering.v1.SpecialGuiElementRegistry.register(
                     context -> new GuiSceneRenderer(context.vertexConsumers(), slot));
-            ^///?}
+            ¹^///?}
         }
-        *///?}
+        ^///?}
     }
 
-    /** Queues one scene for this frame's picture-in-picture pass, in the next free slot of this frame. */
-    static void submit(GuiGraphicsExtractor graphics, int x0, int y0, int x1, int y1, GuiScenes.Scene scene) {
+    /^* Queues one scene for this frame's picture-in-picture pass, in the next free slot of this frame. ^/
+    static void submit(GuiGraphics graphics, int x0, int y0, int x1, int y1, GuiScenes.Scene scene) {
         if (frame.get() != graphics) {
             frame = new java.lang.ref.WeakReference<>(graphics);
             nextSlot = 0;
@@ -143,8 +143,8 @@ final class GuiSceneRenderer extends PictureInPictureRenderer<GuiSceneRenderer.S
         //? if neoforge {
         ScreenRectangle clip = graphics.peekScissorStack();
         //?} else {
-        /*ScreenRectangle clip = graphics.scissorStack.peek();
-        *///?}
+        /^ScreenRectangle clip = graphics.scissorStack.peek();
+        ^///?}
         State state = switch (slot) {
             case 0 -> new Slot0(scene, x0, y0, x1, y1, clip);
             case 1 -> new Slot1(scene, x0, y0, x1, y1, clip);
@@ -156,12 +156,12 @@ final class GuiSceneRenderer extends PictureInPictureRenderer<GuiSceneRenderer.S
         //? if neoforge {
         graphics.submitPictureInPictureRenderState(state);
         //?} else {
-        /*//? if >=26.1 {
+        /^//? if >=26.1 {
         graphics.guiRenderState.addPicturesInPictureState(state);
         //?} else {
-        /^graphics.guiRenderState.submitPicturesInPictureState(state);
+        /^¹graphics.guiRenderState.submitPicturesInPictureState(state);
+        ¹^///?}
         ^///?}
-        *///?}
     }
 
     @Override
@@ -171,22 +171,22 @@ final class GuiSceneRenderer extends PictureInPictureRenderer<GuiSceneRenderer.S
     }
 
     //? if >=26.2 {
-    /*@Override
+    /^@Override
     protected void renderToTexture(State state, PoseStack poseStack, SubmitNodeCollector collector) {
         Minecraft.getInstance().gameRenderer.getLighting().setupFor(Lighting.Entry.ENTITY_IN_UI);
         poseStack.scale(1.0F, 1.0F, -1.0F);
         //? if >=26.3 {
-        /^Passes.picture(textureView, depthTextureView);
+        /^¹Passes.picture(textureView, depthTextureView);
         try {
             state.scene().draw(poseStack, new VanillaSubmitSink(collector, new CameraRenderState()), GuiScenes.CAMERA);
         } finally {
             Passes.picture(null, null);
         }
-        ^///?} else {
+        ¹^///?} else {
         state.scene().draw(poseStack, new VanillaSubmitSink(collector, new CameraRenderState()), GuiScenes.CAMERA);
         //?}
     }
-    *///?} else {
+    ^///?} else {
     @Override
     protected void renderToTexture(State state, PoseStack poseStack) {
         Minecraft minecraft = Minecraft.getInstance();
@@ -199,7 +199,7 @@ final class GuiSceneRenderer extends PictureInPictureRenderer<GuiSceneRenderer.S
     }
     //?}
 
-    /** Centred vertically as well as horizontally, like the entity preview. */
+    /^* Centred vertically as well as horizontally, like the entity preview. ^/
     @Override
     protected float getTranslateY(int height, int guiScale) {
         return height / 2.0F;
@@ -210,4 +210,4 @@ final class GuiSceneRenderer extends PictureInPictureRenderer<GuiSceneRenderer.S
         return "golem scene";
     }
 }
-//?}
+*///?}

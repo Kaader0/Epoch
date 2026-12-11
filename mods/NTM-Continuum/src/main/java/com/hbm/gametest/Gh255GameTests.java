@@ -48,7 +48,7 @@ public final class Gh255GameTests {
 
     /** Glass pane over tungsten wire, redstone, tungsten wire, over a steel plate: four lights. */
     private static void recipe(GameTestHelper helper) {
-        ItemStack pane = new ItemStack(Items.GLASS_PANE), wire = new ItemStack(BuiltInRegistries.ITEM.getValue(Ids.of(Constants.MOD_ID, "wire_fine_tungsten")));
+        ItemStack pane = new ItemStack(Items.GLASS_PANE), wire = new ItemStack(BuiltInRegistries.ITEM.get(Ids.of(Constants.MOD_ID, "wire_fine_tungsten")));
         List<ItemStack> grid = List.of(ItemStack.EMPTY, pane, ItemStack.EMPTY,
                 wire, new ItemStack(Items.REDSTONE), wire.copy(),
                 ItemStack.EMPTY, new ItemStack(ModItems.plate_steel.get()), ItemStack.EMPTY);

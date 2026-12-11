@@ -10,7 +10,7 @@ import dev.golem.core.render.CompatRenderTypes;
 import dev.golem.core.render.SubmitSink;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import org.joml.Quaternionf;
 
@@ -66,6 +66,6 @@ public class RenderSiegeUFO extends CompatEntityRenderer<EntitySiegeUFO, RenderS
         float tilt;
         float hurt;
         boolean hurtActive;
-        Identifier skin;
+        ResourceLocation skin;
     }
 }

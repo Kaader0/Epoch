@@ -5,12 +5,12 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** 1.7 {@code ModelArmorBismuth}: one texture over every part, boots on the leg bones. */
 public final class BismuthArmorRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/bismuth.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/bismuth.obj");
     private static final Surface SKIN = Surface.cutout("hbm:textures/armor/bismuth.png");
 
     @Override

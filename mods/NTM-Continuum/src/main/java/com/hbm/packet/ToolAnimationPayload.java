@@ -4,7 +4,7 @@ import com.hbm.Constants;
 import dev.golem.core.Ids;
 import dev.golem.core.net.GolemCodec;
 import dev.golem.core.net.GolemPayload;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * S2C: 1.7 {@code HbmAnimationPacket} for an {@code IAnimatedItem} tool (receiver and item index are always 0 there).
@@ -21,7 +21,7 @@ public record ToolAnimationPayload(int animation, String itemId) implements Gole
             buffer -> new ToolAnimationPayload(buffer.readVarInt(), buffer.readUtf(256)));
 
     @Override
-    public Identifier id() {
+    public ResourceLocation id() {
         return CODEC.id();
     }
 }

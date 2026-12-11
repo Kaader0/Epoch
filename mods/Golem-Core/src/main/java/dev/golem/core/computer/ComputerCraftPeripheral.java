@@ -28,8 +28,8 @@ public class ComputerCraftPeripheral implements IDynamicPeripheral {
     static @Nullable IPeripheral of(@Nullable ComputerComponent component) {
         if (component == null) return null;
         //? if opencomputers {
-        /*if (Computers.openComputers()) return new dev.golem.core.opencomputers.UnbridgedPeripheral(component);
-        *///?}
+        if (Computers.openComputers()) return new dev.golem.core.opencomputers.UnbridgedPeripheral(component);
+        //?}
         return new ComputerCraftPeripheral(component);
     }
 

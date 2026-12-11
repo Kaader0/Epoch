@@ -4,7 +4,7 @@ package dev.golem.core.net;
 /*import net.fabricmc.fabric.api.client.networking.v1.ClientConfigurationNetworking;
 *///?}
 //? if fabric && >=1.21 {
-/*import net.fabricmc.fabric.api.networking.v1.FabricServerConfigurationPacketListenerImpl;
+/*import net.fabricmc.fabric.api.networking.v1.FabricServerConfigurationNetworkHandler;
 *///?}
 //? if fabric && >=1.21 {
 /*import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
@@ -21,11 +21,11 @@ import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.common.ClientboundCustomPayloadPacket;
 //?}
 //? if >=1.21.11 {
-import net.minecraft.resources.Identifier;
-//?}
-//? if <1.21.11 {
-/*import net.minecraft.resources.ResourceLocation;
+/*import net.minecraft.resources.Identifier;
 *///?}
+//? if <1.21.11 {
+import net.minecraft.resources.ResourceLocation;
+//?}
 //? if >=1.21 {
 import net.minecraft.server.network.ConfigurationTask;
 //?}
@@ -99,10 +99,10 @@ public final class Configurations {
         @Override
         public
                 //? if >=1.21.11 {
-                Identifier
-                //?} else {
-                /*ResourceLocation
-                *///?}
+                /*Identifier
+                *///?} else {
+                ResourceLocation
+                //?}
                 id() { return CODEC.id(); }
     }
 
@@ -162,11 +162,11 @@ public final class Configurations {
     static synchronized void flushFabric() {
         if (fabricInstalled) return;
         fabricInstalled = true;
-        PayloadTypeRegistry.serverboundConfiguration()
+        PayloadTypeRegistry.configurationC2S()
                 .register(Ack.CODEC.type(), Ack.CODEC.streamCodec());
         ServerConfigurationNetworking.registerGlobalReceiver(Ack.CODEC.type(),
                 (payload, configurationContext) -> configurationContext.server().execute(() ->
-                        ((FabricServerConfigurationPacketListenerImpl) (Object) configurationContext.packetListener())
+                        ((FabricServerConfigurationNetworkHandler) (Object) configurationContext.networkHandler())
                                 .completeTask(new ConfigurationTask.Type(payload.task()))));
         for (var task : TASKS) registerFabric(task);
         ServerConfigurationConnectionEvents.CONFIGURE.register((listener, server) -> {
@@ -182,13 +182,13 @@ public final class Configurations {
     }
 
     private static <P extends GolemPayload> void registerFabric(TaskRegistration<P> task) {
-        PayloadTypeRegistry.clientboundConfiguration()
+        PayloadTypeRegistry.configurationS2C()
                 .register(task.codec().type(), task.codec().streamCodec());
     }
 
     private static <P extends GolemPayload> void addFabricTask(
             ServerConfigurationPacketListenerImpl listener, TaskRegistration<P> task) {
-        ((FabricServerConfigurationPacketListenerImpl) (Object) listener)
+        ((FabricServerConfigurationNetworkHandler) (Object) listener)
                 .addTask(new Task<>(task.codec(), task.snapshot()));
     }
 
@@ -202,7 +202,7 @@ public final class Configurations {
         var codec = task.codec();
         ClientConfigurationNetworking.registerGlobalReceiver(codec.type(),
                 (payload, configurationContext) -> {
-                    var session = ClientSessions.forListener(configurationContext.packetListener());
+                    var session = ClientSessions.forListener(configurationContext.networkHandler());
                     if (apply(codec, payload, session)) configurationContext.responseSender().sendPacket(new Ack(codec.id().toString()));
                 });
     }

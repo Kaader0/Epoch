@@ -22,12 +22,12 @@ public final class Spawns {
     /** Equips and initialises {@code mob} as a triggered spawn at its current position (1.7 {@code onSpawnWithEgg}). */
     public static void finalizeTriggered(Mob mob, ServerLevel level) {
         //? if >=1.21.11 {
-        mob.finalizeSpawn(level, level.getCurrentDifficultyAt(mob.blockPosition()),
-                net.minecraft.world.entity.EntitySpawnReason.TRIGGERED, null);
-        //?} else if >=1.21.1 {
         /*mob.finalizeSpawn(level, level.getCurrentDifficultyAt(mob.blockPosition()),
+                net.minecraft.world.entity.EntitySpawnReason.TRIGGERED, null);
+        *///?} else if >=1.21.1 {
+        mob.finalizeSpawn(level, level.getCurrentDifficultyAt(mob.blockPosition()),
                 net.minecraft.world.entity.MobSpawnType.TRIGGERED, null);
-        *///?} else {
+        //?} else {
         /*mob.finalizeSpawn(level, level.getCurrentDifficultyAt(mob.blockPosition()),
                 net.minecraft.world.entity.MobSpawnType.TRIGGERED, null, null);
         *///?}
@@ -162,10 +162,10 @@ public final class Spawns {
     }
 
     //? if >=1.21.11 {
-    /**
+    /*/^*
      * Which finalized spawns come from the modern world spawners: {@code PatrolSpawner} (the only PATROL source),
      * {@code PhantomSpawner} (NATURAL phantoms) and {@code WanderingTraderSpawner} (EVENT traders and trader llamas).
-     */
+     ^/
     public static Reason worldSpawnerReason(Mob mob, net.minecraft.world.entity.EntitySpawnReason type) {
         if (type == net.minecraft.world.entity.EntitySpawnReason.PATROL) return Reason.WORLD_SPAWNER;
         if (type == net.minecraft.world.entity.EntitySpawnReason.NATURAL
@@ -175,8 +175,8 @@ public final class Spawns {
                 || mob.getType() == net.minecraft.world.entity.EntityType.TRADER_LLAMA)) return Reason.WORLD_SPAWNER;
         return Reason.OTHER;
     }
-    //?} else {
-    /*public static Reason worldSpawnerReason(Mob mob, net.minecraft.world.entity.MobSpawnType type) {
+    *///?} else {
+    public static Reason worldSpawnerReason(Mob mob, net.minecraft.world.entity.MobSpawnType type) {
         if (type == net.minecraft.world.entity.MobSpawnType.PATROL) return Reason.WORLD_SPAWNER;
         if (type == net.minecraft.world.entity.MobSpawnType.NATURAL
                 && mob.getType() == net.minecraft.world.entity.EntityType.PHANTOM) return Reason.WORLD_SPAWNER;
@@ -185,21 +185,21 @@ public final class Spawns {
                 || mob.getType() == net.minecraft.world.entity.EntityType.TRADER_LLAMA)) return Reason.WORLD_SPAWNER;
         return Reason.OTHER;
     }
-    *///?}
+    //?}
 
     //? if >=1.21.11 {
-    public static Reason reason(net.minecraft.world.entity.EntitySpawnReason type) {
+    /*public static Reason reason(net.minecraft.world.entity.EntitySpawnReason type) {
         return type == net.minecraft.world.entity.EntitySpawnReason.NATURAL ? Reason.NATURAL
                 : type == net.minecraft.world.entity.EntitySpawnReason.CHUNK_GENERATION ? Reason.CHUNK_GENERATION
                 : Reason.OTHER;
     }
-    //?} else {
-    /*public static Reason reason(net.minecraft.world.entity.MobSpawnType type) {
+    *///?} else {
+    public static Reason reason(net.minecraft.world.entity.MobSpawnType type) {
         return type == net.minecraft.world.entity.MobSpawnType.NATURAL ? Reason.NATURAL
                 : type == net.minecraft.world.entity.MobSpawnType.CHUNK_GENERATION ? Reason.CHUNK_GENERATION
                 : Reason.OTHER;
     }
-    *///?}
+    //?}
 
     /** One natural spawn entry of a biome, in neutral form. */
     public record SpawnEntry(net.minecraft.world.entity.EntityType<?> type, int weight, int minCount, int maxCount) {}
@@ -209,12 +209,12 @@ public final class Spawns {
                                                      net.minecraft.world.entity.MobCategory category) {
         java.util.List<SpawnEntry> out = new java.util.ArrayList<>();
         //? if >=1.21.11 {
-        //? if >=26.3 {
-        /*//? if neoforge {
+        /*//? if >=26.3 {
+        /^//? if neoforge {
         var attributes = biome.getModifiedEnvironmentAttributes();
         //?} else {
-        /^var attributes = biome.getAttributes();
-        ^///?}
+        /^¹var attributes = biome.getAttributes();
+        ¹^///?}
         var settings = attributes.applyModifier(
                 net.minecraft.world.attribute.EnvironmentAttributes.NATURAL_MOB_SPAWNS,
                 net.minecraft.world.level.biome.MobSpawnSettings.EMPTY);
@@ -222,17 +222,17 @@ public final class Spawns {
             out.add(new SpawnEntry(weighted.value().type(), weighted.weight(), weighted.value().count().minInclusive(),
                     weighted.value().count().maxInclusive()));
         }
-        *///?} else {
+        ^///?} else {
         for (var weighted : biome.getMobSettings().getMobs(category).unwrap()) {
             out.add(new SpawnEntry(weighted.value().type(), weighted.weight(), weighted.value().minCount(),
                     weighted.value().maxCount()));
         }
         //?}
-        //?} else {
-        /*for (var data : biome.getMobSettings().getMobs(category).unwrap()) {
+        *///?} else {
+        for (var data : biome.getMobSettings().getMobs(category).unwrap()) {
             out.add(new SpawnEntry(data.type, data.getWeight().asInt(), data.minCount, data.maxCount));
         }
-        *///?}
+        //?}
         return out;
     }
 

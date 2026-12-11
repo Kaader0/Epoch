@@ -1,10 +1,10 @@
 package dev.golem.core.net;
 
 //? if >=1.21.11 {
-import net.minecraft.resources.Identifier;
-//?} else {
-/*import net.minecraft.resources.ResourceLocation;
-*///?}
+/*import net.minecraft.resources.Identifier;
+*///?} else {
+import net.minecraft.resources.ResourceLocation;
+//?}
 //? if >=1.20.5 {
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 //?}
@@ -18,10 +18,10 @@ public interface GolemPayload
 
     /** The channel used by this payload. Keep this value stable after release. */
     //? if >=1.21.11 {
-    Identifier id();
-    //?} else {
-    /*ResourceLocation id();
-    *///?}
+    /*Identifier id();
+    *///?} else {
+    ResourceLocation id();
+    //?}
 
     //? if >=1.20.5 {
     @Override

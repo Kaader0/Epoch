@@ -1,7 +1,7 @@
 package dev.golem.core.mixin;
 
 //? if >=1.21.11 {
-import com.mojang.blaze3d.vertex.PoseStack;
+/*import com.mojang.blaze3d.vertex.PoseStack;
 import dev.golem.core.render.Skyboxes;
 import net.minecraft.client.renderer.SkyRenderer;
 import net.minecraft.world.level.MoonPhase;
@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 //? if >=26.3 {
-/*import com.mojang.blaze3d.buffers.GpuBufferSlice;
+/^import com.mojang.blaze3d.buffers.GpuBufferSlice;
 import com.mojang.blaze3d.pipeline.RenderTarget;
 import com.mojang.blaze3d.systems.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
@@ -23,9 +23,9 @@ import org.joml.Vector3fc;
 import org.joml.Vector4fc;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Shadow;
-*///?}
+^///?}
 
-/**
+/^*
  * The two {@link Skyboxes} seams inside vanilla's overworld sky: replace the sun, moon and stars, and draw after the
  * whole sky.
  *
@@ -36,12 +36,12 @@ import org.spongepowered.asm.mixin.Shadow;
  * Three injects: HEAD of {@code renderSunMoonAndStars} (cancels only when a registered skybox replaces the celestial
  * bodies this frame), its RETURN, and RETURN of {@code renderDarkDisc}. 26.3 has one inject at HEAD of {@code render}
  * instead. With no skybox registered they do nothing.
- */
+ ^/
 @Mixin(SkyRenderer.class)
 public abstract class MixinSkyRender {
 
     //? if >=26.3 {
-    /*@Shadow
+    /^@Shadow
     @Final
     private RenderTarget renderTarget;
 
@@ -60,7 +60,7 @@ public abstract class MixinSkyRender {
     @Shadow
     protected abstract void renderDarkDisc(RenderPass renderPass);
 
-    /^* 26.3 draws the sky in one pass that Core cannot draw inside; with a skybox registered its parts get passes of their own. ^/
+    /^¹* 26.3 draws the sky in one pass that Core cannot draw inside; with a skybox registered its parts get passes of their own. ¹^/
     @Inject(method = "render", at = @At("HEAD"), cancellable = true)
     private void golem$sky(GpuBufferSlice skyFog, SkyRenderState state, CallbackInfo ci) {
         if (state.skybox == DimensionType.Skybox.END || Skyboxes.SKYBOXES.isEmpty()) return;
@@ -90,7 +90,7 @@ public abstract class MixinSkyRender {
         }
         Skyboxes.afterSky();
     }
-    *///?} else {
+    ^///?} else {
     @Inject(method = "renderSunMoonAndStars", at = @At("HEAD"), cancellable = true)
     private void golem$celestial(PoseStack poseStack, float sunAngle, float moonAngle, float starAngle, MoonPhase moonPhase,
                                  float rainBrightness, float starBrightness, CallbackInfo ci) {
@@ -113,8 +113,8 @@ public abstract class MixinSkyRender {
     }
     //?}
 }
-//?} else {
-/*import com.mojang.blaze3d.systems.RenderSystem;
+*///?} else {
+import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexBuffer;
 import dev.golem.core.render.Skyboxes;
@@ -131,7 +131,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-/^*
+/**
  * The two {@link Skyboxes} seams inside vanilla's overworld sky before 26.1: replace the sun, moon and stars, and draw
  * after the whole sky.
  *
@@ -144,7 +144,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  * registered skybox replaces the celestial bodies this frame, then repeats vanilla's tail, the colour reset and dark
  * disc, itself) and at the final {@code depthMask(true)}, which only the overworld-type branch reaches. With no
  * skybox registered they do nothing.
- ^/
+ */
 @Mixin(LevelRenderer.class)
 public abstract class MixinSkyRender {
 
@@ -177,7 +177,7 @@ public abstract class MixinSkyRender {
         Skyboxes.afterSky(pose, partialTick, level.getTimeOfDay(partialTick), level.getMoonPhase());
     }
     //?} else {
-    /^@Inject(method = "renderSky", at = @At(value = "INVOKE", ordinal = 0, target =
+    /*@Inject(method = "renderSky", at = @At(value = "INVOKE", ordinal = 0, target =
             "Lcom/mojang/blaze3d/systems/RenderSystem;blendFuncSeparate(Lcom/mojang/blaze3d/platform/GlStateManager$SourceFactor;Lcom/mojang/blaze3d/platform/GlStateManager$DestFactor;Lcom/mojang/blaze3d/platform/GlStateManager$SourceFactor;Lcom/mojang/blaze3d/platform/GlStateManager$DestFactor;)V"),
             cancellable = true)
     private void golem$celestial(PoseStack pose, Matrix4f projection, float partialTick, Camera camera, boolean foggy,
@@ -190,9 +190,9 @@ public abstract class MixinSkyRender {
                                 Runnable skyFog, CallbackInfo ci) {
         Skyboxes.afterSky(pose, partialTick, level.getTimeOfDay(partialTick), level.getMoonPhase());
     }
-    ^///?}
+    *///?}
 
-    /^* Draws a replacement and repeats vanilla's tail after its sun, moon and stars; false leaves vanilla to it. ^/
+    /** Draws a replacement and repeats vanilla's tail after its sun, moon and stars; false leaves vanilla to it. */
     private boolean golem$replaceCelestial(PoseStack pose, Matrix4f projection, float partialTick) {
         float angle = level.getTimeOfDay(partialTick);
         int phase = level.getMoonPhase();
@@ -217,4 +217,4 @@ public abstract class MixinSkyRender {
         return true;
     }
 }
-*///?}
+//?}

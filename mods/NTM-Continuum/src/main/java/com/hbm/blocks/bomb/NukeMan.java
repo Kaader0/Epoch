@@ -87,7 +87,7 @@ public class NukeMan extends CompatBlock implements TickingBlock, IBomb {
                 Menus.openWithPos(serverPlayer, provider, pos);
             }
         }
-        return player.isShiftKeyDown() ? InteractionResult.TRY_WITH_EMPTY_HAND : InteractionResult.SUCCESS;
+        return player.isShiftKeyDown() ? InteractionResult.PASS : InteractionResult.SUCCESS;
     }
 
     @Override

@@ -42,10 +42,10 @@ public final class NbtFiles {
         Tag element = list.get(index);
         if (!(element instanceof NumericTag number)) return 0;
         //? if >=1.21.11 {
-        return number.intValue();
-        //?} else {
-        /*return number.getAsInt();
-        *///?}
+        /*return number.intValue();
+        *///?} else {
+        return number.getAsInt();
+        //?}
     }
 
     /** The text of element {@code index} of a string list, "" for anything else. */
@@ -54,10 +54,10 @@ public final class NbtFiles {
         Tag element = list.get(index);
         if (!(element instanceof net.minecraft.nbt.StringTag string)) return "";
         //? if >=1.21.11 {
-        return string.value();
-        //?} else {
-        /*return string.getAsString();
-        *///?}
+        /*return string.value();
+        *///?} else {
+        return string.getAsString();
+        //?}
     }
 
     /** The compound stored under {@code name}, or null when missing or of another type. */

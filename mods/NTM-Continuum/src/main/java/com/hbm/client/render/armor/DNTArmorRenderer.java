@@ -5,12 +5,12 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** DNT suit model. The old DNT model has no physical Jetpack group; exhaust is packet-driven. */
 public final class DNTArmorRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/dnt.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/dnt.obj");
 
     private static final Surface HELMET = skin("dnt_helmet");
     private static final Surface CHEST = skin("dnt_chest");

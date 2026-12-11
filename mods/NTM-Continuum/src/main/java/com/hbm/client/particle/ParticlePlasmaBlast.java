@@ -4,11 +4,11 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.CompatParticle;
 import dev.golem.core.render.Particles;
 import net.minecraft.client.multiplayer.ClientLevel;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /** The source's oriented 20-tick shockwave quad. */
 public final class ParticlePlasmaBlast extends CompatParticle {
-    private static final Identifier SHOCKWAVE = Ids.of("hbm", "shockwave");
+    private static final ResourceLocation SHOCKWAVE = Ids.of("hbm", "shockwave");
     private final float red;
     private final float green;
     private final float blue;

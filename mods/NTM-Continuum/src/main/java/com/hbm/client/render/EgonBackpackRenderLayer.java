@@ -16,7 +16,7 @@ import dev.golem.core.render.SubmitSink;
 import dev.golem.core.render.Worn;
 import net.minecraft.client.renderer.entity.RenderLayerParent;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Player;
 import org.joml.Matrix4f;
 import org.joml.Matrix4fc;
@@ -27,7 +27,7 @@ import org.joml.Matrix4fc;
  */
 public final class EgonBackpackRenderLayer extends CompatHumanoidLayer {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/models/weapons/egon.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/models/weapons/egon.png");
     private static WavefrontObj model;
 
     @SuppressWarnings("rawtypes")

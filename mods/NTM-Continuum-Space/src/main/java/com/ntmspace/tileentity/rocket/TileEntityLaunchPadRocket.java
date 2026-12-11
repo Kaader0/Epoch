@@ -158,7 +158,7 @@ public class TileEntityLaunchPadRocket extends TileEntityMachineBase implements 
         LaunchPadRocket block = RocketBlocks.LAUNCH_PAD_ROCKET.get();
         var old = new LongOpenHashSet();
         LaunchPadRocket.visitTower(worldPosition, facing(), tower, (pos, ignored) -> old.add(pos.asLong()));
-        tower = Math.min(newHeight, level.getMaxY() - worldPosition.getY() - 3);
+        tower = Math.min(newHeight, level.getMaxBuildHeight() - worldPosition.getY() - 3);
         var next = new LongOpenHashSet();
         LaunchPadRocket.visitTower(worldPosition, facing(), tower, (pos, ignored) -> next.add(pos.asLong()));
         for (long pos : old) if (!next.contains(pos)) block.removeDynamicCell(level, worldPosition, BlockPos.of(pos));

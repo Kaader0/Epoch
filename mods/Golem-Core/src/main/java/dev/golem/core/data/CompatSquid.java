@@ -4,18 +4,18 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.entity.animal.squid.Squid;
+import net.minecraft.world.entity.animal.Squid;
 
 //? if >=1.21.1 {
 import net.minecraft.network.syncher.SynchedEntityData;
 //?}
 
 //? if >=1.21.11 {
-import net.minecraft.world.level.storage.ValueInput;
+/*import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
-//?} else {
-/*import net.minecraft.nbt.CompoundTag;
-*///?}
+*///?} else {
+import net.minecraft.nbt.CompoundTag;
+//?}
 
 /**
  * Facade for custom {@code Squid} subclasses (26.1 moved the class into its own package).
@@ -25,7 +25,7 @@ import net.minecraft.world.level.storage.ValueOutput;
  * Every other hook keeps its 26.1 spelling; below 26.1 this class declares that spelling and forwards
  * the older vanilla hook into it, so a subclass written against 26.1 compiles unchanged on every node.
  */
-public abstract class CompatSquid extends net.minecraft.world.entity.animal.squid.Squid {
+public abstract class CompatSquid extends net.minecraft.world.entity.animal.Squid {
 
     protected CompatSquid(EntityType<? extends Squid> type, Level level) {
         super(type, level);
@@ -55,7 +55,7 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
     *///?}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     protected final void readAdditionalSaveData(ValueInput input) {
         super.readAdditionalSaveData(input);
         loadData(new ValueDataIn(input));
@@ -66,8 +66,8 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
         super.addAdditionalSaveData(output);
         saveData(new ValueDataOut(output));
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public final void readAdditionalSaveData(CompoundTag tag) {
         super.readAdditionalSaveData(tag);
         loadData(new TagDataIn(tag, level().registryAccess()));
@@ -78,10 +78,10 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
         super.addAdditionalSaveData(tag);
         saveData(new TagDataOut(tag, level().registryAccess()));
     }
-    *///?}
+    //?}
 
     //? if <1.21.11 {
-    /*// 26.1 spelling of the server damage path. Below 26.1 vanilla only has {@code hurt}, which runs on
+    // 26.1 spelling of the server damage path. Below 26.1 vanilla only has {@code hurt}, which runs on
     // both sides; the client half is kept vanilla so only the server call reaches the 26.1-shaped hook.
     public boolean hurtServer(ServerLevel level, DamageSource source, float amount) {
         return super.hurt(source, amount);
@@ -92,10 +92,10 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
         if (!(level() instanceof ServerLevel server)) return super.hurt(source, amount);
         return hurtServer(server, source, amount);
     }
-    *///?}
+    //?}
 
     //? if <1.21.11 {
-    /*public boolean isInvulnerableTo(ServerLevel level, DamageSource source) {
+    public boolean isInvulnerableTo(ServerLevel level, DamageSource source) {
         return super.isInvulnerableTo(source);
     }
 
@@ -109,10 +109,10 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
     protected final boolean isInvulnerableToBase(DamageSource source) {
         return super.isInvulnerableTo(source);
     }
-    *///?}
+    //?}
 
     //? if <1.21.11 {
-    /*public boolean causeFallDamage(double fallDistance, float damageModifier, DamageSource damageSource) {
+    public boolean causeFallDamage(double fallDistance, float damageModifier, DamageSource damageSource) {
         return super.causeFallDamage((float) fallDistance, damageModifier, damageSource);
     }
 
@@ -120,10 +120,10 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
     public final boolean causeFallDamage(float fallDistance, float damageModifier, DamageSource damageSource) {
         return causeFallDamage((double) fallDistance, damageModifier, damageSource);
     }
-    *///?}
+    //?}
 
     //? if <1.21.11 {
-    /*public void lerpMotion(net.minecraft.world.phys.Vec3 movement) {
+    public void lerpMotion(net.minecraft.world.phys.Vec3 movement) {
         super.lerpMotion(movement.x, movement.y, movement.z);
     }
 
@@ -131,10 +131,10 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
     public final void lerpMotion(double x, double y, double z) {
         lerpMotion(new net.minecraft.world.phys.Vec3(x, y, z));
     }
-    *///?}
+    //?}
 
     //? if <1.21.11 {
-    /*public net.minecraft.world.entity.item.ItemEntity spawnAtLocation(ServerLevel level, net.minecraft.world.item.ItemStack stack) {
+    public net.minecraft.world.entity.item.ItemEntity spawnAtLocation(ServerLevel level, net.minecraft.world.item.ItemStack stack) {
         return super.spawnAtLocation(stack);
     }
 
@@ -145,7 +145,7 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
     public net.minecraft.world.entity.item.ItemEntity spawnAtLocation(ServerLevel level, net.minecraft.world.level.ItemLike item) {
         return super.spawnAtLocation(item);
     }
-    *///?}
+    //?}
 
     //? if <1.21.1 {
     /*protected net.minecraft.world.entity.EntityDimensions getDefaultDimensions(net.minecraft.world.entity.Pose pose) {
@@ -159,7 +159,7 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
     *///?}
 
     //? if <1.21.11 {
-    /*protected void customServerAiStep(ServerLevel level) {
+    protected void customServerAiStep(ServerLevel level) {
         super.customServerAiStep();
     }
 
@@ -185,10 +185,10 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
     protected final void dropEquipment() {
         dropEquipment((ServerLevel) level());
     }
-    *///?}
+    //?}
 
     //? if >=1.21.1 && <1.21.11 {
-    /*protected void triggerOnDeathMobEffects(ServerLevel level, RemovalReason reason) {
+    protected void triggerOnDeathMobEffects(ServerLevel level, RemovalReason reason) {
         super.triggerOnDeathMobEffects(reason);
     }
 
@@ -198,7 +198,7 @@ public abstract class CompatSquid extends net.minecraft.world.entity.animal.squi
         if (level() instanceof ServerLevel server) triggerOnDeathMobEffects(server, reason);
         else super.triggerOnDeathMobEffects(reason);
     }
-    *///?}
+    //?}
 
     //? if <1.21.1 {
     /*// 1.20.1 has no on-death mob-effect hook (it arrived with the 1.21 oozing/infested effects), so the

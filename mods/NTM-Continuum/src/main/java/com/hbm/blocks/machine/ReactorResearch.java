@@ -72,7 +72,7 @@ public final class ReactorResearch extends BlockMultiblockMachine implements Wor
     protected InteractionResult useAtCore(BlockState state,
             Level level, BlockPos core, Player player,
             BlockHitResult hit) {
-        if (player.isShiftKeyDown()) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (player.isShiftKeyDown()) return InteractionResult.PASS;
         if (!level.isClientSide()) BossSpawnHandler.markFBI(player);
         return InteractionResult.SUCCESS;
     }

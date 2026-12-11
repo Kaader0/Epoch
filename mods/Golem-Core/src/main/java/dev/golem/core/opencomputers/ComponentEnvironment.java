@@ -1,7 +1,7 @@
 package dev.golem.core.opencomputers;
 
 //? if opencomputers {
-/*import dev.golem.core.computer.ComponentMethods;
+import dev.golem.core.computer.ComponentMethods;
 import dev.golem.core.computer.ComputerComponent;
 import java.nio.charset.StandardCharsets;
 import java.util.Collection;
@@ -19,11 +19,11 @@ import li.cil.oc.api.prefab.AbstractManagedEnvironment;
 import net.minecraft.core.Direction;
 import org.jspecify.annotations.Nullable;
 
-/^*
+/**
  * A {@link ComputerComponent} as an OpenComputers component. OC runs these calls on the server thread (a
  * {@code ManagedPeripheral} method is never direct), so main-thread methods need nothing extra. OC passes strings as
  * byte arrays and has no Java list conversion, so arguments and results are translated here.
- ^/
+ */
 final class ComponentEnvironment extends AbstractManagedEnvironment
         implements ManagedPeripheral, NamedBlock, SidedEnvironment {
 
@@ -103,4 +103,4 @@ final class ComponentEnvironment extends AbstractManagedEnvironment
         return true;
     }
 }
-*///?}
+//?}

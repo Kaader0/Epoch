@@ -284,7 +284,7 @@ public class BodyDungeonStructure extends Structure {
 
             @Override
             public LegacyBlock block(int x, int y, int z) {
-                if (y < height.getMinY() || y >= height.getMaxY()) return Blocks.air;
+                if (y < height.getMinBuildHeight() || y >= height.getMaxBuildHeight()) return Blocks.air;
                 NoiseColumn column = columns.computeIfAbsent(key(x, z), k -> generator.getBaseColumn(x, z, height, random));
                 BlockState state = column.getBlock(y);
                 if (state.isAir()) return Blocks.air;
@@ -309,7 +309,7 @@ public class BodyDungeonStructure extends Structure {
 
             @Override
             public int minY() {
-                return height.getMinY();
+                return height.getMinBuildHeight();
             }
 
             private static long key(int x, int z) {

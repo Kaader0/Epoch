@@ -49,9 +49,9 @@ public final class EntityLoot {
         ).apply(i, Looting::new));
 
         //? if >=1.20.5 && <26.1 {
-        /*private static final net.minecraft.world.level.storage.loot.providers.number.LootNumberProviderType TYPE =
+        private static final net.minecraft.world.level.storage.loot.providers.number.LootNumberProviderType TYPE =
                 new net.minecraft.world.level.storage.loot.providers.number.LootNumberProviderType(CODEC);
-        *///?} elif <1.20.5 {
+        //?} elif <1.20.5 {
         /*private static final net.minecraft.world.level.storage.loot.providers.number.LootNumberProviderType TYPE =
                 new net.minecraft.world.level.storage.loot.providers.number.LootNumberProviderType(new LootJson<>(CODEC));
         *///?}
@@ -83,16 +83,16 @@ public final class EntityLoot {
         //?}
 
         //? if >=26.1 && <26.3 {
-        @Override
+        /*@Override
         public MapCodec<? extends NumberProvider> codec() {
             return CODEC;
         }
-        //?} elif <26.1 {
-        /*@Override
+        *///?} elif <26.1 {
+        @Override
         public net.minecraft.world.level.storage.loot.providers.number.LootNumberProviderType getType() {
             return TYPE;
         }
-        *///?}
+        //?}
     }
 
     /** Registers {@code golemcore:looting}; a mod whose tables use it calls this during construction. */
@@ -102,10 +102,10 @@ public final class EntityLoot {
         //? if >=26.3 {
         /*DeferredRegister.create(() -> Registries.CONTEXT_INT_PROVIDER_TYPE, GolemCore.MOD_ID).register("looting", () -> Looting.CODEC);
         *///?} elif >=26.1 {
-        DeferredRegister.create(() -> Registries.LOOT_NUMBER_PROVIDER_TYPE, GolemCore.MOD_ID).register("looting", () -> Looting.CODEC);
-        //?} else {
-        /*DeferredRegister.create(() -> Registries.LOOT_NUMBER_PROVIDER_TYPE, GolemCore.MOD_ID).register("looting", () -> Looting.TYPE);
-        *///?}
+        /*DeferredRegister.create(() -> Registries.LOOT_NUMBER_PROVIDER_TYPE, GolemCore.MOD_ID).register("looting", () -> Looting.CODEC);
+        *///?} else {
+        DeferredRegister.create(() -> Registries.LOOT_NUMBER_PROVIDER_TYPE, GolemCore.MOD_ID).register("looting", () -> Looting.TYPE);
+        //?}
     }
 
     /** Rolls the entity loot table {@code table} for {@code victim} killed by {@code source}, {@code player} credited. */
@@ -128,14 +128,14 @@ public final class EntityLoot {
 
     private static @Nullable Entity killer(LootContext context) {
         //? if >=1.21.11 {
-        //? if >=26.3 {
-        /*return context.getOptional(LootContextParams.ATTACKING_ENTITY);
-        *///?} else {
+        /*//? if >=26.3 {
+        /^return context.getOptional(LootContextParams.ATTACKING_ENTITY);
+        ^///?} else {
         return context.getOptionalParameter(LootContextParams.ATTACKING_ENTITY);
         //?}
-        //?} elif >=1.20.5 {
-        /*return context.getParamOrNull(LootContextParams.ATTACKING_ENTITY);
-        *///?} else {
+        *///?} elif >=1.20.5 {
+        return context.getParamOrNull(LootContextParams.ATTACKING_ENTITY);
+        //?} else {
         /*return context.getParamOrNull(LootContextParams.KILLER_ENTITY);
         *///?}
     }

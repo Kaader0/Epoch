@@ -15,7 +15,7 @@ import dev.golem.core.render.gem.Geometry;
 import dev.golem.core.render.gem.Surface;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import org.joml.Quaternionf;
 
 /** Renders the six physical debris variants ejected by a ZIRNOX meltdown. */

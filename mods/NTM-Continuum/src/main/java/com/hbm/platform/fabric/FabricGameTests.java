@@ -11,12 +11,12 @@ public final class FabricGameTests {
     public FabricGameTests() {}
 
     //? if <26.1 {
-    /*@net.minecraft.gametest.framework.GameTestGenerator
+    @net.minecraft.gametest.framework.GameTestGenerator
     public static java.util.Collection<net.minecraft.gametest.framework.TestFunction> generate() {
         for (dev.golem.core.gametest.GameTests.Suite suite : com.hbm.gametest.HbmGameTestSuites.all()) {
             dev.golem.core.gametest.GameTests.register(suite);
         }
         return dev.golem.core.gametest.GameTests.pending();
     }
-    *///?}
+    //?}
 }

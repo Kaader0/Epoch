@@ -12,7 +12,7 @@ import com.hbm.tileentity.ModBlockEntities;
 import java.util.List;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.RegistryFriendlyByteBuf;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -27,7 +27,7 @@ import com.hbm.tileentity.TilePort.PortDef;
  */
 public class TileEntityTurretSentry extends TileEntityTurretBaseNT {
 
-    private static final Identifier GUI = turretGui("sentry");
+    private static final ResourceLocation GUI = turretGui("sentry");
 
     private static @Nullable List<BulletConfig> configs;
 
@@ -87,7 +87,7 @@ public class TileEntityTurretSentry extends TileEntityTurretBaseNT {
     }
 
     @Override
-    public Identifier guiTexture() {
+    public ResourceLocation guiTexture() {
         return GUI;
     }
 

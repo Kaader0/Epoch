@@ -7,7 +7,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 
 /**
@@ -18,8 +18,8 @@ import net.minecraft.world.item.ItemStack;
  */
 public class AtlasWeaponRenderer extends WeaponRenderer {
 
-    private static final Identifier MODEL = Ids.of("hbm", "models/weapons/bio_revolver.obj");
-    private final Identifier texture;
+    private static final ResourceLocation MODEL = Ids.of("hbm", "models/weapons/bio_revolver.obj");
+    private final ResourceLocation texture;
 
     private WavefrontObj model;
 

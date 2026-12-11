@@ -86,7 +86,7 @@ public abstract class EntityFish extends CompatWaterAnimal {
         if (this.random.nextInt(200) == 0 || !isInWater()) {
             double targetX = getX() + (this.random.nextDouble() - 0.5) * 20.0;
             double targetY = Mth.clamp(getY() + (this.random.nextDouble() - 0.5) * 8.0,
-                    level().getMinY(), level().getMinY() + level().getHeight() - 1);
+                    level().getMinBuildHeight(), level().getMinBuildHeight() + level().getHeight() - 1);
             double targetZ = getZ() + (this.random.nextDouble() - 0.5) * 20.0;
             this.currentSwimTarget = new Vec3(targetX, targetY, targetZ);
         }

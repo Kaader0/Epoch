@@ -50,17 +50,17 @@ public final class Ingredients {
 
     /** One {@code item} carrying the potion {@code id} ({@code minecraft:water} makes a water bottle). */
     public static ItemStack potionStack(String item, String id) {
-        Item base = BuiltInRegistries.ITEM.getValue(Ids.parse(item));
+        Item base = BuiltInRegistries.ITEM.get(Ids.parse(item));
         //? if >=1.21.11 {
-        net.minecraft.world.item.alchemy.Potion potion = BuiltInRegistries.POTION.getValue(Ids.parse(id));
+        /*net.minecraft.world.item.alchemy.Potion potion = BuiltInRegistries.POTION.getValue(Ids.parse(id));
         if (potion == null) return new ItemStack(base);
         return net.minecraft.world.item.alchemy.PotionContents.createItemStack(base,
                 BuiltInRegistries.POTION.wrapAsHolder(potion));
-        //?} else if >=1.20.5 {
-        /*return BuiltInRegistries.POTION.getHolder(Ids.parse(id))
+        *///?} else if >=1.20.5 {
+        return BuiltInRegistries.POTION.getHolder(Ids.parse(id))
                 .map(holder -> net.minecraft.world.item.alchemy.PotionContents.createItemStack(base, holder))
                 .orElseGet(() -> new ItemStack(base));
-        *///?} else {
+        //?} else {
         /*net.minecraft.world.item.alchemy.Potion potion = BuiltInRegistries.POTION.get(Ids.parse(id));
         return net.minecraft.world.item.alchemy.PotionUtils.setPotion(new ItemStack(base), potion);
         *///?}

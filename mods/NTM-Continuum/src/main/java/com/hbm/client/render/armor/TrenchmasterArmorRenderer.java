@@ -5,7 +5,7 @@ import dev.golem.core.Ids;
 import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.Surface;
 import dev.golem.core.world.ArmorSlot;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 /**
  * 1.7 {@code ModelArmorTrenchmaster}. The helmet is alpha-blended, and its {@code Light} group copies the
@@ -15,7 +15,7 @@ import net.minecraft.resources.Identifier;
  */
 public final class TrenchmasterArmorRenderer extends ArmorRenderer {
 
-    private static final Identifier OBJ = Ids.of("hbm", "models/armor/trenchmaster.obj");
+    private static final ResourceLocation OBJ = Ids.of("hbm", "models/armor/trenchmaster.obj");
 
     private static final Surface HELMET = Surface.translucent("hbm:textures/armor/trenchmaster_helmet.png");
     private static final Surface LIGHT = Surface.emissive("hbm:textures/armor/trenchmaster_helmet.png");

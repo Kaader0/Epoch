@@ -9,9 +9,9 @@ import com.ntmspace.tileentity.machine.TileEntityMachineVacuumCircuit;
 import dev.golem.core.gui.CompatContainerScreen;
 import dev.golem.core.gui.GuiDraw;
 import java.util.Optional;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 import org.jspecify.annotations.Nullable;
 
@@ -22,20 +22,20 @@ import org.jspecify.annotations.Nullable;
  */
 public class GUIVacuumCircuit extends CompatContainerScreen<ContainerVacuumCircuit> implements IUpgradeInfoProviderSource {
 
-    private static final Identifier TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/processing/gui_vac_cir_station.png");
+    private static final ResourceLocation TEXTURE = dev.golem.core.Ids.of(NtmSpace.MOD_ID, "textures/gui/processing/gui_vac_cir_station.png");
 
     public GUIVacuumCircuit(ContainerVacuumCircuit menu, Inventory inventory, Component title) {
         super(menu, inventory, title, 176, 204);
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         GuiDraw.text(graphics, font, title, imageWidth / 2 - font.width(title) / 2 - 18, 6, 4210752, false);
         GuiDraw.text(graphics, font, playerInventoryTitle, 8, imageHeight - 96 + 2, 4210752, false);
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, leftPos, topPos, 0F, 0F, imageWidth, imageHeight, 256, 256);
         TileEntityMachineVacuumCircuit te = menu.getTile();
         if (te == null) return;
@@ -52,7 +52,7 @@ public class GUIVacuumCircuit extends CompatContainerScreen<ContainerVacuumCircu
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachineVacuumCircuit te = menu.getTile();
         if (te == null) return;
         if (GuiUtil.hover(mouseX, mouseY, leftPos + 143, topPos + 18, 16, 52)) {

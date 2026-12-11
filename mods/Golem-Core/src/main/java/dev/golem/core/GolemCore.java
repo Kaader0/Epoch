@@ -23,7 +23,7 @@ public final class GolemCore {
     public static final Logger LOG = LoggerFactory.getLogger("Golem Core");
 
     /** The Minecraft version this build targets, injected by Stonecutter from the active node. */
-    public static final String MC_VERSION = /*$ mc_version*/ "26.1";
+    public static final String MC_VERSION = /*$ mc_version*/ "1.21.1";
 
     private GolemCore() {}
 

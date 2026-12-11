@@ -25,10 +25,10 @@ import snownee.jade.api.view.IClientExtensionProvider;
 import snownee.jade.api.view.IServerExtensionProvider;
 import snownee.jade.api.view.ViewGroup;
 //? if >=1.21.11 {
-import net.minecraft.resources.Identifier;
-//?} else {
-/*import net.minecraft.resources.ResourceLocation;
-*///?}
+/*import net.minecraft.resources.Identifier;
+*///?} else {
+import net.minecraft.resources.ResourceLocation;
+//?}
 //? if <1.21 {
 /*import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -46,12 +46,12 @@ public final class JadePlugin implements IWailaPlugin {
     static final String KEY = "golemcore:gauges";
 
     //? if >=1.21.11 {
-    static final HideEnergy<EnergyView.Data> ENERGY = new HideEnergy<>();
+    /*static final HideEnergy<EnergyView.Data> ENERGY = new HideEnergy<>();
     static final Tanks<FluidView.Data> TANKS = new Tanks<>();
-    //?} else {
-    /*static final HideEnergy<CompoundTag> ENERGY = new HideEnergy<>();
+    *///?} else {
+    static final HideEnergy<CompoundTag> ENERGY = new HideEnergy<>();
     static final Tanks<CompoundTag> TANKS = new Tanks<>();
-    *///?}
+    //?}
 
     @Override
     public void register(IWailaCommonRegistration registration) {
@@ -66,10 +66,10 @@ public final class JadePlugin implements IWailaPlugin {
     }
 
     //? if >=1.21.11 {
-    static Identifier uid(String path) {
-    //?} else {
-    /*static ResourceLocation uid(String path) {
-    *///?}
+    /*static Identifier uid(String path) {
+    *///?} else {
+    static ResourceLocation uid(String path) {
+    //?}
         return Ids.of("golemcore", path);
     }
 
@@ -91,10 +91,10 @@ public final class JadePlugin implements IWailaPlugin {
 
         @Override
         //? if >=1.21.11 {
-        public Identifier getUid() {
-        //?} else {
-        /*public ResourceLocation getUid() {
-        *///?}
+        /*public Identifier getUid() {
+        *///?} else {
+        public ResourceLocation getUid() {
+        //?}
             return uid("gauges");
         }
     }
@@ -134,10 +134,10 @@ public final class JadePlugin implements IWailaPlugin {
 
         @Override
         //? if >=1.21.11 {
-        public Identifier getUid() {
-        //?} else {
-        /*public ResourceLocation getUid() {
-        *///?}
+        /*public Identifier getUid() {
+        *///?} else {
+        public ResourceLocation getUid() {
+        //?}
             return uid("energy_storage");
         }
     }
@@ -179,10 +179,10 @@ public final class JadePlugin implements IWailaPlugin {
                 JadeFluidObject content = tank.fluid() == null ? JadeFluidObject.empty()
                         : JadeFluidObject.of(tank.fluid(), toPlatform(tank.millibuckets()));
                 //? if >=1.21.11 {
-                views.add((D) new FluidView.Data(content, toPlatform(tank.capacity())));
-                //?} else {
-                /*views.add((D) FluidView.writeDefault(content, toPlatform(tank.capacity())));
-                *///?}
+                /*views.add((D) new FluidView.Data(content, toPlatform(tank.capacity())));
+                *///?} else {
+                views.add((D) FluidView.writeDefault(content, toPlatform(tank.capacity())));
+                //?}
             }
             return List.of(new ViewGroup<>(views));
         }
@@ -194,18 +194,18 @@ public final class JadePlugin implements IWailaPlugin {
         @Override
         public List<ClientViewGroup<FluidView>> getClientGroups(Accessor<?> accessor, List<ViewGroup<D>> groups) {
             //? if >=1.21.11 {
-            return ClientViewGroup.map(groups, data -> FluidView.readDefault((FluidView.Data) data), null);
-            //?} else {
-            /*return ClientViewGroup.map(groups, data -> FluidView.readDefault((CompoundTag) data), null);
-            *///?}
+            /*return ClientViewGroup.map(groups, data -> FluidView.readDefault((FluidView.Data) data), null);
+            *///?} else {
+            return ClientViewGroup.map(groups, data -> FluidView.readDefault((CompoundTag) data), null);
+            //?}
         }
 
         @Override
         //? if >=1.21.11 {
-        public Identifier getUid() {
-        //?} else {
-        /*public ResourceLocation getUid() {
-        *///?}
+        /*public Identifier getUid() {
+        *///?} else {
+        public ResourceLocation getUid() {
+        //?}
             return uid("fluid_storage");
         }
     }

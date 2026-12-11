@@ -48,7 +48,7 @@ public final class SpaceDrinkItem extends CompatItem {
 
     @Override
     protected InteractionResult compatUse(Level level, Player player, InteractionHand hand) {
-        if (com.hbm.config.VersatileConfig.hasPotionSickness(player)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (com.hbm.config.VersatileConfig.hasPotionSickness(player)) return InteractionResult.PASS;
         player.startUsingItem(hand);
         return InteractionResult.CONSUME;
     }

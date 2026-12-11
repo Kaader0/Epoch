@@ -10,10 +10,10 @@ import dev.golem.core.gui.CompatContainerScreen;
 import dev.golem.core.gui.GuiDraw;
 import dev.golem.core.gui.MouseInput;
 import dev.golem.core.net.GolemNetwork;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.ItemStack;
@@ -24,7 +24,7 @@ import java.util.Optional;
 /** 1.7 {@code GUITrackingRadar}: three mode buttons, seven rows of detected satellites with a scroll bar, power. */
 public class GUITrackingRadar extends CompatContainerScreen<ContainerTrackingRadar> {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/machine/gui_tracking_radar.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/machine/gui_tracking_radar.png");
 
     protected int scrollIndex = 0;
     protected int scrollBounds = 1;
@@ -93,7 +93,7 @@ public class GUITrackingRadar extends CompatContainerScreen<ContainerTrackingRad
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int x, int y) {
+    protected void renderLabels(GuiGraphics graphics, int x, int y) {
         GuiDraw.text(graphics, font, title, 110 - font.width(title) / 2, 6, 0xFFFFFFFF, false);
         GuiDraw.text(graphics, font, playerInventoryTitle, 48, imageHeight - 96 + 2, 0xFF404040, false);
 
@@ -143,7 +143,7 @@ public class GUITrackingRadar extends CompatContainerScreen<ContainerTrackingRad
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         TileEntityMachineTrackingRadar tracking = menu.getTile();
         if (tracking != null) updateScroll(tracking, mouseY);
 
@@ -182,7 +182,7 @@ public class GUITrackingRadar extends CompatContainerScreen<ContainerTrackingRad
     }
 
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachineTrackingRadar tracking = menu.getTile();
         if (tracking == null) return;
         if (isHovering(232, 18, 16, 88, mouseX, mouseY)) {

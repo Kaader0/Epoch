@@ -6,7 +6,7 @@ import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.Minecraft;
 
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.textures.FilterMode;
@@ -21,13 +21,13 @@ import net.minecraft.resources.Identifier;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Optional;
-//?} else {
-/*import net.minecraft.client.renderer.RenderType;
+*///?} else {
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.resources.ResourceLocation;
 
 import java.util.HashMap;
 import java.util.Map;
-*///?}
+//?}
 
 /**
  * HBM 1.12's screen-space heat distortion ({@code HbmShaderManager2.distort} + {@code heatDistortion()}): geometry
@@ -44,10 +44,10 @@ public final class ScreenDistortion {
     static final ScreenEffects.Layer LAYER = new ScreenEffects.Layer("golem_distortion_layer");
 
     //? if >=1.21.11 {
-    private static Identifier noise;
-    //?} else {
-    /*private static ResourceLocation noise;
-    *///?}
+    /*private static Identifier noise;
+    *///?} else {
+    private static ResourceLocation noise;
+    //?}
 
     private ScreenDistortion() {}
 
@@ -58,7 +58,7 @@ public final class ScreenDistortion {
      * {@code noise} is the texture the composite animates the offset with (1.12 bound {@code noise_2}).
      */
     //? if >=1.21.11 {
-    public static RenderType of(Identifier mask, Identifier noise) {
+    /*public static RenderType of(Identifier mask, Identifier noise) {
         ScreenDistortion.noise = noise;
         return BY_MASK.computeIfAbsent(mask, ScreenDistortion::create);
     }
@@ -74,7 +74,7 @@ public final class ScreenDistortion {
             .withVertexShader(dev.golem.core.Ids.of("golemcore", "core/screen_layer"))
             .withFragmentShader(dev.golem.core.Ids.of("golemcore", "core/screen_distortion_layer"))
             .withSampler("Sampler0")
-            , DefaultVertexFormat.ENTITY, VertexFormat.Mode.QUADS),
+            , DefaultVertexFormat.NEW_ENTITY, VertexFormat.Mode.QUADS),
             PipelineStates.Depth.LESS_OR_EQUAL, false), BlendFunction.ADDITIVE)
             .withCull(true)
             .build();
@@ -82,8 +82,8 @@ public final class ScreenDistortion {
     private static RenderType create(Identifier mask) {
         RenderSetup.RenderSetupBuilder setup = RenderSetup.builder(PIPELINE).withTexture("Sampler0", mask);
         //? if >=26.3 {
-        /*return LAYER.register(RenderType.create("golem_distortion_layer", setup.createRenderSetup()));
-        *///?} else {
+        /^return LAYER.register(RenderType.create("golem_distortion_layer", setup.createRenderSetup()));
+        ^///?} else {
         return RenderType.create("golem_distortion_layer", setup.setOutputTarget(OUTPUT).createRenderSetup());
         //?}
     }
@@ -116,8 +116,8 @@ public final class ScreenDistortion {
         ScreenEffects.report("distortion", LAYER.target());
         LAYER.clear();
     }
-    //?} else {
-    /*public static RenderType of(ResourceLocation mask, ResourceLocation noise) {
+    *///?} else {
+    public static RenderType of(ResourceLocation mask, ResourceLocation noise) {
         ScreenDistortion.noise = noise;
         return BY_MASK.computeIfAbsent(mask, Factory::distortion);
     }
@@ -136,7 +136,7 @@ public final class ScreenDistortion {
             try {
                 // 1.20.1's apply() re-applies the program JSON's blend (none: opaque); put ONE / ONE back at the draw.
                 shader = ShaderLoader.load(Minecraft.getInstance().getResourceManager(), "golemcore:screen_distortion_layer",
-                        DefaultVertexFormat.ENTITY, () -> {
+                        DefaultVertexFormat.NEW_ENTITY, () -> {
                             com.mojang.blaze3d.systems.RenderSystem.enableBlend();
                             com.mojang.blaze3d.systems.RenderSystem.blendFunc(
                                     com.mojang.blaze3d.platform.GlStateManager.SourceFactor.ONE,
@@ -156,7 +156,7 @@ public final class ScreenDistortion {
                 LAYER::bindForDraw, () -> Minecraft.getInstance().getMainRenderTarget().bindWrite(false));
 
         static RenderType distortion(ResourceLocation mask) {
-            return ScreenEffects.skipEmpty(create("golem_distortion_layer", DefaultVertexFormat.ENTITY, VertexFormat.Mode.QUADS, 256, false, false,
+            return ScreenEffects.skipEmpty(create("golem_distortion_layer", DefaultVertexFormat.NEW_ENTITY, VertexFormat.Mode.QUADS, 256, false, false,
                     CompositeState.builder()
                             .setShaderState(new ShaderStateShard(ScreenDistortion::shader))
                             .setTextureState(new TextureStateShard(mask, false, false))
@@ -193,5 +193,5 @@ public final class ScreenDistortion {
             LAYER.clear();
         }
     }
-    *///?}
+    //?}
 }

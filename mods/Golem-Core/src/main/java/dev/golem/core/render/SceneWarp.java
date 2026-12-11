@@ -6,7 +6,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.textures.FilterMode;
@@ -14,14 +14,14 @@ import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.client.renderer.rendertype.RenderSetup;
 import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.resources.Identifier;
-//?} else {
-/*import com.mojang.blaze3d.systems.RenderSystem;
+*///?} else {
+import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.ShaderInstance;
 import net.minecraft.resources.ResourceLocation;
 import java.io.IOException;
-*///?}
+//?}
 
 /**
  * A render type whose consumer-supplied shader reads the already-rendered scene and draws over its own geometry
@@ -97,15 +97,15 @@ public final class SceneWarp {
     }
 
     //? if >=1.21.11 {
-    private static final java.util.Map<Identifier, RenderType> TYPES = new java.util.HashMap<>();
+    /*private static final java.util.Map<Identifier, RenderType> TYPES = new java.util.HashMap<>();
 
-    /**
+    /^*
      * The entity format's elements in a format of its own. Iris extends a buffer whose format {@code ==}
-     * {@code DefaultVertexFormat.ENTITY} and overwrites each quad's normals with its face normal, which would
+     * {@code DefaultVertexFormat.NEW_ENTITY} and overwrites each quad's normals with its face normal, which would
      * destroy the parameter carried in Normal; it does not touch any other format instance.
-     */
+     ^/
     //? if >=26.2 {
-    /*private static final com.mojang.blaze3d.vertex.VertexFormat FORMAT = com.mojang.blaze3d.vertex.VertexFormat.builder(0)
+    /^private static final com.mojang.blaze3d.vertex.VertexFormat FORMAT = com.mojang.blaze3d.vertex.VertexFormat.builder(0)
             .addAttribute("Position", com.mojang.blaze3d.GpuFormat.RGB32_FLOAT)
             .addAttribute("Color", com.mojang.blaze3d.GpuFormat.RGBA8_UNORM)
             .addAttribute("UV0", com.mojang.blaze3d.GpuFormat.RG32_FLOAT)
@@ -113,7 +113,7 @@ public final class SceneWarp {
             .addAttribute("UV2", com.mojang.blaze3d.GpuFormat.RG16_SINT)
             .addAttribute("Normal", com.mojang.blaze3d.GpuFormat.RGBA8_SNORM)
             .build();
-    *///?} else {
+    ^///?} else {
     private static final com.mojang.blaze3d.vertex.VertexFormat FORMAT = com.mojang.blaze3d.vertex.VertexFormat.builder()
             .add("Position", com.mojang.blaze3d.vertex.VertexFormatElement.POSITION)
             .add("Color", com.mojang.blaze3d.vertex.VertexFormatElement.COLOR)
@@ -140,7 +140,7 @@ public final class SceneWarp {
         return base.substring(0, separator + 1) + "core/" + base.substring(separator + 1);
     }
 
-    /** The render type with {@code texture} as Sampler1 (nearest, clamped). */
+    /^* The render type with {@code texture} as Sampler1 (nearest, clamped). ^/
     public static RenderType renderType(Identifier texture) {
         return TYPES.computeIfAbsent(texture, SceneWarp::create);
     }
@@ -173,8 +173,8 @@ public final class SceneWarp {
                         () -> RenderSystem.getSamplerCache().getClampToEdge(FilterMode.NEAREST))
                 .createRenderSetup());
     }
-    //?} else {
-    /*private static final java.util.Map<ResourceLocation, RenderType> TYPES = new java.util.HashMap<>();
+    *///?} else {
+    private static final java.util.Map<ResourceLocation, RenderType> TYPES = new java.util.HashMap<>();
     private static ShaderInstance shader;
 
     private static void reset() {
@@ -187,7 +187,7 @@ public final class SceneWarp {
         return renderType != null && TYPES.containsValue(renderType);
     }
 
-    /^* The render type with {@code texture} as Sampler1. ^/
+    /** The render type with {@code texture} as Sampler1. */
     public static RenderType renderType(ResourceLocation texture) {
         return TYPES.computeIfAbsent(texture, Factory::create);
     }
@@ -196,7 +196,7 @@ public final class SceneWarp {
         if (shader == null) {
             try {
                 shader = ShaderLoader.load(Minecraft.getInstance().getResourceManager(), require(shaderId, "shader"),
-                        DefaultVertexFormat.ENTITY);
+                        DefaultVertexFormat.NEW_ENTITY);
             } catch (IOException e) {
                 throw new IllegalStateException("Could not load configured scene warp shader", e);
             }
@@ -237,7 +237,7 @@ public final class SceneWarp {
 
         private static RenderType create(ResourceLocation texture) {
             require(shaderId, "shader");
-            return RenderType.create("golem_scene_warp", DefaultVertexFormat.ENTITY,
+            return RenderType.create("golem_scene_warp", DefaultVertexFormat.NEW_ENTITY,
                     VertexFormat.Mode.QUADS, 256, false, false,
                     CompositeState.builder()
                             .setShaderState(new ShaderStateShard(SceneWarp::shader))
@@ -249,5 +249,5 @@ public final class SceneWarp {
                             .createCompositeState(false));
         }
     }
-    *///?}
+    //?}
 }

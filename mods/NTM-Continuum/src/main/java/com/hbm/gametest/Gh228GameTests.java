@@ -42,7 +42,7 @@ public final class Gh228GameTests {
         FoldedTestSupport.assemble(helper, ModBatteryBlocks.machine_battery_socket.get(), core);
         TileEntityBatterySocket socket = GameTestHelpers.blockEntity(helper, core, TileEntityBatterySocket.class);
         Direction dir = socket.getConPos()[0].getDir().toDirection();
-        Item niobium = BuiltInRegistries.ITEM.getValue(Ids.of(Constants.MOD_ID, "capacitor_niobium"));
+        Item niobium = BuiltInRegistries.ITEM.get(Ids.of(Constants.MOD_ID, "capacitor_niobium"));
         IBatteryItem battery = (IBatteryItem) niobium;
         ItemStack stack = new ItemStack(niobium);
         long start = battery.getMaxCharge(stack) / 2;

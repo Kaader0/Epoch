@@ -199,12 +199,12 @@ public final class GolemNetwork {
     }
 
     private static <P extends GolemPayload> void registerFabricClientCodec(GolemCodec<P> codec) {
-        PayloadTypeRegistry.clientboundPlay().register(codec.type(), codec.streamCodec());
+        PayloadTypeRegistry.playS2C().register(codec.type(), codec.streamCodec());
     }
 
     private static <P extends GolemPayload> void registerFabricServer(ServerRegistration<P> registration) {
         var type = registration.codec().type();
-        PayloadTypeRegistry.serverboundPlay().register(type, registration.codec().streamCodec());
+        PayloadTypeRegistry.playC2S().register(type, registration.codec().streamCodec());
         boolean offThread = isOffThread(registration.codec());
         ServerPlayNetworking.registerGlobalReceiver(type, (payload, context) -> {
             if (offThread) registration.handler().accept(payload, context.player());

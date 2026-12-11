@@ -4,7 +4,7 @@ package dev.golem.core.mixin;
 
 /*import dev.golem.core.client.DebugLines;
 import java.util.List;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.DebugScreenOverlay;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -30,10 +30,10 @@ public class MixinDebugScreenLines {
     /^@Inject(method = "renderLines", at = @At("TAIL"))
     ^///?}
     //? if >=26.3 {
-    /^private void golemcore$appendLines(GuiGraphicsExtractor graphics, List<String> lines, boolean left, int screenWidth,
+    /^private void golemcore$appendLines(GuiGraphics graphics, List<String> lines, boolean left, int screenWidth,
                                        CallbackInfo info) {
     ^///?} else {
-    private void golemcore$appendLines(GuiGraphicsExtractor graphics, List<String> lines, boolean left,
+    private void golemcore$appendLines(GuiGraphics graphics, List<String> lines, boolean left,
                                        CallbackInfo info) {
     //?}
         if (!left) return;

@@ -20,7 +20,7 @@ import java.util.UUID;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -115,7 +115,7 @@ public final class DustStorm extends CompatSavedData<DustStorm> {
     /** The strength sent to a client (1.7 {@code serialize}: the server's {@code dustStormIntensity}). */
     public record Payload(float intensity) implements GolemPayload {
         @Override
-        public Identifier id() {
+        public ResourceLocation id() {
             return CODEC_PAYLOAD.id();
         }
     }

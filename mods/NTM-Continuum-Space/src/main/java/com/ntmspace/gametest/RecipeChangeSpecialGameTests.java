@@ -343,12 +343,12 @@ public final class RecipeChangeSpecialGameTests {
     // ------------------------------------------------------------------------------------------------ helpers
 
     private static Item item(String path) {
-        return BuiltInRegistries.ITEM.getValue(Ids.of("ntmspace", path));
+        return BuiltInRegistries.ITEM.get(Ids.of("ntmspace", path));
     }
 
     /** A stack of a registered item, or null when the id is unknown. */
     private static ItemStack stack(String id) {
-        Item item = BuiltInRegistries.ITEM.getValue(Ids.parse(id));
+        Item item = BuiltInRegistries.ITEM.get(Ids.parse(id));
         return item == Items.AIR ? null : new ItemStack(item);
     }
 

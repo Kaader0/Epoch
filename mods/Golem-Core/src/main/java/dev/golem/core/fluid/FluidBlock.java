@@ -86,10 +86,10 @@ public class FluidBlock extends LiquidBlock {
      */
     public static BlockBehaviour.Properties properties(BlockBehaviour.Properties p, WorldFluids.Handle fluid) {
         //? if >=1.21.11 {
-        p = p.noCollision();
-        //?} else {
-        /*p = p.noCollission();
-        *///?}
+        /*p = p.noCollision();
+        *///?} else {
+        p = p.noCollission();
+        //?}
         //? if >=26.3 {
         /*p = p.strength(100.0F).noOcclusion().noLootTable().liquid().pushReaction(PushReaction.POPPED).sound(SoundType.EMPTY)
                 .randomTicks();
@@ -214,7 +214,7 @@ public class FluidBlock extends LiquidBlock {
     protected void onEntityInside(BlockState state, Level level, BlockPos pos, Entity entity) {}
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block neighbourBlock,
                                    net.minecraft.world.level.redstone.@Nullable Orientation orientation, boolean movedByPiston) {
         if (!level.isClientSide() && meetLava(level, pos)) return;
@@ -234,8 +234,8 @@ public class FluidBlock extends LiquidBlock {
         super.entityInside(state, level, pos, entity, effects, precise);
         onEntityInside(state, level, pos, entity);
     }
-    //?} else {
-    /*@Override
+    *///?} else {
+    @Override
     public void neighborChanged(BlockState state, Level level, BlockPos pos, Block neighbourBlock, BlockPos fromPos,
                                 boolean movedByPiston) {
         if (!level.isClientSide() && meetLava(level, pos)) return;
@@ -253,7 +253,7 @@ public class FluidBlock extends LiquidBlock {
         super.entityInside(state, level, pos, entity);
         onEntityInside(state, level, pos, entity);
     }
-    *///?}
+    //?}
 
     @Override
     public final void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
@@ -621,16 +621,16 @@ public class FluidBlock extends LiquidBlock {
     }
 
     //? if >=1.21.11 {
-    @Override
+    /*@Override
     public ItemStack pickupBlock(net.minecraft.world.entity.@Nullable LivingEntity user, LevelAccessor level, BlockPos pos, BlockState state) {
         return pickup(level, pos, state);
     }
-    //?} elif >=1.20.5 {
-    /*@Override
+    *///?} elif >=1.20.5 {
+    @Override
     public ItemStack pickupBlock(net.minecraft.world.entity.player.@Nullable Player player, LevelAccessor level, BlockPos pos, BlockState state) {
         return pickup(level, pos, state);
     }
-    *///?} else {
+    //?} else {
     /*@Override
     public ItemStack pickupBlock(LevelAccessor level, BlockPos pos, BlockState state) {
         return pickup(level, pos, state);

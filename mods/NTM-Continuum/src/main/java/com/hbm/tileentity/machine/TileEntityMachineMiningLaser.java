@@ -170,7 +170,7 @@ public class TileEntityMachineMiningLaser extends TileEntityMachineBase
                 te.power -= consumption;
 
                 // The old "targetY <= 0" world-bottom reset, retargeted to the 26.1 world floor.
-                if (te.targetY <= level.getMinY())
+                if (te.targetY <= level.getMinBuildHeight())
                     te.targetY = pos.getY() - 2;
 
                 te.scan(range);

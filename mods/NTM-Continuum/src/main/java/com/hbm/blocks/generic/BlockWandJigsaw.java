@@ -90,7 +90,7 @@ public class BlockWandJigsaw extends CompatBlock implements TickingBlock, ILookO
     @Override
     protected InteractionResult onUseItem(BlockState state, Level level, BlockPos pos, Player player,
                                           InteractionHand hand, ItemStack held, BlockHitResult hit) {
-        if (!(level.getBlockEntity(pos) instanceof TileEntityWandJigsaw jigsaw)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(level.getBlockEntity(pos) instanceof TileEntityWandJigsaw jigsaw)) return InteractionResult.PASS;
 
         if (!player.isShiftKeyDown()) {
             Block block = ModStructureWandBlocks.getBlockFromStack(held);
@@ -105,14 +105,14 @@ public class BlockWandJigsaw extends CompatBlock implements TickingBlock, ILookO
                 return InteractionResult.SUCCESS;
             }
 
-            if (held.is(ModWandItems.wand_s.get())) return InteractionResult.TRY_WITH_EMPTY_HAND;
+            if (held.is(ModWandItems.wand_s.get())) return InteractionResult.PASS;
 
             if (level.isClientSide()) OPEN_SCREEN.accept(jigsaw);
 
             return InteractionResult.SUCCESS;
         }
 
-        return InteractionResult.TRY_WITH_EMPTY_HAND;
+        return InteractionResult.PASS;
     }
 
     @Override

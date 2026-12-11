@@ -42,7 +42,7 @@ public final class ForkHazards {
     static void nausea(LivingEntity target, double level, int rate) {
         if (RadiationConfig.disableBlinding) return;
         if (!ArmorRegistry.hasProtection(target, EquipmentSlot.HEAD, HazardClass.LIGHT)) {
-            Effects.add(target, MobEffects.NAUSEA, (int) Math.ceil(level) + rate, 0);
+            Effects.add(target, MobEffects.CONFUSION, (int) Math.ceil(level) + rate, 0);
         }
     }
 

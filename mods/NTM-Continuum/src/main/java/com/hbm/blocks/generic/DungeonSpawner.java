@@ -189,7 +189,7 @@ public class DungeonSpawner extends CompatBlock implements TickingBlock {
         for (int i = 0; i < 10; i++) {
             EntityUndeadSoldier mob = Entities.createTriggered(ModNtmEntities.UNDEAD_SOLDIER.get(), world);
             for (int j = 0; j < 7 && mob != null; j++) {
-                mob.snapTo(x + 0.5 + vx, y - 3 + j, z + 0.5 + vz, i * 36F, 0);
+                mob.moveTo(x + 0.5 + vx, y - 3 + j, z + 0.5 + vz, i * 36F, 0);
                 if (mob.canSpawnAtCurrentPosition()) {
                     Spawns.finalizeTriggered(mob, world);
                     world.addFreshEntity(mob);

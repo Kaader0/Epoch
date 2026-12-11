@@ -9,10 +9,10 @@ import java.util.Map;
 import java.util.WeakHashMap;
 import net.minecraft.client.gui.Font;
 //? if >=1.21.11 {
-import net.minecraft.client.renderer.rendertype.RenderType;
-//?} else {
-/*import net.minecraft.client.renderer.RenderType;
-*///?}
+/*import net.minecraft.client.renderer.rendertype.RenderType;
+*///?} else {
+import net.minecraft.client.renderer.RenderType;
+//?}
 import net.minecraft.util.FormattedCharSequence;
 import org.joml.Matrix4f;
 import org.joml.Vector3f;
@@ -53,7 +53,7 @@ public final class TextQuads {
     public static List<Quad> of(Font font, FormattedCharSequence text, float x, float y, int argb, boolean shadow) {
         List<Quad> out = new ArrayList<>();
         //? if >=26.1 {
-        font.prepareText(text, x, y, argb, shadow, false, 0).visit(new Font.GlyphVisitor() {
+        /*font.prepareText(text, x, y, argb, shadow, false, 0).visit(new Font.GlyphVisitor() {
             @Override
             public void acceptGlyph(net.minecraft.client.gui.font.TextRenderable.Styled glyph) {
                 record(glyph);
@@ -70,15 +70,15 @@ public final class TextQuads {
                 recorder.flush();
             }
         });
-        //?} else {
-        /*Recorder[] current = {null};
+        *///?} else {
+        Recorder[] current = {null};
         font.drawInBatch(text, x, y, argb, shadow, new Matrix4f(), type -> {
             if (current[0] != null) current[0].flush();
             current[0] = new Recorder(SHEETS.get(type), out);
             return current[0];
         }, Font.DisplayMode.NORMAL, 0, 0xF000F0);
         if (current[0] != null) current[0].flush();
-        *///?}
+        //?}
         return out;
     }
 
@@ -159,8 +159,8 @@ public final class TextQuads {
         @Override public VertexConsumer setNormal(float nx, float ny, float nz) { return this; }
         //?}
         //? if >=1.21.11 {
-        @Override public VertexConsumer setLineWidth(float width) { return this; }
-        //?}
+        /*@Override public VertexConsumer setLineWidth(float width) { return this; }
+        *///?}
         //? if <1.21 {
         /*@Override public VertexConsumer vertex(double px, double py, double pz) {
             start((float) px, (float) py);

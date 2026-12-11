@@ -17,7 +17,7 @@ import dev.golem.core.render.gem.Gem;
 import dev.golem.core.render.gem.GemBER;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.core.BlockPos;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 
@@ -35,8 +35,8 @@ import net.minecraft.world.phys.Vec3;
  */
 public final class RenderReeds extends GemBER<TileEntityReeds, RenderReeds.State> {
 
-    private static final Identifier MID = Ids.of(Constants.MOD_ID, "textures/blocks/reeds_mid.png");
-    private static final Identifier BOTTOM = Ids.of(Constants.MOD_ID, "textures/blocks/reeds_bottom.png");
+    private static final ResourceLocation MID = Ids.of(Constants.MOD_ID, "textures/blocks/reeds_mid.png");
+    private static final ResourceLocation BOTTOM = Ids.of(Constants.MOD_ID, "textures/blocks/reeds_bottom.png");
     /** 1.7 {@code setColorOpaque_F(r * 0.75, g * 0.75, b * 0.75)} with the default white multiplier. */
     public static final int COLOR = 0xFFBFBFBF;
 

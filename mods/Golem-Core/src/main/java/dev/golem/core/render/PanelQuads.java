@@ -4,7 +4,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import dev.golem.core.Ids;
 //? if >=1.21.11 {
-import com.mojang.blaze3d.pipeline.BlendFunction;
+/*import com.mojang.blaze3d.pipeline.BlendFunction;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
@@ -13,13 +13,13 @@ import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.client.renderer.rendertype.RenderSetup;
 import net.minecraft.client.renderer.rendertype.RenderType;
 import net.minecraft.util.Util;
-//?} else {
-/*import com.mojang.blaze3d.vertex.DefaultVertexFormat;
+*///?} else {
+import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import java.util.function.Function;
 import net.minecraft.Util;
 import net.minecraft.client.renderer.RenderType;
-*///?}
+//?}
 import net.minecraft.client.renderer.texture.OverlayTexture;
 
 /**
@@ -45,7 +45,7 @@ public final class PanelQuads {
                 PipelineStates.Depth.LESS_OR_EQUAL, false).withCull(false).build(), drawnLike);
     }
     *///?} elif >=1.21.11 {
-    private static final RenderPipeline GLYPHS = glyphPipeline("golem_panel_text", "core/rendertype_text", RenderPipelines.TEXT);
+    /*private static final RenderPipeline GLYPHS = glyphPipeline("golem_panel_text", "core/rendertype_text", RenderPipelines.TEXT);
     private static final RenderPipeline INTENSITY_GLYPHS = glyphPipeline("golem_panel_text_intensity",
             "core/rendertype_text_intensity", RenderPipelines.TEXT_INTENSITY);
 
@@ -60,20 +60,20 @@ public final class PanelQuads {
                 DefaultVertexFormat.POSITION_COLOR_TEX_LIGHTMAP, VertexFormat.Mode.QUADS),
                 PipelineStates.Depth.LESS_OR_EQUAL, false).withCull(false).build(), drawnLike);
     }
-    //?}
+    *///?}
 
     //? if >=1.21.11 {
-    private static final Function<String, Layer> GLYPHS_BY_SHEET = Util.memoize(texture ->
+    /*private static final Function<String, Layer> GLYPHS_BY_SHEET = Util.memoize(texture ->
             new Layer(RenderType.create("golem_panel_text", RenderSetup.builder(GLYPHS)
                     .withTexture("Sampler0", Ids.parse(texture)).useLightmap().createRenderSetup())));
     private static final Function<String, Layer> INTENSITY_BY_SHEET = Util.memoize(texture ->
             new Layer(RenderType.create("golem_panel_text_intensity", RenderSetup.builder(INTENSITY_GLYPHS)
                     .withTexture("Sampler0", Ids.parse(texture)).useLightmap().createRenderSetup())));
-    //?} else {
-    /*private static final Function<String, Layer> GLYPHS_BY_SHEET = Util.memoize(texture -> new Layer(Glyphs.create(texture, false)));
+    *///?} else {
+    private static final Function<String, Layer> GLYPHS_BY_SHEET = Util.memoize(texture -> new Layer(Glyphs.create(texture, false)));
     private static final Function<String, Layer> INTENSITY_BY_SHEET = Util.memoize(texture -> new Layer(Glyphs.create(texture, true)));
 
-    /^* The state shards are protected on {@code RenderType}, hence the subclass. ^/
+    /** The state shards are protected on {@code RenderType}, hence the subclass. */
     private static final class Glyphs extends RenderType {
         private Glyphs() { super(null, null, null, 0, false, false, null, null); }
 
@@ -90,7 +90,7 @@ public final class PanelQuads {
                             .createCompositeState(false));
         }
     }
-    *///?}
+    //?}
 
     /** A render type for panel geometry, held without naming {@code RenderType}, whose package moved at 1.21.11. */
     public record Layer(RenderType type) {}

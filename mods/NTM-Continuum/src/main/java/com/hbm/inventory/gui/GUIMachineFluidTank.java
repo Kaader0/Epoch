@@ -7,9 +7,9 @@ import com.hbm.inventory.container.ContainerMachineFluidTank;
 import com.hbm.tileentity.machine.TileEntityMachineFluidTank;
 import dev.golem.core.gui.MouseInput;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 import java.util.Optional;
@@ -22,7 +22,7 @@ import java.util.Optional;
  */
 public class GUIMachineFluidTank extends CompatContainerScreen<ContainerMachineFluidTank> {
 
-    private static final Identifier TEXTURE = Ids.of("hbm", "textures/gui/storage/gui_tank.png");
+    private static final ResourceLocation TEXTURE = Ids.of("hbm", "textures/gui/storage/gui_tank.png");
 
     // Fill bar geometry (GUI-relative), matching the 1.12.2 layout: 34×52 at (71, 17)..(71, 69).
     private static final int BAR_X = 71, BAR_TOP = 17, BAR_W = 34, BAR_H = 52, BAR_BOTTOM = 69;
@@ -33,7 +33,7 @@ public class GUIMachineFluidTank extends CompatContainerScreen<ContainerMachineF
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         GuiDraw.blit(graphics, TEXTURE, this.leftPos, this.topPos, 0.0F, 0.0F, this.imageWidth, this.imageHeight, 256, 256);
 
         TileEntityMachineFluidTank tank = this.menu.getTank();
@@ -47,14 +47,14 @@ public class GUIMachineFluidTank extends CompatContainerScreen<ContainerMachineF
 
     /** 1.7 {@code GUIMachineFluidTank.drawGuiContainerForegroundLayer}: centred title at y 6, "Inventory" at (8, ySize - 94). */
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         GuiDraw.text(graphics, this.font, this.title, this.imageWidth / 2 - this.font.width(this.title) / 2, 6, 4210752, false);
         GuiDraw.text(graphics, this.font, this.playerInventoryTitle, 8, this.imageHeight - 96 + 2, 4210752, false);
     }
 
     /** 1.7 draws only the tank tooltip ({@code renderTankInfo}); the mode button has none. */
     @Override
-    protected void extractOwnTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void extractOwnTooltip(GuiGraphics graphics, int mouseX, int mouseY) {
         TileEntityMachineFluidTank tank = this.menu.getTank();
         if (tank == null) return;
         if (in17(BAR_X, BAR_TOP, BAR_W, BAR_H, mouseX, mouseY)) {

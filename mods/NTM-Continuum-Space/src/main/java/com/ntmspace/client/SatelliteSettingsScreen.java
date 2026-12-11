@@ -6,7 +6,7 @@ import com.ntmspace.satellite.SpaceSatellites;
 import dev.golem.core.gui.CompatContainerScreen;
 import dev.golem.core.gui.GuiDraw;
 import dev.golem.core.net.GolemNetwork;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.network.chat.Component;
@@ -78,7 +78,7 @@ public final class SatelliteSettingsScreen extends CompatContainerScreen<Satelli
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
         graphics.fill(leftPos, topPos, leftPos + imageWidth, topPos + imageHeight, 0xFF222A32);
         for (var i = 0; i < LABELS.length; i++) {
             GuiDraw.text(graphics, font, Component.translatable(PREFIX + LABELS[i]), leftPos + 8, topPos + 29 + i * 18, 0xFFFFFFFF, false);
@@ -87,7 +87,7 @@ public final class SatelliteSettingsScreen extends CompatContainerScreen<Satelli
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+    protected void renderLabels(GuiGraphics graphics, int mouseX, int mouseY) {
         GuiDraw.text(graphics, font, title, 8, 8, 0xFFFFFFFF, false);
     }
 }

@@ -72,7 +72,7 @@ public class EntityRideableRocketDummy extends CompatEntity implements com.hbm.i
 
     @Override
     protected InteractionResult onInteract(Player player, InteractionHand hand) {
-        if (parent == null) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (parent == null) return InteractionResult.PASS;
         return parent.onInteractDummy(player, hand);
     }
 

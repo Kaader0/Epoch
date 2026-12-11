@@ -103,7 +103,7 @@ public class BlockWandLogic extends CompatBlock implements TickingBlock, ILookOv
                 }
             }
         }
-        return InteractionResult.TRY_WITH_EMPTY_HAND;
+        return InteractionResult.PASS;
     }
 
     @Override

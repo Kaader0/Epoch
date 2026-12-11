@@ -60,8 +60,8 @@ public final class Vertexes {
         @Override public VertexConsumer setNormal(float x, float y, float z) { delegate.setNormal(x, y, z); return this; }
         //?}
         //? if >=1.21.11 {
-        @Override public VertexConsumer setLineWidth(float width) { delegate.setLineWidth(width); return this; }
-        //?}
+        /*@Override public VertexConsumer setLineWidth(float width) { delegate.setLineWidth(width); return this; }
+        *///?}
         //? if <1.21 {
         /*@Override public VertexConsumer vertex(double x, double y, double z) { delegate.vertex(x, y, z); return this; }
         @Override public VertexConsumer vertex(org.joml.Matrix4f matrix, float x, float y, float z) { delegate.vertex(matrix, x, y, z); return this; }
@@ -116,15 +116,15 @@ public final class Vertexes {
                             float x, float y, float z, int color,
                             float normalX, float normalY, float normalZ) {
         //? if >=1.21.11 {
-        buffer.addVertex(pose, x, y, z)
+        /*buffer.addVertex(pose, x, y, z)
                 .setColor(color)
                 .setNormal(pose, normalX, normalY, normalZ)
                 .setLineWidth(lineWidth());
-        //?} elif >=1.21 {
-        /*buffer.addVertex(pose, x, y, z)
+        *///?} elif >=1.21 {
+        buffer.addVertex(pose, x, y, z)
                 .setColor(color)
                 .setNormal(pose, normalX, normalY, normalZ);
-        *///?} else {
+        //?} else {
         /*buffer.vertex(pose.pose(), x, y, z)
                 .color(color)
                 .normal(pose.normal(), normalX, normalY, normalZ)
@@ -140,26 +140,26 @@ public final class Vertexes {
                             float x, float y, float z, int color,
                             float normalX, float normalY, float normalZ, float width) {
         //? if >=1.21.11 {
-        buffer.addVertex(pose, x, y, z)
+        /*buffer.addVertex(pose, x, y, z)
                 .setColor(color)
                 .setNormal(pose, normalX, normalY, normalZ)
                 .setLineWidth(width);
-        //?} else {
-        /*line(buffer, pose, x, y, z, color, normalX, normalY, normalZ);
-        *///?}
+        *///?} else {
+        line(buffer, pose, x, y, z, color, normalX, normalY, normalZ);
+        //?}
     }
 
     //? if >=1.21.11 {
-    /** The width vanilla gives its own block outline, scaled for the window. */
+    /*/^* The width vanilla gives its own block outline, scaled for the window. ^/
     private static float lineWidth() {
         //? if >=26.1 {
-        return net.minecraft.client.Minecraft.getInstance().gameRenderer.getGameRenderState()
+        /^return net.minecraft.client.Minecraft.getInstance().gameRenderer.getGameRenderState()
                 .windowRenderState.appropriateLineWidth;
-        //?} else {
-        /*return net.minecraft.client.Minecraft.getInstance().getWindow().getAppropriateLineWidth();
-        *///?}
+        ^///?} else {
+        return net.minecraft.client.Minecraft.getInstance().getWindow().getAppropriateLineWidth();
+        //?}
     }
-    //?}
+    *///?}
 
     /** Emits a position/color vertex for render types that do not consume texture or light attributes. */
     public static void color(VertexConsumer buffer, PoseStack.Pose pose,

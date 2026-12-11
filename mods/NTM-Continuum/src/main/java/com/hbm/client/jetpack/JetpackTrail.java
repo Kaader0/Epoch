@@ -7,7 +7,7 @@ import dev.golem.core.render.CameraInfo;
 import dev.golem.core.render.CompatRenderTypes;
 import dev.golem.core.render.WorldEffects;
 import dev.golem.core.render.Vertexes;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.ArrayList;
@@ -23,7 +23,7 @@ import org.joml.Vector3f;
  */
 public final class JetpackTrail {
 
-    private static final Identifier FRESNEL = Ids.of("hbm", "textures/models/bfg/fresnel_ms.png");
+    private static final ResourceLocation FRESNEL = Ids.of("hbm", "textures/models/bfg/fresnel_ms.png");
     private static final float WIDTH = 0.025F;
     private static final float END_FADE = 0.15F;
 

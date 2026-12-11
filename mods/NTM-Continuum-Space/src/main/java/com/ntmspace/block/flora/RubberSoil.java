@@ -23,7 +23,7 @@ public final class RubberSoil {
 
     public static InteractionResult till(Level level, BlockPos pos, Player player, InteractionHand hand, ItemStack stack,
                                          Supplier<? extends Block> farmland) {
-        if (!(stack.getItem() instanceof HoeItem)) return InteractionResult.TRY_WITH_EMPTY_HAND;
+        if (!(stack.getItem() instanceof HoeItem)) return InteractionResult.PASS;
         if (!level.isClientSide()) {
             level.setBlock(pos, farmland.get().defaultBlockState(), 3);
             Durability.hurt(stack, 1, player, hand == InteractionHand.MAIN_HAND ? EquipmentSlot.MAINHAND : EquipmentSlot.OFFHAND);

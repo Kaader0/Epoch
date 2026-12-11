@@ -92,7 +92,7 @@ public class TileEntityCraneGrabber extends TileEntityCraneBase implements ICont
                     Vec3 snap = belt.getClosestSnappingPosition(level, outputPos, pos);
                     EntityMovingItem newItem = new EntityMovingItem(level);
                     newItem.setItemStack(item.getItemStack().copy());
-                    newItem.snapTo(snap.x, snap.y, snap.z, 0F, 0F);
+                    newItem.moveTo(snap.x, snap.y, snap.z, 0F, 0F);
                     item.discard();
                     level.addFreshEntity(newItem);
                     break;

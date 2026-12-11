@@ -20,10 +20,10 @@ public final class Platform {
         //? if fabric {
         /*return net.fabricmc.api.EnvType.CLIENT == net.fabricmc.loader.api.FabricLoader.getInstance().getEnvironmentType();
         *///?} elif neoforge && >=1.21.11 {
-        return net.neoforged.fml.loading.FMLLoader.getCurrent().getDist() == net.neoforged.api.distmarker.Dist.CLIENT;
-        //?} elif neoforge {
-        /*return net.neoforged.fml.loading.FMLLoader.getDist() == net.neoforged.api.distmarker.Dist.CLIENT;
-        *///?} elif forge {
+        /*return net.neoforged.fml.loading.FMLLoader.getCurrent().getDist() == net.neoforged.api.distmarker.Dist.CLIENT;
+        *///?} elif neoforge {
+        return net.neoforged.fml.loading.FMLLoader.getDist() == net.neoforged.api.distmarker.Dist.CLIENT;
+        //?} elif forge {
         /*return net.minecraftforge.fml.loading.FMLLoader.getDist() == net.minecraftforge.api.distmarker.Dist.CLIENT;
         *///?}
     }
@@ -115,10 +115,10 @@ public final class Platform {
         //? if fabric {
         /*return net.fabricmc.loader.api.FabricLoader.getInstance().isDevelopmentEnvironment();
         *///?} elif neoforge && >=1.21.11 {
-        return !net.neoforged.fml.loading.FMLLoader.getCurrent().isProduction();
-        //?} elif neoforge {
-        /*return !net.neoforged.fml.loading.FMLLoader.isProduction();
-        *///?} elif forge {
+        /*return !net.neoforged.fml.loading.FMLLoader.getCurrent().isProduction();
+        *///?} elif neoforge {
+        return !net.neoforged.fml.loading.FMLLoader.isProduction();
+        //?} elif forge {
         /*return !net.minecraftforge.fml.loading.FMLLoader.isProduction();
         *///?}
     }
@@ -131,10 +131,10 @@ public final class Platform {
      */
     public static boolean hasItemDefinitions() {
         //? if >=1.21.4 {
-        return true;
-        //?} else {
-        /*return false;
-        *///?}
+        /*return true;
+        *///?} else {
+        return false;
+        //?}
     }
 
     public static String environmentName() {

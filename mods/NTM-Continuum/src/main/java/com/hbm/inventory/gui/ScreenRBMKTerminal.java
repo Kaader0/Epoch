@@ -6,7 +6,7 @@ import dev.golem.core.gui.CompatScreen;
 import dev.golem.core.gui.GuiDraw;
 import dev.golem.core.net.GolemNetwork;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.nbt.CompoundTag;
 import dev.golem.core.gui.KeyInput;
@@ -52,7 +52,7 @@ public final class ScreenRBMKTerminal extends CompatScreen {
     }
 
     @Override
-    protected void extractBackgroundCompat(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partial) {
+    protected void extractBackgroundCompat(GuiGraphics graphics, int mouseX, int mouseY, float partial) {
         if (terminal.isRemoved()) {
             onClose();
             return;

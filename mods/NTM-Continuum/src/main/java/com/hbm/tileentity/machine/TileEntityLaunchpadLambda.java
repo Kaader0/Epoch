@@ -349,7 +349,7 @@ public class TileEntityLaunchpadLambda extends TileEntityMachineBase
 
     public void liftOff(ServerLevel level) {
         EntityRocketLambda rocket = new EntityRocketLambda(ModNtmEntities.LAMBDA_ROCKET.get(), level);
-        rocket.snapTo(worldPosition.getX() + 0.5, worldPosition.getY() + 2, worldPosition.getZ() + 0.5, 0F, 0F);
+        rocket.moveTo(worldPosition.getX() + 0.5, worldPosition.getY() + 2, worldPosition.getZ() + 0.5, 0F, 0F);
         level.addFreshEntity(rocket);
 
         tanks[0].setFill(tanks[0].getFill() - 24_000);

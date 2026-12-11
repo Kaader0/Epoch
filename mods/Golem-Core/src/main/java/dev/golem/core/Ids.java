@@ -1,10 +1,10 @@
 package dev.golem.core;
 
 //? if >=1.21.11 {
-import net.minecraft.resources.Identifier;
-//?} else {
-/*import net.minecraft.resources.ResourceLocation;
-*///?}
+/*import net.minecraft.resources.Identifier;
+*///?} else {
+import net.minecraft.resources.ResourceLocation;
+//?}
 
 import net.minecraft.resources.ResourceKey;
 
@@ -75,16 +75,16 @@ public final class Ids {
     /** The id type for the target version: {@code Identifier} on 26.1+, {@code ResourceLocation} below. */
     public static
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             of(String namespace, String path) {
         //? if >=1.21.11 {
-        return Identifier.fromNamespaceAndPath(namespace, path);
-        //?} elif >=1.21 {
-        /*return ResourceLocation.fromNamespaceAndPath(namespace, path);
-        *///?} else {
+        /*return Identifier.fromNamespaceAndPath(namespace, path);
+        *///?} elif >=1.21 {
+        return ResourceLocation.fromNamespaceAndPath(namespace, path);
+        //?} else {
         /*return new ResourceLocation(namespace, path);
         *///?}
     }
@@ -92,16 +92,16 @@ public final class Ids {
     /** Parses a complete namespaced id using the native parser for the target version. */
     public static
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             parse(String id) {
         //? if >=1.21.11 {
-        return Identifier.parse(id);
-        //?} elif >=1.21 {
-        /*return ResourceLocation.parse(id);
-        *///?} else {
+        /*return Identifier.parse(id);
+        *///?} elif >=1.21 {
+        return ResourceLocation.parse(id);
+        //?} else {
         /*return new ResourceLocation(id);
         *///?}
     }
@@ -109,10 +109,10 @@ public final class Ids {
     /** Creates an id in Minecraft's namespace. */
     public static
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             minecraft(String path) {
         return of("minecraft", path);
     }
@@ -120,15 +120,15 @@ public final class Ids {
     /** The id a {@link ResourceKey} points at. Spelled {@code identifier()} on 26.1, {@code location()} below. */
     public static
             //? if >=1.21.11 {
-            Identifier
-            //?} else {
-            /*ResourceLocation
-            *///?}
+            /*Identifier
+            *///?} else {
+            ResourceLocation
+            //?}
             keyId(ResourceKey<?> key) {
         //? if >=1.21.11 {
-        return key.identifier();
-        //?} else {
-        /*return key.location();
-        *///?}
+        /*return key.identifier();
+        *///?} else {
+        return key.location();
+        //?}
     }
 }
