@@ -1,0 +1,102 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "灯",
+  "category": "tfc:mechanics",
+  "icon": "tfc:metal/lamp/bismuth_bronze",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Lamps are a long term source of light. They burn liquid fuel. Lamps retain their fuel content when broken. Using a bucket, $(item)$(k:key.use)$() on a lamp to add fuel to it. It can then be lit with a $(thing)firestarter$() or anything capable of lighting fires. $(thing)Olive Oil$(), $(thing)Canola Oil$(), and $(thing)Tallow$() are lamp fuels. Shooting a lit lamp with an arrow can cause a fire. Lamps react to redstone signals."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:metal/chain/copper[axis=y]",
+          "Y": "tfc:metal/lamp/copper[hanging=true,lit=true]"
+        }
+      },
+      "name": "灯",
+      "text": "一盏悬挂在链子上的点亮的灯。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/metal/lamp/bronze",
+      "text": "灯在$(l:metalworking/anvils)砧$()上锻造，并与$(l:crafting/glassworking_applications#lamp_glass)灯罩$()合成完成制作。"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "anchor": "olives",
+      "recipe": "tfc:quern/olive_paste",
+      "text": "$(thing)橄榄油$()就可以作为灯的燃料。要获得橄榄油，首先要制作橄榄糊。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/jute_net",
+      "text": "你得做一张黄麻网。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:food/pot)锅$()里用$(thing)水$()煮$(thing)橄榄糊$()可以得到$(thing)橄榄油水$(). 把它和$(thing)黄麻网$()一起密封在$(l:crafting/barrels)大桶$()里可以得到$(thing)橄榄油$(). 每单位橄榄油的燃烧时间是 6 游戏内小时。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "tallow",
+      "text": "另一种较弱的燃料是$(thing)蜡脂$()。要制作蜡脂，在$(l:food/pot)陶锅$()中用淡水中煮 5 份$(thing)鲸脂$()。每单位蜡脂的燃烧时间为 2 游戏内小时。蜡脂可以用于制作$(l:core_mechanics/lighting#candles)蜡烛$()。"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "name": "熔岩灯",
+      "text": "熔岩可以永久燃烧，但只能装在$(l:metalworking/steel#blue_steel)蓝钢$()或$(l:metalworking/steel#red_steel)红钢$()灯中。",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/blue_steel[lit=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/red_steel[lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/chain/black_steel",
+      "text": "$(thing)链子$()可以用来挂灯，在$(l:metalworking/anvils)砧$()上就能锻造。"
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tag:tfc:lamps": 1
+  }
+}
