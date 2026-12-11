@@ -1,0 +1,28 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#hbm:certus_quartz_clusters"
+  },
+  "outputs": [
+    {
+      "tag": "c:gems/certus_quartz",
+      "count": 2
+    },
+    {
+      "tag": "c:gems/certus_quartz",
+      "count": 2
+    },
+    {
+      "tag": "c:gems/certus_quartz",
+      "count": 2
+    },
+    {
+      "tag": "c:gems/certus_quartz",
+      "count": 2
+    }
+  ],
+  "requires": [
+    "#c:gems/certus_quartz"
+  ],
+  "order": 152
+}

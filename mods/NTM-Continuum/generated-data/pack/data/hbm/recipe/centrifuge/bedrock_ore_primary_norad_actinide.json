@@ -1,0 +1,18 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_primary_norad_actinide"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_uranium",
+      "count": 4
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_thorium",
+      "count": 4
+    },
+    "hbm:bedrock_ore_crumbs_actinide"
+  ],
+  "order": 113
+}

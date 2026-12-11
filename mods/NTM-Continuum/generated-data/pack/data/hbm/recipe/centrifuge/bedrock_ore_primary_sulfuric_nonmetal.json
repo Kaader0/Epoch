@@ -1,0 +1,17 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_primary_sulfuric_nonmetal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_primary_nosulfuric_nonmetal",
+      "count": 2
+    },
+    {
+      "id": "hbm:bedrock_ore_sulfuric_byproduct_nonmetal",
+      "count": 2
+    }
+  ],
+  "order": 122
+}

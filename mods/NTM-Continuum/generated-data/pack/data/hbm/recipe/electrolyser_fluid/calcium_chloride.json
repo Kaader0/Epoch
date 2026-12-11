@@ -1,0 +1,13 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "hbm:calcium_chloride",
+  "amount": 250,
+  "output1": {
+    "type": "hbm:chlorine",
+    "amount": 125
+  },
+  "output2": {
+    "type": "hbm:calcium_solution",
+    "amount": 125
+  }
+}

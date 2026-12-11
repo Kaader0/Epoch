@@ -1,0 +1,34 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.chipQuantum",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 2
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire"
+    },
+    {
+      "ingredient": "hbm:pellet_charged"
+    },
+    {
+      "material": "gold",
+      "shape": "wire",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "hbm:circuit_chip_quantum"
+  ],
+  "duration": 200,
+  "power": 15000,
+  "order": 7936,
+  "requires": [
+    "!enable_528"
+  ],
+  "golem:requires": [
+    "!enable_528"
+  ]
+}

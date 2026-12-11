@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "hbm:xylene",
+  "left": {
+    "type": "hbm:aromatics",
+    "amount": 80
+  },
+  "right": {
+    "type": "hbm:petroleum",
+    "amount": 20
+  }
+}

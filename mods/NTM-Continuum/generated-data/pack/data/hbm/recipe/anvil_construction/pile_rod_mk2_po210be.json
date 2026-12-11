@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:billet_po210be",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:pile_rod_mk2_po210be"
+    }
+  ],
+  "tier": 2,
+  "overlay": "recycling",
+  "order": 247
+}

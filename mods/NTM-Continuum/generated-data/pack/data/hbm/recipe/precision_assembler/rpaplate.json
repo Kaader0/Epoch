@@ -1,0 +1,39 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.rpaplate",
+  "input_items": [
+    {
+      "ingredient": "hbm:plate_armor_ajr",
+      "count": 24
+    },
+    {
+      "material": "saturnite",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:mechanisms/saturnite",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:plate_kevlar",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:parts_legendary_tier2"
+    }
+  ],
+  "output_items": [
+    "hbm:rpa_plate"
+  ],
+  "duration": 3600,
+  "power": 25000,
+  "blueprint_pools": [
+    "discover..rpa"
+  ],
+  "order": 47
+}

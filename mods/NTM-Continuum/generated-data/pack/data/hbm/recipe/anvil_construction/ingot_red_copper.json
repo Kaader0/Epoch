@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:deco_red_copper",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:ingot_red_copper"
+    }
+  ],
+  "tier": 1,
+  "overlay": "recycling",
+  "order": 218
+}

@@ -1,0 +1,26 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.orrery",
+  "input_items": [
+    {
+      "ingredient": "#c:glass_blocks",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 12
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:tritium",
+      "amount": 2000
+    }
+  ],
+  "output_items": [
+    "ntmspace:orrery"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90897
+}

@@ -1,0 +1,11 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_dres_crystal"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_dres_crystal",
+    "minecraft:gravel"
+  ],
+  "order": 645
+}

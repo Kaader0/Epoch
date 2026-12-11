@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_roasted_duna_light"
+  },
+  "acid": {
+    "type": "hbm:hydrogen",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_primary_first_duna_light",
+  "duration": 200,
+  "order": 775
+}

@@ -1,0 +1,9 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:salient",
+  "amount": 1280,
+  "output": {
+    "id": "hbm:bio_wafer",
+    "count": 8
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:circuit_bismoid",
+  "duration": 400,
+  "consumption": 10000,
+  "fluid": {
+    "type": "ntmspace:polythylene",
+    "amount": 1000
+  },
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_chip_bismoid",
+      "count": 4
+    },
+    {
+      "ingredient": "ntmspace:circuit_gaschip"
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 2
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:circuit_pcb",
+      "count": 6
+    }
+  ],
+  "solder": [
+    {
+      "material": "lead",
+      "shape": "wire",
+      "count": 12
+    }
+  ],
+  "requires": [
+    "lbsm_simple_crafting"
+  ]
+}

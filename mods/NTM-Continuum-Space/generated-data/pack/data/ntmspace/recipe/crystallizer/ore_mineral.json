@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#ntmspace:ores/ore_mineral"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "ntmspace:crystal_mineral",
+  "duration": 600,
+  "productivity": 0.05,
+  "order": 20
+}

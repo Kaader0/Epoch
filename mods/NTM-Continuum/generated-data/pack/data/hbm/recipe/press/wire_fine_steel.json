@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "wire",
+  "input": {
+    "ingredient": "#c:ingots/steel"
+  },
+  "output": {
+    "id": "hbm:wire_fine_steel",
+    "count": 8
+  },
+  "order": 36
+}

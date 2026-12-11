@@ -1,0 +1,9 @@
+{
+  "type": "hbm:shredder",
+  "input": "#c:raw_materials/nickel_pure",
+  "output": {
+    "id": "ntmspace:chunk_ore_pentlandite",
+    "count": 2
+  },
+  "chance": 0.667
+}

@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_dres_actinide"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_dres_actinide",
+    "ntmspace:bedrock_ore_primary_dres_actinide",
+    "minecraft:gravel"
+  ],
+  "order": 617
+}

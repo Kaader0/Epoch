@@ -1,0 +1,20 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.boyshield",
+  "input_items": [
+    {
+      "ingredient": "hbm:neutron_reflector",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:boy_shielding"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 57344
+}

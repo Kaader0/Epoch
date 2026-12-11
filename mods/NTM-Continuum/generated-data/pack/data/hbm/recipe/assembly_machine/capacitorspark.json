@@ -1,0 +1,41 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.capacitorspark",
+  "input_items": [
+    {
+      "material": "combine_steel",
+      "shape": "castplate",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:powder_spark_mix",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:pellet_charged",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_chip_quantum",
+      "count": 16
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl_cold",
+      "amount": 8000
+    }
+  ],
+  "output_items": [
+    "hbm:capacitor_spark"
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 8000
+    }
+  ],
+  "duration": 100,
+  "power": 100000,
+  "order": 39168
+}

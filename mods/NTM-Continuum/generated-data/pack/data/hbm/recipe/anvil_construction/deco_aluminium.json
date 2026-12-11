@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/aluminium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:deco_aluminium",
+      "count": 4
+    }
+  ],
+  "tier": 1,
+  "overlay": "construction",
+  "order": 44
+}

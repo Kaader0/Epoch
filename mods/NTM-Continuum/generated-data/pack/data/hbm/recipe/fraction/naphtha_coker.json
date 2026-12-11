@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:naphtha_coker",
+  "left": {
+    "type": "hbm:naphtha_crack",
+    "amount": 75
+  },
+  "right": {
+    "type": "hbm:lightoil_crack",
+    "amount": 25
+  }
+}

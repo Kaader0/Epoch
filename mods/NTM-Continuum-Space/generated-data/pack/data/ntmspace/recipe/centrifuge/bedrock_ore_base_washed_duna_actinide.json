@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_duna_actinide"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_duna_actinide",
+    "ntmspace:bedrock_ore_primary_duna_actinide",
+    "minecraft:gravel"
+  ],
+  "order": 437
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_cobalt",
+  "output": {
+    "id": "hbm:powder_cobalt",
+    "count": 3
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "hbm:breeder",
+  "input": "hbm:rod_dual_lithium",
+  "output": "hbm:rod_dual_tritium",
+  "flux": 400,
+  "order": 1
+}

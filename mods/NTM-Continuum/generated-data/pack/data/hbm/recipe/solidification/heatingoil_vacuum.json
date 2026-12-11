@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:heatingoil_vacuum",
+  "solid_fuel_energy": 1440000,
+  "output": "hbm:solid_fuel"
+}

@@ -1,0 +1,34 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.exavionics",
+  "input_items": [
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 2
+    },
+    {
+      "ingredient": "ntmspace:circuit_capacitor_lanthanium",
+      "count": 16
+    },
+    {
+      "ingredient": "ntmspace:circuit_avionics",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:part_generic_glass_polarized",
+      "count": 32
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 2000
+    }
+  ],
+  "output_items": [
+    "ntmspace:item_expensive_avionics"
+  ],
+  "duration": 1600,
+  "power": 25000,
+  "order": 6403
+}

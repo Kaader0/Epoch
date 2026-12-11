@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.plateschrab",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/schrabidium"
+    }
+  ],
+  "output_items": [
+    "hbm:plate_schrabidium"
+  ],
+  "duration": 60,
+  "power": 100,
+  "blueprint_pools": [
+    "alt.plates"
+  ],
+  "auto_switch_group": "autoswitch.plates",
+  "order": 1792
+}

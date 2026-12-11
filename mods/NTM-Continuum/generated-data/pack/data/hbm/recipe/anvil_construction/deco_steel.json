@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/steel"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:deco_steel",
+      "count": 4
+    }
+  ],
+  "tier": 1,
+  "overlay": "construction",
+  "order": 48
+}

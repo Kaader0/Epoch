@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_norad_kerbin_heavy"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_tungsten",
+      "count": 18
+    },
+    "ntmspace:bedrock_ore_crumbs_kerbin_heavy"
+  ],
+  "order": 205
+}

@@ -1,0 +1,32 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpw10taint",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10"
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:det_cord",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:powder_magic",
+      "count": 12
+    },
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "hbm:watz",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:mp_warhead_10_taint"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 81152
+}

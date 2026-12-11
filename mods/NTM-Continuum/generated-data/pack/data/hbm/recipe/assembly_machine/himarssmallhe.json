@@ -1,0 +1,36 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.himarssmallhe",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:rocket_fuel",
+      "count": 48
+    },
+    {
+      "ingredient": "#c:ingots/any_plasticexplosive",
+      "count": 18
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 48
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 6
+    }
+  ],
+  "output_items": [
+    "hbm:ammo_himars_standard_he"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 64256
+}

@@ -1,0 +1,15 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_laythe_actinide",
+  "molten": [
+    {
+      "material": "uranium",
+      "amount": 1152
+    }
+  ],
+  "byproducts": [
+    "ntmspace:bedrock_ore_crumbs_laythe_actinide"
+  ],
+  "duration": 20,
+  "order": 126
+}

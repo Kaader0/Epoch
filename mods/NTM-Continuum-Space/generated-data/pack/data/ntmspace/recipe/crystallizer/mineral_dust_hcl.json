@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:mineral_dust"
+  },
+  "acid": {
+    "type": "ntmspace:hcl",
+    "amount": 500
+  },
+  "output": "ntmspace:mineral_fragment_hydrochloric",
+  "duration": 300,
+  "order": 93
+}

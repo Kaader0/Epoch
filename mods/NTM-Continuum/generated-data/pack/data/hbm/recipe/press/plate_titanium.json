@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "plate",
+  "input": {
+    "ingredient": "#c:ingots/titanium"
+  },
+  "output": "hbm:plate_titanium",
+  "order": 14
+}

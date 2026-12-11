@@ -1,0 +1,32 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.icfscaffold",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 4
+    },
+    {
+      "material": "titanium",
+      "shape": "weldedplate",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:icf_component"
+  ],
+  "duration": 800,
+  "power": 10000000,
+  "order": 34,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 8
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 1000000
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:mineral_fragment_peroxide"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_niobium",
+      "count": 4
+    },
+    {
+      "id": "hbm:powder_cobalt",
+      "count": 2
+    },
+    "hbm:powder_zirconium",
+    "hbm:powder_beryllium"
+  ],
+  "order": 52
+}

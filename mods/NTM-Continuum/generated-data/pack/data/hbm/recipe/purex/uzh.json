@@ -1,0 +1,32 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.uzh",
+  "input_items": [
+    {
+      "ingredient": "hbm:billet_uranium_fuel"
+    },
+    {
+      "ingredient": "#c:billets/zirconium",
+      "count": 3
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:billet_uzh",
+      "count": 4
+    }
+  ],
+  "duration": 600,
+  "power": 1000,
+  "order": 0
+}

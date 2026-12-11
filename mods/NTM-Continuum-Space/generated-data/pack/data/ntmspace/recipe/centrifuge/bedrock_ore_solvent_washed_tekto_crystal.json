@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_washed_tekto_crystal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_molysite",
+      "count": 6
+    },
+    "ntmspace:bedrock_ore_crumbs_tekto_crystal"
+  ],
+  "order": 973
+}

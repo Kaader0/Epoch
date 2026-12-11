@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "hbm:blade_titanium",
+  "materials": [
+    {
+      "material": "titanium",
+      "amount": 216
+    }
+  ]
+}

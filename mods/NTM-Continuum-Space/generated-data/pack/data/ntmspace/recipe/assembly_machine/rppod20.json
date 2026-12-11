@@ -1,0 +1,36 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.rppod20",
+  "input_items": [
+    {
+      "material": "aluminium",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/stainless",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/fiberglass",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 2
+    },
+    {
+      "ingredient": "ntmspace:circuit_avionics"
+    },
+    {
+      "ingredient": "hbm:thruster_small",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "ntmspace:rp_pod_20"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 90901
+}

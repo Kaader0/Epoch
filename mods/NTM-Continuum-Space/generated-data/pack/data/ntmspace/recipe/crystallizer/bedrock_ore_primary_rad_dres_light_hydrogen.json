@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_rad_dres_light"
+  },
+  "acid": {
+    "type": "hbm:hydrogen",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_primary_first_dres_light",
+  "duration": 200,
+  "order": 1128
+}

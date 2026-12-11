@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "hbm:diesel",
+  "left": {
+    "type": "hbm:kerosene",
+    "amount": 40
+  },
+  "right": {
+    "type": "hbm:petroleum",
+    "amount": 30
+  }
+}

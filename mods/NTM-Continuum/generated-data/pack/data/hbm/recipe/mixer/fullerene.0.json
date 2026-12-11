@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.fullerene.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_ash_soot"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:radiosolvent",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:fullerene",
+      "amount": 250
+    }
+  ],
+  "duration": 50,
+  "order": 14
+}

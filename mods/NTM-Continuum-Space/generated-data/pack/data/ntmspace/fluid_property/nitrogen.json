@@ -1,0 +1,14 @@
+{
+  "type": "liquid",
+  "color": "#B3C6D2",
+  "temperature": -90,
+  "hazard": {
+    "poison": 1,
+    "flammability": 0,
+    "reactivity": 0,
+    "symbol": "cryogenic"
+  },
+  "flags": [
+    "gaseous_art"
+  ]
+}

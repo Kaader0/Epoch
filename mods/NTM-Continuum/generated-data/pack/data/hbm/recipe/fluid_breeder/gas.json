@@ -1,0 +1,17 @@
+{
+  "type": "hbm:fluid_breeder",
+  "name": "fluid_breeder.gas",
+  "input_fluids": [
+    {
+      "type": "hbm:gas",
+      "amount": 1000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:syngas",
+      "amount": 1000
+    }
+  ],
+  "order": 0
+}

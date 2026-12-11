@@ -1,0 +1,18 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "ingredient": "#c:ingots/steel"
+    },
+    {
+      "ingredient": "hbm:fuel_tank_small"
+    },
+    {
+      "ingredient": "hbm:thruster_small"
+    }
+  ],
+  "output": "hbm:missile_decoy",
+  "duration": 60,
+  "consumption": 2500,
+  "order": 29
+}

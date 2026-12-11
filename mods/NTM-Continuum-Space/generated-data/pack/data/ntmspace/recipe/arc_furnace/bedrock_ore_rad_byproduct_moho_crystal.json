@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_byproduct_moho_crystal"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_rad_arc_moho_crystal",
+    "count": 2
+  },
+  "order": 308
+}

@@ -1,0 +1,16 @@
+{
+  "type": "liquid",
+  "color": "#CBC433",
+  "temperature": 20,
+  "hazard": {
+    "poison": 1,
+    "flammability": 3,
+    "reactivity": 0,
+    "symbol": "none"
+  },
+  "traits": {
+    "flammable": {
+      "energy": 600000
+    }
+  }
+}

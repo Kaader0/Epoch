@@ -1,0 +1,17 @@
+{
+  "type": "hbm:blast_furnace",
+  "name": "blast.starmetal",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/saturnite"
+    },
+    {
+      "ingredient": "hbm:ingot_meteorite"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_starmetal"
+  ],
+  "duration": 600,
+  "order": 14
+}

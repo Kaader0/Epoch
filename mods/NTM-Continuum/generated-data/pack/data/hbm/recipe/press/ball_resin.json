@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "flat",
+  "input": {
+    "ingredient": "minecraft:jungle_log"
+  },
+  "output": "hbm:ball_resin",
+  "order": 7
+}

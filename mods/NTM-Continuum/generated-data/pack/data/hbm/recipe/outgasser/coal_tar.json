@@ -1,0 +1,17 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.coal_tar",
+  "input_items": [
+    {
+      "ingredient": "hbm:oil_tar_coal"
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:coaloil",
+      "amount": 100
+    }
+  ],
+  "duration": 10000,
+  "order": 18
+}

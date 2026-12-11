@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:dusts/fluorite",
+  "output": "hbm:gem_sodalite",
+  "order": 31
+}

@@ -1,0 +1,34 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.chipBismoid",
+  "input_items": [
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_silicon",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:nuggets/any_bismoid"
+    },
+    {
+      "material": "gold",
+      "shape": "wire",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:circuit_chip_bismoid"
+  ],
+  "duration": 100,
+  "power": 1500,
+  "order": 7680,
+  "requires": [
+    "!enable_528"
+  ],
+  "golem:requires": [
+    "!enable_528"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "hbm:pseudo_fluid",
+  "name": "MINSOLSEP",
+  "consumed": 500,
+  "produced": 0,
+  "outputs": [
+    "ntmspace:crystal_cleaned"
+  ]
+}

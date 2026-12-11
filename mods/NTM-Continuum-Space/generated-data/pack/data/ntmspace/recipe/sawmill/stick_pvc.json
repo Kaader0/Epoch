@@ -1,0 +1,8 @@
+{
+  "type": "hbm:sawmill",
+  "input": {
+    "ingredient": "ntmspace:stick_pvc"
+  },
+  "output": "hbm:dust",
+  "order": -5
+}

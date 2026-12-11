@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:storage_blocks/coal"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:block_graphite",
+  "duration": 600,
+  "order": 48
+}

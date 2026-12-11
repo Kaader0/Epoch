@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "#c:dusts/actinium"
+  },
+  "output": "hbm:powder_thorium",
+  "antimatter": 50,
+  "order": 10
+}

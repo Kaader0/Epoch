@@ -1,0 +1,18 @@
+{
+  "type": "hbm:annihilator",
+  "item": "hbm:drive_flash_flightsim",
+  "milestones": [
+    {
+      "amount": 64,
+      "payout": {
+        "id": "hbm:blueprints",
+        "item_data": {
+          "blueprint_pool": "528.soyuz"
+        }
+      }
+    }
+  ],
+  "requires": [
+    "enable_528"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:stamp_desh_flat"
+    },
+    {
+      "ingredient": "#c:ingots/weaponsteel",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:stamp_desh_50"
+    }
+  ],
+  "tier": 4,
+  "order": 186
+}

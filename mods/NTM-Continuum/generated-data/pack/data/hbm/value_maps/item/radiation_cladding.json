@@ -1,0 +1,9 @@
+{
+  "values": {
+    "hbm:cladding_paint": 0.025,
+    "hbm:cladding_rubber": 0.005,
+    "hbm:cladding_lead": 0.1,
+    "hbm:cladding_desh": 0.2,
+    "hbm:cladding_ghiorsium": 0.5
+  }
+}

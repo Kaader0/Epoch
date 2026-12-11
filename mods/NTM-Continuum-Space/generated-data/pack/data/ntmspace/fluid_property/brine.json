@@ -1,0 +1,14 @@
+{
+  "type": "liquid",
+  "color": "#D1A73E",
+  "temperature": 20,
+  "hazard": {
+    "poison": 3,
+    "flammability": 3,
+    "reactivity": 3,
+    "symbol": "none"
+  },
+  "flags": [
+    "viscous"
+  ]
+}

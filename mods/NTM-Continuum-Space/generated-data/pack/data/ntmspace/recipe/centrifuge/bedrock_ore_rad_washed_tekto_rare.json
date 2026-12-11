@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_tekto_rare"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_bismuth",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_tekto_rare"
+  ],
+  "order": 944
+}

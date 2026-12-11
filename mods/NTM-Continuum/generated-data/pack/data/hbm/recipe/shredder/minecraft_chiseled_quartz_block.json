@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:chiseled_quartz_block",
+  "output": {
+    "id": "hbm:powder_quartz",
+    "count": 4
+  }
+}

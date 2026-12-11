@@ -1,0 +1,21 @@
+{
+  "values": {
+    "ntmspace:pellet_rtg_berkelium": {
+      "heat": 20,
+      "lifespan": 9936000000,
+      "decays_to": "ntmspace:pellet_rtg_depleted_americium"
+    },
+    "ntmspace:pellet_rtg_cf251": {
+      "heat": 200,
+      "heat_decaying": 600,
+      "lifespan": 120000,
+      "decays_to": "hbm:pellet_rtg_depleted_lead"
+    },
+    "ntmspace:pellet_rtg_cf252": {
+      "heat": 200,
+      "heat_decaying": 600,
+      "lifespan": 120000,
+      "decays_to": "hbm:pellet_rtg_depleted_lead"
+    }
+  }
+}

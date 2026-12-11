@@ -1,0 +1,29 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:cobblestones",
+      "count": 8
+    },
+    {
+      "ingredient": "#minecraft:planks",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 8
+    },
+    {
+      "material": "lead",
+      "shape": "pipe",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_pump_steam"
+    }
+  ],
+  "tier": 2,
+  "order": 72
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_washed_ike_hazard"
+  },
+  "molten_outputs": [
+    {
+      "material": "plutonium",
+      "amount": 144
+    }
+  ],
+  "order": 471
+}

@@ -1,0 +1,28 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.tel",
+  "input_items": [
+    {
+      "ingredient": "#c:tars"
+    },
+    {
+      "ingredient": "#c:dusts/lead"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:petroleum",
+      "amount": 100
+    },
+    {
+      "type": "hbm:steam",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:fuel_additive_antiknock"
+  ],
+  "duration": 40,
+  "power": 100,
+  "order": 18
+}

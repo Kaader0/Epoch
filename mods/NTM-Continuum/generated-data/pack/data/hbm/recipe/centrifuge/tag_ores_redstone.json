@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/redstone"
+  },
+  "outputs": [
+    {
+      "id": "minecraft:redstone",
+      "count": 3
+    },
+    {
+      "id": "minecraft:redstone",
+      "count": 3
+    },
+    "hbm:nugget_mercury",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "!lbsm_simple_centrifuge"
+  ],
+  "order": 44
+}

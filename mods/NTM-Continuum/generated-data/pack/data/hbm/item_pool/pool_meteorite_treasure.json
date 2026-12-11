@@ -1,0 +1,118 @@
+{
+  "entries": [
+    {
+      "item": "hbm:cobalt_pickaxe",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:ingot_zirconium",
+      "min": 1,
+      "max": 16,
+      "weight": 10
+    },
+    {
+      "item": "hbm:ingot_niobium",
+      "min": 1,
+      "max": 16,
+      "weight": 10
+    },
+    {
+      "item": "hbm:ingot_cobalt",
+      "min": 1,
+      "max": 16,
+      "weight": 10
+    },
+    {
+      "item": "hbm:ingot_boron",
+      "min": 1,
+      "max": 16,
+      "weight": 10
+    },
+    {
+      "item": "hbm:ingot_starmetal",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:crystal_gold",
+      "min": 1,
+      "max": 4,
+      "weight": 10
+    },
+    {
+      "item": "hbm:circuit_vacuum_tube",
+      "min": 4,
+      "max": 8,
+      "weight": 10
+    },
+    {
+      "item": "hbm:circuit_chip",
+      "min": 2,
+      "max": 4,
+      "weight": 10
+    },
+    {
+      "item": "hbm:definitelyfood",
+      "min": 16,
+      "max": 32,
+      "weight": 25
+    },
+    {
+      "item": "hbm:crate_can",
+      "min": 1,
+      "max": 3,
+      "weight": 10
+    },
+    {
+      "item": "hbm:pill_herbal",
+      "min": 1,
+      "max": 2,
+      "weight": 10
+    },
+    {
+      "item": "hbm:serum",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:heart_piece",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:scrumpy",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:launch_code_piece",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:egg_glyphid",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:gem_alexandrite",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:blueprint_folder_discover",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:mineral_dust"
+  },
+  "acid": {
+    "type": "hbm:schrabidic",
+    "amount": 1000
+  },
+  "output": "ntmspace:mineral_fragment_schrabidic",
+  "duration": 300,
+  "order": 93
+}

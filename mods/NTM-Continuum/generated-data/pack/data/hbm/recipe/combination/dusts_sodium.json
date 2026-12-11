@@ -1,0 +1,11 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#c:dusts/sodium"
+  },
+  "fluid_output": {
+    "type": "hbm:sodium",
+    "amount": 100
+  },
+  "order": 12
+}

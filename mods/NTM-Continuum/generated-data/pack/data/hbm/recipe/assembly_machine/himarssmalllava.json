@@ -1,0 +1,35 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.himarssmalllava",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:rocket_fuel",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:ball_tatb",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:gems/volcanic"
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 6
+    }
+  ],
+  "output_items": [
+    "hbm:ammo_himars_standard_lava"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 65280
+}

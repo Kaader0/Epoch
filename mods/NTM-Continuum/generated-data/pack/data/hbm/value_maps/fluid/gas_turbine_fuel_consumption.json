@@ -1,0 +1,8 @@
+{
+  "values": {
+    "hbm:gas": 50.0,
+    "hbm:syngas": 10.0,
+    "hbm:oxyhydrogen": 100.0,
+    "hbm:reformgas": 5.0
+  }
+}

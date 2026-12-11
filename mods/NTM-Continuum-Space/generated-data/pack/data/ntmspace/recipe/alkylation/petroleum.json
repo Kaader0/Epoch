@@ -1,0 +1,27 @@
+{
+  "type": "ntmspace:alkylation",
+  "name": "alkylation.petroleum",
+  "input_fluids": [
+    {
+      "type": "hbm:petroleum",
+      "amount": 100
+    },
+    {
+      "type": "hbm:sulfuric_acid",
+      "amount": 50
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:lightoil",
+      "amount": 50
+    },
+    {
+      "type": "hbm:peroxide",
+      "amount": 20
+    }
+  ],
+  "duration": 2,
+  "power": 4000,
+  "order": 3
+}

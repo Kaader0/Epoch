@@ -1,0 +1,28 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.bakelite",
+  "input_fluids": [
+    {
+      "type": "hbm:aromatics",
+      "amount": 500,
+      "pressure": 1
+    },
+    {
+      "type": "hbm:petroleum",
+      "amount": 500,
+      "pressure": 1
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_bakelite"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 41,
+  "requires": [
+    "enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "enable_528_pressurized"
+  ]
+}

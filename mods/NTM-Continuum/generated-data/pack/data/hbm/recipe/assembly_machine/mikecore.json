@@ -1,0 +1,20 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mikecore",
+  "input_items": [
+    {
+      "ingredient": "#c:nuggets/u238",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:plates/lead",
+      "count": 6
+    }
+  ],
+  "output_items": [
+    "hbm:mike_core"
+  ],
+  "duration": 1200,
+  "power": 100,
+  "order": 59136
+}

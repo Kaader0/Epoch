@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_beryllium",
+  "input": {
+    "ingredient": "#c:dusts/titanium"
+  },
+  "output": "hbm:powder_iron",
+  "antimatter": 25,
+  "order": 15
+}

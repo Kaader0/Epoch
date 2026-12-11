@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/iron",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:pipe_iron"
+    }
+  ],
+  "tier": 1,
+  "order": 58
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:hydrotreating",
+  "input": "hbm:crackoil",
+  "hydrogen": {
+    "type": "hbm:hydrogen",
+    "amount": 5,
+    "pressure": 1
+  },
+  "outputs": [
+    {
+      "type": "hbm:crackoil_ds",
+      "amount": 90
+    },
+    {
+      "type": "hbm:sourgas",
+      "amount": 15
+    }
+  ]
+}

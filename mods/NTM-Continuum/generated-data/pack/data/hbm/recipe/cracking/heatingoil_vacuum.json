@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "hbm:heatingoil_vacuum",
+  "left": {
+    "type": "hbm:heatingoil",
+    "amount": 80
+  },
+  "right": {
+    "type": "hbm:reformgas",
+    "amount": 20
+  }
+}

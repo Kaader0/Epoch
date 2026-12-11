@@ -1,0 +1,11 @@
+{
+  "type": "hbm:tool_conversion",
+  "tool": "torch",
+  "from": "hbm:icf_component_vessel",
+  "to": "hbm:icf_component_vessel_welded",
+  "materials": [
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze"
+    }
+  ]
+}

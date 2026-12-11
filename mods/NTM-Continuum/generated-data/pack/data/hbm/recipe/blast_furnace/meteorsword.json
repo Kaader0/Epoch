@@ -1,0 +1,17 @@
+{
+  "type": "hbm:blast_furnace",
+  "name": "blast.meteorSword",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/cobalt"
+    },
+    {
+      "ingredient": "hbm:meteorite_sword_hardened"
+    }
+  ],
+  "output_items": [
+    "hbm:meteorite_sword_alloyed"
+  ],
+  "duration": 1200,
+  "order": 12
+}

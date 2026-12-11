@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/ra226",
+  "output": "hbm:ingot_polonium",
+  "order": 23
+}

@@ -1,0 +1,20 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.capquantum",
+  "input_items": [
+    {
+      "ingredient": "hbm:cap_quantum",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:cap_quantum",
+      "count": 64
+    }
+  ],
+  "output_items": [
+    "hbm:block_cap_quantum"
+  ],
+  "duration": 10,
+  "power": 100,
+  "order": 20224
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "ntmspace:stone_resource_calcium",
+  "materials": [
+    {
+      "material": "flux",
+      "amount": 864
+    }
+  ]
+}

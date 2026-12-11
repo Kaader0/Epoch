@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:fragment_cerium",
+  "output": "hbm:powder_cerium_tiny"
+}

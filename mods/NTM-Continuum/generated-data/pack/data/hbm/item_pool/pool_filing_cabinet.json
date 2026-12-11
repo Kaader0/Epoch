@@ -1,0 +1,70 @@
+{
+  "entries": [
+    {
+      "item": "minecraft:paper",
+      "min": 1,
+      "max": 12,
+      "weight": 240
+    },
+    {
+      "item": "minecraft:book",
+      "min": 1,
+      "max": 3,
+      "weight": 90
+    },
+    {
+      "item": "minecraft:map",
+      "min": 1,
+      "max": 1,
+      "weight": 50
+    },
+    {
+      "item": "minecraft:writable_book",
+      "min": 1,
+      "max": 1,
+      "weight": 30
+    },
+    {
+      "item": "hbm:cigarette",
+      "min": 1,
+      "max": 16,
+      "weight": 20
+    },
+    {
+      "item": "hbm:dust",
+      "min": 1,
+      "max": 1,
+      "weight": 40
+    },
+    {
+      "item": "hbm:dust_tiny",
+      "min": 1,
+      "max": 3,
+      "weight": 75
+    },
+    {
+      "item": "hbm:ink",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:screwdriver",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:blueprint_folder",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:coin_token",
+      "min": 1,
+      "max": 1,
+      "weight": 30
+    }
+  ]
+}

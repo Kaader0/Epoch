@@ -1,0 +1,17 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.sunfloweroil.0",
+  "input_items": [
+    {
+      "ingredient": "minecraft:sunflower"
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:sunfloweroil",
+      "amount": 100
+    }
+  ],
+  "duration": 50,
+  "order": 13
+}

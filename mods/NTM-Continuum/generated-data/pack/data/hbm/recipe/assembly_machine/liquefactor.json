@@ -1,0 +1,46 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.liquefactor",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:tars",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:coil_tungsten",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "hbm:machine_liquefactor"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 27904,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame"
+    },
+    {
+      "ingredient": "#c:tars",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_roasted_dres_heavy"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_rad_arc_dres_heavy",
+    "count": 4
+  },
+  "order": 326
+}

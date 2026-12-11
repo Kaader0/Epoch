@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:carbondioxide",
+  "amount": 1000,
+  "output": "ntmspace:dry_ice"
+}

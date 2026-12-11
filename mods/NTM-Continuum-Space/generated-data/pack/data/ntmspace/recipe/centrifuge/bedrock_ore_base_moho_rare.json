@@ -1,0 +1,11 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_moho_rare"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_moho_rare",
+    "minecraft:gravel"
+  ],
+  "order": 510
+}

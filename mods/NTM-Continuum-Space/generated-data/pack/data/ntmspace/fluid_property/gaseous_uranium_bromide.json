@@ -1,0 +1,22 @@
+{
+  "type": "gaseous",
+  "color": "#D1CEBE",
+  "temperature": 2500,
+  "flags": [
+    "noid",
+    "nocontainer"
+  ],
+  "traits": {
+    "coolable": {
+      "cools_to": "ntmspace:uranium_bromide",
+      "amount_req": 1,
+      "amount_produced": 1,
+      "heat_energy": 300,
+      "efficiency": {}
+    },
+    "ntmspace:rocket": {
+      "isp": 1500,
+      "thrust": 700000
+    }
+  }
+}

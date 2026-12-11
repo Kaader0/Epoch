@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_carbon",
+  "input": {
+    "ingredient": "#c:dusts/sulfur"
+  },
+  "output": "hbm:powder_titanium",
+  "antimatter": 10,
+  "order": 21
+}

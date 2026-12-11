@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "#c:dusts/neptunium"
+  },
+  "output": "hbm:powder_plutonium",
+  "antimatter": 50,
+  "order": 12
+}

@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:ingots/malachite"
+  },
+  "acid": {
+    "type": "ntmspace:coppersulfate",
+    "amount": 350
+  },
+  "output": "hbm:crystal_copper",
+  "duration": 600,
+  "productivity": 0.1,
+  "order": 70
+}

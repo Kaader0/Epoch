@@ -1,0 +1,20 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "ingredient": "#c:plates/combine_steel",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/u238"
+    }
+  ],
+  "fluid": {
+    "type": "ntmspace:neon",
+    "amount": 2000
+  },
+  "output": "ntmspace:insert_cmb",
+  "duration": 600,
+  "consumption": 50000,
+  "order": 41
+}

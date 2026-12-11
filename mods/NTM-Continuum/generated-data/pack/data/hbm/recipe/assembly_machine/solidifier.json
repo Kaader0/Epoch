@@ -1,0 +1,46 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.solidifier",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/aluminium",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:coil_copper",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:machine_solidifier"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 28160,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 16
+    }
+  ]
+}

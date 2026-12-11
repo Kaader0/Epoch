@@ -1,0 +1,34 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.silohatchlarge",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "material": "steel",
+      "shape": "bolt",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:dyes/green",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "hbm:silo_hatch_large"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 19456
+}

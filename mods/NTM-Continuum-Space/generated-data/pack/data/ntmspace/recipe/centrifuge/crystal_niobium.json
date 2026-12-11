@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:crystal_niobium"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_niobium",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_niobium",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_iron",
+      "count": 2
+    },
+    "ntmspace:nugget_hafnium"
+  ],
+  "order": 179
+}

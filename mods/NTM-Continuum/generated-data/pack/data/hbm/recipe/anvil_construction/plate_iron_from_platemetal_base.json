@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:platemetal_base",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_iron"
+    }
+  ],
+  "tier": 1,
+  "overlay": "recycling",
+  "order": 226
+}

@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_nosolvent_dres_actinide"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_uranium",
+      "count": 18
+    },
+    "ntmspace:bedrock_ore_crumbs_dres_actinide"
+  ],
+  "order": 624
+}

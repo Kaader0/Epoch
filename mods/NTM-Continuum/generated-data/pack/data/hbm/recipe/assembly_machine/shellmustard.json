@@ -1,0 +1,24 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.shellmustard",
+  "input_items": [
+    {
+      "ingredient": "hbm:ammo_arty"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:mustardgas",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    "hbm:ammo_arty_mustard_gas"
+  ],
+  "duration": 100,
+  "power": 1000,
+  "order": 83968
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_minmus_rare"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_zirconium",
+      "count": 18
+    }
+  ],
+  "order": 351
+}

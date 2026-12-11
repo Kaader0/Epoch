@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:ore_sellafield_diamond",
+  "output": {
+    "id": "hbm:gravel_diamond",
+    "count": 2
+  }
+}

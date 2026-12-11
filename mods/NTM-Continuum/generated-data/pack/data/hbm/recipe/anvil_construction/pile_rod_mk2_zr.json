@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:billets/zirconium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:pile_rod_mk2_zr",
+      "count": 3
+    }
+  ],
+  "tier": 2,
+  "overlay": "recycling",
+  "order": 248
+}

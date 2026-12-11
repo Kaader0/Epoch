@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:fermented_spider_eye",
+  "output": {
+    "id": "hbm:powder_poison",
+    "count": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_roasted_kerbin_light"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_iron",
+      "count": 18
+    }
+  ],
+  "order": 187
+}

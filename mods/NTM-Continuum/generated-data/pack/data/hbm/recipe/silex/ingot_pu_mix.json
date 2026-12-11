@@ -1,0 +1,20 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "hbm:ingot_pu_mix"
+  },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "hbm:nugget_pu239",
+      "weight": 6
+    },
+    {
+      "data": "hbm:nugget_pu240",
+      "weight": 3
+    }
+  ],
+  "order": 3
+}

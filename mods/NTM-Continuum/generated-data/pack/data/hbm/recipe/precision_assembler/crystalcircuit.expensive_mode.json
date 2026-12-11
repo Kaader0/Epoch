@@ -1,0 +1,53 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.crystalcircuit",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_chip_quantum",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor_tantalium",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_pcb",
+      "count": 16
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:orbital_assembly_crystal_circuit",
+        "weight": 25
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:orbital_assembly_crystal_circuit"
+          }
+        },
+        "weight": 75
+      }
+    ]
+  ],
+  "duration": 600,
+  "power": 20000,
+  "order": 0,
+  "requires": [
+    "expensive_mode"
+  ],
+  "golem:requires": [
+    "expensive_mode"
+  ]
+}

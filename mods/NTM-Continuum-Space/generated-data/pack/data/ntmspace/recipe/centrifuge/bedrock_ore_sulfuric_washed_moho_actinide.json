@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_moho_actinide"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_australium",
+      "count": 9
+    },
+    "ntmspace:bedrock_ore_crumbs_moho_actinide"
+  ],
+  "order": 537
+}

@@ -1,0 +1,33 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pwrneutronsource",
+  "input_items": [
+    {
+      "material": "zirconium",
+      "shape": "weldedplate"
+    },
+    {
+      "ingredient": "hbm:billet_ra226be",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:pwr_neutron_source"
+  ],
+  "duration": 200,
+  "power": 500,
+  "order": 46848,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_lead_plating"
+    },
+    {
+      "material": "zirconium",
+      "shape": "weldedplate"
+    },
+    {
+      "ingredient": "hbm:billet_ra226be",
+      "count": 3
+    }
+  ]
+}

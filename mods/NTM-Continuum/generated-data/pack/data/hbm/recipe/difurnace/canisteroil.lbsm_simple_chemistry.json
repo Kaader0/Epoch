@@ -1,0 +1,43 @@
+{
+  "type": "hbm:difurnace",
+  "name": "difurnace.canisterOil",
+  "input_items": [
+    {
+      "ingredient": "hbm:canister_empty"
+    },
+    {
+      "type": "hbm:any_of",
+      "of": [
+        {
+          "ingredient": "#c:ingots/coal"
+        },
+        {
+          "ingredient": "#c:plates/coal"
+        },
+        {
+          "ingredient": "#c:gems/coal"
+        },
+        {
+          "ingredient": "#c:dusts/coal"
+        }
+      ]
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:canister_full",
+      "item_data": {
+        "fluid": "hbm:oil",
+        "fluid_amount": 1000
+      }
+    }
+  ],
+  "duration": 400,
+  "order": 13,
+  "requires": [
+    "lbsm_simple_chemistry"
+  ],
+  "golem:requires": [
+    "lbsm_simple_chemistry"
+  ]
+}

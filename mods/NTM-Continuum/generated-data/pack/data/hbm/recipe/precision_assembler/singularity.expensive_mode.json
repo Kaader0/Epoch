@@ -1,0 +1,51 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.singularity",
+  "input_items": [
+    {
+      "ingredient": "hbm:singularity_proto"
+    },
+    {
+      "ingredient": "#c:dusts/schrabidium",
+      "count": 32
+    },
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 16
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:item_expensive_degenerate_matter"
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:orbital_assembly_singularity",
+        "weight": 25
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:orbital_assembly_singularity"
+          }
+        },
+        "weight": 75
+      }
+    ]
+  ],
+  "duration": 600,
+  "power": 20000,
+  "order": 2,
+  "requires": [
+    "expensive_mode"
+  ],
+  "golem:requires": [
+    "expensive_mode"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_first_laythe_nonmetal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_chlorocalcite",
+      "count": 18
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_chlorocalcite",
+      "count": 18
+    },
+    "ntmspace:bedrock_ore_crumbs_laythe_nonmetal"
+  ],
+  "order": 881
+}

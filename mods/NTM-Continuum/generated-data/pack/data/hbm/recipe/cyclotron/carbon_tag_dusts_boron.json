@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_carbon",
+  "input": {
+    "ingredient": "#c:dusts/boron"
+  },
+  "output": "hbm:powder_aluminium",
+  "antimatter": 10,
+  "order": 20
+}

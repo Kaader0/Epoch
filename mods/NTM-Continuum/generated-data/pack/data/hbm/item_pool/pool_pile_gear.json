@@ -1,0 +1,70 @@
+{
+  "entries": [
+    {
+      "item": "hbm:defuser",
+      "min": 1,
+      "max": 1,
+      "weight": 40
+    },
+    {
+      "item": "hbm:screwdriver",
+      "min": 1,
+      "max": 1,
+      "weight": 30
+    },
+    {
+      "item": "hbm:canteen_vodka",
+      "min": 1,
+      "max": 1,
+      "weight": 40
+    },
+    {
+      "item": "hbm:casing_small_steel",
+      "min": 1,
+      "max": 4,
+      "weight": 30
+    },
+    {
+      "item": "hbm:casing_small",
+      "min": 3,
+      "max": 8,
+      "weight": 40
+    },
+    {
+      "item": "hbm:casing_buckshot",
+      "min": 3,
+      "max": 8,
+      "weight": 40
+    },
+    {
+      "item": "hbm:canned_conserve_beef",
+      "min": 2,
+      "max": 5,
+      "weight": 40
+    },
+    {
+      "item": "hbm:taurun_helmet",
+      "min": 1,
+      "max": 1,
+      "weight": 20
+    },
+    {
+      "item": "hbm:taurun_plate",
+      "min": 1,
+      "max": 1,
+      "weight": 20
+    },
+    {
+      "item": "hbm:taurun_legs",
+      "min": 1,
+      "max": 1,
+      "weight": 20
+    },
+    {
+      "item": "hbm:taurun_boots",
+      "min": 1,
+      "max": 1,
+      "weight": 20
+    }
+  ]
+}

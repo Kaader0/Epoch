@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:sands",
+  "output": "hbm:ingot_fiberglass",
+  "order": 35
+}

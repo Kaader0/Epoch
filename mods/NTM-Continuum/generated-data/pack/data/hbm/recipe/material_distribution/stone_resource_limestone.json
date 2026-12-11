@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "hbm:stone_resource_limestone",
+  "materials": [
+    {
+      "material": "flux",
+      "amount": 720
+    }
+  ]
+}

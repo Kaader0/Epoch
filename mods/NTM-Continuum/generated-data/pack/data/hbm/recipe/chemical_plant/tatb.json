@@ -1,0 +1,26 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.tatb",
+  "input_items": [
+    {
+      "ingredient": "hbm:ball_tnt"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:sourgas",
+      "amount": 200,
+      "pressure": 1
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 10
+    }
+  ],
+  "output_items": [
+    "hbm:ball_tatb"
+  ],
+  "duration": 50,
+  "power": 5000,
+  "order": 77
+}

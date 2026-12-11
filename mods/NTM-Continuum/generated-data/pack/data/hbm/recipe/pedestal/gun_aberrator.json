@@ -1,0 +1,20 @@
+{
+  "type": "hbm:pedestal",
+  "output": "hbm:gun_aberrator",
+  "grid": [
+    "",
+    "hbm:item_secret_aberrator",
+    "",
+    "hbm:item_secret_aberrator",
+    {
+      "id": "#c:mechanisms/saturnite",
+      "count": 4
+    },
+    "hbm:item_secret_aberrator",
+    "",
+    "hbm:item_secret_aberrator",
+    ""
+  ],
+  "set": 1,
+  "order": 12
+}

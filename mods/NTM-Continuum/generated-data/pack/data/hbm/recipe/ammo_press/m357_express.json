@@ -1,0 +1,26 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_m357_express",
+    "count": 8
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/steel"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 3
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_small"
+    },
+    ""
+  ],
+  "order": 5
+}

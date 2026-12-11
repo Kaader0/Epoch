@@ -1,0 +1,28 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:circuit_capacitor_board",
+  "duration": 200,
+  "consumption": 300,
+  "fluid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "toppings": [
+    {
+      "ingredient": "ntmspace:circuit_capacitor_lanthanium",
+      "count": 3
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:circuit_pcb"
+    }
+  ],
+  "solder": [
+    {
+      "material": "lead",
+      "shape": "wire",
+      "count": 3
+    }
+  ]
+}

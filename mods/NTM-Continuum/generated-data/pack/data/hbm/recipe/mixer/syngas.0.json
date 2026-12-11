@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.syngas.0",
+  "input_fluids": [
+    {
+      "type": "hbm:coaloil",
+      "amount": 500
+    },
+    {
+      "type": "hbm:steam",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:syngas",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "order": 32
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_primary_roasted_crystal"
+  },
+  "acid": {
+    "type": "hbm:radiosolvent",
+    "amount": 250
+  },
+  "output": "hbm:bedrock_ore_primary_rad_crystal",
+  "duration": 200,
+  "order": 288
+}

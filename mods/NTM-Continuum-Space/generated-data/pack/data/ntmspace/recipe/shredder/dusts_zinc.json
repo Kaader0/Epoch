@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:powder_zinc",
+  "output": "hbm:dust"
+}

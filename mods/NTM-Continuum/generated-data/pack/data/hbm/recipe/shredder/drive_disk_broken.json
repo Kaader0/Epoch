@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:drive_disk_broken",
+  "output": {
+    "id": "hbm:powder_polymer",
+    "count": 4
+  }
+}

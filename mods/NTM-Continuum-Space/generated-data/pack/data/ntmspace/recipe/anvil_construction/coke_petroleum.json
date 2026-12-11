@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:dusts/pet_coke"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:coke_petroleum"
+    }
+  ],
+  "tier": 3,
+  "order": 37
+}

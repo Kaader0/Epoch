@@ -1,0 +1,22 @@
+{
+  "type": "gaseous",
+  "color": "#7A5542",
+  "temperature": 2300,
+  "flags": [
+    "noid",
+    "nocontainer"
+  ],
+  "traits": {
+    "coolable": {
+      "cools_to": "ntmspace:thorium_bromide",
+      "amount_req": 1,
+      "amount_produced": 1,
+      "heat_energy": 300,
+      "efficiency": {}
+    },
+    "ntmspace:rocket": {
+      "isp": 1300,
+      "thrust": 700000
+    }
+  }
+}

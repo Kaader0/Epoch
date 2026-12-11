@@ -1,0 +1,62 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.orbitalstationlauncher",
+  "input_items": [
+    {
+      "material": "titanium",
+      "shape": "weldedplate",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:glass_blocks/colorless",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates/stainless",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "ntmspace:orbital_station_launcher"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90899,
+  "input_items_expensive": [
+    {
+      "ingredient": "ntmspace:item_expensive_stainless_beam",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:glass_blocks/colorless",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 4
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.stainless"
+  ]
+}

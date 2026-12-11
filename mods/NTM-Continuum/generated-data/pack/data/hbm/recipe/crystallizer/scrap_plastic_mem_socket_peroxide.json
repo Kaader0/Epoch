@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:scrap_plastic_mem_socket"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:circuit_star_piece_mem_socket",
+  "duration": 600,
+  "order": 87
+}

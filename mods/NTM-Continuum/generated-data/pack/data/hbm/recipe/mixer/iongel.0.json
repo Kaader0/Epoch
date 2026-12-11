@@ -1,0 +1,27 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.iongel.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:pellet_charged"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 200
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:iongel",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "order": 10
+}

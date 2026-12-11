@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "#minecraft:logs",
+  "output": {
+    "type": "hbm:mug",
+    "amount": 100
+  }
+}

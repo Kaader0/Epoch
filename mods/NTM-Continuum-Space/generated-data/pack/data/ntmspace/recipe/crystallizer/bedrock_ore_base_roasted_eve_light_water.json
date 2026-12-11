@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_roasted_eve_light"
+  },
+  "acid": {
+    "type": "minecraft:water",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_base_washed_eve_light",
+  "duration": 100,
+  "order": 1277
+}

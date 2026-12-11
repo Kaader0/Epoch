@@ -1,0 +1,9 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:block_euphemium",
+  "input": {
+    "ingredient": "ntmspace:bf_log"
+  },
+  "output": "ntmspace:eu_log",
+  "antimatter": 0
+}

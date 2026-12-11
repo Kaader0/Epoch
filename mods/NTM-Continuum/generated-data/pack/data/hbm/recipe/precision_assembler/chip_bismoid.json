@@ -1,0 +1,58 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.chip_bismoid",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_silicon",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:nuggets/any_bismoid",
+      "count": 2
+    },
+    {
+      "material": "gold",
+      "shape": "wire",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 500
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:circuit_chip_bismoid",
+        "weight": 75
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:circuit_chip_bismoid"
+          }
+        },
+        "weight": 25
+      }
+    ]
+  ],
+  "duration": 200,
+  "power": 1000,
+  "blueprint_pools": [
+    "528.chip_bismoid"
+  ],
+  "order": 6,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "material": "tungsten",
+      "shape": "weldedplate",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates/stainless",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:arc_electrode"
+    }
+  ],
+  "fluid": {
+    "type": "ntmspace:argon",
+    "amount": 1000
+  },
+  "output": "ntmspace:machine_xenon_thruster",
+  "duration": 200,
+  "consumption": 50000,
+  "order": 41
+}

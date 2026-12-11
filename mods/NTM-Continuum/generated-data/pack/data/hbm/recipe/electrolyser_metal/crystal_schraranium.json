@@ -1,0 +1,21 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:crystal_schraranium",
+  "molten": [
+    {
+      "material": "schrabidium",
+      "amount": 40
+    },
+    {
+      "material": "uranium",
+      "amount": 16
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:nugget_neptunium",
+      "count": 2
+    }
+  ],
+  "order": 11
+}

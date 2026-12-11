@@ -1,0 +1,32 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.rpahelmet",
+  "input_items": [
+    {
+      "ingredient": "hbm:plate_armor_ajr",
+      "count": 12
+    },
+    {
+      "material": "saturnite",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:plate_kevlar",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "hbm:rpa_helmet"
+  ],
+  "duration": 3600,
+  "power": 25000,
+  "blueprint_pools": [
+    "discover..rpa"
+  ],
+  "order": 46
+}

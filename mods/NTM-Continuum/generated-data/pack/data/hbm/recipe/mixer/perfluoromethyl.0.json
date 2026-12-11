@@ -1,0 +1,27 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.perfluoromethyl.0",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/fluorite"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:petroleum",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 1000
+    }
+  ],
+  "duration": 20,
+  "order": 48
+}

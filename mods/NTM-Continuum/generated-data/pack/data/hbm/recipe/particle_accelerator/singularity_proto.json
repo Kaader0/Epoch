@@ -1,0 +1,13 @@
+{
+  "type": "hbm:particle_accelerator",
+  "input1": {
+    "ingredient": "hbm:particle_copper"
+  },
+  "input2": {
+    "ingredient": "#c:billets/u238"
+  },
+  "momentum": 10000,
+  "output1": "hbm:singularity_proto",
+  "output2": "hbm:nuclear_waste_tiny",
+  "order": 8
+}

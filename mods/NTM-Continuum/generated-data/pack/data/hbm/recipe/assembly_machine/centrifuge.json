@@ -1,0 +1,51 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.centrifuge",
+  "input_items": [
+    {
+      "ingredient": "hbm:centrifuge_element"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_analog"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_centrifuge"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 23296,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:centrifuge_element"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 3
+    },
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_analog"
+    }
+  ]
+}

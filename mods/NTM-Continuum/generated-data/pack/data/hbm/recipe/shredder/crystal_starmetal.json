@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_starmetal",
+  "output": {
+    "id": "hbm:powder_dura_steel",
+    "count": 6
+  }
+}

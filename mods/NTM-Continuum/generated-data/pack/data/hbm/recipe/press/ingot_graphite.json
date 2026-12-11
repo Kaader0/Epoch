@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "flat",
+  "input": {
+    "ingredient": "#c:cokes"
+  },
+  "output": "hbm:ingot_graphite",
+  "order": 5
+}

@@ -1,0 +1,32 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.cargodoor",
+  "input_items": [
+    {
+      "ingredient": "hbm:steel_beam",
+      "count": 32
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    },
+    {
+      "material": "dura_steel",
+      "shape": "bolt",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dyes/gray"
+    }
+  ],
+  "output_items": [
+    "hbm:cargo_door"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 19712
+}

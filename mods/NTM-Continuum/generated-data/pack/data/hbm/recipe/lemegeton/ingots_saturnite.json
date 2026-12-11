@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/saturnite",
+  "output": "hbm:ingot_starmetal",
+  "order": 6
+}

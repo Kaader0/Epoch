@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ntmspace:raw_australium",
+    "ntmspace:raw_lanthanium",
+    "ntmspace:raw_nickel",
+    "ntmspace:raw_niobium",
+    "ntmspace:raw_zinc"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.mintslice",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:billet_menthol",
+      "count": 3
+    },
+    {
+      "ingredient": "ntmspace:minmus_stone"
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 6
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:milk",
+      "amount": 350
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:chocolate_mint_billet",
+      "count": 3
+    }
+  ],
+  "duration": 50,
+  "power": 100,
+  "order": 116
+}

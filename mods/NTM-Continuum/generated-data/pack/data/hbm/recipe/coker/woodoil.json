@@ -1,0 +1,7 @@
+{
+  "type": "hbm:coker",
+  "input": "hbm:woodoil",
+  "solid_fuel_energy": 340000,
+  "output": "minecraft:charcoal",
+  "byproduct_type": "hbm:gas_coker"
+}

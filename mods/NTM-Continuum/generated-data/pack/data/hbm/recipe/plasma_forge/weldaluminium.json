@@ -1,0 +1,19 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.weldaluminium",
+  "input_items": [
+    {
+      "material": "aluminium",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:plate_welded_aluminium"
+  ],
+  "duration": 150,
+  "power": 10000,
+  "auto_switch_group": "autoswitch.weldPlates",
+  "order": 20,
+  "ignition_temp": 500000
+}

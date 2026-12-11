@@ -1,0 +1,23 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.ammonia",
+  "input_fluids": [
+    {
+      "type": "ntmspace:nitrogen",
+      "amount": 600
+    },
+    {
+      "type": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:ammonia",
+      "amount": 800
+    }
+  ],
+  "duration": 50,
+  "power": 100,
+  "order": 104
+}

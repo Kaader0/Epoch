@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:meteor_polished",
+  "output": "hbm:powder_meteorite"
+}

@@ -1,0 +1,324 @@
+{
+  "values": {
+    "ntmspace:ore_oil": {
+      "property": "body",
+      "values": {
+        "kerbin": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_oil_empty"
+        },
+        "mun": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_oil_empty",
+          "yield": 0.6,
+          "secondary_yield": 1.0
+        },
+        "minmus": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_oil_empty",
+          "yield": 0.6,
+          "secondary_yield": 1.0
+        },
+        "duna": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_oil_empty",
+          "yield": 0.4,
+          "secondary_yield": 1.0,
+          "drain": 2.0
+        },
+        "moho": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_oil_empty"
+        },
+        "dres": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_oil_empty"
+        },
+        "eve": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_oil_empty",
+          "secondary_yield": 0.2
+        },
+        "ike": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_oil_empty",
+          "yield": 0.6,
+          "secondary_yield": 1.0
+        },
+        "laythe": {
+          "primary": "hbm:oil_ds",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_oil_empty"
+        },
+        "tekto": {
+          "primary": "ntmspace:tcrude",
+          "secondary": "ntmspace:hgas",
+          "empty": "ntmspace:ore_oil_empty"
+        }
+      }
+    },
+    "ntmspace:ore_gas": {
+      "property": "body",
+      "values": {
+        "kerbin": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty"
+        },
+        "mun": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty",
+          "yield": 0.6,
+          "secondary_yield": 1.0
+        },
+        "minmus": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty",
+          "yield": 0.6,
+          "secondary_yield": 1.0
+        },
+        "duna": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty",
+          "yield": 0.4,
+          "secondary_yield": 1.0,
+          "drain": 2.0
+        },
+        "moho": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty"
+        },
+        "dres": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty"
+        },
+        "eve": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty",
+          "secondary_yield": 0.2
+        },
+        "ike": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty",
+          "yield": 0.6,
+          "secondary_yield": 1.0
+        },
+        "laythe": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty"
+        },
+        "tekto": {
+          "primary": "hbm:gas",
+          "secondary": "hbm:petroleum",
+          "empty": "ntmspace:ore_gas_empty"
+        }
+      }
+    },
+    "ntmspace:ore_brine": {
+      "property": "body",
+      "values": {
+        "kerbin": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty"
+        },
+        "mun": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty",
+          "yield": 0.6
+        },
+        "minmus": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty",
+          "yield": 0.6
+        },
+        "duna": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty",
+          "yield": 0.4,
+          "drain": 2.0
+        },
+        "moho": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty"
+        },
+        "dres": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty"
+        },
+        "eve": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty"
+        },
+        "ike": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty",
+          "yield": 0.6
+        },
+        "laythe": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty"
+        },
+        "tekto": {
+          "primary": "ntmspace:brine",
+          "empty": "ntmspace:ore_brine_empty"
+        }
+      }
+    },
+    "ntmspace:ore_tekto": {
+      "property": "body",
+      "values": {
+        "kerbin": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_tekto_empty"
+        },
+        "mun": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_tekto_empty",
+          "yield": 0.6,
+          "secondary_yield": 1.0
+        },
+        "minmus": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_tekto_empty",
+          "yield": 0.6,
+          "secondary_yield": 1.0
+        },
+        "duna": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_tekto_empty",
+          "yield": 0.4,
+          "secondary_yield": 1.0,
+          "drain": 2.0
+        },
+        "moho": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_tekto_empty"
+        },
+        "dres": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_tekto_empty"
+        },
+        "eve": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_tekto_empty",
+          "secondary_yield": 0.2
+        },
+        "ike": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_tekto_empty",
+          "yield": 0.6,
+          "secondary_yield": 1.0
+        },
+        "laythe": {
+          "primary": "hbm:oil_ds",
+          "secondary": "hbm:gas",
+          "empty": "ntmspace:ore_tekto_empty"
+        },
+        "tekto": {
+          "primary": "ntmspace:tcrude",
+          "secondary": "ntmspace:hgas",
+          "empty": "ntmspace:ore_tekto_empty"
+        }
+      }
+    },
+    "ntmspace:ore_bedrock_oil": {
+      "property": "body",
+      "values": {
+        "kerbin": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        },
+        "mun": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        },
+        "minmus": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        },
+        "duna": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        },
+        "moho": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        },
+        "dres": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        },
+        "eve": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        },
+        "ike": {
+          "primary": "hbm:oil",
+          "secondary": "hbm:gas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        },
+        "laythe": {
+          "primary": "hbm:oil_ds",
+          "secondary": "hbm:gas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        },
+        "tekto": {
+          "primary": "ntmspace:tcrude",
+          "secondary": "ntmspace:hgas",
+          "yield": 0.2,
+          "secondary_yield": 0.1,
+          "fracking_only": true
+        }
+      }
+    }
+  }
+}

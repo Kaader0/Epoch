@@ -1,0 +1,15 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_minmus_light",
+  "molten": [
+    {
+      "material": "copper",
+      "amount": 1152
+    }
+  ],
+  "byproducts": [
+    "ntmspace:bedrock_ore_crumbs_minmus_light"
+  ],
+  "duration": 20,
+  "order": 54
+}

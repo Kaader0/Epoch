@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:slop",
+  "amount": 250,
+  "output": "hbm:ore_oil_sand"
+}

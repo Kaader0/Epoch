@@ -1,0 +1,47 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.watzmes",
+  "input_items": [
+    {
+      "ingredient": "hbm:watz_pellet_depleted_mes"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:nugget_solinium",
+      "count": 12
+    },
+    {
+      "id": "hbm:nugget_tantalium",
+      "count": 6
+    },
+    {
+      "id": "hbm:nuclear_waste",
+      "count": 2
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:watz",
+      "amount": 1000
+    }
+  ],
+  "duration": 60,
+  "power": 10000,
+  "icon": {
+    "id": "hbm:watz_pellet_depleted_mes"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.watz",
+  "order": 34
+}

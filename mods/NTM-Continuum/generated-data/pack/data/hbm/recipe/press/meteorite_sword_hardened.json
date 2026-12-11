@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "flat",
+  "input": {
+    "ingredient": "hbm:meteorite_sword_reforged"
+  },
+  "output": "hbm:meteorite_sword_hardened",
+  "order": 6
+}

@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_nosulfuric_minmus_heavy"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_lead",
+      "count": 18
+    },
+    "ntmspace:bedrock_ore_crumbs_minmus_heavy"
+  ],
+  "order": 338
+}

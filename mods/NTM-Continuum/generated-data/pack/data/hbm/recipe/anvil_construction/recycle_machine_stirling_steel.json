@@ -1,0 +1,33 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "item": "hbm:machine_stirling_steel",
+      "has_cog": true,
+      "type": "hbm:stirling"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_steel",
+      "count": 16
+    },
+    {
+      "id": "hbm:ingot_beryllium",
+      "count": 6
+    },
+    {
+      "id": "minecraft:copper_ingot",
+      "count": 4
+    },
+    {
+      "id": "hbm:coil_gold",
+      "count": 8
+    },
+    {
+      "id": "hbm:gear_large_steel"
+    }
+  ],
+  "tier": 2,
+  "order": 231
+}

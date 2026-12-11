@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_roasted_dres_light"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_solvent_arc_dres_light",
+    "count": 4
+  },
+  "order": 314
+}

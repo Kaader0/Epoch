@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_crumbs_duna_actinide",
+    "count": 64
+  },
+  "acid": {
+    "type": "hbm:slop",
+    "amount": 1000
+  },
+  "output": "ntmspace:bedrock_ore_base_washed_duna_actinide",
+  "duration": 200,
+  "order": 869
+}

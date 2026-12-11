@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:ingot_firebrick",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:heater_oven"
+    }
+  ],
+  "tier": 2,
+  "order": 75
+}

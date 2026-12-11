@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:deco_beryllium",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:ingot_beryllium"
+    }
+  ],
+  "tier": 1,
+  "overlay": "recycling",
+  "order": 224
+}

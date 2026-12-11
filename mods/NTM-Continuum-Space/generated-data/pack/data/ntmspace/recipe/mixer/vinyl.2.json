@@ -1,0 +1,27 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.vinyl.2",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_cadmium"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:hgas",
+      "amount": 500
+    },
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:vinyl",
+      "amount": 500
+    }
+  ],
+  "duration": 20,
+  "order": 48
+}

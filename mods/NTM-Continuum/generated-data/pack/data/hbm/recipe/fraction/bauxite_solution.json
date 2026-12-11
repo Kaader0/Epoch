@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:bauxite_solution",
+  "left": {
+    "type": "hbm:redmud",
+    "amount": 50
+  },
+  "right": {
+    "type": "hbm:sodium_aluminate",
+    "amount": 50
+  }
+}

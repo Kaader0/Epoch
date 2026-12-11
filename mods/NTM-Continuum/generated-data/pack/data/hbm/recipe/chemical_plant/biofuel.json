@@ -1,0 +1,31 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.biofuel",
+  "input_fluids": [
+    {
+      "type": "hbm:biogas",
+      "amount": 1500
+    },
+    {
+      "type": "hbm:ethanol",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:biofuel",
+      "amount": 1000
+    }
+  ],
+  "duration": 60,
+  "power": 100,
+  "icon": {
+    "id": "hbm:canister_full",
+    "item_data": {
+      "fluid": "hbm:biofuel",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "order": 12
+}

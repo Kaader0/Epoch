@@ -1,0 +1,44 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.dysonmember",
+  "input_items": [
+    {
+      "material": "tungsten",
+      "shape": "weldedplate"
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 2
+    },
+    {
+      "ingredient": "ntmspace:beryllium_mirror"
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 2
+    },
+    {
+      "material": "red_copper",
+      "shape": "wire",
+      "count": 32
+    },
+    {
+      "ingredient": "#c:plates/stainless",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor_board",
+      "count": 2
+    },
+    {
+      "ingredient": "ntmspace:circuit_hfchip"
+    }
+  ],
+  "output_items": [
+    "ntmspace:swarm_member"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 90370
+}

@@ -1,0 +1,32 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#minecraft:planks",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:coil_copper",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:gear_large",
+      "exact": true
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_stirling"
+    }
+  ],
+  "tier": 2,
+  "order": 83
+}

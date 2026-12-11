@@ -1,0 +1,17 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.tritium_ingot",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/lithium"
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:tritium",
+      "amount": 1000
+    }
+  ],
+  "duration": 10000,
+  "order": 1
+}

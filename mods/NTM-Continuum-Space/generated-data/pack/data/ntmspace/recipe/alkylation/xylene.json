@@ -1,0 +1,27 @@
+{
+  "type": "ntmspace:alkylation",
+  "name": "alkylation.xylene",
+  "input_fluids": [
+    {
+      "type": "hbm:xylene",
+      "amount": 100
+    },
+    {
+      "type": "ntmspace:ccl",
+      "amount": 60
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:reformgas",
+      "amount": 100
+    },
+    {
+      "type": "ntmspace:chloromethane",
+      "amount": 50
+    }
+  ],
+  "duration": 2,
+  "power": 4000,
+  "order": 4
+}

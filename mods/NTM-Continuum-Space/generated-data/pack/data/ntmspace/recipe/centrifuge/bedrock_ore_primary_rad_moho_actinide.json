@@ -1,0 +1,25 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_rad_moho_actinide"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_norad_moho_actinide",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_moho_actinide",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_solvent_byproduct_moho_actinide",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_rad_byproduct_moho_actinide",
+      "count": 2
+    }
+  ],
+  "order": 530
+}

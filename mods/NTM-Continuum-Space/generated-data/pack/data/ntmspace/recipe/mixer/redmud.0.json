@@ -1,0 +1,24 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.redmud.0",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:duna_sands",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:hcl",
+      "amount": 1400
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:redmud",
+      "amount": 50
+    }
+  ],
+  "duration": 100,
+  "order": 40
+}

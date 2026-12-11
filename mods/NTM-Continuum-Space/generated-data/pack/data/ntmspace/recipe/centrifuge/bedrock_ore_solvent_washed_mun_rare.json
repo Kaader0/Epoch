@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_washed_mun_rare"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_neodymium",
+      "count": 6
+    },
+    "ntmspace:bedrock_ore_crumbs_mun_rare"
+  ],
+  "order": 283
+}

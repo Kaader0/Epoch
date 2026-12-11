@@ -1,0 +1,16 @@
+{
+  "type": "gaseous",
+  "color": "#999368",
+  "temperature": 20,
+  "hazard": {
+    "poison": 0,
+    "flammability": 0,
+    "reactivity": 0,
+    "symbol": "acid"
+  },
+  "traits": {
+    "corrosive": {
+      "rating": 120
+    }
+  }
+}

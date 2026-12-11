@@ -1,0 +1,46 @@
+{
+  "entries": [
+    {
+      "item": "hbm:defuser",
+      "min": 1,
+      "max": 1,
+      "weight": 30
+    },
+    {
+      "item": "hbm:screwdriver",
+      "min": 1,
+      "max": 1,
+      "weight": 30
+    },
+    {
+      "item": "hbm:wire_fine_copper",
+      "min": 8,
+      "max": 12,
+      "weight": 120
+    },
+    {
+      "item": "hbm:plate_steel",
+      "min": 3,
+      "max": 8,
+      "weight": 40
+    },
+    {
+      "item": "hbm:plate_copper",
+      "min": 2,
+      "max": 5,
+      "weight": 40
+    },
+    {
+      "item": "hbm:coil_copper",
+      "min": 2,
+      "max": 5,
+      "weight": 40
+    },
+    {
+      "item": "hbm:coil_tungsten",
+      "min": 2,
+      "max": 5,
+      "weight": 40
+    }
+  ]
+}

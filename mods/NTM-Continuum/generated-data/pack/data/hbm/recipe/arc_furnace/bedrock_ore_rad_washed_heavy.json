@@ -1,0 +1,21 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_rad_washed_heavy"
+  },
+  "molten_outputs": [
+    {
+      "material": "bismuth",
+      "amount": 48
+    },
+    {
+      "material": "tantalium",
+      "amount": 48
+    },
+    {
+      "material": "gold",
+      "amount": 144
+    }
+  ],
+  "order": 35
+}

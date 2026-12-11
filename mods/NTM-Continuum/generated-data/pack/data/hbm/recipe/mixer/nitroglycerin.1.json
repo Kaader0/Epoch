@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.nitroglycerin.1",
+  "input_fluids": [
+    {
+      "type": "hbm:fishoil",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:nitroglycerin",
+      "amount": 1000
+    }
+  ],
+  "duration": 20,
+  "order": 30
+}

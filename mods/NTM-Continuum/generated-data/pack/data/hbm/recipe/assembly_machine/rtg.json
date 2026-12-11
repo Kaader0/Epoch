@@ -1,0 +1,29 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.rtg",
+  "input_items": [
+    {
+      "ingredient": "hbm:rtg_unit",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    },
+    {
+      "material": "red_copper",
+      "shape": "wire",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:machine_rtg_grey"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 24576
+}

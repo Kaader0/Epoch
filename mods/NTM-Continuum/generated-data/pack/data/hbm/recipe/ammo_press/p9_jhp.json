@@ -1,0 +1,27 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_p9_jhp",
+    "count": 12
+  },
+  "grid": [
+    {
+      "ingredient": "#c:ingots/any_plastic"
+    },
+    {
+      "ingredient": "#c:ingots/copper"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_small"
+    },
+    ""
+  ],
+  "order": 18
+}

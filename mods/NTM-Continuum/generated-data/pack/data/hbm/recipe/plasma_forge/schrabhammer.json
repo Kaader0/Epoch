@@ -1,0 +1,60 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.schrabhammer",
+  "input_items": [
+    {
+      "ingredient": "#c:storage_blocks/schrabidium",
+      "count": 35
+    },
+    {
+      "ingredient": "hbm:billet_yharonite",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:billet_yharonite",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:coin_ufo"
+    },
+    {
+      "ingredient": "hbm:fragment_meteorite",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fragment_meteorite",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fragment_meteorite",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fragment_meteorite",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fragment_meteorite",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fragment_meteorite",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fragment_meteorite",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:fragment_meteorite",
+      "count": 64
+    }
+  ],
+  "output_items": [
+    "hbm:schrabidium_hammer"
+  ],
+  "duration": 6000,
+  "power": 10000000,
+  "order": 39,
+  "ignition_temp": 25000000
+}

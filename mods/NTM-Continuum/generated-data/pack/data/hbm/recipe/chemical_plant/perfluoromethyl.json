@@ -1,0 +1,28 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.perfluoromethyl",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/fluorite"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:petroleum",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 1000
+    }
+  ],
+  "duration": 20,
+  "power": 100,
+  "order": 7
+}

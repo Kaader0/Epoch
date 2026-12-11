@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_washed_mun_heavy"
+  },
+  "molten_outputs": [
+    {
+      "material": "gold",
+      "amount": 144
+    }
+  ],
+  "order": 134
+}

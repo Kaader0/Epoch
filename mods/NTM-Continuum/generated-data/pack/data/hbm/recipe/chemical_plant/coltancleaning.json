@@ -1,0 +1,37 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.coltancleaning",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/coltan",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dusts/coal"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:peroxide",
+      "amount": 250
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 500
+    }
+  ],
+  "output_items": [
+    "hbm:powder_coltan",
+    "hbm:powder_niobium",
+    "hbm:dust"
+  ],
+  "output_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "duration": 60,
+  "power": 100,
+  "order": 67
+}

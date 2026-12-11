@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:snow_block",
+  "output": {
+    "type": "minecraft:water",
+    "amount": 500
+  }
+}

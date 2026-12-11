@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 3,
+  "output": "hbm:blade_meteorite",
+  "left": {
+    "ingredient": "hbm:ingot_meteorite_forged"
+  },
+  "right": {
+    "ingredient": "hbm:ingot_meteorite_forged"
+  },
+  "hot": true,
+  "order": 29
+}

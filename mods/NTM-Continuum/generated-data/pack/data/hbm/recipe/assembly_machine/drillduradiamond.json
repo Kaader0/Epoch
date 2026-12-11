@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.drillduradiamond",
+  "input_items": [
+    {
+      "ingredient": "hbm:drillbit_hss"
+    },
+    {
+      "ingredient": "#c:dusts/diamond",
+      "count": 24
+    }
+  ],
+  "output_items": [
+    "hbm:drillbit_hss_diamond"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 30720
+}

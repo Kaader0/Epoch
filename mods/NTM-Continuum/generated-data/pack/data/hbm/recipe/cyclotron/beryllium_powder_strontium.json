@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_beryllium",
+  "input": {
+    "ingredient": "hbm:powder_strontium"
+  },
+  "output": "hbm:powder_niobium",
+  "antimatter": 25,
+  "order": 17
+}

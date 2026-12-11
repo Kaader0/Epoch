@@ -1,0 +1,21 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_solvent_dres_actinide"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_nosolvent_dres_actinide",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_dres_actinide",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_solvent_byproduct_dres_actinide",
+      "count": 2
+    }
+  ],
+  "order": 619
+}

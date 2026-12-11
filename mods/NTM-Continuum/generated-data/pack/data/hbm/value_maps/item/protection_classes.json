@@ -1,0 +1,215 @@
+{
+  "values": {
+    "hbm:ajr_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:ajro_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:asbestos_helmet": [
+      "SAND",
+      "LIGHT"
+    ],
+    "hbm:ashglasses": [
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:attachment_mask": [
+      "SAND"
+    ],
+    "hbm:dns_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:envsuit_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:euphemium_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:fau_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:gas_mask": [
+      "SAND",
+      "LIGHT"
+    ],
+    "hbm:gas_mask_filter": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "GAS_BLISTERING",
+      "BACTERIA"
+    ],
+    "hbm:gas_mask_filter_combo": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "GAS_BLISTERING",
+      "BACTERIA",
+      "GAS_MONOXIDE"
+    ],
+    "hbm:gas_mask_filter_mono": [
+      "PARTICLE_COARSE",
+      "GAS_MONOXIDE"
+    ],
+    "hbm:gas_mask_filter_piss": [
+      "PARTICLE_COARSE",
+      "GAS_LUNG"
+    ],
+    "hbm:gas_mask_filter_rag": [
+      "PARTICLE_COARSE"
+    ],
+    "hbm:gas_mask_m65": [
+      "SAND"
+    ],
+    "hbm:goggles": [
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:hazmat_helmet": [
+      "SAND"
+    ],
+    "hbm:hazmat_helmet_grey": [
+      "SAND"
+    ],
+    "hbm:hazmat_helmet_red": [
+      "SAND"
+    ],
+    "hbm:hazmat_paa_helmet": [
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:hev_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:liquidator_helmet": [
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:mask_piss": [
+      "PARTICLE_COARSE",
+      "GAS_LUNG"
+    ],
+    "hbm:mask_rag": [
+      "PARTICLE_COARSE"
+    ],
+    "hbm:ncrpa_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:rpa_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:schrabidium_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:steamsuit_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:t51_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "SAND"
+    ],
+    "hbm:taurun_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ],
+    "hbm:trenchmaster_helmet": [
+      "PARTICLE_COARSE",
+      "PARTICLE_FINE",
+      "GAS_LUNG",
+      "BACTERIA",
+      "GAS_BLISTERING",
+      "GAS_MONOXIDE",
+      "LIGHT",
+      "SAND"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1,
+  "output": "hbm:anvil_arsenic_bronze",
+  "left": {
+    "ingredient": "hbm:anvil_iron"
+  },
+  "right": {
+    "ingredient": "#c:ingots/arsenic_bronze",
+    "count": 10
+  },
+  "order": 5
+}

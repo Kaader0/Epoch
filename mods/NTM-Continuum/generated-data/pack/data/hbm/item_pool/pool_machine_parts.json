@@ -1,0 +1,106 @@
+{
+  "entries": [
+    {
+      "item": "hbm:plate_steel",
+      "min": 1,
+      "max": 5,
+      "weight": 5
+    },
+    {
+      "item": "hbm:shell_steel",
+      "min": 1,
+      "max": 3,
+      "weight": 3
+    },
+    {
+      "item": "hbm:plate_polymer",
+      "min": 1,
+      "max": 6,
+      "weight": 5
+    },
+    {
+      "item": "hbm:bolt_steel",
+      "min": 4,
+      "max": 16,
+      "weight": 3
+    },
+    {
+      "item": "hbm:bolt_tungsten",
+      "min": 4,
+      "max": 16,
+      "weight": 3
+    },
+    {
+      "item": "hbm:coil_tungsten",
+      "min": 1,
+      "max": 2,
+      "weight": 5
+    },
+    {
+      "item": "hbm:motor",
+      "min": 1,
+      "max": 2,
+      "weight": 4
+    },
+    {
+      "item": "hbm:coil_copper",
+      "min": 1,
+      "max": 3,
+      "weight": 4
+    },
+    {
+      "item": "hbm:coil_copper_torus",
+      "min": 1,
+      "max": 2,
+      "weight": 3
+    },
+    {
+      "item": "hbm:wire_fine_red_copper",
+      "min": 1,
+      "max": 8,
+      "weight": 5
+    },
+    {
+      "item": "hbm:piston_selenium",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:battery_lead",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:circuit_vacuum_tube",
+      "min": 1,
+      "max": 2,
+      "weight": 4
+    },
+    {
+      "item": "hbm:circuit_pcb",
+      "min": 1,
+      "max": 3,
+      "weight": 5
+    },
+    {
+      "item": "hbm:circuit_capacitor",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:blade_titanium",
+      "min": 1,
+      "max": 8,
+      "weight": 1
+    },
+    {
+      "item": "hbm:blueprint_folder",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    }
+  ]
+}

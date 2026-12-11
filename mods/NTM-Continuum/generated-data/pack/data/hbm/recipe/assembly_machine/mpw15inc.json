@@ -1,0 +1,31 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpw15inc",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_15"
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:dusts/red_phosphorus",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:mp_warhead_15_incendiary"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 81920
+}

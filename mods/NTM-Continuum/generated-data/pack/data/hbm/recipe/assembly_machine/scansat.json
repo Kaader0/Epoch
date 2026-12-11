@@ -1,0 +1,38 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.scansat",
+  "input_items": [
+    {
+      "material": "aluminium",
+      "shape": "shell",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:photo_panel",
+      "count": 32
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:part_generic_lde",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_controller",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:satellite_scanner"
+  ],
+  "duration": 1200,
+  "power": 25000,
+  "order": 87296
+}

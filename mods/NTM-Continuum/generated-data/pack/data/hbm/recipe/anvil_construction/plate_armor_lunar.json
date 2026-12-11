@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/weaponsteel",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/starmetal"
+    },
+    {
+      "material": "magnetized_tungsten",
+      "shape": "wire",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_armor_lunar"
+    }
+  ],
+  "tier": 4,
+  "order": 111
+}

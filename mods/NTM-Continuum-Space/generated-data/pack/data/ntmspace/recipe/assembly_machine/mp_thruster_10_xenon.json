@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mp_thruster_10_xenon",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10"
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:arc_electrode_lanthanium"
+    }
+  ],
+  "output_items": [
+    "hbm:mp_thruster_10_xenon"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90908
+}

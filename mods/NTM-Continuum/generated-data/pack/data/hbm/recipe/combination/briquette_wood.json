@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "hbm:briquette_wood"
+  },
+  "item_output": "minecraft:charcoal",
+  "fluid_output": {
+    "type": "hbm:woodoil",
+    "amount": 500
+  },
+  "order": 16
+}

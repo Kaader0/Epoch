@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.partplut",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/plutonium"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:part_plutonium",
+      "count": 8
+    }
+  ],
+  "duration": 40,
+  "power": 100,
+  "auto_switch_group": "autoswitch.cyclotron",
+  "order": 14336
+}

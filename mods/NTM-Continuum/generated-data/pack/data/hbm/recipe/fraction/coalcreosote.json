@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:coalcreosote",
+  "left": {
+    "type": "hbm:coaloil",
+    "amount": 10
+  },
+  "right": {
+    "type": "hbm:bitumen",
+    "amount": 90
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:powder_sr90",
+  "output": "hbm:powder_zirconium",
+  "decay": "short",
+  "divisor": 10
+}

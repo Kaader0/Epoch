@@ -1,0 +1,36 @@
+{
+  "type": "hbm:supercomputer",
+  "name": "com.processflight_pfm",
+  "input_items": [
+    {
+      "ingredient": "hbm:drive_disk_flightdata"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl_cold",
+      "amount": 16000
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:drive_disk_flightdata_processed",
+        "weight": 95
+      },
+      {
+        "data": "hbm:drive_disk_broken",
+        "weight": 5
+      }
+    ]
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 16000
+    }
+  ],
+  "duration": 18000,
+  "power": 10000,
+  "order": 7
+}

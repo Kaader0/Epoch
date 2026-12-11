@@ -1,0 +1,45 @@
+{
+  "type": "hbm:pedestal",
+  "output": "hbm:gun_folly",
+  "grid": [
+    {
+      "id": "hbm:item_secret_folly",
+      "count": 4
+    },
+    {
+      "id": "hbm:item_secret_controller",
+      "count": 2
+    },
+    {
+      "id": "hbm:item_secret_folly",
+      "count": 4
+    },
+    {
+      "id": "#c:ingots/bscco",
+      "count": 16
+    },
+    {
+      "id": "#c:storage_blocks/starmetal",
+      "count": 64
+    },
+    {
+      "id": "#c:ingots/bscco",
+      "count": 16
+    },
+    {
+      "id": "hbm:item_secret_folly",
+      "count": 4
+    },
+    {
+      "id": "hbm:item_secret_controller",
+      "count": 2
+    },
+    {
+      "id": "hbm:item_secret_folly",
+      "count": 4
+    }
+  ],
+  "extra": "full_moon",
+  "set": 1,
+  "order": 11
+}

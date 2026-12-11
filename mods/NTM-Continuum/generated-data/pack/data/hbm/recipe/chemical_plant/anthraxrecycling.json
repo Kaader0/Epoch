@@ -1,0 +1,23 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.anthraxrecycling",
+  "input_items": [
+    {
+      "ingredient": "hbm:bacteria_anthrax_dead",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:salient",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    "hbm:bacteria_agar"
+  ],
+  "duration": 100,
+  "power": 250,
+  "custom_localization": true,
+  "order": 90
+}

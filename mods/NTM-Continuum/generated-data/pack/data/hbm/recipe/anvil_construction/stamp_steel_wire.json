@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:stamp_steel_flat"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:stamp_steel_wire"
+    }
+  ],
+  "tier": 2,
+  "order": 172
+}

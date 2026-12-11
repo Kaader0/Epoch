@@ -1,0 +1,30 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.radiator",
+  "input_items": [
+    {
+      "material": "aluminium",
+      "shape": "castplate",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:plates/stainless",
+      "count": 6
+    },
+    {
+      "material": "copper",
+      "shape": "pipe",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:thermo_element",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_radiator"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90883
+}

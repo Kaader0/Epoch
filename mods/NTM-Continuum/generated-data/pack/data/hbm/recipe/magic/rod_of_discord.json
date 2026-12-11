@@ -1,0 +1,10 @@
+{
+  "type": "hbm:magic",
+  "ingredients": [
+    "minecraft:ender_pearl",
+    "minecraft:blaze_rod",
+    "hbm:nugget_euphemium"
+  ],
+  "result": "hbm:rod_of_discord",
+  "order": 1
+}

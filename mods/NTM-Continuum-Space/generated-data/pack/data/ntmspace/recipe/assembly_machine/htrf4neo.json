@@ -1,0 +1,59 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.htrf4neo",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 16
+    },
+    {
+      "material": "copper",
+      "shape": "weldedplate",
+      "count": 64
+    },
+    {
+      "material": "schrabidate",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "ingredient": "#c:plates_welded/stainless",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 2
+    },
+    {
+      "ingredient": "ntmspace:circuit_gaschip",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_htrf4neo"
+  ],
+  "duration": 1200,
+  "power": 100,
+  "order": 90905,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:item_expensive_plastic",
+      "count": 16
+    },
+    {
+      "ingredient": "ntmspace:item_expensive_stainless_beam",
+      "count": 16
+    },
+    {
+      "ingredient": "ntmspace:circuit_gaschip",
+      "count": 64
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.gaschip"
+  ]
+}

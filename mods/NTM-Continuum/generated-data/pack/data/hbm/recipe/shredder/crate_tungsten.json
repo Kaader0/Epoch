@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crate_tungsten",
+  "output": {
+    "id": "hbm:powder_tungsten",
+    "count": 36
+  }
+}

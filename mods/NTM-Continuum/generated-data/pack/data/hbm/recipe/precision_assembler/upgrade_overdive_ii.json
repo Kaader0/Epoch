@@ -1,0 +1,53 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.upgrade_overdive_ii",
+  "input_items": [
+    {
+      "ingredient": "hbm:upgrade_overdrive_1"
+    },
+    {
+      "ingredient": "hbm:upgrade_speed_3"
+    },
+    {
+      "ingredient": "hbm:upgrade_effect_3"
+    },
+    {
+      "ingredient": "#c:ingots/saturnite",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor_board",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:upgrade_overdrive_2",
+        "weight": 50
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:upgrade_overdrive_2"
+          }
+        },
+        "weight": 50
+      }
+    ]
+  ],
+  "duration": 600,
+  "power": 5000,
+  "order": 40,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

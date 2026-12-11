@@ -1,0 +1,12 @@
+{
+  "type": "hbm:particle_accelerator",
+  "input1": {
+    "ingredient": "hbm:particle_muon"
+  },
+  "input2": {
+    "ingredient": "hbm:particle_higgs"
+  },
+  "momentum": 5000,
+  "output1": "hbm:particle_tachyon",
+  "order": 5
+}

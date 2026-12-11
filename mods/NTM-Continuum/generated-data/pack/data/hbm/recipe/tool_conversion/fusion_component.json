@@ -1,0 +1,12 @@
+{
+  "type": "hbm:tool_conversion",
+  "tool": "torch",
+  "from": "hbm:fusion_component",
+  "to": "hbm:fusion_component_bscco_welded",
+  "materials": [
+    {
+      "material": "steel",
+      "shape": "castplate"
+    }
+  ]
+}

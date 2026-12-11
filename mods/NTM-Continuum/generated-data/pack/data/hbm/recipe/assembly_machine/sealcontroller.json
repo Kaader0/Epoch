@@ -1,0 +1,28 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.sealcontroller",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/dura_steel"
+    },
+    {
+      "material": "steel",
+      "shape": "castplate"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    },
+    {
+      "material": "red_copper",
+      "shape": "densewire",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:seal_controller"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 15360
+}

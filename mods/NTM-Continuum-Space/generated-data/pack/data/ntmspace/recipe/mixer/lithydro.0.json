@@ -1,0 +1,24 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.lithydro.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_lithium",
+      "count": 3
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:brine",
+      "amount": 125
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:lithydro",
+      "amount": 1000
+    }
+  ],
+  "duration": 100,
+  "order": 48
+}

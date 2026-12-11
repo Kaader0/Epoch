@@ -1,0 +1,20 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.pvc",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/pvc"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_c4"
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:colloid",
+      "amount": 250
+    }
+  ],
+  "duration": 10000,
+  "order": 17
+}

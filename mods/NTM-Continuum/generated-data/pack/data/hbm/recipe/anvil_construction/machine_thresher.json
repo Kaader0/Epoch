@@ -1,0 +1,27 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_vacuum_tube"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_thresher"
+    }
+  ],
+  "tier": 2,
+  "order": 93
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:mineral_dust"
+  },
+  "acid": {
+    "type": "hbm:nitric_acid",
+    "amount": 500
+  },
+  "output": "ntmspace:mineral_fragment_nitric",
+  "duration": 300,
+  "order": 93
+}

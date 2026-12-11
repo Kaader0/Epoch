@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "ntmspace:blade_syngas",
+  "materials": [
+    {
+      "material": "stainless",
+      "amount": 216
+    }
+  ]
+}

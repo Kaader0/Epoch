@@ -1,0 +1,38 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpw15nuke",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_15"
+    },
+    {
+      "ingredient": "#c:plates/weaponsteel",
+      "count": 32
+    },
+    {
+      "ingredient": "#c:billets/pu239",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:neutron_reflector",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:ball_tatb",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:circuit_controller",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:mp_warhead_15_nuclear"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 82176,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "hbm:coker",
+  "input": "hbm:reformate",
+  "solid_fuel_energy": 820000,
+  "output": "hbm:coke_petroleum",
+  "byproduct_type": "hbm:gas_coker"
+}

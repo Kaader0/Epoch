@@ -1,0 +1,17 @@
+{
+  "type": "hbm:blast_furnace",
+  "name": "blast.paa",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/gold"
+    },
+    {
+      "ingredient": "hbm:plate_mixed"
+    }
+  ],
+  "output_items": [
+    "hbm:plate_paa"
+  ],
+  "duration": 600,
+  "order": 15
+}

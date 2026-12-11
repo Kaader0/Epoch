@@ -1,0 +1,10 @@
+{
+  "type": "hbm:coker",
+  "input": "hbm:bitumen",
+  "amount": 16000,
+  "output": "hbm:coke_petroleum",
+  "byproduct": {
+    "type": "hbm:oil_coker",
+    "amount": 1600
+  }
+}

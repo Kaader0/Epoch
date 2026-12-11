@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_base_washed_crystal"
+  },
+  "outputs": [
+    "hbm:bedrock_ore_primary_crystal",
+    "hbm:bedrock_ore_primary_crystal",
+    "minecraft:gravel"
+  ],
+  "order": 137
+}

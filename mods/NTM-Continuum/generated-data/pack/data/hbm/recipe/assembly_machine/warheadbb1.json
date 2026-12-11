@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.warheadbb1",
+  "input_items": [
+    {
+      "ingredient": "hbm:warhead_generic_small"
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:warhead_buster_small"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 68608
+}

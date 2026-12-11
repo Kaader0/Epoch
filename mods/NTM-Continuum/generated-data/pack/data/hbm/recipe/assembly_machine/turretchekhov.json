@@ -1,0 +1,44 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.turretchekhov",
+  "input_items": [
+    {
+      "ingredient": "hbm:battery_lead"
+    },
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:circuit_advanced"
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:mechanisms/gunmetal",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:crate_iron"
+    },
+    {
+      "ingredient": "hbm:crt_display"
+    }
+  ],
+  "output_items": [
+    "hbm:turret_chekhov"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 61440,
+  "blueprint_pools_528": [
+    "528.bmg"
+  ]
+}

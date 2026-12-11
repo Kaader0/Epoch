@@ -1,0 +1,20 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor"
+    },
+    {
+      "ingredient": "#c:ingots/graphite",
+      "count": 8
+    }
+  ],
+  "output": "hbm:thruster_medium",
+  "duration": 100,
+  "consumption": 2000,
+  "order": 19
+}

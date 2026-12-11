@@ -1,0 +1,41 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.icfvessel",
+  "input_items": [
+    {
+      "ingredient": "hbm:ingot_cft"
+    },
+    {
+      "material": "combine_steel",
+      "shape": "castplate"
+    },
+    {
+      "material": "tungsten",
+      "shape": "weldedplate",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:icf_component_vessel"
+  ],
+  "duration": 800,
+  "power": 10000000,
+  "order": 35,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_cmb_tubes"
+    },
+    {
+      "ingredient": "hbm:ingot_cft"
+    },
+    {
+      "material": "tungsten",
+      "shape": "weldedplate",
+      "count": 2
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 1000000
+}

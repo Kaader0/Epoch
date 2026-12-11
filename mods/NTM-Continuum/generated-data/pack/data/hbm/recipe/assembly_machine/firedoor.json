@@ -1,0 +1,25 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.firedoor",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    },
+    {
+      "material": "dura_steel",
+      "shape": "bolt",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:fire_door"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 16640
+}

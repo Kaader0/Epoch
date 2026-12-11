@@ -1,0 +1,12 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1,
+  "output": "hbm:ingot_gunmetal",
+  "left": {
+    "ingredient": "#c:ingots/copper"
+  },
+  "right": {
+    "ingredient": "#c:ingots/zinc"
+  },
+  "order": 38
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:sunflower",
+  "output": {
+    "type": "hbm:sunfloweroil",
+    "amount": 100
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1,
+  "output": "hbm:anvil_desh",
+  "left": {
+    "ingredient": "hbm:anvil_iron"
+  },
+  "right": {
+    "ingredient": "#c:ingots/desh",
+    "count": 10
+  },
+  "order": 1
+}

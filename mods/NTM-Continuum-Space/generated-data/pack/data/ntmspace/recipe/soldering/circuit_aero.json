@@ -1,0 +1,28 @@
+{
+  "type": "hbm:soldering",
+  "output": "ntmspace:circuit_aero",
+  "duration": 300,
+  "consumption": 1000,
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 3
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:circuit_advanced"
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 4
+    }
+  ],
+  "solder": [
+    {
+      "material": "lead",
+      "shape": "wire",
+      "count": 4
+    }
+  ]
+}

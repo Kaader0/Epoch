@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_rad_washed_crystal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_borax",
+      "count": 3
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_molysite",
+      "count": 3
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_sodalite",
+      "count": 9
+    },
+    "hbm:bedrock_ore_crumbs_crystal"
+  ],
+  "order": 150
+}

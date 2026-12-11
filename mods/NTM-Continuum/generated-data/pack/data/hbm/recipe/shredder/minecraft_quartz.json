@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:quartz",
+  "output": "hbm:powder_quartz"
+}

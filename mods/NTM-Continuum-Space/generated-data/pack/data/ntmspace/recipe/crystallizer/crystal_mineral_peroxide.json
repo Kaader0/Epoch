@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:crystal_mineral"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:crystal_diamond",
+  "duration": 600,
+  "productivity": 0.05,
+  "order": 41
+}

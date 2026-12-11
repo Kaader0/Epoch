@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "plate",
+  "input": {
+    "ingredient": "#c:ingots/nickel_pure"
+  },
+  "output": "ntmspace:plate_nickel",
+  "order": 14
+}

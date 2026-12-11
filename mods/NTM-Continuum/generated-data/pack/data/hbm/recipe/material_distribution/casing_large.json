@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "hbm:casing_large",
+  "materials": [
+    {
+      "material": "gunmetal",
+      "amount": 36
+    }
+  ]
+}

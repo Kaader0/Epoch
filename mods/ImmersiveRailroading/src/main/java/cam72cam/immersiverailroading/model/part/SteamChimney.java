@@ -1,0 +1,66 @@
+package cam72cam.immersiverailroading.model.part;
+
+import cam72cam.immersiverailroading.Config;
+import cam72cam.immersiverailroading.ConfigGraphics;
+import cam72cam.immersiverailroading.entity.LocomotiveSteam;
+import cam72cam.immersiverailroading.library.ModelComponentType;
+import cam72cam.immersiverailroading.library.Particles;
+import cam72cam.immersiverailroading.model.components.ComponentProvider;
+import cam72cam.immersiverailroading.model.components.ModelComponent;
+import cam72cam.immersiverailroading.render.SmokeParticle;
+import cam72cam.immersiverailroading.util.MathUtil;
+import cam72cam.immersiverailroading.util.VecUtil;
+import cam72cam.mod.math.Vec3d;
+import cam72cam.mod.resource.Identifier;
+
+import java.util.List;
+
+public class SteamChimney {
+    private final List<ModelComponent> emitter;
+
+    public static SteamChimney get(ComponentProvider provider) {
+        List<ModelComponent> chimneyEmitters = provider.parseAll(ModelComponentType.PARTICLE_CHIMNEY_X);
+        return chimneyEmitters.isEmpty() ? null : new SteamChimney(chimneyEmitters);
+    }
+
+    public SteamChimney(List<ModelComponent> emitter) {
+        this.emitter = emitter;
+    }
+
+    private boolean isSmokeParticle = false;
+    public void effects(LocomotiveSteam stock, boolean isEndStroke) {
+        Vec3d fakeMotion = stock.getVelocity();
+        float exhaust = stock.getThrottle() * Math.abs(stock.getReverser());
+        if (emitter != null && ConfigGraphics.particlesEnabled) {
+            float darken = 0;
+            float thickness = exhaust/2;
+            for (int i : stock.getBurnTime().values()) {
+                darken += i >= 1 ? 1 : 0;
+            }
+            if (darken == 0 && Config.isFuelRequired(stock.gauge)) {
+                return;
+            }
+            darken /= (stock.getInventorySize() - 2.0f);
+            darken *= 0.75f;
+            for (ModelComponent smoke : emitter) {
+                Vec3d particlePos = stock.getPosition().add(VecUtil.rotateWrongYaw(smoke.center.scale(stock.gauge.scale()), stock.getRotationYaw() + 180));
+
+                double smokeMod = MathUtil.clamp(Math.abs(stock.getCurrentSpeed().minecraft())*2, 0.2, 1);
+
+                int lifespan = (int) (200 * (1 + exhaust) * smokeMod * stock.gauge.scale());
+
+                double verticalSpeed = 0.5 * stock.gauge.scale();
+                double size = smoke.width() * stock.gauge.scale() * (0.8 + smokeMod);
+
+                if (isEndStroke) {
+                    double phaseSpike = 1.75;
+                    size *= phaseSpike;
+                    verticalSpeed *= phaseSpike;
+                }
+                isSmokeParticle = !isSmokeParticle;
+                Identifier particleTex = isSmokeParticle ? stock.getDefinition().getSmokeParticle() : stock.getDefinition().getSteamParticle();
+                Particles.SMOKE.accept(new SmokeParticle.SmokeParticleData(stock.getWorld(), particlePos, new Vec3d(fakeMotion.x, fakeMotion.y + verticalSpeed, fakeMotion.z), lifespan , darken, thickness, size, particleTex));
+            }
+        }
+    }
+}

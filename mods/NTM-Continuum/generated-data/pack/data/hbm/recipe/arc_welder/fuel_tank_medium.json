@@ -1,0 +1,22 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "material": "aluminium",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 12
+    }
+  ],
+  "output": "hbm:fuel_tank_medium",
+  "duration": 100,
+  "consumption": 2000,
+  "order": 22
+}

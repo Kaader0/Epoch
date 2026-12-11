@@ -1,0 +1,22 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpt10xenon",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10"
+    },
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:arc_electrode"
+    }
+  ],
+  "output_items": [
+    "hbm:mp_thruster_10_xenon"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 71936
+}

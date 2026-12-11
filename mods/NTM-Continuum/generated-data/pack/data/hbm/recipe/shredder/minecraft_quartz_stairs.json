@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:quartz_stairs",
+  "output": {
+    "id": "hbm:powder_quartz",
+    "count": 3
+  }
+}

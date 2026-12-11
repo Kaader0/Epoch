@@ -1,0 +1,21 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_solvent_laythe_heavy"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_nosolvent_laythe_heavy",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_laythe_heavy",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_solvent_byproduct_laythe_heavy",
+      "count": 2
+    }
+  ],
+  "order": 829
+}

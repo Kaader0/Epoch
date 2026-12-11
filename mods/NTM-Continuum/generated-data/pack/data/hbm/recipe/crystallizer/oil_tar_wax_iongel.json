@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:oil_tar_wax"
+  },
+  "acid": {
+    "type": "hbm:iongel",
+    "amount": 500
+  },
+  "output": "hbm:pellet_charged",
+  "duration": 200,
+  "order": 338
+}

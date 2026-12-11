@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#ntmspace:ores/ore_fire"
+  },
+  "outputs": [
+    {
+      "id": "minecraft:blaze_powder",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_fire",
+      "count": 2
+    },
+    "hbm:ingot_phosphorus",
+    "minecraft:gravel"
+  ],
+  "order": 49
+}

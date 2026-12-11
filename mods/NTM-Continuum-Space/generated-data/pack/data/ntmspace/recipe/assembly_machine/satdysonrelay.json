@@ -1,0 +1,41 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.satdysonrelay",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/saturnite",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:motor_bismuth",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 8
+    },
+    {
+      "type": "hbm:fluid_item",
+      "item": "hbm:fluid_barrel",
+      "fluid": "hbm:kerosene"
+    },
+    {
+      "ingredient": "hbm:thruster_small"
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "type": "hbm:battery",
+      "item": "hbm:battery_lithium"
+    }
+  ],
+  "output_items": [
+    "ntmspace:sat_dyson_relay"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 90371
+}

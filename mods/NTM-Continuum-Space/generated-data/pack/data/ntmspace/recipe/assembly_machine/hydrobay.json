@@ -1,0 +1,69 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.hydrobay",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/stainless",
+      "count": 16
+    },
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "minecraft:water",
+      "amount": 16000
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:glass_blocks/colorless",
+      "count": 8
+    },
+    {
+      "ingredient": "minecraft:dirt",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "ntmspace:hydrobay"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 90882,
+  "input_items_expensive": [
+    {
+      "ingredient": "ntmspace:item_expensive_stainless_beam",
+      "count": 2
+    },
+    {
+      "type": "hbm:fluid_container",
+      "fluid": "minecraft:water",
+      "amount": 16000
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:glass_blocks/colorless",
+      "count": 8
+    },
+    {
+      "ingredient": "minecraft:dirt",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.stainless"
+  ]
+}

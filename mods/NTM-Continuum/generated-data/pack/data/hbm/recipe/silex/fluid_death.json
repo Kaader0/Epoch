@@ -1,0 +1,16 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "fluid_icon": "hbm:death"
+  },
+  "fluid_produced": 1000,
+  "fluid_consumed": 1000,
+  "laser_strength": "gamma",
+  "outputs": [
+    {
+      "data": "hbm:powder_impure_osmiridium",
+      "weight": 1
+    }
+  ],
+  "order": 16
+}

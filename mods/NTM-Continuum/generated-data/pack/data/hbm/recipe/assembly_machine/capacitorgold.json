@@ -1,0 +1,21 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.capacitorgold",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 8
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:capacitor_gold"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 38144
+}

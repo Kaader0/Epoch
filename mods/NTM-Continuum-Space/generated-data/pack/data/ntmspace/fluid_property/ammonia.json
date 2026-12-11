@@ -1,0 +1,20 @@
+{
+  "type": "gaseous",
+  "color": "#00A0F7",
+  "temperature": 20,
+  "hazard": {
+    "poison": 2,
+    "flammability": 0,
+    "reactivity": 1,
+    "symbol": "asphyxiant"
+  },
+  "traits": {
+    "poison": {
+      "withering": true,
+      "level": 4
+    },
+    "ntmspace:terraformer": {
+      "block": "DUNA"
+    }
+  }
+}

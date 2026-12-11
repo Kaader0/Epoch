@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/weaponsteel",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:shell_weaponsteel"
+    }
+  ],
+  "tier": 1,
+  "order": 56
+}

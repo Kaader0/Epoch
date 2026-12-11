@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_ike_hazard"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_ike_hazard",
+    "ntmspace:bedrock_ore_primary_ike_hazard",
+    "minecraft:gravel"
+  ],
+  "order": 797
+}

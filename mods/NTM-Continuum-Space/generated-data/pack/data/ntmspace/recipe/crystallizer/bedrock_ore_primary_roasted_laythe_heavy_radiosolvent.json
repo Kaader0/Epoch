@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_roasted_laythe_heavy"
+  },
+  "acid": {
+    "type": "hbm:radiosolvent",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_primary_rad_laythe_heavy",
+  "duration": 200,
+  "order": 1603
+}

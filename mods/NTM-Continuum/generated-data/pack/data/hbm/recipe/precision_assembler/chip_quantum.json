@@ -1,0 +1,63 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.chip_quantum",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_silicon",
+      "count": 8
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:pellet_charged",
+      "count": 4
+    },
+    {
+      "material": "gold",
+      "shape": "wire",
+      "count": 8
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:helium4",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:circuit_chip_quantum",
+        "weight": 90
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:circuit_chip_quantum"
+          }
+        },
+        "weight": 10
+      }
+    ]
+  ],
+  "duration": 300,
+  "power": 20000,
+  "blueprint_pools": [
+    "528.chip_quantum"
+  ],
+  "order": 8,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

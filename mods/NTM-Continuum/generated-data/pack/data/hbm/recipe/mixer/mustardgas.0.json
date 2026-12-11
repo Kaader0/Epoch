@@ -1,0 +1,27 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.mustardgas.0",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/sulfur"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:reformgas",
+      "amount": 750
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:mustardgas",
+      "amount": 1000
+    }
+  ],
+  "duration": 20,
+  "order": 9
+}

@@ -1,0 +1,30 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.nitricacidalt",
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 500
+    },
+    {
+      "type": "ntmspace:ammonia",
+      "amount": 1000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "power": 1000,
+  "custom_localization": true,
+  "order": 120,
+  "requires": [
+    "!enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "!enable_528_pressurized"
+  ]
+}

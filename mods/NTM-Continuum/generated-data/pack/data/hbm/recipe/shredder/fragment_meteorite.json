@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:fragment_meteorite",
+  "output": "hbm:powder_meteorite_tiny"
+}

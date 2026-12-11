@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_washed_dres_light"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_cadmium",
+      "count": 6
+    },
+    "ntmspace:bedrock_ore_crumbs_dres_light"
+  ],
+  "order": 583
+}

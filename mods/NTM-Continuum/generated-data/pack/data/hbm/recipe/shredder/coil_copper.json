@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:coil_copper",
+  "output": "hbm:powder_red_copper"
+}

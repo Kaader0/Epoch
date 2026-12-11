@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_plutonium",
+  "input": {
+    "ingredient": "hbm:powder_tennessine"
+  },
+  "output": "hbm:powder_australium",
+  "antimatter": 100,
+  "order": 40
+}

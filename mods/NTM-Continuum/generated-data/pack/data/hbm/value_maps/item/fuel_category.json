@@ -1,0 +1,11 @@
+{
+  "values": {
+    "hbm:solid_fuel": "solid",
+    "hbm:solid_fuel_presto": "solid",
+    "hbm:solid_fuel_presto_triplet": "solid",
+    "hbm:solid_fuel_bf": "balefire",
+    "hbm:solid_fuel_presto_bf": "balefire",
+    "hbm:solid_fuel_presto_triplet_bf": "balefire",
+    "hbm:rocket_fuel": "rocket"
+  }
+}

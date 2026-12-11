@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_carbon",
+  "input": {
+    "ingredient": "#c:dusts/lead"
+  },
+  "output": "hbm:powder_ra226",
+  "antimatter": 10,
+  "order": 26
+}

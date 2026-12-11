@@ -1,0 +1,10 @@
+{
+  "type": "liquid",
+  "color": "#0C3B2F",
+  "temperature": 20,
+  "traits": {
+    "corrosive": {
+      "rating": 10
+    }
+  }
+}

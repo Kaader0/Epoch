@@ -1,0 +1,23 @@
+{
+  "type": "hbm:refinery",
+  "input": "hbm:hotcrackoil_ds",
+  "outputs": [
+    {
+      "type": "hbm:naphtha_ds",
+      "amount": 35
+    },
+    {
+      "type": "hbm:lightoil_ds",
+      "amount": 35
+    },
+    {
+      "type": "hbm:aromatics",
+      "amount": 15
+    },
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 15
+    }
+  ],
+  "byproduct": "hbm:oil_tar_paraffin"
+}

@@ -1,0 +1,37 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.batteryquantum",
+  "input_items": [
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:pellet_charged",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:ingot_cft",
+      "count": 16
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl_cold",
+      "amount": 8000
+    }
+  ],
+  "output_items": [
+    "hbm:battery_quantum"
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 8000
+    }
+  ],
+  "duration": 100,
+  "power": 100000,
+  "order": 34
+}

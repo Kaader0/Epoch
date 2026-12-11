@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_first_dres_light"
+  },
+  "molten_outputs": [
+    {
+      "material": "nickel_pure",
+      "amount": 720
+    }
+  ],
+  "order": 317
+}

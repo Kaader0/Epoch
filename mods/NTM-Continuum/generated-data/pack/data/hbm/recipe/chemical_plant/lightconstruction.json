@@ -1,0 +1,31 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.lightconstruction",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:xylene",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:phosgene",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:sourgas",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    "hbm:part_generic_alclad"
+  ],
+  "duration": 400,
+  "power": 25000,
+  "custom_localization": true,
+  "order": 51
+}

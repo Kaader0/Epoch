@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_eve_rare"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_strontium",
+      "count": 9
+    },
+    "ntmspace:bedrock_ore_crumbs_eve_rare"
+  ],
+  "order": 702
+}

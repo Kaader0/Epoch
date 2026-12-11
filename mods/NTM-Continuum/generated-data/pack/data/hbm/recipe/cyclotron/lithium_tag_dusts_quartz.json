@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "#c:dusts/quartz"
+  },
+  "output": "hbm:powder_fire",
+  "antimatter": 50,
+  "order": 3
+}

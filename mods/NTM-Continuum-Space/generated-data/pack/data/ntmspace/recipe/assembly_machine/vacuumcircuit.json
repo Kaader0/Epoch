@@ -1,0 +1,29 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.vacuumcircuit",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 4
+    },
+    {
+      "material": "tungsten",
+      "shape": "wire",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:turbine_titanium"
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_vacuum_circuit"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 90893
+}

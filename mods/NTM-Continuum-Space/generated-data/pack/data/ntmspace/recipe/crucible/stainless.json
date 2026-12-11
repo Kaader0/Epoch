@@ -1,0 +1,23 @@
+{
+  "type": "hbm:crucible",
+  "name": "crucible.stainless",
+  "frequency": 2,
+  "icon": "ntmspace:ingot_stainless",
+  "inputs": [
+    {
+      "material": "steel",
+      "amount": 8
+    },
+    {
+      "material": "nickel_pure",
+      "amount": 8
+    }
+  ],
+  "outputs": [
+    {
+      "material": "stainless",
+      "amount": 16
+    }
+  ],
+  "order": 12
+}

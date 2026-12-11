@@ -1,0 +1,26 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_g12_magnum",
+    "count": 6
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:nuggets/lead",
+      "count": 8
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_buckshot_advanced"
+    },
+    ""
+  ],
+  "order": 47
+}

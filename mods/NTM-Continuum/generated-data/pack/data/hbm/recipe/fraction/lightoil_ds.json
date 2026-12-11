@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:lightoil_ds",
+  "left": {
+    "type": "hbm:diesel_reform",
+    "amount": 60
+  },
+  "right": {
+    "type": "hbm:kerosene_reform",
+    "amount": 40
+  }
+}

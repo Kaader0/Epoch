@@ -1,0 +1,17 @@
+{
+  "type": "hbm:pyrolysis",
+  "input_fluid": {
+    "type": "hbm:titanium_tetrachloride",
+    "amount": 1000
+  },
+  "output_fluid": {
+    "type": "hbm:chlorine",
+    "amount": 125
+  },
+  "output_item": {
+    "id": "hbm:ingot_titanium",
+    "count": 5
+  },
+  "duration": 60,
+  "order": 39
+}

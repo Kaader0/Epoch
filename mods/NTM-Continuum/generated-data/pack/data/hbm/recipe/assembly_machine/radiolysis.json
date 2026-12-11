@@ -1,0 +1,61 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.radiolysis",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/lead",
+      "count": 12
+    },
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:thermo_element",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "hbm:machine_radiolysis"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 26368,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:item_expensive_lead_plating",
+      "count": 4
+    },
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:thermo_element",
+      "count": 8
+    }
+  ]
+}

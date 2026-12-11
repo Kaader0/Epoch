@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:rbmk_moderator"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:rbmk_blank"
+    },
+    {
+      "id": "hbm:block_graphite",
+      "count": 4
+    }
+  ],
+  "tier": 4,
+  "order": 250
+}

@@ -1,0 +1,22 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.gasChip",
+  "input_items": [
+    {
+      "ingredient": "hbm:plate_polymer"
+    },
+    {
+      "ingredient": "ntmspace:circuit_gaas"
+    },
+    {
+      "material": "gold",
+      "shape": "wire"
+    }
+  ],
+  "output_items": [
+    "ntmspace:circuit_gaschip"
+  ],
+  "duration": 50,
+  "power": 250,
+  "order": 8961
+}

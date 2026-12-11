@@ -1,0 +1,56 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.fusionklystron",
+  "input_items": [
+    {
+      "material": "tungsten",
+      "shape": "weldedplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates_cast/any_resistant_alloy",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 32
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 16
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:fusion_klystron"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 48128,
+  "input_items_expensive": [
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:item_expensive_plastic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer"
+    }
+  ]
+}

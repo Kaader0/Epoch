@@ -1,0 +1,33 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.dhc",
+  "input_fluids": [
+    {
+      "type": "hbm:deuterium",
+      "amount": 500
+    },
+    {
+      "type": "hbm:reformgas",
+      "amount": 250
+    },
+    {
+      "type": "hbm:syngas",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:dhc",
+      "amount": 500
+    }
+  ],
+  "duration": 400,
+  "power": 500,
+  "icon": {
+    "id": "hbm:fluid_icon",
+    "item_data": {
+      "fluid": "hbm:dhc"
+    }
+  },
+  "order": 88
+}

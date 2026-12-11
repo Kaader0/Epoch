@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:stamp_titanium_flat"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:stamp_titanium_circuit"
+    }
+  ],
+  "tier": 2,
+  "order": 176
+}

@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.co60_ingot",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/cobalt"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_co60"
+  ],
+  "duration": 10000,
+  "order": 6
+}

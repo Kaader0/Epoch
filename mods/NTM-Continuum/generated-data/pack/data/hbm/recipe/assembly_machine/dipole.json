@@ -1,0 +1,53 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.dipole",
+  "input_items": [
+    {
+      "ingredient": "hbm:pa_beamline",
+      "count": 2
+    },
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:pa_dipole"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 41216,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:pa_beamline",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:item_expensive_cmb_tubes",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:item_expensive_plastic",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer"
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chip_quantum"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "circuit",
+  "input": {
+    "ingredient": "#c:billets/silicon"
+  },
+  "output": "hbm:circuit_silicon",
+  "order": 39
+}

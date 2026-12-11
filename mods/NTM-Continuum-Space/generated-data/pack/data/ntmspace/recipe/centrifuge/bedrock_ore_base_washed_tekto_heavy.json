@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_tekto_heavy"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_tekto_heavy",
+    "ntmspace:bedrock_ore_primary_tekto_heavy",
+    "minecraft:gravel"
+  ],
+  "order": 917
+}

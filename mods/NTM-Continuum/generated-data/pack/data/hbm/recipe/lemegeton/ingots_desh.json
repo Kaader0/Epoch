@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/desh",
+  "output": "hbm:ingot_bscco",
+  "order": 9
+}

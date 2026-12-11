@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:storage_blocks/redstone"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:nugget_mercury",
+  "duration": 600,
+  "productivity": 0.25,
+  "order": 45
+}

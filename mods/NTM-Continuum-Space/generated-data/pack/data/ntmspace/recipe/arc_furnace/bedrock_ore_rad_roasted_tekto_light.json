@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_roasted_tekto_light"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_rad_arc_tekto_light",
+    "count": 4
+  },
+  "order": 534
+}

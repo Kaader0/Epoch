@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:mineral_fragment_solvent"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_cobalt",
+      "count": 4
+    },
+    {
+      "id": "ntmspace:powder_gallium",
+      "count": 2
+    },
+    "hbm:powder_niobium",
+    "hbm:powder_coltan"
+  ],
+  "order": 52
+}

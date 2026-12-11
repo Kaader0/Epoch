@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.solvent.3",
+  "input_fluids": [
+    {
+      "type": "hbm:naphtha_coker",
+      "amount": 500
+    },
+    {
+      "type": "hbm:aromatics",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:solvent",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "order": 18
+}

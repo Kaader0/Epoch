@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:shell_titanium"
+    }
+  ],
+  "tier": 1,
+  "order": 52
+}

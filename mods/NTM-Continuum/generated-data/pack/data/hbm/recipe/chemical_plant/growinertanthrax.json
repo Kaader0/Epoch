@@ -1,0 +1,28 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.growinertanthrax",
+  "input_items": [
+    {
+      "ingredient": "hbm:bacteria_anthrax_inert"
+    },
+    {
+      "ingredient": "hbm:bacteria_agar"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:bacteria_anthrax_inert",
+      "count": 2
+    }
+  ],
+  "duration": 600,
+  "power": 500,
+  "custom_localization": true,
+  "order": 91
+}

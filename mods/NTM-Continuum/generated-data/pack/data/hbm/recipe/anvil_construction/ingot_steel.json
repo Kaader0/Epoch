@@ -1,0 +1,17 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:deco_steel",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:ingot_steel"
+    }
+  ],
+  "tier": 1,
+  "overlay": "recycling",
+  "order": 221
+}

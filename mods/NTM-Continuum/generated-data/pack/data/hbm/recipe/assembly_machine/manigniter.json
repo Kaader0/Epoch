@@ -1,0 +1,21 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.manigniter",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 3
+    },
+    {
+      "material": "gold",
+      "shape": "wire",
+      "count": 24
+    }
+  ],
+  "output_items": [
+    "hbm:man_igniter"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 58624
+}

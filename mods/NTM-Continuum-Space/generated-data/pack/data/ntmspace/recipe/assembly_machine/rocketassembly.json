@@ -1,0 +1,41 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.rocketassembly",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:concretes",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_rocket_assembly"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 90896,
+  "blueprint_pools_528": [
+    "528.aluminium"
+  ]
+}

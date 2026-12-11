@@ -1,0 +1,20 @@
+{
+  "type": "hbm:gas_centrifuge",
+  "input": {
+    "type": "hbm:uf6",
+    "amount": 1200
+  },
+  "outputs": [
+    {
+      "id": "hbm:nugget_u238",
+      "count": 11
+    },
+    "hbm:nugget_u235",
+    {
+      "id": "hbm:fluorite",
+      "count": 4
+    }
+  ],
+  "high_speed": true,
+  "centrifuges": 4
+}

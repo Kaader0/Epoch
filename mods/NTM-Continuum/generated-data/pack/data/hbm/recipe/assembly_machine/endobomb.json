@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.endobomb",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:powder_ice",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_advanced"
+    },
+    {
+      "ingredient": "hbm:coil_gold",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:therm_endo"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 55808
+}

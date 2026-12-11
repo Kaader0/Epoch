@@ -1,0 +1,40 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mp_thruster_15_balefire_large",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_15"
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:pwr_fuel",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/desh",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:plates/saturnite",
+      "count": 32
+    },
+    {
+      "material": "copper",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:ingot_uranium_fuel",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "hbm:mp_thruster_15_balefire_large"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90918
+}

@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "hbm:powder_ash_coal",
+  "materials": [
+    {
+      "material": "carbon",
+      "amount": 16
+    }
+  ]
+}

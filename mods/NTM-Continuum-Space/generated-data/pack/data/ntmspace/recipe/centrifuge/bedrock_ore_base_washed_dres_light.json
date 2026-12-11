@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_dres_light"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_dres_light",
+    "ntmspace:bedrock_ore_primary_dres_light",
+    "minecraft:gravel"
+  ],
+  "order": 572
+}

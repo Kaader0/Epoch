@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "#c:dusts/lithium"
+  },
+  "output": "hbm:powder_beryllium",
+  "antimatter": 50,
+  "order": 0
+}

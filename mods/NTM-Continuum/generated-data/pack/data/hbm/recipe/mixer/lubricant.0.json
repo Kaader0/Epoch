@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.lubricant.0",
+  "input_fluids": [
+    {
+      "type": "hbm:heatingoil",
+      "amount": 500
+    },
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:lubricant",
+      "amount": 1000
+    }
+  ],
+  "duration": 20,
+  "order": 24
+}

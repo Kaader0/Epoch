@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:naphtha_crack",
+  "solid_fuel_energy": 1440000,
+  "output": "hbm:solid_fuel"
+}

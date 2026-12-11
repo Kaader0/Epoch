@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:crystal_zinc",
+  "output": {
+    "id": "ntmspace:powder_zinc",
+    "count": 3
+  }
+}

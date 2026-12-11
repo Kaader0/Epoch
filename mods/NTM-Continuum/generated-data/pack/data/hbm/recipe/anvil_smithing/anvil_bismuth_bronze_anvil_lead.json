@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1,
+  "output": "hbm:anvil_bismuth_bronze",
+  "left": {
+    "ingredient": "hbm:anvil_lead"
+  },
+  "right": {
+    "ingredient": "#c:ingots/bismuth_bronze",
+    "count": 10
+  },
+  "order": 13
+}

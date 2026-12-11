@@ -1,0 +1,23 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.hfChip",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:nugget_hafnium"
+    },
+    {
+      "ingredient": "ntmspace:circuit_gaas"
+    },
+    {
+      "material": "gold",
+      "shape": "wire",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "ntmspace:circuit_hfchip"
+  ],
+  "duration": 100,
+  "power": 2000,
+  "order": 8962
+}

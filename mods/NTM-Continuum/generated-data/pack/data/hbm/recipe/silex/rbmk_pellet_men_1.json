@@ -1,0 +1,29 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_men",
+    "stage": 1
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "ir",
+  "outputs": [
+    {
+      "data": "hbm:nugget_neptunium_fuel",
+      "weight": 70
+    },
+    {
+      "data": "hbm:nugget_pu_mix",
+      "weight": 8
+    },
+    {
+      "data": "hbm:nuclear_waste_long_tiny_neptunium",
+      "weight": 9
+    },
+    {
+      "data": "hbm:nuclear_waste_short_tiny_neptunium",
+      "weight": 13
+    }
+  ],
+  "order": 90
+}

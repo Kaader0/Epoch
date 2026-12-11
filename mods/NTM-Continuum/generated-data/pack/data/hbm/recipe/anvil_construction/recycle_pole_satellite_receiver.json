@@ -1,0 +1,28 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:pole_satellite_receiver"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:ingot_steel",
+      "count": 3
+    },
+    {
+      "id": "hbm:ingot_steel",
+      "count": 2,
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:circuit_vacuum_tube",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:wire_fine_red_copper"
+    }
+  ],
+  "tier": 2,
+  "order": 244
+}

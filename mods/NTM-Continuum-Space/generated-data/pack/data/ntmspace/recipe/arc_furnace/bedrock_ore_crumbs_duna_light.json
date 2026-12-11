@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_crumbs_duna_light"
+  },
+  "molten_outputs": [
+    {
+      "material": "iron",
+      "amount": 144
+    }
+  ],
+  "order": 210
+}

@@ -1,0 +1,28 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.soil",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:ammonium_nitrate"
+    },
+    {
+      "ingredient": "minecraft:gravel",
+      "count": 8
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "minecraft:dirt",
+      "count": 8
+    }
+  ],
+  "duration": 100,
+  "power": 1000,
+  "order": 118
+}

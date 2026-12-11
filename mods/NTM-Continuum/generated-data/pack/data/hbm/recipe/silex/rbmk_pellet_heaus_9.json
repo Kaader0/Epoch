@@ -1,0 +1,33 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_heaus",
+    "stage": 9
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "hbm:powder_xe135_tiny",
+      "weight": 1
+    },
+    {
+      "data": "hbm:nugget_australium_greater",
+      "weight": 9
+    },
+    {
+      "data": "hbm:nugget_au198",
+      "weight": 45
+    },
+    {
+      "data": "minecraft:gold_nugget",
+      "weight": 27
+    },
+    {
+      "data": "hbm:nugget_pb209",
+      "weight": 18
+    }
+  ],
+  "order": 252
+}

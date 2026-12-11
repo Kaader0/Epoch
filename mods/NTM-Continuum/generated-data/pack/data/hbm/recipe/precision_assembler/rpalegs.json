@@ -1,0 +1,32 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.rpalegs",
+  "input_items": [
+    {
+      "ingredient": "hbm:plate_armor_ajr",
+      "count": 24
+    },
+    {
+      "material": "saturnite",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:plate_kevlar",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:rpa_legs"
+  ],
+  "duration": 3600,
+  "power": 25000,
+  "blueprint_pools": [
+    "discover..rpa"
+  ],
+  "order": 48
+}

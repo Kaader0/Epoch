@@ -1,0 +1,17 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_primary_nonmetal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_coal",
+      "count": 9
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_sulfur",
+      "count": 9
+    }
+  ],
+  "order": 125
+}

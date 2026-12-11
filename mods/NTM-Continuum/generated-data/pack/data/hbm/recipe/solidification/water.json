@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "minecraft:water",
+  "amount": 1000,
+  "output": "minecraft:ice"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.butter",
+  "input_fluids": [
+    {
+      "type": "ntmspace:emilk",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "ntmspace:butter"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 110
+}

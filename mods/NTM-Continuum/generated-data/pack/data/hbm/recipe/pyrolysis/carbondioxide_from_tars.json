@@ -1,0 +1,14 @@
+{
+  "type": "hbm:pyrolysis",
+  "input_item": {
+    "ingredient": "#c:tars",
+    "count": 4
+  },
+  "output_fluid": {
+    "type": "hbm:carbondioxide",
+    "amount": 1000
+  },
+  "output_item": "hbm:powder_ash_soot",
+  "duration": 40,
+  "order": 31
+}

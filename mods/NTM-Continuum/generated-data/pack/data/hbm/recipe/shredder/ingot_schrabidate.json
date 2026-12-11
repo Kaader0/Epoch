@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:ingot_schrabidate",
+  "output": "hbm:powder_schrabidate"
+}

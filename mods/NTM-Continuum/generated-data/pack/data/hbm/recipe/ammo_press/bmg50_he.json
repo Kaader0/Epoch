@@ -1,0 +1,28 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_bmg50_he",
+    "count": 12
+  },
+  "grid": [
+    {
+      "ingredient": "#c:ingots/any_highexplosive"
+    },
+    {
+      "ingredient": "#c:ingots/ferrouranium"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless",
+      "count": 6
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_large_steel"
+    },
+    ""
+  ],
+  "order": 40
+}

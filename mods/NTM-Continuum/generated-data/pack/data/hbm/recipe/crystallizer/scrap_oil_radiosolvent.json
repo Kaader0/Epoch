@@ -1,0 +1,15 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:scrap_oil",
+    "count": 16
+  },
+  "acid": {
+    "type": "hbm:radiosolvent",
+    "amount": 100
+  },
+  "output": "hbm:nugget_arsenic",
+  "duration": 100,
+  "productivity": 0.3,
+  "order": 57
+}
