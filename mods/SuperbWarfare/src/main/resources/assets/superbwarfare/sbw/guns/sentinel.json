@@ -1,0 +1,65 @@
+{
+  "SlotIcon": "superbwarfare:textures/item/sentinel_icon.png",
+  "Script": "superbwarfare:scripts/guns/sentinel.js",
+  "Animation": {
+    "Idle": "animation.sentinel.idle",
+    "Loop": "animation.sentinel.loop",
+    "Fire": "animation.sentinel.fire",
+    "ReloadNormal": "animation.sentinel.reload_normal",
+    "ReloadEmpty": "animation.sentinel.reload_empty",
+    "Bolt": "animation.sentinel.bolt",
+    "Edit": "animation.sentinel.edit",
+    "Melee": "animation.sentinel.hit"
+  },
+  "ShootRecoil": {
+    "Offset": [1.0, 1.0, 3.5],
+    "Rotation": [1.1, 0.6, 0.5],
+    "ZoomRate": 0.9,
+    "Speed": 1.0
+  },
+  "SprintOffset": [4, 0, 3],
+  "Model": {
+    "Animation": "superbwarfare:animations/bedrock/gun/sentinel.animation.json",
+    "Model": "superbwarfare:models/bedrock/gun/sentinel.geo.json",
+    "Texture": "superbwarfare:textures/bedrock/gun/sentinel.png",
+    "LODModel": "superbwarfare:models/bedrock/gun_lod/sentinel.geo.json",
+    "LODTexture": "superbwarfare:textures/bedrock/gun_lod/sentinel.png"
+  },
+  "TextShow": [
+    {
+      "Bone": "ammo_count_text",
+      "Scale": 0.0025,
+      "Align": "Center",
+      "ColorMode": "Switch",
+      "Color": {
+        "Default": "A0D7FF",
+        "0.5": "FF6127",
+        "0.25": "FF0000"
+      },
+      "Shadow": false,
+      "Text": "%ammo_count%"
+    }
+  ],
+  "FlareSize": 3,
+  "HasSmoke": true,
+  "MuzzleFx": {
+    "Trigger": "shot",
+    "Flash": { "Length": 0.85, "Duration": 0.041 },
+    "Smoke": { "TailCount": 1 },
+    "Sparks": { "Probability": 0.1, "MaxCount": 2 }
+  },
+  "Smoke": {
+    "Size": 0.01,
+    "Growth": 1.5,
+    "Lifetime": 0.2,
+    "Speed": 5,
+    "Count": 2,
+    "Opacity": 0.35,
+    "Drag": 10,
+    "RandomSize": 0.2,
+    "RandomGrowth": 0.2,
+    "RandomLifetime": 0.05,
+    "RandomSpeed": 0.2,
+    "RandomOpacity": 0.05
+  }
+}

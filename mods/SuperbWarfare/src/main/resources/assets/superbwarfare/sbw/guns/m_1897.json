@@ -1,0 +1,98 @@
+{
+  "SlotIcon": "superbwarfare:textures/item/m_1897_icon.png",
+  "Animation": {
+    "Idle": "animation.m_1897.idle",
+    "Edit": "animation.m_1897.edit",
+    "Fire": "animation.m_1897.fire",
+    "Prepare": "animation.m_1897.prepare",
+    "PrepareLoad": "animation.m_1897.prepare_load",
+    "Iterative": "animation.m_1897.iterative_load",
+    "Finish": "animation.m_1897.finish",
+    "Bolt": "animation.m_1897.bolt",
+    "Melee": "animation.m_1897.hit",
+    "CloseStrike": "animation.m_1897.close_strike",
+    "BayonetCharge": "animation.m_1897.bayonet_charge",
+    "BayonetChargeHit": "animation.m_1897.bayonet_charge_hit"
+  },
+  "ShootRecoil": {
+    "Offset": [1.0, 1.0, 3.5],
+    "Rotation": [1.1, 0.6, 0.5],
+    "ZoomRate": 0.9,
+    "Speed": 1.0
+  },
+  "Model": {
+    "Animation": "superbwarfare:animations/bedrock/gun/m_1897.animation.json",
+    "Model": "superbwarfare:models/bedrock/gun/m_1897.geo.json",
+    "Texture": "superbwarfare:textures/bedrock/gun/m_1897.png"
+  },
+  "FlareSize": 2.5,
+  "HasSmoke": true,
+  "MuzzleFx": {
+    "Trigger": "shot",
+    "Flash": { "Length": 0.85, "Duration": 0.041 },
+    "Smoke": { "TailCount": 1 },
+    "Sparks": { "Probability": 0.5, "MaxCount": 2 }
+  },
+  "Smoke": {
+    "Size": 0.1,
+    "Growth": 2.5,
+    "Lifetime": 0.2,
+    "Speed": 5,
+    "Count": 2,
+    "Opacity": 0.75,
+    "Drag": 10,
+    "RandomSize": 0.2,
+    "RandomGrowth": 0.2,
+    "RandomLifetime": 0.05,
+    "RandomSpeed": 0.2,
+    "RandomOpacity": 0.05
+  },
+  "Sponsor": {
+    "Name": "丿小年糕丿",
+    "Color": "0x7DEA79"
+  },
+  "ItemDisplay": {
+    "firstperson_righthand": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "thirdperson_righthand": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "thirdperson_lefthand": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  }
+}

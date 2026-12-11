@@ -1,0 +1,53 @@
+{
+  "required": true,
+  "package": "com.atsuishio.superbwarfare.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "mixins.superbwarfare.refmap.json",
+  "plugin": "com.atsuishio.superbwarfare.mixins.plugin.MixinPlugin",
+  "mixins": [
+    "BeastMixin",
+    "BlockStateMixin",
+    "ClientboundSetPassengersPacketMixin",
+    "EnchantedCountIncreaseFunctionMixin",
+    "EntityMixin",
+    "EntityOnGroundAccessor",
+    "EntitySetPosRawMixin",
+    "ExplosionMixin",
+    "FishingHookMixin",
+    "LevelMixin",
+    "LivingEntityMixin",
+    "MobMixin",
+    "PlayerMixin",
+    "ProjectileUtilMixin",
+    "SteelPipeFallMixin",
+    "VillagerMixin",
+    "tacz.EntityUtilMixin"
+  ],
+  "client": [
+    "CameraMixin",
+    "ClientPacketListenerMixin",
+    "ClientPlayerEntityMixin",
+    "EntityRenderDispatcherMixin",
+    "GameRendererMixin",
+    "HumanoidModelMixin",
+    "ItemInHandLayerMixin",
+    "ItemInHandRendererMixin",
+    "KeyboardInputMixin",
+    "KeymappingMixin",
+    "LevelRendererMixin",
+    "LibraryMixin",
+    "LivingEntityRendererMixin",
+    "LocalPlayerMixin",
+    "MinecraftMixin",
+    "MouseHandlerMixin",
+    "MultiPlayerGameModeMixin",
+    "PlayerHandThermalMixin",
+    "PlayerItemInHandLayerMixin",
+    "PostPassMixin",
+    "SoundEngineMixin"
+  ],
+  "minVersion": "0.8",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
