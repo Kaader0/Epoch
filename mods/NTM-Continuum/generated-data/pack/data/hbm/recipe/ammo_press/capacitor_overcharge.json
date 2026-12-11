@@ -1,0 +1,26 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_capacitor_overcharge",
+    "count": 4
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/any_plastic"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:billets/silicon",
+      "count": 6
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:ingots/any_plastic"
+    },
+    ""
+  ],
+  "order": 78
+}

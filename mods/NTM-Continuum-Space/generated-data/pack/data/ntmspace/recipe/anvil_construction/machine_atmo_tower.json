@@ -1,0 +1,28 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:plates/stainless",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:concretes",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:heater_heatex"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "ntmspace:machine_atmo_tower"
+    }
+  ],
+  "tier": 2,
+  "order": 98
+}

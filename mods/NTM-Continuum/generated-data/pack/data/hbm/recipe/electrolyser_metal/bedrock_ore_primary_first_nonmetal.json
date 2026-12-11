@@ -1,0 +1,23 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:bedrock_ore_primary_first_nonmetal",
+  "molten": [
+    {
+      "material": "slag",
+      "amount": 144
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:bedrock_ore_fragment_coal",
+      "count": 64
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_sulfur",
+      "count": 36
+    },
+    "hbm:bedrock_ore_crumbs_nonmetal"
+  ],
+  "duration": 20,
+  "order": 30
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/lead"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:wire_fine_lead",
+      "count": 8
+    }
+  ],
+  "tier": 4,
+  "order": 32
+}

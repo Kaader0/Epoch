@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1,
+  "output": "hbm:anvil_osmiridium",
+  "left": {
+    "ingredient": "hbm:anvil_lead"
+  },
+  "right": {
+    "ingredient": "#c:ingots/osmiridium",
+    "count": 10
+  },
+  "order": 17
+}

@@ -1,0 +1,35 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pwrfuel",
+  "input_items": [
+    {
+      "material": "lead",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "material": "zirconium",
+      "shape": "weldedplate",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:pwr_fuel",
+      "count": 4
+    }
+  ],
+  "duration": 200,
+  "power": 500,
+  "order": 44288,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_lead_plating"
+    },
+    {
+      "material": "zirconium",
+      "shape": "weldedplate",
+      "count": 2
+    }
+  ]
+}

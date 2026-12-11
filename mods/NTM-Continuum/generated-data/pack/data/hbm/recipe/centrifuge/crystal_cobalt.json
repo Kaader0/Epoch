@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_cobalt"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_cobalt",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_iron",
+      "count": 3
+    },
+    {
+      "id": "hbm:powder_copper",
+      "count": 3
+    },
+    "hbm:powder_lithium_tiny"
+  ],
+  "order": 179
+}

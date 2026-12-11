@@ -1,0 +1,20 @@
+{
+  "type": "liquid",
+  "color": "#560046",
+  "temperature": 20,
+  "hazard": {
+    "poison": 4,
+    "flammability": 0,
+    "reactivity": 0,
+    "symbol": "acid"
+  },
+  "traits": {
+    "corrosive": {
+      "rating": 15
+    },
+    "poison": {
+      "withering": true,
+      "level": 1
+    }
+  }
+}

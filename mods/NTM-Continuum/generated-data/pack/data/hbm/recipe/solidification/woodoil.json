@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:woodoil",
+  "amount": 1000,
+  "output": "hbm:oil_tar_wood"
+}

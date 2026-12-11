@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:lightoil_crack",
+  "left": {
+    "type": "hbm:kerosene",
+    "amount": 70
+  },
+  "right": {
+    "type": "hbm:petroleum",
+    "amount": 30
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:rbmk_fuel_rod_reasim_moderated"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:rbmk_fuel_rod_reasim"
+    },
+    {
+      "id": "hbm:block_graphite",
+      "count": 4
+    },
+    {
+      "id": "hbm:ingot_tcalloy",
+      "count": 4
+    }
+  ],
+  "tier": 4,
+  "order": 257
+}

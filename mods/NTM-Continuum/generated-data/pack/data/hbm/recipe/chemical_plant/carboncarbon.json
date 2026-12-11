@@ -1,0 +1,30 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.carboncarbon",
+  "input_items": [
+    {
+      "ingredient": "#c:cokes",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:plates/titanium"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:heavyoil_vacuum",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:syngas",
+      "amount": 8000
+    }
+  ],
+  "output_items": [
+    "hbm:part_generic_alclad"
+  ],
+  "duration": 400,
+  "power": 100000,
+  "custom_localization": true,
+  "order": 52
+}

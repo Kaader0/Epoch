@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_minmus_crystal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_emerald",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_minmus_crystal"
+  ],
+  "order": 389
+}

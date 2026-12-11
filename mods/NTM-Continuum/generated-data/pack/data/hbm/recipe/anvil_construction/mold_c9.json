@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:mold_base"
+    },
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:mold_c9"
+    }
+  ],
+  "tier": 1,
+  "order": 187
+}

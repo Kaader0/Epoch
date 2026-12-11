@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:mineral_dust"
+  },
+  "acid": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 500
+  },
+  "output": "ntmspace:mineral_fragment_sulfuric",
+  "duration": 300,
+  "order": 93
+}

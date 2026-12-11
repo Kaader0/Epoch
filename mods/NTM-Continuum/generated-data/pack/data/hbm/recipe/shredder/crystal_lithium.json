@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_lithium",
+  "output": {
+    "id": "hbm:powder_lithium",
+    "count": 3
+  }
+}

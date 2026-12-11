@@ -1,0 +1,7 @@
+{
+  "type": "hbm:breeder",
+  "input": "hbm:rod_dual_u235",
+  "output": "hbm:rod_dual_np237",
+  "flux": 600,
+  "order": 13
+}

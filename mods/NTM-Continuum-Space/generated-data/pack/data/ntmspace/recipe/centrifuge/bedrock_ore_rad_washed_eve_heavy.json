@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_eve_heavy"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_pb209",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_eve_heavy"
+  ],
+  "order": 689
+}

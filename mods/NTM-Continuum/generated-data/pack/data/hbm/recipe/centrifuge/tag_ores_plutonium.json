@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/plutonium"
+  },
+  "outputs": [
+    "hbm:powder_plutonium",
+    "hbm:powder_plutonium",
+    {
+      "id": "hbm:nugget_polonium",
+      "count": 3
+    },
+    "minecraft:gravel"
+  ],
+  "order": 33
+}

@@ -1,0 +1,20 @@
+{
+  "type": "ntmspace:atmosphere",
+  "name": "atmo.lithcarbonate",
+  "input_fluids": [
+    {
+      "type": "ntmspace:lithydro",
+      "amount": 16000
+    },
+    {
+      "type": "ntmspace:dunaair",
+      "amount": 256000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:lithcarbonate",
+      "amount": 32000
+    }
+  ]
+}

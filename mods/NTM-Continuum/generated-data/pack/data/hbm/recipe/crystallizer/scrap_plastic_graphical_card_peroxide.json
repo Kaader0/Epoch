@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:scrap_plastic_graphical_card"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:circuit_star_piece_graphical_card",
+  "duration": 600,
+  "order": 94
+}

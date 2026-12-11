@@ -1,0 +1,46 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.flarestack",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:thermo_element",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:machine_flare"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 25600,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:thermo_element",
+      "count": 3
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.plastic"
+  ]
+}

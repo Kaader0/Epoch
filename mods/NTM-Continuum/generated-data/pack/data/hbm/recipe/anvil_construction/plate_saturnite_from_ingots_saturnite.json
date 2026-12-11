@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/saturnite"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_saturnite"
+    }
+  ],
+  "tier": 3,
+  "order": 22
+}

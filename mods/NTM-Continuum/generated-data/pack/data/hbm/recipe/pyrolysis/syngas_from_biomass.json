@@ -1,0 +1,14 @@
+{
+  "type": "hbm:pyrolysis",
+  "input_item": {
+    "ingredient": "hbm:biomass",
+    "count": 4
+  },
+  "output_fluid": {
+    "type": "hbm:syngas",
+    "amount": 1000
+  },
+  "output_item": "minecraft:charcoal",
+  "duration": 100,
+  "order": 30
+}

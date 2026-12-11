@@ -1,0 +1,8 @@
+{
+  "recipes": [
+    "hbm:crystallizer/minecraft_cobblestone_peroxide",
+    "hbm:crystallizer/tag_dusts_coal_fishoil",
+    "hbm:crystallizer/tag_dusts_coal_lightoil",
+    "hbm:crystallizer/tag_dusts_coal_woodoil"
+  ]
+}

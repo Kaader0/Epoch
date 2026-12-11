@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:stamp_obsidian_flat"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:stamp_obsidian_plate"
+    }
+  ],
+  "tier": 2,
+  "order": 177
+}

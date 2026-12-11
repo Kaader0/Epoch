@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "#ntmspace:ores/ore_nickel",
+  "output": {
+    "id": "ntmspace:chunk_ore_pentlandite",
+    "count": 2
+  }
+}

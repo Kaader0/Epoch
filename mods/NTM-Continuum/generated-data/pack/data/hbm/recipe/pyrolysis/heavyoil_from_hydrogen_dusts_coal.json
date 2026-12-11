@@ -1,0 +1,16 @@
+{
+  "type": "hbm:pyrolysis",
+  "input_fluid": {
+    "type": "hbm:hydrogen",
+    "amount": 500
+  },
+  "input_item": {
+    "ingredient": "#c:dusts/coal"
+  },
+  "output_fluid": {
+    "type": "hbm:heavyoil",
+    "amount": 1000
+  },
+  "duration": 100,
+  "order": 33
+}

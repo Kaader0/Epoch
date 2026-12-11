@@ -1,0 +1,17 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:raw_materials/niobium"
+  },
+  "acid": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 333
+  },
+  "output": {
+    "item": "ntmspace:crystal_niobium",
+    "chance": 0.667
+  },
+  "duration": 400,
+  "productivity": 0.05,
+  "order": 20
+}

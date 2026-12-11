@@ -1,0 +1,10 @@
+{
+  "type": "hbm:coker",
+  "input": "hbm:vitriol",
+  "amount": 4000,
+  "output": "hbm:powder_iron",
+  "byproduct": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 500
+  }
+}

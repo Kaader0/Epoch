@@ -1,0 +1,28 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "hbm:ore_tikite"
+  },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser_strength": "uv",
+  "outputs": [
+    {
+      "data": "hbm:powder_plutonium",
+      "weight": 2
+    },
+    {
+      "data": "hbm:powder_cobalt",
+      "weight": 3
+    },
+    {
+      "data": "hbm:powder_niobium",
+      "weight": 3
+    },
+    {
+      "data": "hbm:powder_nitan_mix",
+      "weight": 2
+    }
+  ],
+  "order": 12
+}

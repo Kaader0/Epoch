@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:vinyl_planks",
+  "output": "ntmspace:powder_rubber"
+}

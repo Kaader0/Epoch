@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:fragment_actinium",
+  "output": "hbm:powder_actinium_tiny"
+}

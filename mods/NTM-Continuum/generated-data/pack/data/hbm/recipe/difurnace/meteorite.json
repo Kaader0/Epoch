@@ -1,0 +1,31 @@
+{
+  "type": "hbm:difurnace",
+  "name": "difurnace.meteorite",
+  "input_items": [
+    {
+      "type": "hbm:any_of",
+      "of": [
+        {
+          "ingredient": "#c:ingots/cobalt"
+        },
+        {
+          "ingredient": "#c:plates/cobalt"
+        },
+        {
+          "ingredient": "#c:gems/cobalt"
+        },
+        {
+          "ingredient": "#c:dusts/cobalt"
+        }
+      ]
+    },
+    {
+      "ingredient": "hbm:powder_meteorite"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_meteorite"
+  ],
+  "duration": 400,
+  "order": 11
+}

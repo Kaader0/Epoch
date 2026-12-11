@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:ore_tikite"
+  },
+  "outputs": [
+    "hbm:powder_plutonium",
+    {
+      "id": "hbm:powder_cobalt",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_niobium",
+      "count": 2
+    },
+    "minecraft:end_stone"
+  ],
+  "order": 46
+}

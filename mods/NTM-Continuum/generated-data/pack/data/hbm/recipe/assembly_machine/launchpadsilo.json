@@ -1,0 +1,29 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.launchpadsilo",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:concretes",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:launch_pad"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 71168
+}

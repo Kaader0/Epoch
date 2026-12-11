@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_norad_moho_nonmetal"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_glowstone",
+      "count": 18
+    },
+    "ntmspace:bedrock_ore_crumbs_moho_nonmetal"
+  ],
+  "order": 550
+}

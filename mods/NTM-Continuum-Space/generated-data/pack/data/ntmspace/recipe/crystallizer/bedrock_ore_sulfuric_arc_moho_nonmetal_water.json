@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_arc_moho_nonmetal",
+    "count": 4
+  },
+  "acid": {
+    "type": "minecraft:water",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_sulfuric_washed_moho_nonmetal",
+  "duration": 100,
+  "order": 1057
+}

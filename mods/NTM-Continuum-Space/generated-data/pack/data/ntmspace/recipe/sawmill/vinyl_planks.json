@@ -1,0 +1,11 @@
+{
+  "type": "hbm:sawmill",
+  "input": {
+    "ingredient": "ntmspace:vinyl_planks"
+  },
+  "output": {
+    "id": "ntmspace:stick_vinyl",
+    "count": 6
+  },
+  "order": -4
+}

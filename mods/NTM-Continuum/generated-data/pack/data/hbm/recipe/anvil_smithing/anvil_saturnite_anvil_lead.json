@@ -1,0 +1,13 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 1,
+  "output": "hbm:anvil_saturnite",
+  "left": {
+    "ingredient": "hbm:anvil_lead"
+  },
+  "right": {
+    "ingredient": "#c:ingots/saturnite",
+    "count": 10
+  },
+  "order": 11
+}

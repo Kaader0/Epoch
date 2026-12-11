@@ -1,0 +1,14 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "ntmspace:lithcarbonate",
+  "amount": 1000,
+  "output1": {
+    "type": "hbm:oxygen",
+    "amount": 12000
+  },
+  "duration": 10,
+  "byproducts": [
+    "hbm:powder_lithium",
+    "hbm:ingot_graphite"
+  ]
+}

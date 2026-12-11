@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.htco4.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:nugget_technetium"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:htco4",
+      "amount": 250
+    }
+  ],
+  "duration": 50,
+  "order": 40
+}

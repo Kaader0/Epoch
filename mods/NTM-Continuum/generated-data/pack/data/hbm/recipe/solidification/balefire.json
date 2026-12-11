@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:balefire",
+  "solid_fuel_energy": 24000000,
+  "output": "hbm:solid_fuel_bf"
+}

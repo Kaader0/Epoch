@@ -1,0 +1,30 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.coallube",
+  "input_fluids": [
+    {
+      "type": "hbm:coalcreosote",
+      "amount": 1000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:lubricant",
+      "amount": 1000
+    }
+  ],
+  "duration": 40,
+  "power": 100,
+  "icon": {
+    "id": "hbm:canister_full",
+    "item_data": {
+      "fluid": "hbm:lubricant",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "blueprint_pools": [
+    "alt..lube"
+  ],
+  "order": 15
+}

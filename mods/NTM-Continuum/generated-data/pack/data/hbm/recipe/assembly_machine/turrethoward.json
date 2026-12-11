@@ -1,0 +1,49 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.turrethoward",
+  "input_items": [
+    {
+      "ingredient": "hbm:battery_lead"
+    },
+    {
+      "ingredient": "#c:ingots/steel",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 3
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 10
+    },
+    {
+      "ingredient": "#c:mechanisms/weaponsteel",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:crate_steel"
+    },
+    {
+      "ingredient": "hbm:crt_display"
+    }
+  ],
+  "output_items": [
+    "hbm:turret_howard"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 62720,
+  "blueprint_pools_528": [
+    "528.bmg"
+  ]
+}

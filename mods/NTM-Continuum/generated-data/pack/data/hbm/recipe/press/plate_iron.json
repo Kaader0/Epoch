@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "plate",
+  "input": {
+    "ingredient": "#c:ingots/iron"
+  },
+  "output": "hbm:plate_iron",
+  "order": 11
+}

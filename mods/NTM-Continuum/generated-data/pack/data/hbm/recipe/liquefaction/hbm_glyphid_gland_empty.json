@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "hbm:glyphid_gland_empty",
+  "output": {
+    "type": "hbm:biogas",
+    "amount": 2000
+  }
+}

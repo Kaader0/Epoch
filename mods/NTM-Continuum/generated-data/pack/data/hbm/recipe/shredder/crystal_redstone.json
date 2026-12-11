@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_redstone",
+  "output": {
+    "id": "minecraft:redstone",
+    "count": 8
+  }
+}

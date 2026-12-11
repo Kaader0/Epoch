@@ -1,0 +1,713 @@
+{
+  "values": {
+    "hbm:ajr_plate": {
+      "helmet": "hbm:ajr_helmet",
+      "legs": "hbm:ajr_legs",
+      "boots": "hbm:ajr_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 0.5,
+            "resistance": 0.35
+          },
+          "PHYS": {
+            "threshold": 4.0,
+            "resistance": 0.15
+          },
+          "EXPL": {
+            "threshold": 7.5,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "fall": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "resistance": 0.15
+        }
+      }
+    },
+    "hbm:ajro_plate": {
+      "helmet": "hbm:ajro_helmet",
+      "legs": "hbm:ajro_legs",
+      "boots": "hbm:ajro_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 0.5,
+            "resistance": 0.35
+          },
+          "PHYS": {
+            "threshold": 4.0,
+            "resistance": 0.15
+          },
+          "EXPL": {
+            "threshold": 7.5,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "fall": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "resistance": 0.15
+        }
+      }
+    },
+    "hbm:alloy_plate": {
+      "helmet": "hbm:alloy_helmet",
+      "legs": "hbm:alloy_legs",
+      "boots": "hbm:alloy_boots",
+      "resistance": {
+        "category": {
+          "PHYS": {
+            "threshold": 2.0,
+            "resistance": 0.1
+          }
+        }
+      }
+    },
+    "hbm:asbestos_plate": {
+      "helmet": "hbm:asbestos_helmet",
+      "legs": "hbm:asbestos_legs",
+      "boots": "hbm:asbestos_boots",
+      "checks": [
+        "asbestos"
+      ],
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 10.0,
+            "resistance": 0.9
+          }
+        }
+      }
+    },
+    "hbm:bismuth_plate": {
+      "helmet": "hbm:bismuth_helmet",
+      "legs": "hbm:bismuth_legs",
+      "boots": "hbm:bismuth_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 5.0,
+            "resistance": 0.5
+          },
+          "PHYS": {
+            "threshold": 2.0,
+            "resistance": 0.15
+          },
+          "EXPL": {
+            "threshold": 5.0,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "fall": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "threshold": 2.0,
+          "resistance": 0.25
+        }
+      }
+    },
+    "hbm:bj_plate": {
+      "helmet": "hbm:bj_helmet",
+      "legs": "hbm:bj_legs",
+      "boots": "hbm:bj_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 2.5,
+            "resistance": 0.5
+          },
+          "PHYS": {
+            "threshold": 5.0,
+            "resistance": 0.5
+          },
+          "EXPL": {
+            "threshold": 10.0,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "fall": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "threshold": 2.0,
+          "resistance": 0.15
+        }
+      }
+    },
+    "hbm:bj_plate_jetpack": {
+      "helmet": "hbm:bj_helmet",
+      "legs": "hbm:bj_legs",
+      "boots": "hbm:bj_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 2.5,
+            "resistance": 0.5
+          },
+          "PHYS": {
+            "threshold": 5.0,
+            "resistance": 0.5
+          },
+          "EXPL": {
+            "threshold": 10.0,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "fall": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "threshold": 2.0,
+          "resistance": 0.15
+        }
+      }
+    },
+    "hbm:cmb_plate": {
+      "helmet": "hbm:cmb_helmet",
+      "legs": "hbm:cmb_legs",
+      "boots": "hbm:cmb_boots",
+      "resistance": {
+        "category": {
+          "PHYS": {
+            "threshold": 5.0,
+            "resistance": 0.5
+          }
+        },
+        "other": {
+          "threshold": 5.0,
+          "resistance": 0.25
+        }
+      }
+    },
+    "hbm:cobalt_plate": {
+      "helmet": "hbm:cobalt_helmet",
+      "legs": "hbm:cobalt_legs",
+      "boots": "hbm:cobalt_boots",
+      "resistance": {
+        "category": {
+          "PHYS": {
+            "threshold": 2.0,
+            "resistance": 0.1
+          }
+        }
+      }
+    },
+    "hbm:dieselsuit_plate": {
+      "helmet": "hbm:dieselsuit_helmet",
+      "legs": "hbm:dieselsuit_legs",
+      "boots": "hbm:dieselsuit_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 0.5,
+            "resistance": 0.5
+          },
+          "PHYS": {
+            "threshold": 1.0,
+            "resistance": 0.15
+          },
+          "EXPL": {
+            "threshold": 2.0,
+            "resistance": 0.15
+          }
+        },
+        "other": {
+          "resistance": 0.1
+        }
+      }
+    },
+    "hbm:dns_plate": {
+      "helmet": "hbm:dns_helmet",
+      "legs": "hbm:dns_legs",
+      "boots": "hbm:dns_boots",
+      "checks": [
+        "hazmat2",
+        "digamma"
+      ],
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "resistance": 1.0
+          },
+          "PHYS": {
+            "threshold": 1000.0,
+            "resistance": 1.0
+          },
+          "EXPL": {
+            "threshold": 100.0,
+            "resistance": 0.99
+          }
+        },
+        "other": {
+          "threshold": 1000.0,
+          "resistance": 1.0
+        }
+      }
+    },
+    "hbm:dnt_plate": {
+      "helmet": "hbm:dnt_helmet",
+      "legs": "hbm:dnt_legs",
+      "boots": "hbm:dnt_boots",
+      "resistance": {}
+    },
+    "hbm:envsuit_plate": {
+      "helmet": "hbm:envsuit_helmet",
+      "legs": "hbm:envsuit_legs",
+      "boots": "hbm:envsuit_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 2.0,
+            "resistance": 0.75
+          }
+        },
+        "exact": {
+          "fall": {
+            "threshold": 5.0,
+            "resistance": 0.75
+          },
+          "drown": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "resistance": 0.1
+        }
+      }
+    },
+    "hbm:euphemium_plate": {
+      "helmet": "hbm:euphemium_helmet",
+      "legs": "hbm:euphemium_legs",
+      "boots": "hbm:euphemium_boots",
+      "checks": [
+        "hazmat2"
+      ],
+      "resistance": {
+        "other": {
+          "threshold": 1000000.0,
+          "resistance": 1.0
+        }
+      }
+    },
+    "hbm:fau_plate": {
+      "helmet": "hbm:fau_helmet",
+      "legs": "hbm:fau_legs",
+      "boots": "hbm:fau_boots",
+      "checks": [
+        "hazmat2",
+        "digamma"
+      ],
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 100.0,
+            "resistance": 1.0
+          },
+          "PHYS": {
+            "threshold": 100.0,
+            "resistance": 0.99
+          },
+          "EXPL": {
+            "threshold": 50.0,
+            "resistance": 0.95
+          }
+        },
+        "exact": {
+          "laser": {
+            "threshold": 25.0,
+            "resistance": 0.95
+          },
+          "fall": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "threshold": 100.0,
+          "resistance": 0.99
+        }
+      }
+    },
+    "hbm:hazmat_paa_plate": {
+      "helmet": "hbm:hazmat_paa_helmet",
+      "legs": "hbm:hazmat_paa_legs",
+      "boots": "hbm:hazmat_paa_boots",
+      "checks": [
+        "hazmat2"
+      ],
+      "resistance": {}
+    },
+    "hbm:hazmat_plate": {
+      "helmet": "hbm:hazmat_helmet",
+      "legs": "hbm:hazmat_legs",
+      "boots": "hbm:hazmat_boots",
+      "checks": [
+        "hazmat"
+      ],
+      "resistance": {}
+    },
+    "hbm:hazmat_plate_grey": {
+      "helmet": "hbm:hazmat_helmet_grey",
+      "legs": "hbm:hazmat_legs_grey",
+      "boots": "hbm:hazmat_boots_grey",
+      "checks": [
+        "hazmat"
+      ],
+      "resistance": {}
+    },
+    "hbm:hazmat_plate_red": {
+      "helmet": "hbm:hazmat_helmet_red",
+      "legs": "hbm:hazmat_legs_red",
+      "boots": "hbm:hazmat_boots_red",
+      "checks": [
+        "hazmat"
+      ],
+      "resistance": {}
+    },
+    "hbm:hev_plate": {
+      "helmet": "hbm:hev_helmet",
+      "legs": "hbm:hev_legs",
+      "boots": "hbm:hev_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 0.5,
+            "resistance": 0.5
+          },
+          "PHYS": {
+            "threshold": 2.0,
+            "resistance": 0.25
+          },
+          "EXPL": {
+            "threshold": 5.0,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "onfire": {
+            "resistance": 1.0
+          },
+          "fall": {
+            "threshold": 10.0
+          }
+        },
+        "other": {
+          "threshold": 2.0,
+          "resistance": 0.25
+        }
+      }
+    },
+    "hbm:liquidator_plate": {
+      "helmet": "hbm:liquidator_helmet",
+      "legs": "hbm:liquidator_legs",
+      "boots": "hbm:liquidator_boots",
+      "checks": [
+        "hazmat2"
+      ],
+      "resistance": {}
+    },
+    "hbm:ncrpa_plate": {
+      "helmet": "hbm:ncrpa_helmet",
+      "legs": "hbm:ncrpa_legs",
+      "boots": "hbm:ncrpa_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 10.0,
+            "resistance": 0.9
+          },
+          "PHYS": {
+            "threshold": 25.0,
+            "resistance": 0.65
+          },
+          "EN": {
+            "threshold": 10.0,
+            "resistance": 0.5
+          },
+          "EXPL": {
+            "threshold": 15.0,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "fall": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "threshold": 15.0,
+          "resistance": 0.25
+        }
+      }
+    },
+    "hbm:robes_plate": {
+      "helmet": "hbm:robes_helmet",
+      "legs": "hbm:robes_legs",
+      "boots": "hbm:robes_boots",
+      "checks": [
+        "digamma2"
+      ],
+      "resistance": {}
+    },
+    "hbm:rpa_plate": {
+      "helmet": "hbm:rpa_helmet",
+      "legs": "hbm:rpa_legs",
+      "boots": "hbm:rpa_boots",
+      "checks": [
+        "hazmat2"
+      ],
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 25.0,
+            "resistance": 0.9
+          },
+          "PHYS": {
+            "threshold": 50.0,
+            "resistance": 0.75
+          },
+          "EN": {
+            "threshold": 30.0,
+            "resistance": 0.8
+          },
+          "EXPL": {
+            "threshold": 15.0,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "fall": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "threshold": 15.0,
+          "resistance": 0.45
+        }
+      }
+    },
+    "hbm:schrabidium_plate": {
+      "helmet": "hbm:schrabidium_helmet",
+      "legs": "hbm:schrabidium_legs",
+      "boots": "hbm:schrabidium_boots",
+      "checks": [
+        "hazmat"
+      ],
+      "resistance": {
+        "category": {
+          "PHYS": {
+            "threshold": 10.0,
+            "resistance": 0.65
+          }
+        },
+        "other": {
+          "threshold": 5.0,
+          "resistance": 0.5
+        }
+      }
+    },
+    "hbm:security_plate": {
+      "helmet": "hbm:security_helmet",
+      "legs": "hbm:security_legs",
+      "boots": "hbm:security_boots",
+      "resistance": {
+        "category": {
+          "PHYS": {
+            "threshold": 5.0,
+            "resistance": 0.5
+          },
+          "EXPL": {
+            "threshold": 2.0,
+            "resistance": 0.25
+          }
+        }
+      }
+    },
+    "hbm:starmetal_plate": {
+      "helmet": "hbm:starmetal_helmet",
+      "legs": "hbm:starmetal_legs",
+      "boots": "hbm:starmetal_boots",
+      "resistance": {
+        "category": {
+          "PHYS": {
+            "threshold": 3.0,
+            "resistance": 0.25
+          }
+        },
+        "other": {
+          "threshold": 1.0,
+          "resistance": 0.1
+        }
+      }
+    },
+    "hbm:steamsuit_plate": {
+      "helmet": "hbm:steamsuit_helmet",
+      "legs": "hbm:steamsuit_legs",
+      "boots": "hbm:steamsuit_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 0.5,
+            "resistance": 0.25
+          },
+          "PHYS": {
+            "threshold": 2.0,
+            "resistance": 0.15
+          }
+        },
+        "exact": {
+          "fall": {
+            "threshold": 5.0,
+            "resistance": 0.25
+          }
+        },
+        "other": {
+          "resistance": 0.1
+        }
+      }
+    },
+    "hbm:steel_plate": {
+      "helmet": "hbm:steel_helmet",
+      "legs": "hbm:steel_legs",
+      "boots": "hbm:steel_boots",
+      "resistance": {
+        "category": {
+          "PHYS": {
+            "threshold": 2.0,
+            "resistance": 0.1
+          }
+        }
+      }
+    },
+    "hbm:t51_plate": {
+      "helmet": "hbm:t51_helmet",
+      "legs": "hbm:t51_legs",
+      "boots": "hbm:t51_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 0.5,
+            "resistance": 0.35
+          },
+          "PHYS": {
+            "threshold": 2.0,
+            "resistance": 0.15
+          },
+          "EXPL": {
+            "threshold": 5.0,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "fall": {
+            "resistance": 1.0
+          }
+        },
+        "other": {
+          "resistance": 0.1
+        }
+      }
+    },
+    "hbm:taurun_plate": {
+      "helmet": "hbm:taurun_helmet",
+      "legs": "hbm:taurun_legs",
+      "boots": "hbm:taurun_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "resistance": 0.25
+          },
+          "PHYS": {
+            "threshold": 2.0,
+            "resistance": 0.15
+          },
+          "EXPL": {
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "fall": {
+            "threshold": 4.0,
+            "resistance": 0.5
+          }
+        },
+        "other": {
+          "threshold": 2.0,
+          "resistance": 0.1
+        }
+      }
+    },
+    "hbm:titanium_plate": {
+      "helmet": "hbm:titanium_helmet",
+      "legs": "hbm:titanium_legs",
+      "boots": "hbm:titanium_boots",
+      "resistance": {
+        "category": {
+          "PHYS": {
+            "threshold": 3.0,
+            "resistance": 0.1
+          }
+        }
+      }
+    },
+    "hbm:trenchmaster_plate": {
+      "helmet": "hbm:trenchmaster_helmet",
+      "legs": "hbm:trenchmaster_legs",
+      "boots": "hbm:trenchmaster_boots",
+      "resistance": {
+        "category": {
+          "FIRE": {
+            "threshold": 5.0,
+            "resistance": 0.5
+          },
+          "PHYS": {
+            "threshold": 5.0,
+            "resistance": 0.5
+          },
+          "EXPL": {
+            "threshold": 5.0,
+            "resistance": 0.25
+          }
+        },
+        "exact": {
+          "laser": {
+            "threshold": 15.0,
+            "resistance": 0.9
+          },
+          "fall": {
+            "threshold": 10.0,
+            "resistance": 0.5
+          }
+        },
+        "other": {
+          "threshold": 5.0,
+          "resistance": 0.25
+        }
+      }
+    },
+    "hbm:zirconium_legs": {
+      "helmet": "hbm:zirconium_legs",
+      "legs": "hbm:zirconium_legs",
+      "boots": "hbm:zirconium_legs",
+      "resistance": {
+        "other": {
+          "resistance": 1.0
+        }
+      }
+    }
+  }
+}

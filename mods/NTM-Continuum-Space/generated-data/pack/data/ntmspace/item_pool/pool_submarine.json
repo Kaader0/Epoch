@@ -1,0 +1,130 @@
+{
+  "entries": [
+    {
+      "item": "hbm:nugget_u235",
+      "min": 3,
+      "max": 12,
+      "weight": 5
+    },
+    {
+      "item": "hbm:nugget_pu238",
+      "min": 3,
+      "max": 12,
+      "weight": 5
+    },
+    {
+      "item": "hbm:nugget_ra226",
+      "min": 3,
+      "max": 6,
+      "weight": 5
+    },
+    {
+      "item": "ntmspace:oxy_pinwheel",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:gas_mask_m65",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:gas_mask_mono",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:gas_mask_filter",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:powder_iodine",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:powder_bromine",
+      "min": 1,
+      "max": 2,
+      "weight": 1
+    },
+    {
+      "item": "hbm:hazmat_kit",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:gun_carbine",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:ammo_standard_r762_fmj",
+      "min": 8,
+      "max": 32,
+      "weight": 4
+    },
+    {
+      "item": "hbm:yellow_barrel",
+      "min": 1,
+      "max": 3,
+      "weight": 3
+    },
+    {
+      "item": "hbm:powder_neptunium",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:pwr_fuel_meu",
+      "min": 1,
+      "max": 3,
+      "weight": 3
+    },
+    {
+      "item": "hbm:pwr_fuel_mep",
+      "min": 1,
+      "max": 3,
+      "weight": 3
+    },
+    {
+      "item": "hbm:pwr_fuel_heu235",
+      "min": 1,
+      "max": 3,
+      "weight": 4
+    },
+    {
+      "item": "minecraft:paper",
+      "min": 1,
+      "max": 6,
+      "weight": 5
+    },
+    {
+      "item": "minecraft:clock",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "minecraft:compass",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "minecraft:book",
+      "min": 1,
+      "max": 5,
+      "weight": 4
+    }
+  ]
+}

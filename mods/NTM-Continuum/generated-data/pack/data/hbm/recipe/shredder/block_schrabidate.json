@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:block_schrabidate",
+  "output": {
+    "id": "hbm:powder_schrabidate",
+    "count": 9
+  }
+}

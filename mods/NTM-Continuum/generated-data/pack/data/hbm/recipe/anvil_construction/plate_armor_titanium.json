@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/steel"
+    },
+    {
+      "material": "steel",
+      "shape": "bolt",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_armor_titanium"
+    }
+  ],
+  "tier": 2,
+  "order": 108
+}

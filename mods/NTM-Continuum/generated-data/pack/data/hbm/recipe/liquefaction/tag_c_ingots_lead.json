@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "#c:ingots/lead",
+  "output": {
+    "type": "hbm:lead",
+    "amount": 100
+  }
+}

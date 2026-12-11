@@ -1,0 +1,33 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.missileassembly",
+  "input_items": [
+    {
+      "material": "aluminium",
+      "shape": "shell",
+      "count": 2
+    },
+    {
+      "material": "titanium",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:rocket_fuel",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_basic"
+    }
+  ],
+  "output_items": [
+    "hbm:missile_assembly"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 66048
+}

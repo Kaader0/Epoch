@@ -1,0 +1,30 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpw15n2",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_15"
+    },
+    {
+      "ingredient": "#c:plates/weaponsteel",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:ball_tatb",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "hbm:mp_warhead_15_n2"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 82432,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_thorium",
+  "output": {
+    "id": "hbm:powder_thorium",
+    "count": 3
+  }
+}

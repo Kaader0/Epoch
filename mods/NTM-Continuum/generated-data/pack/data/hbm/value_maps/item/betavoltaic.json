@@ -1,0 +1,14 @@
+{
+  "values": {
+    "hbm:battery_sc_empty": 0,
+    "hbm:battery_sc_waste": 150,
+    "hbm:battery_sc_ra226": 200,
+    "hbm:battery_sc_tc99": 500,
+    "hbm:battery_sc_co60": 750,
+    "hbm:battery_sc_pu238": 1000,
+    "hbm:battery_sc_po210": 1250,
+    "hbm:battery_sc_au198": 1500,
+    "hbm:battery_sc_pb209": 2000,
+    "hbm:battery_sc_am241": 2500
+  }
+}

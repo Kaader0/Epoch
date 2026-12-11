@@ -1,0 +1,11 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_roasted_mun_light"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_mun_light",
+    "minecraft:gravel"
+  ],
+  "order": 241
+}

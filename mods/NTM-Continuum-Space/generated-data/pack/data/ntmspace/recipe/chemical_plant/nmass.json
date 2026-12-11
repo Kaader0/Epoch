@@ -1,0 +1,35 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.nmass",
+  "input_items": [
+    {
+      "ingredient": "hbm:pellet_charged"
+    },
+    {
+      "ingredient": "hbm:ingot_euphemium"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:schrabidic",
+      "amount": 650
+    },
+    {
+      "type": "hbm:iongel",
+      "amount": 800
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:nmass",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:wastegas",
+      "amount": 2000
+    }
+  ],
+  "duration": 250,
+  "power": 10000,
+  "order": 108
+}

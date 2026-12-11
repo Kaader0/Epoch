@@ -1,0 +1,14 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "minecraft:water",
+  "amount": 2000,
+  "output1": {
+    "type": "hbm:hydrogen",
+    "amount": 200
+  },
+  "output2": {
+    "type": "hbm:oxygen",
+    "amount": 200
+  },
+  "duration": 10
+}

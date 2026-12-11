@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.coolant.0",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/niter"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 1800
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:coolant",
+      "amount": 2000
+    }
+  ],
+  "duration": 50,
+  "order": 0
+}

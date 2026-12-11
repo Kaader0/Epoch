@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:watz",
+  "amount": 1000,
+  "output": "hbm:ingot_mud"
+}

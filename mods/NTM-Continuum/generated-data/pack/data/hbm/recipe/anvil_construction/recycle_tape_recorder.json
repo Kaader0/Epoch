@@ -1,0 +1,19 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:tape_recorder"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:ingot_steel"
+    },
+    {
+      "id": "hbm:ingot_tungsten",
+      "chance": 0.25
+    }
+  ],
+  "tier": 2,
+  "order": 242
+}

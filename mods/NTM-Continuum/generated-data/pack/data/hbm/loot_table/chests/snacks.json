@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:definitelyfood",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hbm:canned_conserve_beef",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hbm:canned_conserve_tube",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hbm:twinkie",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hbm:chocolate",
+          "weight": 10
+        }
+      ]
+    }
+  ]
+}

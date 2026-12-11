@@ -1,0 +1,16 @@
+{
+  "values": {
+    "hbm:particle_amat": {
+      "type": "amat",
+      "value": 5.0
+    },
+    "hbm:pellet_antimatter": {
+      "type": "amat",
+      "value": 45.0
+    }
+  },
+  "remove": [
+    "hbm:egg_balefire",
+    "hbm:egg_balefire_shard"
+  ]
+}

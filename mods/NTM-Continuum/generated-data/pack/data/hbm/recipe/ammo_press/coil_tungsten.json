@@ -1,0 +1,21 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_coil_tungsten",
+    "count": 4
+  },
+  "grid": [
+    "",
+    "",
+    "",
+    "",
+    {
+      "ingredient": "#c:ingots/tungsten"
+    },
+    "",
+    "",
+    "",
+    ""
+  ],
+  "order": 81
+}

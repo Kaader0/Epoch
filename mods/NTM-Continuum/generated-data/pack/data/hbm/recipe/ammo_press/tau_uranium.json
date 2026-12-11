@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_tau_uranium",
+    "count": 16
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:plates/lead"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:ingots/u238"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:plates/lead"
+    },
+    ""
+  ],
+  "order": 80
+}

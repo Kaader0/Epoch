@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "#ntmspace:ores/ore_mineral",
+  "output": "ntmspace:mineral_dust"
+}

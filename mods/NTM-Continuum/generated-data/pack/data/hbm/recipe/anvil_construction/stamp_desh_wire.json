@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:stamp_desh_flat"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:stamp_desh_wire"
+    }
+  ],
+  "tier": 3,
+  "order": 181
+}

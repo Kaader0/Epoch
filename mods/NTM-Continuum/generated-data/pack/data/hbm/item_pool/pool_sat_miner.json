@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "item": "hbm:powder_aluminium",
+      "min": 3,
+      "max": 3,
+      "weight": 10
+    },
+    {
+      "item": "hbm:powder_iron",
+      "min": 3,
+      "max": 3,
+      "weight": 10
+    },
+    {
+      "item": "hbm:powder_titanium",
+      "min": 2,
+      "max": 2,
+      "weight": 8
+    },
+    {
+      "item": "hbm:crystal_tungsten",
+      "min": 2,
+      "max": 2,
+      "weight": 7
+    },
+    {
+      "item": "hbm:powder_coal",
+      "min": 4,
+      "max": 4,
+      "weight": 15
+    },
+    {
+      "item": "hbm:powder_uranium",
+      "min": 2,
+      "max": 2,
+      "weight": 5
+    },
+    {
+      "item": "hbm:powder_plutonium",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:powder_thorium",
+      "min": 2,
+      "max": 2,
+      "weight": 7
+    },
+    {
+      "item": "hbm:powder_desh_mix",
+      "min": 3,
+      "max": 3,
+      "weight": 5
+    },
+    {
+      "item": "hbm:powder_diamond",
+      "min": 2,
+      "max": 2,
+      "weight": 7
+    },
+    {
+      "item": "minecraft:redstone",
+      "min": 5,
+      "max": 5,
+      "weight": 15
+    },
+    {
+      "item": "hbm:powder_nitan_mix",
+      "min": 2,
+      "max": 2,
+      "weight": 5
+    },
+    {
+      "item": "hbm:powder_power",
+      "min": 2,
+      "max": 2,
+      "weight": 5
+    },
+    {
+      "item": "hbm:powder_copper",
+      "min": 5,
+      "max": 5,
+      "weight": 15
+    },
+    {
+      "item": "hbm:powder_lead",
+      "min": 3,
+      "max": 3,
+      "weight": 10
+    },
+    {
+      "item": "hbm:fluorite",
+      "min": 4,
+      "max": 4,
+      "weight": 15
+    },
+    {
+      "item": "hbm:powder_lapis",
+      "min": 4,
+      "max": 4,
+      "weight": 10
+    },
+    {
+      "item": "hbm:crystal_aluminium",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:crystal_gold",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:crystal_phosphorus",
+      "min": 1,
+      "max": 1,
+      "weight": 10
+    },
+    {
+      "item": "hbm:gravel_diamond",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:crystal_uranium",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:crystal_plutonium",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:crystal_trixite",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:crystal_starmetal",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:crystal_lithium",
+      "min": 2,
+      "max": 2,
+      "weight": 4
+    }
+  ]
+}

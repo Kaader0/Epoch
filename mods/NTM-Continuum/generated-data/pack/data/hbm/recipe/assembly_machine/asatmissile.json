@@ -1,0 +1,32 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.asatmissile",
+  "input_items": [
+    {
+      "material": "weaponsteel",
+      "shape": "shell",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:rocket_fuel",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:part_generic_alclad",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_controller"
+    }
+  ],
+  "output_items": [
+    "hbm:satellite_asat_ammo"
+  ],
+  "duration": 600,
+  "power": 25000,
+  "order": 90112
+}

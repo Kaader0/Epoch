@@ -1,0 +1,7 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nuclear_waste_long_neptunium",
+  "output": "hbm:nuclear_waste_long_depleted_neptunium",
+  "decay": "long",
+  "gas": 100
+}

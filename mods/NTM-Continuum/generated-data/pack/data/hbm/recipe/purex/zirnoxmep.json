@@ -1,0 +1,39 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.zirnoxmep",
+  "input_items": [
+    {
+      "type": "hbm:cold",
+      "item": "hbm:waste_plutonium"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:nugget_pu_mix",
+      "count": 2
+    },
+    "hbm:nugget_technetium",
+    {
+      "id": "hbm:nuclear_waste_tiny",
+      "count": 3
+    }
+  ],
+  "duration": 100,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:waste_plutonium"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.zirnox",
+  "order": 11
+}

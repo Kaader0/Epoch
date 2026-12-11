@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_laythe_actinide"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_laythe_actinide",
+    "ntmspace:bedrock_ore_primary_laythe_actinide",
+    "minecraft:gravel"
+  ],
+  "order": 857
+}

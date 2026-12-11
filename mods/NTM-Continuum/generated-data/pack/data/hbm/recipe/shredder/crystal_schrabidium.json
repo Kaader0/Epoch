@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_schrabidium",
+  "output": {
+    "id": "hbm:powder_schrabidium",
+    "count": 3
+  }
+}

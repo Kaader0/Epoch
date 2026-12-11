@@ -1,0 +1,49 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.launchpadlambda",
+  "input_items": [
+    {
+      "ingredient": "hbm:concrete_rebar",
+      "count": 64
+    },
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:motor_bismuth",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced"
+    },
+    {
+      "ingredient": "hbm:drive_disk_flightdata_processed"
+    }
+  ],
+  "output_items": [
+    "hbm:launchpad_lambda"
+  ],
+  "duration": 1200,
+  "power": 5000,
+  "order": 84480,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:concrete_rebar",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:item_expensive_bronze_tubes",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:drive_disk_flightdata_processed",
+      "count": 16
+    }
+  ]
+}

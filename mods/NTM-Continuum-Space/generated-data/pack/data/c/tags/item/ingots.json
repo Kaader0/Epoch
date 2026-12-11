@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "ntmspace:ingot_australium_greater",
+    "ntmspace:ingot_australium_lesser",
+    "ntmspace:ingot_bk247",
+    "ntmspace:ingot_cf251",
+    "ntmspace:ingot_cf252",
+    "ntmspace:ingot_cm242",
+    "ntmspace:ingot_cm243",
+    "ntmspace:ingot_cm244",
+    "ntmspace:ingot_cm245",
+    "ntmspace:ingot_cm246",
+    "ntmspace:ingot_cm247",
+    "ntmspace:ingot_cm_fuel",
+    "ntmspace:ingot_cm_mix",
+    "ntmspace:ingot_cn989",
+    "ntmspace:ingot_es253",
+    "ntmspace:ingot_es255",
+    "ntmspace:ingot_gaas",
+    "ntmspace:ingot_gallium",
+    "ntmspace:ingot_hafnium",
+    "ntmspace:ingot_iridium",
+    "ntmspace:ingot_magma",
+    "ntmspace:ingot_menthol",
+    "ntmspace:ingot_nickel",
+    "ntmspace:ingot_stainless",
+    "ntmspace:ingot_zinc"
+  ]
+}

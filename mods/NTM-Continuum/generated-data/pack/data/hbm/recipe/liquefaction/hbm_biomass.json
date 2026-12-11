@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "hbm:biomass",
+  "output": {
+    "type": "hbm:biogas",
+    "amount": 125
+  }
+}

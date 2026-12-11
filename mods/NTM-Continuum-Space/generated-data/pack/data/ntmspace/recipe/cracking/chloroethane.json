@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "ntmspace:chloroethane",
+  "left": {
+    "type": "ntmspace:polythylene",
+    "amount": 50
+  },
+  "right": {
+    "type": "hbm:chlorine",
+    "amount": 30
+  }
+}

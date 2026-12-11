@@ -1,0 +1,20 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:heater_firebox"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_steel",
+      "count": 8
+    },
+    {
+      "id": "minecraft:copper_ingot",
+      "count": 6
+    }
+  ],
+  "tier": 2,
+  "order": 227
+}

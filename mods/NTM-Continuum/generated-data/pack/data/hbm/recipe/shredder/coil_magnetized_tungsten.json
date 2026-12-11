@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:coil_magnetized_tungsten",
+  "output": "hbm:powder_magnetized_tungsten"
+}

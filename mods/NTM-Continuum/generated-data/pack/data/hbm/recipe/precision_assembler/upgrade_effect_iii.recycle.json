@@ -1,0 +1,56 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.upgrade_effect_iii.recycle",
+  "input_items": [
+    {
+      "ingredient": "hbm:broken_item",
+      "exact": true,
+      "item_data": {
+        "broken_item": "hbm:upgrade_effect_3"
+      }
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:circuit_chip",
+      "count": 16,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:circuit_capacitor_tantalium",
+      "count": 16,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:upgrade_effect_2",
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:ingot_rubber",
+      "count": 4,
+      "chance": 0.75
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:solvent",
+      "amount": 375
+    }
+  ],
+  "duration": 400,
+  "power": 25000,
+  "icon": {
+    "id": "hbm:broken_item",
+    "item_data": {
+      "broken_item": "hbm:upgrade_effect_3"
+    }
+  },
+  "name_wrapper": "precass.recycle",
+  "order": 25,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

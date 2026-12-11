@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_diamond",
+  "output": {
+    "id": "hbm:powder_diamond",
+    "count": 3
+  }
+}

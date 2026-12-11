@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:mineral_fragment_hydrochloric"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_zirconium",
+      "count": 4
+    },
+    {
+      "id": "hbm:powder_neodymium",
+      "count": 2
+    },
+    "hbm:powder_niobium",
+    "hbm:powder_cobalt"
+  ],
+  "order": 52
+}

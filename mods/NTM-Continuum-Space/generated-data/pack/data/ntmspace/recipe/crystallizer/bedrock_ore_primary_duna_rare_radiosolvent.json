@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_duna_rare"
+  },
+  "acid": {
+    "type": "hbm:radiosolvent",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_primary_rad_duna_rare",
+  "duration": 200,
+  "order": 819
+}

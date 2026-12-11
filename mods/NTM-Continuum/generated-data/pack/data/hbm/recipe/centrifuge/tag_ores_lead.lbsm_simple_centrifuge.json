@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/lead"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_lead",
+      "count": 2
+    },
+    "hbm:nugget_bismuth",
+    "hbm:powder_gold",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "lbsm_simple_centrifuge"
+  ],
+  "order": 28
+}

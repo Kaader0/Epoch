@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.salient.0",
+  "input_fluids": [
+    {
+      "type": "hbm:seedslurry",
+      "amount": 500
+    },
+    {
+      "type": "hbm:blood",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:salient",
+      "amount": 1000
+    }
+  ],
+  "duration": 20,
+  "order": 6
+}

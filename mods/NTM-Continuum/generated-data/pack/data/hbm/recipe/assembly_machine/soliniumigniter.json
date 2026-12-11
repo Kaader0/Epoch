@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.soliniumigniter",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 4
+    },
+    {
+      "material": "red_copper",
+      "shape": "wire",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_advanced"
+    },
+    {
+      "ingredient": "hbm:coil_gold"
+    }
+  ],
+  "output_items": [
+    "hbm:solinium_igniter"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 60672
+}

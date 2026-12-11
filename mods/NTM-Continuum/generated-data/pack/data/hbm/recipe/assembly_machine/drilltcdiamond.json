@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.drilltcdiamond",
+  "input_items": [
+    {
+      "ingredient": "hbm:drillbit_tcalloy"
+    },
+    {
+      "ingredient": "#c:dusts/diamond",
+      "count": 48
+    }
+  ],
+  "output_items": [
+    "hbm:drillbit_tcalloy_diamond"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 31744
+}

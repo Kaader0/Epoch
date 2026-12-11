@@ -1,0 +1,18 @@
+{
+  "type": "hbm:reforming",
+  "input": "hbm:naphtha_coker",
+  "outputs": [
+    {
+      "type": "hbm:reformate",
+      "amount": 50
+    },
+    {
+      "type": "hbm:reformgas",
+      "amount": 10
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 5
+    }
+  ]
+}

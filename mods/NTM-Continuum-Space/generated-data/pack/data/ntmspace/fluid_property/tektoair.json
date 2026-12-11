@@ -1,0 +1,20 @@
+{
+  "type": "gaseous",
+  "color": "#245F46",
+  "temperature": 20,
+  "hazard": {
+    "poison": 4,
+    "flammability": 2,
+    "reactivity": 0,
+    "symbol": "oxidizer"
+  },
+  "traits": {
+    "flammable": {
+      "energy": 30000
+    },
+    "poison": {
+      "withering": true,
+      "level": 1
+    }
+  }
+}

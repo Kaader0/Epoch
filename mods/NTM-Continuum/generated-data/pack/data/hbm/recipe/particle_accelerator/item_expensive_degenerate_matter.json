@@ -1,0 +1,12 @@
+{
+  "type": "hbm:particle_accelerator",
+  "input1": {
+    "ingredient": "hbm:item_expensive_gold_dust"
+  },
+  "input2": {
+    "ingredient": "#c:ingots/schrabidate"
+  },
+  "momentum": 10000,
+  "output1": "hbm:item_expensive_degenerate_matter",
+  "order": 10
+}

@@ -1,0 +1,52 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.atomic_clock.recycle",
+  "input_items": [
+    {
+      "ingredient": "hbm:broken_item",
+      "exact": true,
+      "item_data": {
+        "broken_item": "hbm:circuit_atomic_clock"
+      }
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:circuit_chip",
+      "count": 8,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:ingot_polymer",
+      "count": 4,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:wire_fine_zirconium",
+      "count": 8,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:powder_strontium",
+      "chance": 0.75
+    }
+  ],
+  "duration": 200,
+  "power": 2000,
+  "icon": {
+    "id": "hbm:broken_item",
+    "item_data": {
+      "broken_item": "hbm:circuit_atomic_clock"
+    }
+  },
+  "name_wrapper": "precass.recycle",
+  "order": 11,
+  "requires": [
+    "enable_528",
+    "!expensive_mode"
+  ],
+  "golem:requires": [
+    "enable_528",
+    "!expensive_mode"
+  ]
+}

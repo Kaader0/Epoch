@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:chlorocalcite_mix",
+  "left": {
+    "type": "hbm:chlorocalcite_cleaned",
+    "amount": 50
+  },
+  "right": {
+    "type": "hbm:colloid",
+    "amount": 50
+  }
+}

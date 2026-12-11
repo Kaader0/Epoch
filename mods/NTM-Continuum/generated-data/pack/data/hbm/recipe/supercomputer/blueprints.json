@@ -1,0 +1,32 @@
+{
+  "type": "hbm:supercomputer",
+  "name": "com.blueprints",
+  "input_items": [
+    {
+      "ingredient": "minecraft:paper",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:dyes/blue",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:blueprint_folder",
+        "weight": 20
+      },
+      {
+        "data": {
+          "id": "minecraft:paper",
+          "count": 16
+        },
+        "weight": 80
+      }
+    ]
+  ],
+  "duration": 18000,
+  "power": 50000,
+  "order": 15
+}

@@ -1,0 +1,23 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.coal_block",
+  "input_items": [
+    {
+      "ingredient": "#c:storage_blocks/coal"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:oil_tar_coal",
+      "count": 9
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:syngas",
+      "amount": 500
+    }
+  ],
+  "duration": 10000,
+  "order": 16
+}

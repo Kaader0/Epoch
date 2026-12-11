@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": "hbm:ammo_standard_nuke_tots",
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:nuggets/pu239",
+      "count": 2
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:ball_tatb",
+      "count": 2
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    },
+    ""
+  ],
+  "order": 86
+}

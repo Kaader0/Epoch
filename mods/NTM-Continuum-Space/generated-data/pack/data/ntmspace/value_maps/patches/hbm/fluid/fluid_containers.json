@@ -1,0 +1,60 @@
+{
+  "values": {
+    "ntmspace:hydrazine": {
+      "canister": "#31517D"
+    },
+    "ntmspace:bloodgas": {
+      "canister": "#591000"
+    },
+    "ntmspace:earthair": {
+      "gas_bottle": "#C3BEE8",
+      "gas_label": "#FFFFFF"
+    },
+    "ntmspace:neon": {
+      "gas_bottle": "#F1F600",
+      "gas_label": "#303030"
+    },
+    "ntmspace:argon": {
+      "gas_bottle": "#FD70D0",
+      "gas_label": "#303030"
+    },
+    "ntmspace:krypton": {
+      "gas_bottle": "#9AC6E6",
+      "gas_label": "#303030"
+    },
+    "ntmspace:eveair": {
+      "gas_bottle": "#8C21FF",
+      "gas_label": "#FFFFFF"
+    },
+    "ntmspace:tektoair": {
+      "gas_bottle": "#388C69",
+      "gas_label": "#303030"
+    },
+    "ntmspace:elbowgrease": {
+      "canister": "#CBC433"
+    },
+    "ntmspace:nmasstetranol": {
+      "canister": "#F1DB0F"
+    },
+    "ntmspace:joolgas": {
+      "gas_bottle": "#78B878",
+      "gas_label": "#FF8400"
+    },
+    "ntmspace:sarnusgas": {
+      "gas_bottle": "#B56847",
+      "gas_label": "#FF8400"
+    },
+    "ntmspace:ugas": {
+      "gas_bottle": "#5099BF",
+      "gas_label": "#FF8400"
+    },
+    "ntmspace:ngas": {
+      "gas_bottle": "#BE92E0",
+      "gas_label": "#FF8400"
+    },
+    "ntmspace:dunaair": {
+      "gas_bottle": "#CF5B34",
+      "gas_label": "#FFFFFF"
+    }
+  }
+}

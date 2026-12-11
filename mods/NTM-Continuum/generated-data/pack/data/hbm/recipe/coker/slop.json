@@ -1,0 +1,10 @@
+{
+  "type": "hbm:coker",
+  "input": "hbm:slop",
+  "amount": 1000,
+  "output": "hbm:powder_limestone",
+  "byproduct": {
+    "type": "hbm:colloid",
+    "amount": 250
+  }
+}

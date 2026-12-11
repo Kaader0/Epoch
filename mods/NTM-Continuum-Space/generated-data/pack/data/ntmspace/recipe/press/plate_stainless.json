@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "plate",
+  "input": {
+    "ingredient": "#c:ingots/stainless"
+  },
+  "output": "ntmspace:plate_stainless",
+  "order": 18
+}

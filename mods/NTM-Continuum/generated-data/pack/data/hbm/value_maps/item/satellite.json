@@ -1,0 +1,18 @@
+{
+  "values": {
+    "hbm:satellite_spy": "mapper",
+    "hbm:satellite_scanner": "scanner",
+    "hbm:satellite_radar": "radar",
+    "hbm:satellite_miner_astro": "miner",
+    "hbm:satellite_miner_lunar": "lunar_miner",
+    "hbm:satellite_precision_laser": "precision_laser",
+    "hbm:satellite_death_ray": "laser",
+    "hbm:satellite_xenium_resonator": "resonator",
+    "hbm:satellite_relay": "relay",
+    "hbm:satellite_detector": "detector",
+    "hbm:satellite_ray_scan": "ray_scan",
+    "hbm:satellite_science": "science",
+    "hbm:sat_gerald": "horizons",
+    "hbm:satellite_asat": "asat"
+  }
+}

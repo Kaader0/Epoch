@@ -1,0 +1,52 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.compressor",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:circuit_analog"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_compressor"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 28416,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 3
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:circuit_analog",
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_first_minmus_rare"
+  },
+  "molten_outputs": [
+    {
+      "material": "zirconium",
+      "amount": 720
+    }
+  ],
+  "order": 185
+}

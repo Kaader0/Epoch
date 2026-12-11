@@ -1,0 +1,15 @@
+{
+  "type": "gaseous",
+  "color": "#4C4C4C",
+  "temperature": 2600,
+  "flags": [
+    "noid",
+    "nocontainer"
+  ],
+  "traits": {
+    "ntmspace:rocket": {
+      "isp": 2000,
+      "thrust": 700000
+    }
+  }
+}

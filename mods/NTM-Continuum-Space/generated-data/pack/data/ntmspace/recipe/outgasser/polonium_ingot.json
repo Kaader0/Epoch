@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.polonium_ingot",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/bismuth"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_polonium"
+  ],
+  "duration": 10000,
+  "order": 6
+}

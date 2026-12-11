@@ -1,0 +1,27 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.oxygen",
+  "input_fluids": [
+    {
+      "type": "hbm:air",
+      "amount": 8000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:oxygen",
+      "amount": 500
+    }
+  ],
+  "duration": 20,
+  "power": 400,
+  "icon": {
+    "id": "hbm:gas_full",
+    "item_data": {
+      "fluid": "hbm:oxygen",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "order": 2
+}

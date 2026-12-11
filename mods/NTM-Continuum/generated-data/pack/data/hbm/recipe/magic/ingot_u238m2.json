@@ -1,0 +1,10 @@
+{
+  "type": "hbm:magic",
+  "ingredients": [
+    "hbm:hs_elements",
+    "hbm:hs_arsenic",
+    "hbm:hs_vault"
+  ],
+  "result": "hbm:ingot_u238m2",
+  "order": 0
+}

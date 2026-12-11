@@ -1,0 +1,6 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nuclear_waste_long_thorium",
+  "output": "hbm:nuclear_waste_long_depleted_thorium",
+  "decay": "long"
+}

@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:dusts/coal_coke"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:coke_coal"
+    }
+  ],
+  "tier": 3,
+  "order": 37
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/nickel"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:chunk_ore_pentlandite",
+      "count": 2
+    },
+    "hbm:sulfur",
+    "hbm:powder_iron",
+    "minecraft:gravel"
+  ],
+  "order": 3
+}

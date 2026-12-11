@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_nosolvent_dres_light"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_nickel_pure",
+      "count": 18
+    },
+    "ntmspace:bedrock_ore_crumbs_dres_light"
+  ],
+  "order": 579
+}

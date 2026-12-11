@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "flat",
+  "input": {
+    "ingredient": "hbm:powder_sawdust"
+  },
+  "output": "hbm:briquette_wood",
+  "order": 10
+}

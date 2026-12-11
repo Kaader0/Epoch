@@ -1,0 +1,29 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.masscake",
+  "input_items": [
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:egg"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:cmilk",
+      "amount": 1000
+    },
+    {
+      "type": "ntmspace:cream",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    "minecraft:cake"
+  ],
+  "duration": 50,
+  "power": 100,
+  "order": 109
+}

@@ -1,0 +1,18 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_crumbs_minmus_crystal",
+  "molten": [
+    {
+      "material": "slag",
+      "amount": 144
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:bedrock_ore_fragment_emerald",
+      "count": 36
+    }
+  ],
+  "duration": 20,
+  "order": 63
+}

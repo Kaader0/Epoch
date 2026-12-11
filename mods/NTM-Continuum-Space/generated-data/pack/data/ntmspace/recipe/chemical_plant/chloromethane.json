@@ -1,0 +1,23 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.chloromethane",
+  "input_fluids": [
+    {
+      "type": "hbm:gas",
+      "amount": 750
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:chloromethane",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "power": 1000,
+  "order": 119
+}

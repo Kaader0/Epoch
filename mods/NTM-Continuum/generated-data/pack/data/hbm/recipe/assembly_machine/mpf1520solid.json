@@ -1,0 +1,26 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpf1520solid",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_15"
+    },
+    {
+      "ingredient": "hbm:seg_20"
+    },
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 48
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:mp_fuselage_15_20_solid"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 79616
+}

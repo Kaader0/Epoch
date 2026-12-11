@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_lead",
+  "output": {
+    "id": "hbm:powder_lead",
+    "count": 3
+  }
+}

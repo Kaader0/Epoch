@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_aluminium",
+  "output": {
+    "id": "hbm:powder_aluminium",
+    "count": 3
+  }
+}

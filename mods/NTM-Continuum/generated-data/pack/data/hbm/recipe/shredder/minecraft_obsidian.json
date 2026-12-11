@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:obsidian",
+  "output": "hbm:gravel_obsidian"
+}

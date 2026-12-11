@@ -1,0 +1,12 @@
+{
+  "type": "hbm:anvil_smithing",
+  "tier": 4,
+  "output": "hbm:flask_infusion_shield",
+  "left": {
+    "ingredient": "hbm:gem_alexandrite"
+  },
+  "right": {
+    "ingredient": "hbm:bottle_nuka"
+  },
+  "order": 37
+}

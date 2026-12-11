@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:dirt_dead",
+  "output": "hbm:scrap_oil"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.radiosolvent.0",
+  "input_fluids": [
+    {
+      "type": "hbm:reformgas",
+      "amount": 750
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:radiosolvent",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "order": 21
+}

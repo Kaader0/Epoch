@@ -1,0 +1,50 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.upgrade_power_ii.recycle",
+  "input_items": [
+    {
+      "ingredient": "hbm:broken_item",
+      "exact": true,
+      "item_data": {
+        "broken_item": "hbm:upgrade_power_2"
+      }
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:circuit_chip",
+      "count": 8,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:circuit_capacitor_tantalium",
+      "count": 4,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:upgrade_power_1",
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:ingot_polymer",
+      "count": 4,
+      "chance": 0.75
+    }
+  ],
+  "duration": 300,
+  "power": 10000,
+  "icon": {
+    "id": "hbm:broken_item",
+    "item_data": {
+      "broken_item": "hbm:upgrade_power_2"
+    }
+  },
+  "name_wrapper": "precass.recycle",
+  "order": 27,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_dres_actinide"
+  },
+  "acid": {
+    "type": "minecraft:water",
+    "amount": 250
+  },
+  "output": "ntmspace:bedrock_ore_base_washed_dres_actinide",
+  "duration": 100,
+  "order": 1189
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_base_roasted_rare"
+  },
+  "acid": {
+    "type": "minecraft:water",
+    "amount": 250
+  },
+  "output": "hbm:bedrock_ore_base_washed_rare",
+  "duration": 100,
+  "order": 170
+}

@@ -1,0 +1,31 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.c4",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/niter"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 500,
+      "pressure": 1
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:ingot_c4",
+      "count": 4
+    }
+  ],
+  "duration": 100,
+  "power": 1000,
+  "order": 78,
+  "requires": [
+    "enable_528_pressurized"
+  ],
+  "golem:requires": [
+    "enable_528_pressurized"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "hbm:crucible",
+  "name": "crucible.arse",
+  "frequency": 9,
+  "icon": "ntmspace:ingot_gaas",
+  "inputs": [
+    {
+      "material": "gallium",
+      "amount": 48
+    },
+    {
+      "material": "arsenic",
+      "amount": 24
+    }
+  ],
+  "outputs": [
+    {
+      "material": "gaas",
+      "amount": 72
+    }
+  ],
+  "order": 12
+}

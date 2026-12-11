@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_fluorite"
+  },
+  "outputs": [
+    {
+      "id": "hbm:fluorite",
+      "count": 4
+    },
+    {
+      "id": "hbm:fluorite",
+      "count": 4
+    },
+    {
+      "id": "hbm:gem_sodalite",
+      "count": 2
+    },
+    "hbm:powder_lithium_tiny"
+  ],
+  "order": 169
+}

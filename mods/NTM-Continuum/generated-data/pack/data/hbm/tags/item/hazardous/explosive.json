@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "hbm:ball_dynamite",
+    "hbm:ballistite",
+    "hbm:boy_propellant",
+    "hbm:cordite",
+    "hbm:fleija_propellant",
+    "hbm:solinium_propellant",
+    "hbm:stick_c4",
+    "hbm:stick_dynamite",
+    "hbm:stick_semtex",
+    "hbm:stick_tnt"
+  ]
+}

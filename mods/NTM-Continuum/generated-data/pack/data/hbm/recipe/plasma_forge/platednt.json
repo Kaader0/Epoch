@@ -1,0 +1,27 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.platednt",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/dineutronium",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:powder_spark_mix",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:ingots/desh"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:plate_dineutronium",
+      "count": 4
+    }
+  ],
+  "duration": 600,
+  "power": 10000000,
+  "order": 1,
+  "ignition_temp": 1000000
+}

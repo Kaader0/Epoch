@@ -1,0 +1,20 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:missile_assembly"
+    },
+    {
+      "ingredient": "hbm:thruster_small",
+      "count": 4
+    }
+  ],
+  "output": "hbm:missile_anti_ballistic",
+  "duration": 100,
+  "consumption": 5000,
+  "order": 24
+}

@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:naphtha_ds",
+  "left": {
+    "type": "hbm:xylene",
+    "amount": 60
+  },
+  "right": {
+    "type": "hbm:diesel_reform",
+    "amount": 40
+  }
+}

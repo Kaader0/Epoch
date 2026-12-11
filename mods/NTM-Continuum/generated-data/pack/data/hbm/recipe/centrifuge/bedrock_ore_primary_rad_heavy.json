@@ -1,0 +1,25 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_primary_rad_heavy"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_primary_norad_heavy",
+      "count": 2
+    },
+    {
+      "id": "hbm:bedrock_ore_sulfuric_byproduct_heavy",
+      "count": 2
+    },
+    {
+      "id": "hbm:bedrock_ore_solvent_byproduct_heavy",
+      "count": 2
+    },
+    {
+      "id": "hbm:bedrock_ore_rad_byproduct_heavy",
+      "count": 2
+    }
+  ],
+  "order": 76
+}

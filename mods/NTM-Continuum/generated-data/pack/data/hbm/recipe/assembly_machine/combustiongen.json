@@ -1,0 +1,50 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.combustiongen",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 12
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:canister_empty",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_basic"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_combustion_engine"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 35072,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 2
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:canister_empty",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit"
+    }
+  ]
+}

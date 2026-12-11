@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.elbowgrease.0",
+  "input_fluids": [
+    {
+      "type": "hbm:reformgas",
+      "amount": 500
+    },
+    {
+      "type": "hbm:syngas",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:elbowgrease",
+      "amount": 1000
+    }
+  ],
+  "duration": 50,
+  "order": 40
+}

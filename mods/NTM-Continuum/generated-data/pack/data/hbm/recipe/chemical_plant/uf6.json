@@ -1,0 +1,40 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.uf6",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_yellowcake"
+    },
+    {
+      "ingredient": "#c:dusts/fluorite",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:sulfur",
+      "count": 2
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:uf6",
+      "amount": 1200
+    }
+  ],
+  "duration": 100,
+  "power": 500,
+  "icon": {
+    "id": "hbm:fluid_icon",
+    "item_data": {
+      "fluid": "hbm:uf6"
+    }
+  },
+  "order": 84
+}

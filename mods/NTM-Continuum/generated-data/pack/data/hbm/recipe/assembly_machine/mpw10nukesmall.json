@@ -1,0 +1,37 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpw10nukesmall",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10"
+    },
+    {
+      "ingredient": "#c:plates/weaponsteel",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:billets/pu239",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:neutron_reflector",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_controller"
+    }
+  ],
+  "output_items": [
+    "hbm:mp_warhead_10_nuclear"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 80640,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

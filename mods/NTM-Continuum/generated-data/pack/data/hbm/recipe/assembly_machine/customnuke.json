@@ -1,0 +1,31 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.customnuke",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:fins_small_steel"
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:dyes/gray",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:nuke_custom"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 55296,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

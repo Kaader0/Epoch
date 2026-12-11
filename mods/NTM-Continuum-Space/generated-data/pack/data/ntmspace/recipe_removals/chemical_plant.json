@@ -1,0 +1,11 @@
+{
+  "recipes": [
+    "hbm:chemical_plant/biogas",
+    "hbm:chemical_plant/birkeland",
+    "hbm:chemical_plant/oxygen",
+    "hbm:chemical_plant/rubber",
+    "hbm:chemical_plant/rubber.enable_528_pressurized",
+    "hbm:chemical_plant/xenon",
+    "hbm:chemical_plant/xenonoxy"
+  ]
+}

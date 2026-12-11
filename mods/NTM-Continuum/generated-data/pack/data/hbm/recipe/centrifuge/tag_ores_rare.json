@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/rare"
+  },
+  "outputs": [
+    "hbm:powder_desh_mix",
+    "hbm:nugget_zirconium",
+    "hbm:nugget_zirconium",
+    "minecraft:gravel"
+  ],
+  "order": 32
+}

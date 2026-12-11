@@ -1,0 +1,17 @@
+{
+  "type": "hbm:blast_furnace",
+  "name": "blast.meteor",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/cobalt"
+    },
+    {
+      "ingredient": "hbm:powder_meteorite"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_meteorite"
+  ],
+  "duration": 600,
+  "order": 13
+}

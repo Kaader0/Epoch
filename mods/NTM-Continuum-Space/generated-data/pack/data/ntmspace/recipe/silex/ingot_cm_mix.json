@@ -1,0 +1,20 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "ntmspace:ingot_cm_mix"
+  },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "ntmspace:nugget_cm244",
+      "weight": 3
+    },
+    {
+      "data": "ntmspace:nugget_cm245",
+      "weight": 6
+    }
+  ],
+  "order": 4
+}

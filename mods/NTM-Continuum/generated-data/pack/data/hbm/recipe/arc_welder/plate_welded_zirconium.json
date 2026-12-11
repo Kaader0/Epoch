@@ -1,0 +1,14 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "material": "zirconium",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "output": "hbm:plate_welded_zirconium",
+  "duration": 600,
+  "consumption": 10000,
+  "order": 11
+}

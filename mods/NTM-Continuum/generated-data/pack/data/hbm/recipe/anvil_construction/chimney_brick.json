@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    },
+    {
+      "ingredient": "minecraft:bricks",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:steel_grate",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:chimney_brick"
+    }
+  ],
+  "tier": 2,
+  "order": 101
+}

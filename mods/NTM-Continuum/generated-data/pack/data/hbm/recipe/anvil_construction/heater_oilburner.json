@@ -1,0 +1,29 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:tank_steel",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:ingots/titanium",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/copper",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:heater_oilburner"
+    }
+  ],
+  "tier": 2,
+  "order": 77
+}

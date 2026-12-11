@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:ores/beryllium"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "hbm:crystal_beryllium",
+  "duration": 600,
+  "productivity": 0.05,
+  "order": 16
+}

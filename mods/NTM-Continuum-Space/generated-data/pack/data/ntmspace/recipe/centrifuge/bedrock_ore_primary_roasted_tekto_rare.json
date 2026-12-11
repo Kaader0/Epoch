@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_roasted_tekto_rare"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_boron",
+      "count": 18
+    }
+  ],
+  "order": 937
+}

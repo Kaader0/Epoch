@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_kerbin_light"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_kerbin_light",
+    "ntmspace:bedrock_ore_primary_kerbin_light",
+    "minecraft:gravel"
+  ],
+  "order": 182
+}

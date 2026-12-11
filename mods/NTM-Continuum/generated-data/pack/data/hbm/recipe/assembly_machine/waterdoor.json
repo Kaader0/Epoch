@@ -1,0 +1,24 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.waterdoor",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    },
+    {
+      "material": "dura_steel",
+      "shape": "bolt",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:dyes/red"
+    }
+  ],
+  "output_items": [
+    "hbm:water_door"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 17664
+}

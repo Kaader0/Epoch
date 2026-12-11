@@ -1,0 +1,22 @@
+{
+  "type": "hbm:vacuum_distill",
+  "input": "hbm:oil",
+  "outputs": [
+    {
+      "type": "hbm:heavyoil_vacuum",
+      "amount": 40
+    },
+    {
+      "type": "hbm:reformate",
+      "amount": 25
+    },
+    {
+      "type": "hbm:lightoil_vacuum",
+      "amount": 20
+    },
+    {
+      "type": "hbm:sourgas",
+      "amount": 15
+    }
+  ]
+}

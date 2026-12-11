@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:crystal_rare",
+  "output": {
+    "id": "hbm:powder_desh_mix",
+    "count": 2
+  }
+}

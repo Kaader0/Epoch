@@ -1,0 +1,40 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.himarssmallnuke",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 24
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:rocket_fuel",
+      "count": 48
+    },
+    {
+      "ingredient": "hbm:ball_tatb",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:nuggets/pu239",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:neutron_reflector",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 6
+    }
+  ],
+  "output_items": [
+    "hbm:ammo_himars_standard_mini_nuke"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 65024
+}

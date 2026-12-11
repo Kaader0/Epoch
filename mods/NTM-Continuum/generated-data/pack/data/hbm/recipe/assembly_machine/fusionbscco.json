@@ -1,0 +1,46 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.fusionbscco",
+  "input_items": [
+    {
+      "material": "bscco",
+      "shape": "densewire"
+    },
+    {
+      "material": "copper",
+      "shape": "pipe"
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:fusion_component",
+      "count": 2
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 47360,
+  "input_items_expensive": [
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating"
+    },
+    {
+      "ingredient": "hbm:item_expensive_plastic"
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.tcalloy"
+  ]
+}

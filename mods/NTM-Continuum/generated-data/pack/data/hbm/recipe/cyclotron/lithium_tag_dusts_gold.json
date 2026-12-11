@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "#c:dusts/gold"
+  },
+  "output": "hbm:nugget_mercury",
+  "antimatter": 50,
+  "order": 7
+}

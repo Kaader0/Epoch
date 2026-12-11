@@ -1,0 +1,42 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:chunk_ore_rare"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:fragment_boron"
+    },
+    {
+      "id": "hbm:fragment_boron",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:fragment_lanthanium",
+      "chance": 0.1
+    },
+    {
+      "id": "hbm:fragment_cobalt"
+    },
+    {
+      "id": "hbm:fragment_cobalt",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:fragment_cerium",
+      "chance": 0.1
+    },
+    {
+      "id": "hbm:fragment_neodymium",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:fragment_niobium",
+      "chance": 0.5
+    }
+  ],
+  "tier": 2,
+  "order": 216
+}

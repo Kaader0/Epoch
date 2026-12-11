@@ -1,0 +1,28 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:raw_materials/uranium"
+  },
+  "outputs": [
+    {
+      "item": "hbm:powder_uranium",
+      "chance": 0.6666667
+    },
+    {
+      "item": "hbm:powder_uranium",
+      "chance": 0.6666667
+    },
+    {
+      "item": "hbm:nugget_ra226",
+      "chance": 0.6666667
+    },
+    {
+      "item": "minecraft:gravel",
+      "chance": 0.6666667
+    }
+  ],
+  "requires": [
+    "!lbsm_simple_centrifuge"
+  ],
+  "order": 36
+}

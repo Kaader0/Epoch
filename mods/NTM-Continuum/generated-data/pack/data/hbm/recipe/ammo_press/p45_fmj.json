@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_p45_fmj",
+    "count": 8
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/steel"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_small"
+    },
+    ""
+  ],
+  "order": 21
+}

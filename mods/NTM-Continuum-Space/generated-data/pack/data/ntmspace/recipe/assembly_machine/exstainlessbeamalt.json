@@ -1,0 +1,37 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.exstainlessbeamalt",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_welded/stainless",
+      "count": 8
+    },
+    {
+      "material": "aluminium",
+      "shape": "castplate",
+      "count": 8
+    },
+    {
+      "material": "titanium",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "bolt",
+      "count": 32
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "ntmspace:argon",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "ntmspace:item_expensive_stainless_beam"
+  ],
+  "duration": 600,
+  "power": 20000,
+  "order": 6402
+}

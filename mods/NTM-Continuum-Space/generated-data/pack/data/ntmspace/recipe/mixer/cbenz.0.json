@@ -1,0 +1,24 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.cbenz.0",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:leaf_pet",
+      "count": 32
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:radiosolvent",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:cbenz",
+      "amount": 250
+    }
+  ],
+  "duration": 20,
+  "order": 48
+}

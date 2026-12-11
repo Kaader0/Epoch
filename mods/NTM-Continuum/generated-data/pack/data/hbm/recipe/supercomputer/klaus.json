@@ -1,0 +1,36 @@
+{
+  "type": "hbm:supercomputer",
+  "name": "com.klaus",
+  "input_items": [
+    {
+      "ingredient": "hbm:drive_disk_empty",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:drive_disk_empty",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:drive_disk_empty",
+      "count": 64
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 1000000
+    }
+  ],
+  "output_items": [
+    "hbm:drive_klaus"
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:slop",
+      "amount": 1000
+    }
+  ],
+  "duration": 72000,
+  "power": 5000000,
+  "order": 17
+}

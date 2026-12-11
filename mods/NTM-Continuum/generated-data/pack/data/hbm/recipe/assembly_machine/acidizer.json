@@ -1,0 +1,50 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.acidizer",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 2
+    },
+    {
+      "material": "titanium",
+      "shape": "shell",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:ingots/desh",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor"
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:machine_crystallizer"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 24064,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 2
+    },
+    {
+      "material": "titanium",
+      "shape": "shell",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:motor"
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit"
+    }
+  ]
+}

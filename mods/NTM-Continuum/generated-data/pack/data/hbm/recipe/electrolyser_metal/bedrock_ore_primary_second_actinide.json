@@ -1,0 +1,19 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:bedrock_ore_primary_second_actinide",
+  "molten": [
+    {
+      "material": "uranium",
+      "amount": 128
+    },
+    {
+      "material": "thorium",
+      "amount": 256
+    }
+  ],
+  "byproducts": [
+    "hbm:bedrock_ore_crumbs_actinide"
+  ],
+  "duration": 20,
+  "order": 28
+}

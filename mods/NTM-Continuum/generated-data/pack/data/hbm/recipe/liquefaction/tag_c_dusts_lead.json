@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "#c:dusts/lead",
+  "output": {
+    "type": "hbm:lead",
+    "amount": 100
+  }
+}

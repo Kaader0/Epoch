@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.phosgene.0",
+  "input_fluids": [
+    {
+      "type": "hbm:unsaturateds",
+      "amount": 500
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:phosgene",
+      "amount": 1000
+    }
+  ],
+  "duration": 20,
+  "order": 8
+}

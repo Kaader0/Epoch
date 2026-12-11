@@ -1,0 +1,19 @@
+{
+  "type": "liquid",
+  "color": "#AF2214",
+  "temperature": 20,
+  "hazard": {
+    "poison": 2,
+    "flammability": 0,
+    "reactivity": 1,
+    "symbol": "none"
+  },
+  "flags": [
+    "viscous"
+  ],
+  "traits": {
+    "corrosive": {
+      "rating": 10
+    }
+  }
+}

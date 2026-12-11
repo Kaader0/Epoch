@@ -1,0 +1,17 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.tritium_dust_tiny",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts_tiny/lithium"
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:tritium",
+      "amount": 100
+    }
+  ],
+  "duration": 10000,
+  "order": 3
+}

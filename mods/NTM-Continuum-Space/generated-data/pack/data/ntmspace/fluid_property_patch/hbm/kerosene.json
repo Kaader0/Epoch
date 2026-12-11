@@ -1,0 +1,10 @@
+{
+  "add": {
+    "traits": {
+      "ntmspace:rocket": {
+        "isp": 308,
+        "thrust": 981000
+      }
+    }
+  }
+}

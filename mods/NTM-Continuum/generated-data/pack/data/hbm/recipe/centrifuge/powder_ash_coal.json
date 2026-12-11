@@ -1,0 +1,18 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:powder_ash_coal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_coal_tiny",
+      "count": 2
+    },
+    "hbm:powder_boron_tiny",
+    {
+      "id": "hbm:dust_tiny",
+      "count": 6
+    }
+  ],
+  "order": 54
+}

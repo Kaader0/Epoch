@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_mun_heavy"
+  },
+  "molten_outputs": [
+    {
+      "material": "bismuth",
+      "amount": 72
+    }
+  ],
+  "order": 135
+}

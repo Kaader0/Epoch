@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:redmud",
+  "amount": 450,
+  "output": "minecraft:iron_ingot"
+}

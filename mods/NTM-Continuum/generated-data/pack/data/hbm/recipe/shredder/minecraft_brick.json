@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:brick",
+  "output": "minecraft:clay_ball"
+}

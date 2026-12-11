@@ -1,0 +1,37 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.queslidingdoor",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "material": "dura_steel",
+      "shape": "bolt",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:dyes/white",
+      "count": 4
+    },
+    {
+      "ingredient": "minecraft:glass",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:qe_sliding_door"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 18176
+}

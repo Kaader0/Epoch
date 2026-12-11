@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "hbm:powder_strontium"
+  },
+  "output": "hbm:powder_zirconium",
+  "antimatter": 50,
+  "order": 6
+}

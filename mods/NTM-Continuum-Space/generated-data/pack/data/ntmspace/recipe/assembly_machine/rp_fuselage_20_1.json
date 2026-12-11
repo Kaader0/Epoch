@@ -1,0 +1,28 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.rp_fuselage_20_1",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_20",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 2
+    },
+    {
+      "material": "titanium",
+      "shape": "shell"
+    },
+    {
+      "material": "aluminium",
+      "shape": "weldedplate"
+    }
+  ],
+  "output_items": [
+    "ntmspace:rp_f_20_1"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90948
+}

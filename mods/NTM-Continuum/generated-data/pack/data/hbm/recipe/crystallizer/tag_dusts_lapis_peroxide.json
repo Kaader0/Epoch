@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:dusts/lapis"
+  },
+  "acid": {
+    "type": "hbm:peroxide",
+    "amount": 500
+  },
+  "output": "minecraft:lapis_lazuli",
+  "duration": 100,
+  "order": 61
+}

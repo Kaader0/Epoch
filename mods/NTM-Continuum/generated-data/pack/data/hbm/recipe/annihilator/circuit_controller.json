@@ -1,0 +1,18 @@
+{
+  "type": "hbm:annihilator",
+  "item": "hbm:circuit_controller",
+  "milestones": [
+    {
+      "amount": 128,
+      "payout": {
+        "id": "hbm:blueprints",
+        "item_data": {
+          "blueprint_pool": "528.controller"
+        }
+      }
+    }
+  ],
+  "requires": [
+    "enable_528"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.thorium_fuel_billet",
+  "input_items": [
+    {
+      "ingredient": "#c:billets/thorium"
+    }
+  ],
+  "output_items": [
+    "hbm:billet_thorium_fuel"
+  ],
+  "duration": 10000,
+  "order": 9
+}

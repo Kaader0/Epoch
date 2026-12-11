@@ -1,0 +1,11 @@
+{
+  "type": "liquid",
+  "color": "#CFCFCF",
+  "temperature": 20,
+  "shares": [
+    "#c:milk"
+  ],
+  "flags": [
+    "delicious"
+  ]
+}

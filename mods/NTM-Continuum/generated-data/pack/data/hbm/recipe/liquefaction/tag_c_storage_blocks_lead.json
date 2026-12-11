@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "#c:storage_blocks/lead",
+  "output": {
+    "type": "hbm:lead",
+    "amount": 900
+  }
+}

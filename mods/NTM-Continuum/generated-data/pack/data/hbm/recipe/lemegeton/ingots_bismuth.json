@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/bismuth",
+  "output": "hbm:ingot_osmiridium",
+  "order": 12
+}

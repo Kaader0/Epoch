@@ -1,0 +1,44 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.icfport",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 16
+    },
+    {
+      "material": "neodymium",
+      "shape": "densewire",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:icf_laser_component_port"
+  ],
+  "duration": 800,
+  "power": 10000000,
+  "order": 32,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_bronze_tubes",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 16
+    },
+    {
+      "material": "neodymium",
+      "shape": "densewire",
+      "count": 16
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chlorophyte"
+  ],
+  "ignition_temp": 1000000
+}

@@ -1,0 +1,40 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.zirnoxthmeu",
+  "input_items": [
+    {
+      "type": "hbm:cold",
+      "item": "hbm:waste_thorium"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    "hbm:nugget_u238",
+    "hbm:nugget_th232",
+    {
+      "id": "hbm:nugget_u233",
+      "count": 2
+    },
+    {
+      "id": "hbm:nuclear_waste_tiny",
+      "count": 2
+    }
+  ],
+  "duration": 100,
+  "power": 1000,
+  "icon": {
+    "id": "hbm:waste_thorium"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.zirnox",
+  "order": 9
+}

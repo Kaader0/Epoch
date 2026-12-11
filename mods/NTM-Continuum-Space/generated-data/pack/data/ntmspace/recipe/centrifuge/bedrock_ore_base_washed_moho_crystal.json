@@ -1,0 +1,12 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_washed_moho_crystal"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_moho_crystal",
+    "ntmspace:bedrock_ore_primary_moho_crystal",
+    "minecraft:gravel"
+  ],
+  "order": 557
+}

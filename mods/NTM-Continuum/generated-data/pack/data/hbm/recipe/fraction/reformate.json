@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:reformate",
+  "left": {
+    "type": "hbm:aromatics",
+    "amount": 40
+  },
+  "right": {
+    "type": "hbm:xylene",
+    "amount": 60
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.slopper",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 8
+    },
+    {
+      "material": "copper",
+      "shape": "pipe",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:circuit_analog"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_ore_slopper"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 32512
+}

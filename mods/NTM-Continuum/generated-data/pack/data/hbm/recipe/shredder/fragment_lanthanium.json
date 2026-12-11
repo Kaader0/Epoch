@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:fragment_lanthanium",
+  "output": "hbm:powder_lanthanium_tiny"
+}

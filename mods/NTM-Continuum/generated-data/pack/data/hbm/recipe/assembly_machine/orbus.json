@@ -1,0 +1,48 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.orbus",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 8
+    },
+    {
+      "material": "saturnite",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:battery_sc_po210"
+    }
+  ],
+  "output_items": [
+    "hbm:machine_orbus"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 39936,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 8
+    },
+    {
+      "material": "saturnite",
+      "shape": "castplate",
+      "count": 16
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:battery_sc_po210"
+    }
+  ]
+}

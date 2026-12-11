@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:sellafield_slaked",
+  "output": "minecraft:gravel"
+}

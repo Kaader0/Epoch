@@ -1,0 +1,11 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_minmus_light"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_minmus_light",
+    "minecraft:gravel"
+  ],
+  "order": 315
+}

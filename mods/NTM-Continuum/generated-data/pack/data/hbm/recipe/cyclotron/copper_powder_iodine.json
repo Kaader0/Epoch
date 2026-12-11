@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_copper",
+  "input": {
+    "ingredient": "hbm:powder_iodine"
+  },
+  "output": "hbm:powder_polonium",
+  "antimatter": 15,
+  "order": 35
+}

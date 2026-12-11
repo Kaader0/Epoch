@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/uranium"
+  },
+  "outputs": [
+    "hbm:powder_uranium",
+    "hbm:powder_uranium",
+    "hbm:nugget_ra226",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "!lbsm_simple_centrifuge"
+  ],
+  "order": 35
+}

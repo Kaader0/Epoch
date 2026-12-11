@@ -1,0 +1,17 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "#c:dusts/quartz"
+  },
+  "solid_output": {
+    "id": "hbm:nugget_silicon",
+    "count": 3
+  },
+  "molten_outputs": [
+    {
+      "material": "silicon",
+      "amount": 24
+    }
+  ],
+  "order": 3
+}

@@ -1,0 +1,22 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:ingot_meteorite_forged",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/desh"
+    },
+    {
+      "ingredient": "hbm:billet_yharonite"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_armor_fau"
+    }
+  ],
+  "tier": 6,
+  "order": 112
+}

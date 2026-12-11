@@ -1,0 +1,41 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.stealthmissile",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 20
+    },
+    {
+      "ingredient": "#c:plates/aluminium",
+      "count": 20
+    },
+    {
+      "ingredient": "#c:dyes/black",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 4
+    },
+    {
+      "material": "steel",
+      "shape": "bolt",
+      "count": 32
+    }
+  ],
+  "output_items": [
+    "hbm:missile_stealth"
+  ],
+  "duration": 1200,
+  "power": 100,
+  "order": 70400
+}

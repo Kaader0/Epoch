@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "#c:dusts/sodium",
+  "output": {
+    "type": "hbm:sodium",
+    "amount": 100
+  }
+}

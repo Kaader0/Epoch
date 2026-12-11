@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "#ntmspace:ores/ore_fire",
+  "output": {
+    "id": "hbm:powder_fire",
+    "count": 6
+  }
+}

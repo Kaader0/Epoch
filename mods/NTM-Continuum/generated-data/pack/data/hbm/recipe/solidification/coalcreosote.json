@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:coalcreosote",
+  "amount": 200,
+  "output": "hbm:oil_tar_coal"
+}

@@ -1,0 +1,28 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/tungsten",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:machine_transformer"
+    },
+    {
+      "ingredient": "hbm:arc_electrode",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_arc_welder"
+    }
+  ],
+  "tier": 2,
+  "order": 90
+}

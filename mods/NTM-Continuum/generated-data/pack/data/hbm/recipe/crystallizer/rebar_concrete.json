@@ -1,0 +1,13 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "hbm:rebar"
+  },
+  "acid": {
+    "type": "hbm:concrete",
+    "amount": 1000
+  },
+  "output": "hbm:concrete_rebar",
+  "duration": 1,
+  "order": 68
+}

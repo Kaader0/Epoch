@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "hbm:pipes_steel",
+  "materials": [
+    {
+      "material": "steel",
+      "amount": 1944
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_p9_sp",
+    "count": 12
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/lead"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless"
+    },
+    "",
+    "",
+    {
+      "ingredient": "hbm:casing_small"
+    },
+    ""
+  ],
+  "order": 16
+}

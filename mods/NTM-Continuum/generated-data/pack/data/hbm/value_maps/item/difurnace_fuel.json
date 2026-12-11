@@ -1,0 +1,23 @@
+{
+  "values": {
+    "minecraft:coal": 200,
+    "minecraft:charcoal": 200,
+    "minecraft:coal_block": 2000,
+    "hbm:block_coke_coal": 4000,
+    "hbm:block_coke_lignite": 4000,
+    "hbm:block_coke_petroleum": 4000,
+    "minecraft:lava_bucket": 12800,
+    "minecraft:blaze_rod": 1000,
+    "minecraft:blaze_powder": 300,
+    "hbm:lignite": 150,
+    "hbm:powder_lignite": 150,
+    "hbm:powder_coal": 200,
+    "hbm:briquette_coal": 200,
+    "hbm:briquette_lignite": 200,
+    "hbm:briquette_wood": 200,
+    "hbm:coke_coal": 400,
+    "hbm:coke_lignite": 400,
+    "hbm:coke_petroleum": 400,
+    "hbm:solid_fuel": 400
+  }
+}

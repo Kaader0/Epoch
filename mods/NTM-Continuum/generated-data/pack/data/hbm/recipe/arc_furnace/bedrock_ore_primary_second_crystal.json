@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_primary_second_crystal"
+  },
+  "molten_outputs": [
+    {
+      "material": "redstone",
+      "amount": 144
+    }
+  ],
+  "order": 74
+}

@@ -1,0 +1,31 @@
+{
+  "type": "ntmspace:cryo_distill",
+  "name": "cryo.earthair",
+  "input_fluids": [
+    {
+      "type": "ntmspace:earthair",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:nitrogen",
+      "amount": 60
+    },
+    {
+      "type": "hbm:oxygen",
+      "amount": 25
+    },
+    {
+      "type": "ntmspace:krypton",
+      "amount": 10
+    },
+    {
+      "type": "hbm:carbondioxide",
+      "amount": 5
+    }
+  ],
+  "duration": 1,
+  "power": 20000,
+  "order": 0
+}

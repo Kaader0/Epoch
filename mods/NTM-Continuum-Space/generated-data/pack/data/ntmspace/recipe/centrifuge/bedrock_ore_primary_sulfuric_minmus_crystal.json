@@ -1,0 +1,17 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_sulfuric_minmus_crystal"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_nosulfuric_minmus_crystal",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_minmus_crystal",
+      "count": 2
+    }
+  ],
+  "order": 378
+}

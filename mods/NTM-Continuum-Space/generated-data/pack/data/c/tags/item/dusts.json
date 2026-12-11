@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ntmspace:chunk_ore_pentlandite",
+    "ntmspace:powder_cn989",
+    "ntmspace:powder_coke_coal",
+    "ntmspace:powder_coke_lignite",
+    "ntmspace:powder_coke_petroleum",
+    "ntmspace:powder_gallium",
+    "ntmspace:powder_nickel",
+    "ntmspace:powder_pvc",
+    "ntmspace:powder_rubber",
+    "ntmspace:powder_zinc"
+  ]
+}

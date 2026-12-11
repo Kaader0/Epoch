@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mp_thruster_15_solid_hexdecuple",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_15"
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/dura_steel",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:coil_tungsten",
+      "count": 6
+    }
+  ],
+  "output_items": [
+    "hbm:mp_thruster_15_solid_hexdecuple"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90913
+}

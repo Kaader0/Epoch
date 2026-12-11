@@ -1,0 +1,31 @@
+{
+  "type": "ntmspace:cryo_distill",
+  "name": "cryo.joolgas",
+  "input_fluids": [
+    {
+      "type": "ntmspace:joolgas",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:helium3",
+      "amount": 40
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 30
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 20
+    },
+    {
+      "type": "ntmspace:neon",
+      "amount": 10
+    }
+  ],
+  "duration": 1,
+  "power": 20000,
+  "order": 2
+}

@@ -1,0 +1,9 @@
+{
+  "values": {
+    "hbm:woodoil": true,
+    "hbm:ethanol": true,
+    "hbm:fishoil": true,
+    "hbm:heavyoil": true,
+    "hbm:coalcreosote": true
+  }
+}

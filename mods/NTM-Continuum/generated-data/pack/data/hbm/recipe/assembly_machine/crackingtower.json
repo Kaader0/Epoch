@@ -1,0 +1,50 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.crackingtower",
+  "input_items": [
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 16
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/desh",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/niobium",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:machine_catalytic_cracker"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 26112,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/niobium",
+      "count": 4
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.plastic"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.magma",
+  "input_items": [
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 8
+    },
+    {
+      "material": "tungsten",
+      "shape": "weldedplate",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:drill_titanium"
+    },
+    {
+      "ingredient": "hbm:motor_bismuth"
+    },
+    {
+      "ingredient": "ntmspace:circuit_gaschip",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_magma"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 90881,
+  "input_items_expensive": [
+    {
+      "ingredient": "ntmspace:item_expensive_stainless_beam",
+      "count": 6
+    },
+    {
+      "material": "tungsten",
+      "shape": "weldedplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:drill_titanium"
+    },
+    {
+      "ingredient": "hbm:motor_bismuth",
+      "count": 4
+    },
+    {
+      "ingredient": "ntmspace:circuit_gaschip",
+      "count": 24
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.gaschip"
+  ]
+}

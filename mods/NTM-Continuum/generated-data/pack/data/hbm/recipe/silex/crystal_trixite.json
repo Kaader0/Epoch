@@ -1,0 +1,32 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "hbm:crystal_trixite"
+  },
+  "fluid_produced": 1200,
+  "fluid_consumed": 100,
+  "laser_strength": "uv",
+  "outputs": [
+    {
+      "data": "hbm:powder_plutonium",
+      "weight": 2
+    },
+    {
+      "data": "hbm:powder_cobalt",
+      "weight": 3
+    },
+    {
+      "data": "hbm:powder_niobium",
+      "weight": 3
+    },
+    {
+      "data": "hbm:powder_nitan_mix",
+      "weight": 1
+    },
+    {
+      "data": "hbm:powder_spark_mix",
+      "weight": 1
+    }
+  ],
+  "order": 13
+}

@@ -1,0 +1,46 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.cryodistil",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates/stainless",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/niobium",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "ntmspace:machine_cryo_distill"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 90888,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates_welded/stainless",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/niobium",
+      "count": 4
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.stainless"
+  ]
+}

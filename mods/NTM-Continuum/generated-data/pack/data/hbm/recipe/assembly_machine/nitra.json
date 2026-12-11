@@ -1,0 +1,63 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.nitra",
+  "input_items": [
+    {
+      "ingredient": "hbm:nitra"
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:casing_shotshell",
+        "weight": 20
+      },
+      {
+        "data": "hbm:casing_buckshot",
+        "weight": 10
+      },
+      {
+        "data": {
+          "id": "hbm:casing_small",
+          "count": 2
+        },
+        "weight": 20
+      },
+      {
+        "data": "hbm:casing_large",
+        "weight": 10
+      },
+      {
+        "data": "minecraft:gunpowder",
+        "weight": 30
+      },
+      {
+        "data": "hbm:cordite",
+        "weight": 20
+      },
+      {
+        "data": "hbm:ballistite",
+        "weight": 20
+      },
+      {
+        "data": "hbm:grenade_shell_frag",
+        "weight": 5
+      },
+      {
+        "data": "hbm:grenade_shell_stick",
+        "weight": 5
+      },
+      {
+        "data": "hbm:grenade_fuze_s3",
+        "weight": 10
+      }
+    ]
+  ],
+  "duration": 200,
+  "power": 500,
+  "icon": {
+    "id": "hbm:nitra"
+  },
+  "custom_localization": true,
+  "order": 90880
+}

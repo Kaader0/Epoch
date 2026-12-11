@@ -1,0 +1,22 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.biofuel.0",
+  "input_fluids": [
+    {
+      "type": "hbm:fishoil",
+      "amount": 500
+    },
+    {
+      "type": "hbm:woodoil",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:biofuel",
+      "amount": 250
+    }
+  ],
+  "duration": 20,
+  "order": 27
+}

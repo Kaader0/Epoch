@@ -1,0 +1,27 @@
+{
+  "type": "ntmspace:alkylation",
+  "name": "alkylation.aromatics",
+  "input_fluids": [
+    {
+      "type": "hbm:aromatics",
+      "amount": 100
+    },
+    {
+      "type": "hbm:radiosolvent",
+      "amount": 40
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:xylene",
+      "amount": 100
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 10
+    }
+  ],
+  "duration": 2,
+  "power": 4000,
+  "order": 2
+}

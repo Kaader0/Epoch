@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "flat",
+  "input": {
+    "ingredient": "#c:dusts/coal"
+  },
+  "output": "hbm:briquette_coal",
+  "order": 8
+}

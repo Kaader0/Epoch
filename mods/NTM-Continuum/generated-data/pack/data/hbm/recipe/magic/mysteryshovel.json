@@ -1,0 +1,11 @@
+{
+  "type": "hbm:magic",
+  "ingredients": [
+    "minecraft:iron_shovel",
+    "minecraft:bone",
+    "hbm:ingot_starmetal",
+    "hbm:ducttape"
+  ],
+  "result": "hbm:mysteryshovel",
+  "order": 3
+}

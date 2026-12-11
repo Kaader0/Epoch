@@ -1,0 +1,22 @@
+{
+  "add": {
+    "traits": {
+      "pwrmoderator": {
+        "multiplier": 1.4
+      },
+      "heatable": {
+        "steps": [
+          {
+            "amount_req": 1,
+            "heat_req": 300,
+            "produces": "ntmspace:gas_watz",
+            "amount_produced": 1
+          }
+        ],
+        "efficiency": {
+          "PWR": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_flashlead",
+    "stage": 0
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "hbm:nugget_au198",
+      "weight": 44
+    },
+    {
+      "data": "hbm:nugget_pb209",
+      "weight": 44
+    },
+    {
+      "data": "hbm:nugget_bismuth",
+      "weight": 1
+    },
+    {
+      "data": "hbm:nugget_mercury_tiny",
+      "weight": 1
+    },
+    {
+      "data": "hbm:nugget_gh336",
+      "weight": 10
+    }
+  ],
+  "order": 57
+}

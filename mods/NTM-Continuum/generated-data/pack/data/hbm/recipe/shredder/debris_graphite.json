@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:debris_graphite",
+  "output": "hbm:powder_coal"
+}

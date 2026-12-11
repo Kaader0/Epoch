@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/schrabidium"
+  },
+  "outputs": [
+    "hbm:powder_schrabidium",
+    "hbm:powder_schrabidium",
+    "hbm:nugget_solinium",
+    "minecraft:gravel"
+  ],
+  "order": 30
+}

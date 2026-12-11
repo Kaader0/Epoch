@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "minecraft:stone_bricks",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:ingot_firebrick",
+      "count": 32
+    },
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:machine_blast_furnace"
+    }
+  ],
+  "tier": 1,
+  "order": 69
+}

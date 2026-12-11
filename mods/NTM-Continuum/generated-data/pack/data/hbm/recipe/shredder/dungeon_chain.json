@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:dungeon_chain",
+  "output": "hbm:powder_steel_tiny"
+}

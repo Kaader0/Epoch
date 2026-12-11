@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:poisonous_potato",
+  "output": "hbm:powder_poison"
+}

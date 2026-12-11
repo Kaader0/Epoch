@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpw10bus",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10"
+    },
+    {
+      "ingredient": "#c:plates/weaponsteel",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:circuit_basic",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:mp_warhead_10_buster"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 80384
+}

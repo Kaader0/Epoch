@@ -1,0 +1,18 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.weldstainless",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_cast/stainless_steel",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "ntmspace:plate_welded_stainless"
+  ],
+  "duration": 125,
+  "power": 20000,
+  "auto_switch_group": "autoswitch.weldPlates",
+  "order": 25,
+  "ignition_temp": 500000
+}

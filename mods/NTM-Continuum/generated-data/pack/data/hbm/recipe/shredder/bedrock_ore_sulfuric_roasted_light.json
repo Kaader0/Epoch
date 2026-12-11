@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:bedrock_ore_sulfuric_roasted_light",
+  "output": "minecraft:gravel"
+}

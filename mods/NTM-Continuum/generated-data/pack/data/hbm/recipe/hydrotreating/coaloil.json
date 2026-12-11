@@ -1,0 +1,19 @@
+{
+  "type": "hbm:hydrotreating",
+  "input": "hbm:coaloil",
+  "hydrogen": {
+    "type": "hbm:hydrogen",
+    "amount": 10,
+    "pressure": 1
+  },
+  "outputs": [
+    {
+      "type": "hbm:coalgas",
+      "amount": 80
+    },
+    {
+      "type": "hbm:sourgas",
+      "amount": 15
+    }
+  ]
+}

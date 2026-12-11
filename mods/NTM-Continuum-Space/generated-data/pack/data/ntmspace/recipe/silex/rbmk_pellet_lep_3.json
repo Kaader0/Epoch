@@ -1,0 +1,33 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_lep",
+    "stage": 3
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "ir",
+  "outputs": [
+    {
+      "data": "hbm:nugget_plutonium_fuel",
+      "weight": 42
+    },
+    {
+      "data": "hbm:nugget_pu_mix",
+      "weight": 12
+    },
+    {
+      "data": "ntmspace:nugget_cm_mix",
+      "weight": 6
+    },
+    {
+      "data": "hbm:nuclear_waste_short_tiny_plutonium239",
+      "weight": 31
+    },
+    {
+      "data": "hbm:nuclear_waste_short_tiny_plutonium240",
+      "weight": 15
+    }
+  ],
+  "order": 184
+}

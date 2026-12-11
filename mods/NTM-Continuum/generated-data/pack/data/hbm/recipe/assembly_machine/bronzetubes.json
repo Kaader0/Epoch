@@ -1,0 +1,39 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.bronzetubes",
+  "input_items": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating"
+    },
+    {
+      "ingredient": "#c:plates_cast/any_bismoid_bronze",
+      "count": 4
+    },
+    {
+      "material": "zirconium",
+      "shape": "weldedplate"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:perfluoromethyl_cold",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    "hbm:item_expensive_bronze_tubes"
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 4000
+    }
+  ],
+  "duration": 3000,
+  "power": 250000,
+  "order": 5888
+}

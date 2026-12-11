@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_moho_light"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_ilmenite",
+      "count": 18
+    }
+  ],
+  "order": 486
+}

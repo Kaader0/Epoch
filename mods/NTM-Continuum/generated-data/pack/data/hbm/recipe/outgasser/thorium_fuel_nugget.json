@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.thorium_fuel_nugget",
+  "input_items": [
+    {
+      "ingredient": "#c:nuggets/thorium"
+    }
+  ],
+  "output_items": [
+    "hbm:nugget_thorium_fuel"
+  ],
+  "duration": 10000,
+  "order": 8
+}

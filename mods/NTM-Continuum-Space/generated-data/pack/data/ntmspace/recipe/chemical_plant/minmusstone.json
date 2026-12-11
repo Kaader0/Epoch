@@ -1,0 +1,25 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.minmusstone",
+  "input_items": [
+    {
+      "ingredient": "ntmspace:minmus_smooth",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:sulfuric_acid",
+      "amount": 500
+    }
+  ],
+  "output_items": [
+    {
+      "id": "ntmspace:minmus_stone",
+      "count": 2
+    }
+  ],
+  "duration": 300,
+  "power": 500,
+  "order": 117
+}

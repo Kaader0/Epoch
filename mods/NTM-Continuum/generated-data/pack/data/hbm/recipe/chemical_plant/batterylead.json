@@ -1,0 +1,26 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.batterylead",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/lead",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:sulfuric_acid",
+      "amount": 8000
+    }
+  ],
+  "output_items": [
+    "hbm:battery_lead"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 30
+}

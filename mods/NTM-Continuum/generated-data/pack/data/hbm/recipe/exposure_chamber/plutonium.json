@@ -1,0 +1,18 @@
+{
+  "type": "hbm:exposure_chamber",
+  "name": "exposure.plutonium",
+  "input_items": [
+    {
+      "ingredient": "hbm:particle_dark"
+    },
+    {
+      "ingredient": "#c:ingots/plutonium"
+    }
+  ],
+  "output_items": [
+    "hbm:ingot_euphemium"
+  ],
+  "duration": 200,
+  "power": 10000,
+  "order": 2
+}

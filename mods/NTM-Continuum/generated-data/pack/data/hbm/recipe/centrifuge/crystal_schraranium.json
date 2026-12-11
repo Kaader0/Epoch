@@ -1,0 +1,25 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_schraranium"
+  },
+  "outputs": [
+    {
+      "id": "hbm:nugget_schrabidium",
+      "count": 2
+    },
+    {
+      "id": "hbm:nugget_schrabidium",
+      "count": 2
+    },
+    {
+      "id": "hbm:nugget_uranium",
+      "count": 2
+    },
+    {
+      "id": "hbm:nugget_neptunium",
+      "count": 2
+    }
+  ],
+  "order": 172
+}

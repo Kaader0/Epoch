@@ -1,0 +1,26 @@
+{
+  "type": "hbm:ammo_press",
+  "output": {
+    "id": "hbm:ammo_standard_ct_hook",
+    "count": 16
+  },
+  "grid": [
+    "",
+    {
+      "ingredient": "#c:ingots/steel"
+    },
+    "",
+    "",
+    {
+      "material": "steel",
+      "shape": "pipe"
+    },
+    "",
+    "",
+    {
+      "ingredient": "#c:dusts/any_smokeless"
+    },
+    ""
+  ],
+  "order": 89
+}

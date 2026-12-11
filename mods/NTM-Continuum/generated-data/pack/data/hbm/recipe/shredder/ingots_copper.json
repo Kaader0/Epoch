@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "#c:ingots/copper",
+  "output": "hbm:powder_copper"
+}

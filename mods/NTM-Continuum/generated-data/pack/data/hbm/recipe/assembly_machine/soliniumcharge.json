@@ -1,0 +1,33 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.soliniumcharge",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:neutron_reflector",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 6
+    },
+    {
+      "material": "tungsten",
+      "shape": "wire",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:biomass_compressed",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:solinium_propellant"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 61184
+}

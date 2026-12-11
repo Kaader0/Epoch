@@ -1,0 +1,36 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "hbm:nuclear_waste_long_schrabidium"
+  },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser_strength": "ir",
+  "outputs": [
+    {
+      "data": "hbm:nugget_solinium",
+      "weight": 25
+    },
+    {
+      "data": "hbm:nugget_euphemium",
+      "weight": 18
+    },
+    {
+      "data": "hbm:nugget_gh336",
+      "weight": 16
+    },
+    {
+      "data": "hbm:nugget_tantalium",
+      "weight": 8
+    },
+    {
+      "data": "hbm:powder_neodymium_tiny",
+      "weight": 8
+    },
+    {
+      "data": "hbm:nuclear_waste_tiny",
+      "weight": 25
+    }
+  ],
+  "order": 294
+}

@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_roasted_ike_rare"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_sulfuric_arc_ike_rare",
+    "count": 4
+  },
+  "order": 452
+}

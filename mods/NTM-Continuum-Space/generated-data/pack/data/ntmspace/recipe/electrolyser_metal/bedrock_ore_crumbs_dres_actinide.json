@@ -1,0 +1,12 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_crumbs_dres_actinide",
+  "molten": [
+    {
+      "material": "uranium",
+      "amount": 288
+    }
+  ],
+  "duration": 20,
+  "order": 95
+}

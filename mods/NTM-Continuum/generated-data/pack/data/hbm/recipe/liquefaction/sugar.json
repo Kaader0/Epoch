@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:sugar",
+  "output": {
+    "type": "hbm:ethanol",
+    "amount": 100
+  }
+}

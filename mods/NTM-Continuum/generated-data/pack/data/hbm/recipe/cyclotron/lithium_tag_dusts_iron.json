@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_lithium",
+  "input": {
+    "ingredient": "#c:dusts/iron"
+  },
+  "output": "hbm:powder_cobalt",
+  "antimatter": 50,
+  "order": 5
+}

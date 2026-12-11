@@ -1,0 +1,31 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.coltanpain",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_coltan"
+    },
+    {
+      "ingredient": "#c:dusts/fluorite"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:gas",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:oxygen",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:pain",
+      "amount": 1000
+    }
+  ],
+  "duration": 120,
+  "power": 100,
+  "order": 68
+}

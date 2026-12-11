@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "hbm:ring_starmetal",
+  "materials": [
+    {
+      "material": "starmetal",
+      "amount": 288
+    }
+  ]
+}

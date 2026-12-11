@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "item": "hbm:cap_nuka",
+      "min": 4,
+      "max": 4,
+      "weight": 20
+    },
+    {
+      "item": "hbm:cap_quantum",
+      "min": 4,
+      "max": 4,
+      "weight": 3
+    },
+    {
+      "item": "hbm:cap_sparkle",
+      "min": 4,
+      "max": 4,
+      "weight": 1
+    }
+  ]
+}

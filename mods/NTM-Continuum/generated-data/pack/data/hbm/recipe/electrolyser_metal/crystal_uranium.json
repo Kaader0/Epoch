@@ -1,0 +1,21 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:crystal_uranium",
+  "molten": [
+    {
+      "material": "uranium",
+      "amount": 432
+    },
+    {
+      "material": "ra226",
+      "amount": 32
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:powder_lithium_tiny",
+      "count": 3
+    }
+  ],
+  "order": 2
+}

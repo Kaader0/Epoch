@@ -1,0 +1,11 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_roasted_mun_light"
+  },
+  "solid_output": {
+    "id": "ntmspace:bedrock_ore_sulfuric_arc_mun_light",
+    "count": 4
+  },
+  "order": 116
+}

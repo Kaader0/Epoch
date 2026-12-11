@@ -1,0 +1,12 @@
+{
+  "type": "hbm:particle_accelerator",
+  "input1": {
+    "ingredient": "hbm:particle_hydrogen"
+  },
+  "input2": {
+    "ingredient": "hbm:particle_copper"
+  },
+  "momentum": 300,
+  "output1": "hbm:particle_amat",
+  "order": 0
+}

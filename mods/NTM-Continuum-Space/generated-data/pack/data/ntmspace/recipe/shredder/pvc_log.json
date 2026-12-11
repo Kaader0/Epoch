@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:pvc_log",
+  "output": {
+    "id": "ntmspace:powder_pvc",
+    "count": 4
+  }
+}

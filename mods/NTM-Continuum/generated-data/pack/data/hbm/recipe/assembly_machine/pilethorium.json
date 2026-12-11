@@ -1,0 +1,17 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pilethorium",
+  "input_items": [
+    {
+      "ingredient": "#c:billets/thorium",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    "hbm:pile_rod_mk2_thorium"
+  ],
+  "duration": 40,
+  "power": 200,
+  "auto_switch_group": "autoswitch.pilerod",
+  "order": 13056
+}

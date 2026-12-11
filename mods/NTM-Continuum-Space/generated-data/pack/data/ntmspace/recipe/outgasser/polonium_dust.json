@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.polonium_dust",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/bismuth"
+    }
+  ],
+  "output_items": [
+    "hbm:powder_polonium"
+  ],
+  "duration": 10000,
+  "order": 6
+}

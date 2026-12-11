@@ -1,0 +1,21 @@
+{
+  "type": "hbm:pedestal",
+  "output": "hbm:gun_aberrator_eott",
+  "grid": [
+    "hbm:item_secret_aberrator",
+    "hbm:item_secret_aberrator",
+    "hbm:item_secret_aberrator",
+    "hbm:item_secret_aberrator",
+    {
+      "id": "#c:mechanisms/saturnite",
+      "count": 16
+    },
+    "hbm:item_secret_aberrator",
+    "hbm:item_secret_aberrator",
+    "hbm:item_secret_aberrator",
+    "hbm:item_secret_aberrator"
+  ],
+  "extra": "good_karma",
+  "set": 1,
+  "order": 13
+}

@@ -1,0 +1,15 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_eve_rare",
+  "molten": [
+    {
+      "material": "niobium",
+      "amount": 1152
+    }
+  ],
+  "byproducts": [
+    "ntmspace:bedrock_ore_crumbs_eve_rare"
+  ],
+  "duration": 20,
+  "order": 104
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.warheadinc2",
+  "input_items": [
+    {
+      "ingredient": "hbm:warhead_generic_medium"
+    },
+    {
+      "ingredient": "#c:dusts/red_phosphorus",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:warhead_incendiary_medium"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 67328
+}

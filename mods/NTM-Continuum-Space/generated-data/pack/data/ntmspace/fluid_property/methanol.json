@@ -1,0 +1,23 @@
+{
+  "type": [
+    "gaseous",
+    "liquid"
+  ],
+  "color": "#88739F",
+  "temperature": 20,
+  "hazard": {
+    "poison": 3,
+    "flammability": 4,
+    "reactivity": 0,
+    "symbol": "none"
+  },
+  "traits": {
+    "flammable": {
+      "energy": 375000
+    },
+    "combustible": {
+      "grade": "HIGH",
+      "energy": 937000
+    }
+  }
+}

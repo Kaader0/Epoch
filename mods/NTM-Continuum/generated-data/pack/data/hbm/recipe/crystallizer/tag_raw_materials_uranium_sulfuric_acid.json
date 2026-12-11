@@ -1,0 +1,17 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:raw_materials/uranium"
+  },
+  "acid": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 333
+  },
+  "output": {
+    "item": "hbm:crystal_uranium",
+    "chance": 0.6666667
+  },
+  "duration": 400,
+  "productivity": 0.05,
+  "order": 27
+}

@@ -1,0 +1,26 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.pachlorophyte",
+  "input_items": [
+    {
+      "material": "copper",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "material": "copper",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:powder_chlorophyte",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:pa_coil_chlorophyte"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 42752
+}

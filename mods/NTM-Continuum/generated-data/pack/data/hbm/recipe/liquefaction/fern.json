@@ -1,0 +1,8 @@
+{
+  "type": "hbm:liquefaction",
+  "input": "minecraft:fern",
+  "output": {
+    "type": "hbm:seedslurry",
+    "amount": 100
+  }
+}

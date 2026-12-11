@@ -1,0 +1,8 @@
+{
+  "type": "hbm:storage_drum",
+  "input": "hbm:nuclear_waste_short_americium242",
+  "output": "hbm:nuclear_waste_short_depleted_americium242",
+  "decay": "short",
+  "liquid": 50,
+  "gas": 100
+}

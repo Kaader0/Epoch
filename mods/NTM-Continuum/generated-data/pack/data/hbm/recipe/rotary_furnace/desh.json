@@ -1,0 +1,19 @@
+{
+  "type": "hbm:rotary_furnace",
+  "inputs": [
+    {
+      "ingredient": "hbm:powder_desh_ready"
+    }
+  ],
+  "fluid": {
+    "type": "hbm:lightoil",
+    "amount": 100
+  },
+  "output": {
+    "material": "desh",
+    "amount": 72
+  },
+  "duration": 100,
+  "steam": 200,
+  "order": 5
+}

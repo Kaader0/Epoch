@@ -1,0 +1,17 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_primary_first_actinide"
+  },
+  "molten_outputs": [
+    {
+      "material": "uranium",
+      "amount": 160
+    },
+    {
+      "material": "thorium",
+      "amount": 64
+    }
+  ],
+  "order": 54
+}

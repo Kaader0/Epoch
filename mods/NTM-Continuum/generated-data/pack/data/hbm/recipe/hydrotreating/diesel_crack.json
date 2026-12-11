@@ -1,0 +1,19 @@
+{
+  "type": "hbm:hydrotreating",
+  "input": "hbm:diesel_crack",
+  "hydrogen": {
+    "type": "hbm:hydrogen",
+    "amount": 10,
+    "pressure": 1
+  },
+  "outputs": [
+    {
+      "type": "hbm:diesel",
+      "amount": 80
+    },
+    {
+      "type": "hbm:sourgas",
+      "amount": 30
+    }
+  ]
+}

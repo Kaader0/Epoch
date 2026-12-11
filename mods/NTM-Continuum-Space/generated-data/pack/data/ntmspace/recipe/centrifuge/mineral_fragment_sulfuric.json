@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:mineral_fragment_sulfuric"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_beryllium",
+      "count": 4
+    },
+    {
+      "id": "hbm:powder_niobium",
+      "count": 2
+    },
+    "ntmspace:powder_gallium",
+    "hbm:fragment_lanthanium"
+  ],
+  "order": 52
+}

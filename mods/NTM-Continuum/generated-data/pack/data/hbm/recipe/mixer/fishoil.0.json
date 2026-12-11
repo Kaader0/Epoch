@@ -1,0 +1,17 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.fishoil.0",
+  "input_items": [
+    {
+      "ingredient": "#hbm:raw_fishes"
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:fishoil",
+      "amount": 100
+    }
+  ],
+  "duration": 50,
+  "order": 12
+}

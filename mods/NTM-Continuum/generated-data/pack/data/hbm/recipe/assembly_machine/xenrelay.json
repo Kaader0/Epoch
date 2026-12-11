@@ -1,0 +1,35 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.xenrelay",
+  "input_items": [
+    {
+      "material": "gold",
+      "shape": "castplate",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:photo_panel",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:crystal_xen"
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:part_generic_lde",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced"
+    }
+  ],
+  "output_items": [
+    "hbm:satellite_xenium_resonator"
+  ],
+  "duration": 1200,
+  "power": 25000,
+  "order": 88832
+}

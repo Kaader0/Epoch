@@ -1,0 +1,35 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.bobbleclawd",
+  "input_items": [
+    {
+      "ingredient": "hbm:drive_klaus"
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_advanced"
+    },
+    {
+      "ingredient": "#c:dyes/orange",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dyes/black"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:slop",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:bobblehead_clawd"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 91648
+}

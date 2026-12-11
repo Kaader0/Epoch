@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_norad_dres_heavy"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_zinc",
+      "count": 18
+    },
+    "ntmspace:bedrock_ore_crumbs_dres_heavy"
+  ],
+  "order": 595
+}

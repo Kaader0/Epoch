@@ -1,0 +1,74 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.fracker",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 24
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:concrete_smooth",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:drill_titanium"
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:plate_desh",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:machine_fracking_tower"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 25344,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 2
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:concrete_smooth",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:drill_titanium"
+    },
+    {
+      "ingredient": "hbm:motor_desh",
+      "count": 5
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit",
+      "count": 4
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.plastic"
+  ]
+}

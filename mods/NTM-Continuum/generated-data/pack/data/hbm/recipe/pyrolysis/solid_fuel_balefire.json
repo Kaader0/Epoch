@@ -1,0 +1,8 @@
+{
+  "type": "hbm:pyrolysis",
+  "output_item": "hbm:solid_fuel_bf",
+  "duration": 60,
+  "solid_fuel": "hbm:balefire",
+  "solid_fuel_energy": 24000000,
+  "order": 25
+}

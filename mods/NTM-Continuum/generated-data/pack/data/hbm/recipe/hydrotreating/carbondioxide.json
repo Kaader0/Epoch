@@ -1,0 +1,19 @@
+{
+  "type": "hbm:hydrotreating",
+  "input": "hbm:carbondioxide",
+  "hydrogen": {
+    "type": "hbm:hydrogen",
+    "amount": 10,
+    "pressure": 1
+  },
+  "outputs": [
+    {
+      "type": "hbm:spentsteam",
+      "amount": 50
+    },
+    {
+      "type": "hbm:petroleum",
+      "amount": 25
+    }
+  ]
+}

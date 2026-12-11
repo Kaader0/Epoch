@@ -1,0 +1,31 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.tank",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 8
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 4
+    }
+  ],
+  "output_items": [
+    "hbm:machine_fluidtank"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 39424,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_steel_plating",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:tars",
+      "count": 16
+    }
+  ]
+}

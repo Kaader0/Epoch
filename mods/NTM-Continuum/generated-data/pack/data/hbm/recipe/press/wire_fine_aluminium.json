@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "wire",
+  "input": {
+    "ingredient": "#c:ingots/aluminium"
+  },
+  "output": {
+    "id": "hbm:wire_fine_aluminium",
+    "count": 8
+  },
+  "order": 33
+}

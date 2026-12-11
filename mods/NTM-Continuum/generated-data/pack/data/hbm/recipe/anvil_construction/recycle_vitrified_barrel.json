@@ -1,0 +1,23 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:vitrified_barrel"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:tank_steel"
+    },
+    {
+      "id": "hbm:plate_lead",
+      "count": 2
+    },
+    {
+      "id": "hbm:nuclear_waste_vitrified",
+      "count": 10
+    }
+  ],
+  "tier": 3,
+  "order": 266
+}

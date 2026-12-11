@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_solvent_washed_tekto_actinide"
+  },
+  "molten_outputs": [
+    {
+      "material": "ra226",
+      "amount": 144
+    }
+  ],
+  "order": 570
+}

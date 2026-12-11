@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/dura_steel",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:plate_armor_titanium"
+    },
+    {
+      "material": "tungsten",
+      "shape": "wire",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_armor_hev"
+    }
+  ],
+  "tier": 4,
+  "order": 110
+}

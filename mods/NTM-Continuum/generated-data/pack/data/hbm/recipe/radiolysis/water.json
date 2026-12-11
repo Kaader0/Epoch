@@ -1,0 +1,12 @@
+{
+  "type": "hbm:radiolysis",
+  "input": "minecraft:water",
+  "left": {
+    "type": "hbm:peroxide",
+    "amount": 80
+  },
+  "right": {
+    "type": "hbm:hydrogen",
+    "amount": 20
+  }
+}

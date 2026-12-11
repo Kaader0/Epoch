@@ -1,0 +1,8 @@
+{
+  "values": {
+    "hbm:concrete": "minecraft:gravel",
+    "hbm:concrete_smooth": "minecraft:gravel",
+    "hbm:brick_concrete": "hbm:brick_concrete_broken",
+    "hbm:brick_concrete_broken": "minecraft:gravel"
+  }
+}

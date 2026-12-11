@@ -1,0 +1,32 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.cmbtubes",
+  "input_items": [
+    {
+      "ingredient": "hbm:item_expensive_bronze_tubes",
+      "count": 3
+    },
+    {
+      "material": "combine_steel",
+      "shape": "castplate",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:powder_chlorophyte",
+      "count": 12
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:reformgas",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    "hbm:item_expensive_cmb_tubes"
+  ],
+  "duration": 6000,
+  "power": 10000000,
+  "order": 14,
+  "ignition_temp": 12500000
+}

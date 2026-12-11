@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.mush_brown",
+  "input_items": [
+    {
+      "ingredient": "minecraft:brown_mushroom"
+    }
+  ],
+  "output_items": [
+    "hbm:mush"
+  ],
+  "duration": 10000,
+  "order": 10
+}

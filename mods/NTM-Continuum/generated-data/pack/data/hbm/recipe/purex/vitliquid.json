@@ -1,0 +1,21 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.vitliquid",
+  "input_items": [
+    {
+      "ingredient": "hbm:sand_lead"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:wastefluid",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:nuclear_waste_vitrified"
+  ],
+  "duration": 100,
+  "power": 1000,
+  "order": 45
+}

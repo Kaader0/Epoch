@@ -1,0 +1,23 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:nugget_bismuth",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:billets/u238",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dusts/niobium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_bismuth"
+    }
+  ],
+  "tier": 4,
+  "order": 107
+}

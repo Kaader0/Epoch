@@ -1,0 +1,9 @@
+{
+  "type": "liquid",
+  "color": "#6C166C",
+  "temperature": 20,
+  "flags": [
+    "viscous",
+    "delicious"
+  ]
+}

@@ -1,0 +1,2063 @@
+{
+  "values": {
+    "hbm:radx": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "effect": "hbm:radx",
+          "duration": 3600,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:siox": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "counter": "asbestos",
+          "operation": "set",
+          "type": "counter"
+        },
+        {
+          "counter": "black_lung",
+          "operation": "min",
+          "limit_divisor": 5,
+          "type": "counter"
+        }
+      ]
+    },
+    "hbm:pill_herbal": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "counter": "asbestos",
+          "operation": "set",
+          "type": "counter"
+        },
+        {
+          "counter": "black_lung",
+          "operation": "min",
+          "limit_divisor": 5,
+          "type": "counter"
+        },
+        {
+          "counter": "radiation",
+          "amount": -100.0,
+          "type": "counter"
+        },
+        {
+          "effect": "minecraft:nausea",
+          "duration": 200,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:weakness",
+          "duration": 12000,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:mining_fatigue",
+          "duration": 12000,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:poison",
+          "duration": 100,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "hbm:potionsickness",
+          "duration": 12000,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:xanax": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "counter": "digamma",
+          "amount": -0.5,
+          "type": "counter"
+        }
+      ]
+    },
+    "hbm:fmn": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "counter": "digamma",
+          "operation": "min",
+          "amount": 2.0,
+          "type": "counter"
+        },
+        {
+          "effect": "minecraft:blindness",
+          "duration": 60,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:five_htp": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "counter": "digamma",
+          "operation": "set",
+          "type": "counter"
+        },
+        {
+          "effect": "hbm:stability",
+          "duration": 12000,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:pill_iodine": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "effects": [
+            "minecraft:blindness",
+            "minecraft:nausea",
+            "minecraft:mining_fatigue",
+            "minecraft:hunger",
+            "minecraft:slowness",
+            "minecraft:poison",
+            "minecraft:weakness",
+            "minecraft:wither",
+            "hbm:radiation"
+          ],
+          "type": "remove_effects"
+        }
+      ]
+    },
+    "hbm:plan_c": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "sources": [
+            "hbm:euthanized_self",
+            "hbm:euthanized_self2"
+          ],
+          "amount": 1000.0,
+          "repeat": 10,
+          "type": "damage"
+        }
+      ]
+    },
+    "hbm:pill_red": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "effect": "hbm:estradiol",
+          "duration": 72000,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:chocolate": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "chance": 0.04,
+          "sources": [
+            "hbm:overdose"
+          ],
+          "amount": 1000.0,
+          "type": "damage"
+        },
+        {
+          "effect": "minecraft:haste",
+          "duration": 1200,
+          "amplifier": 3,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 1200,
+          "amplifier": 3,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "duration": 1200,
+          "amplifier": 3,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:canteen_vodka": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:nausea",
+          "duration": 200,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        }
+      ]
+    },
+    "hbm:syringe_antidote": {
+      "triggers": [
+        "use",
+        "hit"
+      ],
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "type": "clear_effects"
+        },
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:syringe_empty",
+          "type": "consume_item"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        }
+      ]
+    },
+    "hbm:syringe_awesome": {
+      "triggers": [
+        "use",
+        "hit"
+      ],
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:regeneration",
+          "duration": 1000,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 1000,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "duration": 1000,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 1000,
+          "amplifier": 24,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:haste",
+          "duration": 1000,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 1000,
+          "amplifier": 6,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "duration": 1000,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "duration": 1000,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:absorption",
+          "duration": 1000,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:nausea",
+          "duration": 100,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "hbm:radx",
+          "duration": 1000,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:syringe_empty",
+          "type": "consume_item"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        }
+      ]
+    },
+    "hbm:syringe_poison": {
+      "triggers": [
+        "use",
+        "hit"
+      ],
+      "actions": [
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:syringe_empty",
+          "type": "consume_item"
+        },
+        {
+          "sources": [
+            "hbm:euthanized_self",
+            "hbm:euthanized_self2"
+          ],
+          "amount": 30.0,
+          "other_sources": [
+            "hbm:euthanized"
+          ],
+          "type": "damage"
+        }
+      ]
+    },
+    "hbm:syringe_metal_stimpak": {
+      "triggers": [
+        "use",
+        "hit"
+      ],
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 5.0,
+          "type": "heal"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:syringe_metal_empty",
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:syringe_metal_medx": {
+      "triggers": [
+        "use",
+        "hit"
+      ],
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:resistance",
+          "duration": 4800,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:syringe_metal_empty",
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:syringe_metal_psycho": {
+      "triggers": [
+        "use",
+        "hit"
+      ],
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:resistance",
+          "duration": 2400,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 2400,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:syringe_metal_empty",
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:syringe_metal_super": {
+      "triggers": [
+        "use",
+        "hit"
+      ],
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 25.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:slowness",
+          "duration": 200,
+          "type": "effect"
+        },
+        {
+          "seconds": 15,
+          "type": "potion_sickness"
+        },
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:syringe_metal_empty",
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:med_bag": {
+      "triggers": [
+        "use"
+      ],
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "type": "restore_health"
+        },
+        {
+          "effects": [
+            "minecraft:blindness",
+            "minecraft:nausea",
+            "minecraft:mining_fatigue",
+            "minecraft:hunger",
+            "minecraft:slowness",
+            "minecraft:poison",
+            "minecraft:weakness",
+            "minecraft:wither",
+            "hbm:radiation"
+          ],
+          "type": "remove_effects"
+        },
+        {
+          "seconds": 15,
+          "type": "potion_sickness"
+        },
+        {
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:syringe_taint": {
+      "triggers": [
+        "use",
+        "hit"
+      ],
+      "actions": [
+        {
+          "effect": "hbm:taint",
+          "duration": 1200,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:nausea",
+          "duration": 100,
+          "type": "effect"
+        },
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:syringe_metal_empty",
+          "type": "consume_item"
+        },
+        {
+          "item": "hbm:bottle2_empty",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:cbt_device": {
+      "triggers": [
+        "use"
+      ],
+      "actions": [
+        {
+          "effect": "hbm:bang",
+          "duration": 30,
+          "type": "effect"
+        },
+        {
+          "type": "consume_item"
+        },
+        {
+          "sound": "hbm:item.vice",
+          "type": "sound"
+        }
+      ]
+    },
+    "hbm:syringe_mkunicorn": {
+      "triggers": [
+        "hit"
+      ],
+      "actions": [
+        {
+          "counter": "contagion",
+          "operation": "set",
+          "amount": 216000.0,
+          "type": "counter"
+        },
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:euphemium_stopper": {
+      "triggers": [
+        "use"
+      ],
+      "actions": [
+        {
+          "effect": "minecraft:weakness",
+          "duration": 600,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:slowness",
+          "duration": 600,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:mining_fatigue",
+          "duration": 600,
+          "amplifier": 9,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:radaway": {
+      "triggers": [
+        "use"
+      ],
+      "actions": [
+        {
+          "effect": "hbm:radaway",
+          "duration": 140,
+          "extend": true,
+          "type": "effect"
+        },
+        {
+          "sound": "hbm:item.radaway",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:iv_empty",
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:radaway_strong": {
+      "triggers": [
+        "use"
+      ],
+      "actions": [
+        {
+          "effect": "hbm:radaway",
+          "duration": 350,
+          "extend": true,
+          "type": "effect"
+        },
+        {
+          "sound": "hbm:item.radaway",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:iv_empty",
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:radaway_flush": {
+      "triggers": [
+        "use"
+      ],
+      "actions": [
+        {
+          "effect": "hbm:radaway",
+          "duration": 500,
+          "extend": true,
+          "type": "effect"
+        },
+        {
+          "sound": "hbm:item.radaway",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:iv_empty",
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:iv_empty": {
+      "triggers": [
+        "use"
+      ],
+      "actions": [
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:iv_blood",
+          "type": "consume_item"
+        },
+        {
+          "amount": 5.0,
+          "type": "drain_health"
+        }
+      ]
+    },
+    "hbm:iv_blood": {
+      "triggers": [
+        "use"
+      ],
+      "actions": [
+        {
+          "sound": "hbm:item.radaway",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:iv_empty",
+          "type": "consume_item"
+        },
+        {
+          "amount": 5.0,
+          "type": "heal"
+        }
+      ]
+    },
+    "hbm:iv_xp_empty": {
+      "triggers": [
+        "use"
+      ],
+      "actions": [
+        {
+          "sound": "hbm:item.syringe",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:iv_xp",
+          "type": "consume_item"
+        },
+        {
+          "amount": -100,
+          "type": "experience"
+        }
+      ]
+    },
+    "hbm:iv_xp": {
+      "triggers": [
+        "use"
+      ],
+      "actions": [
+        {
+          "sound": "minecraft:entity.experience_orb.pickup",
+          "type": "sound"
+        },
+        {
+          "remainder": "hbm:iv_xp_empty",
+          "type": "consume_item"
+        },
+        {
+          "amount": 100,
+          "type": "experience"
+        }
+      ]
+    },
+    "hbm:can_smart": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 600,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:can_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:ring_pull",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:can_creature": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:can_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:ring_pull",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:can_redbomb": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:can_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:ring_pull",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:can_mrsugar": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:haste",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:can_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:ring_pull",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:can_overcharge": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 600,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:can_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:ring_pull",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:can_luna": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:can_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:ring_pull",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:can_bepis": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "amplifier": 3,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 600,
+          "amplifier": 3,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:can_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:ring_pull",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:can_breen": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:nausea",
+          "duration": 600,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:can_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:ring_pull",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:can_mug": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "effect": "minecraft:resistance",
+          "duration": 3600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "duration": 1200,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:can_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:ring_pull",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:bottle_nuka": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 4.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:haste",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "counter": "radiation",
+          "amount": 5.0,
+          "type": "counter"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:bottle_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:cap_nuka",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:bottle_cherry": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 6.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "counter": "radiation",
+          "amount": 5.0,
+          "type": "counter"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:bottle_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:cap_nuka",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:bottle_quantum": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 10.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "counter": "radiation",
+          "amount": 15.0,
+          "type": "counter"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:bottle_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:cap_quantum",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:bottle2_korl": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 6.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:haste",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:bottle_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:cap_korl",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:bottle2_fritz": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 6.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 600,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "duration": 600,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:bottle_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:cap_fritz",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:bottle_sparkle": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 10.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 2400,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 2400,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 2400,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:haste",
+          "duration": 2400,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "counter": "radiation",
+          "amount": 5.0,
+          "type": "counter"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:bottle_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:cap_sparkle",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:bottle_rad": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 10.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 2400,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 2400,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "duration": 2400,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 2400,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:haste",
+          "duration": 2400,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "counter": "radiation",
+          "amount": 15.0,
+          "type": "counter"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "remainder": "hbm:bottle_empty",
+          "type": "consume_item"
+        },
+        {
+          "survival_only": true,
+          "item": "hbm:cap_rad",
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:chocolate_milk": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:coffee": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 10.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 1200,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:coffee_radium": {
+      "block_when_potion_sick": true,
+      "actions": [
+        {
+          "amount": 10.0,
+          "type": "heal"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 1200,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "counter": "radiation",
+          "amount": 500.0,
+          "type": "counter"
+        },
+        {
+          "seconds": 5,
+          "type": "potion_sickness"
+        },
+        {
+          "survival_only": true,
+          "type": "consume_item"
+        }
+      ]
+    },
+    "hbm:apple_lead": {
+      "actions": [
+        {
+          "effect": "hbm:lead",
+          "duration": 300,
+          "amplifier": 2,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:apple_lead_ingot": {
+      "actions": [
+        {
+          "effect": "hbm:lead",
+          "duration": 1200,
+          "amplifier": 4,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:apple_lead_block": {
+      "actions": [
+        {
+          "sources": [
+            "hbm:lead"
+          ],
+          "amount": 500.0,
+          "type": "damage"
+        }
+      ]
+    },
+    "hbm:apple_schrabidium": {
+      "actions": [
+        {
+          "effect": "minecraft:regeneration",
+          "duration": 600,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 6000,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "duration": 6000,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:apple_schrabidium_ingot": {
+      "actions": [
+        {
+          "effect": "minecraft:regeneration",
+          "duration": 1200,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 1200,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "duration": 1200,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 1200,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:haste",
+          "duration": 1200,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 1200,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "duration": 1200,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "duration": 1200,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:absorption",
+          "duration": 1200,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:saturation",
+          "duration": 1200,
+          "amplifier": 9,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:apple_schrabidium_block": {
+      "actions": [
+        {
+          "effect": "minecraft:regeneration",
+          "duration": 2147483647,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 2147483647,
+          "amplifier": 1,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "duration": 2147483647,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:strength",
+          "duration": 2147483647,
+          "amplifier": 9,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:haste",
+          "duration": 2147483647,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 2147483647,
+          "amplifier": 3,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "duration": 2147483647,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "duration": 2147483647,
+          "amplifier": 24,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:absorption",
+          "duration": 2147483647,
+          "amplifier": 14,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:saturation",
+          "duration": 2147483647,
+          "amplifier": 99,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:apple_euphemium": {
+      "actions": [
+        {
+          "effect": "minecraft:resistance",
+          "duration": 2147483647,
+          "amplifier": 120,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "duration": 2147483647,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:saturation",
+          "duration": 2147483647,
+          "amplifier": 120,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:cotton_candy": {
+      "actions": [
+        {
+          "effect": "minecraft:poison",
+          "duration": 300,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:wither",
+          "duration": 100,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:weakness",
+          "duration": 500,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:speed",
+          "duration": 500,
+          "amplifier": 2,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:resistance",
+          "duration": 600,
+          "amplifier": 4,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:mucho_mango": {
+      "actions": [
+        {
+          "effect": "minecraft:speed",
+          "duration": 200,
+          "type": "effect"
+        }
+      ]
+    },
+    "hbm:schnitzel_vegan": {
+      "actions": [
+        {
+          "effect": "minecraft:blindness",
+          "duration": 200,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:nausea",
+          "duration": 600,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:hunger",
+          "duration": 3600,
+          "amplifier": 4,
+          "type": "effect"
+        },
+        {
+          "effect": "minecraft:wither",
+          "duration": 60,
+          "type": "effect"
+        },
+        {
+          "seconds": 100,
+          "type": "ignite"
+        },
+        {
+          "y": 2.0,
+          "type": "motion"
+        }
+      ]
+    },
+    "hbm:tem_flakes": {
+      "actions": [
+        {
+          "amount": 2.0,
+          "type": "heal"
+        }
+      ]
+    },
+    "hbm:tem_flakes_normal": {
+      "actions": [
+        {
+          "amount": 2.0,
+          "type": "heal"
+        }
+      ]
+    },
+    "hbm:tem_flakes_expensive": {
+      "actions": [
+        {
+          "amount": 2.0,
+          "type": "heal"
+        }
+      ]
+    },
+    "hbm:canned_conserve_beef": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_tuna": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_mystery": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_pashtet": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_cheese": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_slime": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_milk": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_ass": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_pizza": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_tube": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_tomato": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_asbestos": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_bhole": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_hotdogs": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_leftovers": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_yogurt": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_stew": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_chinese": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_oil": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_fist": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        },
+        {
+          "sources": [
+            "minecraft:magic"
+          ],
+          "amount": 2.0,
+          "type": "damage"
+        }
+      ]
+    },
+    "hbm:canned_conserve_spam": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_fried": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_napalm": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_diesel": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_kerosene": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_recursion": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        },
+        {
+          "chance": 0.9,
+          "item": "hbm:canned_conserve_recursion",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:canned_conserve_bark": {
+      "actions": [
+        {
+          "item": "hbm:can_key",
+          "drop_if_full": false,
+          "type": "give_item"
+        }
+      ]
+    },
+    "hbm:cigarette": {
+      "actions": [
+        {
+          "counter": "black_lung",
+          "amount": 2000.0,
+          "type": "counter"
+        },
+        {
+          "counter": "asbestos",
+          "amount": 2000.0,
+          "type": "counter"
+        },
+        {
+          "counter": "radiation",
+          "amount": 100.0,
+          "type": "counter"
+        },
+        {
+          "sound": "hbm:player.cough",
+          "type": "sound"
+        }
+      ]
+    },
+    "hbm:crackpipe": {
+      "actions": [
+        {
+          "counter": "black_lung",
+          "amount": 500.0,
+          "type": "counter"
+        },
+        {
+          "effect": "minecraft:nausea",
+          "duration": 200,
+          "type": "effect"
+        },
+        {
+          "amount": 10.0,
+          "type": "heal"
+        },
+        {
+          "sound": "hbm:player.cough",
+          "type": "sound"
+        }
+      ]
+    },
+    "hbm:bdcl": {
+      "actions": [
+        {
+          "sound": "hbm:player.groan",
+          "type": "sound"
+        }
+      ]
+    }
+  }
+}

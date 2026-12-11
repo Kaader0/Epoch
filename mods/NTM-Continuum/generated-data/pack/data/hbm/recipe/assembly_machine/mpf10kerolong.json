@@ -1,0 +1,24 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpf10kerolong",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:plates/aluminium",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 6
+    }
+  ],
+  "output_items": [
+    "hbm:mp_fuselage_10_long_kerosene"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 76544
+}

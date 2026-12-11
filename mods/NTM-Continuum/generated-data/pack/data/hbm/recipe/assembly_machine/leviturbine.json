@@ -1,0 +1,82 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.leviturbine",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 6
+    },
+    {
+      "material": "steel",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/titanium",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:ingots/any_resistant_alloy",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:turbine_tungsten",
+      "count": 5
+    },
+    {
+      "ingredient": "hbm:turbine_titanium",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:flywheel_beryllium"
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 48
+    },
+    {
+      "material": "dura_steel",
+      "shape": "pipe",
+      "count": 16
+    },
+    {
+      "material": "steel",
+      "shape": "pipe",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:machine_chungus"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 37376,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_heavy_frame",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:item_expensive_ferro_plating",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:turbine_tungsten",
+      "count": 5
+    },
+    {
+      "ingredient": "hbm:turbine_titanium",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:flywheel_beryllium"
+    },
+    {
+      "material": "gold",
+      "shape": "densewire",
+      "count": 64
+    }
+  ]
+}

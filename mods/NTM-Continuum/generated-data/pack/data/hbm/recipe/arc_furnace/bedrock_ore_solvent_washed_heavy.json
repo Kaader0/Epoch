@@ -1,0 +1,21 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_solvent_washed_heavy"
+  },
+  "molten_outputs": [
+    {
+      "material": "tungsten",
+      "amount": 216
+    },
+    {
+      "material": "lead",
+      "amount": 216
+    },
+    {
+      "material": "gold",
+      "amount": 120
+    }
+  ],
+  "order": 34
+}

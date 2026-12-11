@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:steel_scaffold_red",
+  "output": {
+    "id": "hbm:powder_steel_tiny",
+    "count": 4
+  }
+}

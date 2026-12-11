@@ -1,0 +1,10 @@
+{
+  "type": "hbm:cyclotron",
+  "particle": "hbm:part_carbon",
+  "input": {
+    "ingredient": "hbm:powder_astatine"
+  },
+  "output": "hbm:powder_actinium",
+  "antimatter": 10,
+  "order": 27
+}

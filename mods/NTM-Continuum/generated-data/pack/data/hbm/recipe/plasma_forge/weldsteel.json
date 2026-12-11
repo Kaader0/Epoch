@@ -1,0 +1,19 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.weldsteel",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:plate_welded_steel"
+  ],
+  "duration": 50,
+  "power": 500,
+  "auto_switch_group": "autoswitch.weldPlates",
+  "order": 16,
+  "ignition_temp": 500000
+}

@@ -1,0 +1,22 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.firecloth",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/asbestos"
+    },
+    {
+      "ingredient": "minecraft:string",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:asbestos_cloth",
+      "count": 4
+    }
+  ],
+  "duration": 50,
+  "power": 100,
+  "order": 6912
+}

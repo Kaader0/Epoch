@@ -1,0 +1,12 @@
+{
+  "type": "hbm:press",
+  "stamp": "c9",
+  "input": {
+    "ingredient": "#c:plates/gunmetal"
+  },
+  "output": {
+    "id": "hbm:casing_small",
+    "count": 4
+  },
+  "order": 24
+}

@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.colloid.0",
+  "input_items": [
+    {
+      "ingredient": "hbm:dust"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:colloid",
+      "amount": 500
+    }
+  ],
+  "duration": 20,
+  "order": 7
+}

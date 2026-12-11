@@ -1,0 +1,15 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_dres_nonmetal",
+  "molten": [
+    {
+      "material": "silicon",
+      "amount": 1152
+    }
+  ],
+  "byproducts": [
+    "ntmspace:bedrock_ore_crumbs_dres_nonmetal"
+  ],
+  "duration": 20,
+  "order": 96
+}

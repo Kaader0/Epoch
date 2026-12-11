@@ -1,0 +1,44 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.algaefilm",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/aluminium",
+      "count": 8
+    },
+    {
+      "ingredient": "ntmspace:saltleaf",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:fan"
+    },
+    {
+      "ingredient": "hbm:steel_beam",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:fence_metal",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "ntmspace:algae_film"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 90885,
+  "input_items_expensive": [
+    {
+      "ingredient": "ntmspace:item_expensive_stainless_beam"
+    },
+    {
+      "ingredient": "ntmspace:saltleaf",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:fence_metal",
+      "count": 4
+    }
+  ]
+}

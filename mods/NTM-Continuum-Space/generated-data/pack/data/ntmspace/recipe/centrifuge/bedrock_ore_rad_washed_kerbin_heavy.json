@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_kerbin_heavy"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_zinc",
+      "count": 3
+    },
+    "ntmspace:bedrock_ore_crumbs_kerbin_heavy"
+  ],
+  "order": 209
+}

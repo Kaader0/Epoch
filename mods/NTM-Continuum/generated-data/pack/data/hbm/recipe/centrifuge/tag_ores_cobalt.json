@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/cobalt"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_cobalt",
+      "count": 2
+    },
+    "hbm:powder_iron",
+    "hbm:powder_copper",
+    "minecraft:gravel"
+  ],
+  "order": 50
+}

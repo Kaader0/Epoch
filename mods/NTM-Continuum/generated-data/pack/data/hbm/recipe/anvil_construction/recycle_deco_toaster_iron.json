@@ -1,0 +1,30 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:deco_toaster_iron"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_iron",
+      "count": 3
+    },
+    {
+      "id": "hbm:scrap"
+    },
+    {
+      "id": "hbm:coil_tungsten"
+    },
+    {
+      "id": "minecraft:bread",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:fusion_core",
+      "chance": 0.01
+    }
+  ],
+  "tier": 2,
+  "order": 238
+}

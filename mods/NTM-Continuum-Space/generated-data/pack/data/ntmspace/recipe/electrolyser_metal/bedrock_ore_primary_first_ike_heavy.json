@@ -1,0 +1,15 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "ntmspace:bedrock_ore_primary_first_ike_heavy",
+  "molten": [
+    {
+      "material": "lead",
+      "amount": 1152
+    }
+  ],
+  "byproducts": [
+    "ntmspace:bedrock_ore_crumbs_ike_heavy"
+  ],
+  "duration": 20,
+  "order": 114
+}

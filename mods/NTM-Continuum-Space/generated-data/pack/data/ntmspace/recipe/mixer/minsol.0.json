@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.minsol.0",
+  "input_items": [
+    {
+      "ingredient": "#ntmspace:ores/ore_mineral"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:minsol",
+      "amount": 500
+    }
+  ],
+  "duration": 50,
+  "order": 40
+}

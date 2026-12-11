@@ -1,0 +1,6 @@
+{
+  "type": "hbm:solidification",
+  "input": "hbm:lead",
+  "amount": 100,
+  "output": "hbm:ingot_lead"
+}

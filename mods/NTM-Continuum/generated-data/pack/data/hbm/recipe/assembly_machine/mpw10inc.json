@@ -1,0 +1,30 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpw10inc",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_10"
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/any_highexplosive",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dusts/red_phosphorus",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:circuit_basic"
+    }
+  ],
+  "output_items": [
+    "hbm:mp_warhead_10_incendiary"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 80128
+}

@@ -1,0 +1,15 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:dusts/lapis"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:lapis_lazuli"
+    }
+  ],
+  "tier": 3,
+  "order": 39
+}

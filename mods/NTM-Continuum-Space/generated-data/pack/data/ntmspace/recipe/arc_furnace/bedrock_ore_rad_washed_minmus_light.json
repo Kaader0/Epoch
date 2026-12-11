@@ -1,0 +1,13 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_rad_washed_minmus_light"
+  },
+  "molten_outputs": [
+    {
+      "material": "copper",
+      "amount": 72
+    }
+  ],
+  "order": 167
+}

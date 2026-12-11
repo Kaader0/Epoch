@@ -1,0 +1,31 @@
+{
+  "type": "ntmspace:cryo_distill",
+  "name": "cryo.dunaair",
+  "input_fluids": [
+    {
+      "type": "ntmspace:dunaair",
+      "amount": 100
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:carbondioxide",
+      "amount": 70
+    },
+    {
+      "type": "ntmspace:nitrogen",
+      "amount": 15
+    },
+    {
+      "type": "ntmspace:argon",
+      "amount": 10
+    },
+    {
+      "type": "hbm:oxygen",
+      "amount": 5
+    }
+  ],
+  "duration": 1,
+  "power": 20000,
+  "order": 7
+}

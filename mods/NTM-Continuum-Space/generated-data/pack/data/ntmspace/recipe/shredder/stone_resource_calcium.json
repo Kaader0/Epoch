@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "ntmspace:stone_resource_calcium",
+  "output": {
+    "id": "hbm:powder_calcium",
+    "count": 6
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "hbm:holotape_damaged",
+    "hbm:holotape_image_holo_restored",
+    "hbm:nuke_fstbmb",
+    "hbm:rbmk_fuel_drx",
+    "hbm:rbmk_pellet_drx"
+  ]
+}

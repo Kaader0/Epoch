@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:bedrock_ore_primary_first_rare"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_cobalt",
+      "count": 5
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_cobalt",
+      "count": 5
+    },
+    {
+      "id": "hbm:bedrock_ore_fragment_rare",
+      "count": 5
+    },
+    "hbm:bedrock_ore_crumbs_rare"
+  ],
+  "order": 98
+}

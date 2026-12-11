@@ -1,0 +1,11 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_base_laythe_nonmetal"
+  },
+  "outputs": [
+    "ntmspace:bedrock_ore_primary_laythe_nonmetal",
+    "minecraft:gravel"
+  ],
+  "order": 870
+}

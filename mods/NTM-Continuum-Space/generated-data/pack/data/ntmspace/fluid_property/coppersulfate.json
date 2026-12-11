@@ -1,0 +1,8 @@
+{
+  "type": "liquid",
+  "color": "#55E5CF",
+  "temperature": 20,
+  "flags": [
+    "viscous"
+  ]
+}

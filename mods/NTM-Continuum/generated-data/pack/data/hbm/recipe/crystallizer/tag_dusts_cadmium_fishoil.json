@@ -1,0 +1,16 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:dusts/cadmium"
+  },
+  "acid": {
+    "type": "hbm:fishoil",
+    "amount": 4000
+  },
+  "output": {
+    "id": "hbm:ingot_rubber",
+    "count": 16
+  },
+  "duration": 100,
+  "order": 65
+}

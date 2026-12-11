@@ -1,0 +1,19 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "ingredient": "hbm:warhead_mirv"
+    },
+    {
+      "ingredient": "hbm:fuel_tank_large"
+    },
+    {
+      "ingredient": "hbm:thruster_large",
+      "count": 3
+    }
+  ],
+  "output": "hbm:missile_nuclear_cluster",
+  "duration": 600,
+  "consumption": 50000,
+  "order": 40
+}

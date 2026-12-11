@@ -1,0 +1,26 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.helium3",
+  "input_items": [
+    {
+      "ingredient": "hbm:moon_turf"
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:helium3",
+      "amount": 500
+    }
+  ],
+  "duration": 25,
+  "power": 2000,
+  "icon": {
+    "id": "hbm:gas_full",
+    "item_data": {
+      "fluid": "hbm:helium3",
+      "fluid_amount": 1000
+    }
+  },
+  "custom_localization": true,
+  "order": 5
+}

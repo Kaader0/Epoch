@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_tekto_heavy"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_lead",
+      "count": 9
+    },
+    "ntmspace:bedrock_ore_crumbs_tekto_heavy"
+  ],
+  "order": 927
+}

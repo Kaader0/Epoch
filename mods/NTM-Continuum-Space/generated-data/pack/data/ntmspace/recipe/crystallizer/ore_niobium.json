@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:ores/niobium"
+  },
+  "acid": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 500
+  },
+  "output": "ntmspace:crystal_niobium",
+  "duration": 600,
+  "productivity": 0.05,
+  "order": 20
+}

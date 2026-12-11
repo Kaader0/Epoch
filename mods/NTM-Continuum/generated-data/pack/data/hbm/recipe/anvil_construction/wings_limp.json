@@ -1,0 +1,24 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "minecraft:bone",
+      "count": 16
+    },
+    {
+      "ingredient": "minecraft:leather",
+      "count": 4
+    },
+    {
+      "ingredient": "minecraft:feather",
+      "count": 24
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:wings_limp"
+    }
+  ],
+  "tier": 2,
+  "order": 96
+}

@@ -1,0 +1,73 @@
+{
+  "entries": [
+    {
+      "item": "hbm:nugget_u238",
+      "min": 3,
+      "max": 12,
+      "weight": 5
+    },
+    {
+      "item": "hbm:nugget_pu240",
+      "min": 3,
+      "max": 8,
+      "weight": 5
+    },
+    {
+      "item": "hbm:nugget_neptunium",
+      "min": 1,
+      "max": 4,
+      "weight": 3
+    },
+    {
+      "item": "hbm:rod_u238",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:rod_dual_u238",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:rod_quad_u238",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:bottle_quantum",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:gas_mask_m65",
+      "min": 1,
+      "max": 1,
+      "weight": 5,
+      "components": {
+        "minecraft:damage": 60
+      }
+    },
+    {
+      "item": "hbm:hazmat_kit",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:gas_mask_filter",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:yellow_barrel",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    }
+  ]
+}

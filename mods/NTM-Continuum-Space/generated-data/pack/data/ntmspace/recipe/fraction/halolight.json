@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "ntmspace:halolight",
+  "left": {
+    "type": "hbm:phosgene",
+    "amount": 35
+  },
+  "right": {
+    "type": "ntmspace:chloroethane",
+    "amount": 75
+  }
+}

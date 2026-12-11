@@ -1,0 +1,13 @@
+{
+  "type": "hbm:tool_conversion",
+  "tool": "bolt",
+  "from": "hbm:watz_casing",
+  "to": "hbm:watz_casing_tooled",
+  "materials": [
+    {
+      "material": "dura_steel",
+      "shape": "bolt",
+      "count": 4
+    }
+  ]
+}

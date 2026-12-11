@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_dres_crystal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_borax",
+      "count": 9
+    },
+    "ntmspace:bedrock_ore_crumbs_dres_crystal"
+  ],
+  "order": 657
+}

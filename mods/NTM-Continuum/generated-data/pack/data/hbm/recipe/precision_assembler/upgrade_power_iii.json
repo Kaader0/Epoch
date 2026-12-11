@@ -1,0 +1,53 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.upgrade_power_iii",
+  "input_items": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor_tantalium",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:upgrade_power_2"
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:solvent",
+      "amount": 500
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:upgrade_power_3",
+        "weight": 25
+      },
+      {
+        "data": {
+          "id": "hbm:broken_item",
+          "item_data": {
+            "broken_item": "hbm:upgrade_power_3"
+          }
+        },
+        "weight": 75
+      }
+    ]
+  ],
+  "duration": 400,
+  "power": 25000,
+  "order": 28,
+  "requires": [
+    "enable_528"
+  ],
+  "golem:requires": [
+    "enable_528"
+  ]
+}

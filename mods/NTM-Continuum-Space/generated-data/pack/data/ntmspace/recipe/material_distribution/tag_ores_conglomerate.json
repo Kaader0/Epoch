@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "#c:ores/conglomerate",
+  "materials": [
+    {
+      "material": "conglomerate",
+      "amount": 288
+    }
+  ]
+}

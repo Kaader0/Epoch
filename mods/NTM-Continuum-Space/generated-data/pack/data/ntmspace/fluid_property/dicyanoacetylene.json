@@ -1,0 +1,16 @@
+{
+  "type": "gaseous",
+  "color": "#675A9F",
+  "temperature": 20,
+  "hazard": {
+    "poison": 1,
+    "flammability": 2,
+    "reactivity": 1,
+    "symbol": "none"
+  },
+  "traits": {
+    "flammable": {
+      "energy": 7320000
+    }
+  }
+}

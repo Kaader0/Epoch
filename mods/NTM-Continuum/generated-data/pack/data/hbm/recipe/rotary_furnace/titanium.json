@@ -1,0 +1,19 @@
+{
+  "type": "hbm:rotary_furnace",
+  "inputs": [
+    {
+      "ingredient": "hbm:powder_flux"
+    }
+  ],
+  "fluid": {
+    "type": "hbm:titanium_tetrachloride",
+    "amount": 1000
+  },
+  "output": {
+    "material": "titanium",
+    "amount": 288
+  },
+  "duration": 40,
+  "steam": 100,
+  "order": 12
+}

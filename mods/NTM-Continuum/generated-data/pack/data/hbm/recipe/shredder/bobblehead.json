@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "hbm:bobblehead",
+  "output": "hbm:scrap_plastic_board_blank"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_gold"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_gold",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_gold",
+      "count": 2
+    },
+    "hbm:nugget_mercury",
+    "hbm:powder_lithium_tiny"
+  ],
+  "order": 156
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.warheadcl1",
+  "input_items": [
+    {
+      "ingredient": "hbm:warhead_generic_small"
+    },
+    {
+      "ingredient": "hbm:pellet_cluster",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:warhead_cluster_small"
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 67840
+}

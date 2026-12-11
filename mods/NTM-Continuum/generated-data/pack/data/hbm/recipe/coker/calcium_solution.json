@@ -1,0 +1,10 @@
+{
+  "type": "hbm:coker",
+  "input": "hbm:calcium_solution",
+  "amount": 125,
+  "output": "hbm:powder_calcium",
+  "byproduct": {
+    "type": "hbm:spentsteam",
+    "amount": 100
+  }
+}

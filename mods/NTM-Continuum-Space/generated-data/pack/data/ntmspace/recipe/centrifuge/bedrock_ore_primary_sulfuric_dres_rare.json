@@ -1,0 +1,17 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_sulfuric_dres_rare"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_nosulfuric_dres_rare",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_dres_rare",
+      "count": 2
+    }
+  ],
+  "order": 603
+}

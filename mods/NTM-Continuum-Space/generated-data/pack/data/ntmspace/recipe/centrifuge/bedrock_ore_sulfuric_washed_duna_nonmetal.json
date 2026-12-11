@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_duna_nonmetal"
+  },
+  "outputs": [
+    {
+      "id": "hbm:bedrock_ore_fragment_sulfur",
+      "count": 9
+    },
+    "ntmspace:bedrock_ore_crumbs_duna_nonmetal"
+  ],
+  "order": 462
+}

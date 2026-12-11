@@ -1,0 +1,16 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/aluminium"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:fluid_duct_box_white_3"
+    }
+  ],
+  "tier": 2,
+  "overlay": "construction",
+  "order": 141
+}

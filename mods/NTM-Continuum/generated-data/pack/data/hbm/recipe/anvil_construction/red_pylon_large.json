@@ -1,0 +1,28 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:concretes",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:steel_scaffold",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:coil_copper",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:red_pylon_large"
+    }
+  ],
+  "tier": 2,
+  "order": 99
+}

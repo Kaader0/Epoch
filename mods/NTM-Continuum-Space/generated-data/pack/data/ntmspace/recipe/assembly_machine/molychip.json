@@ -1,0 +1,22 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.molyChip",
+  "input_items": [
+    {
+      "ingredient": "hbm:powder_molysite"
+    },
+    {
+      "ingredient": "#c:billets/red_copper"
+    },
+    {
+      "material": "gold",
+      "shape": "wire"
+    }
+  ],
+  "output_items": [
+    "ntmspace:circuit_molychip"
+  ],
+  "duration": 100,
+  "power": 1500,
+  "order": 8963
+}

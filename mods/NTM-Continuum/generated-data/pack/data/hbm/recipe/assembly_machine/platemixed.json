@@ -1,0 +1,25 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.platemixed",
+  "input_items": [
+    {
+      "ingredient": "#c:plates/copper",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:neutron_reflector"
+    },
+    {
+      "ingredient": "#c:plates/saturnite"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:plate_mixed",
+      "count": 4
+    }
+  ],
+  "duration": 50,
+  "power": 100,
+  "order": 3328
+}

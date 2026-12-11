@@ -1,0 +1,47 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.fusionpipes",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 4
+    },
+    {
+      "material": "copper",
+      "shape": "pipe",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:motor",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_basic"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:fusion_component_motor",
+      "count": 4
+    }
+  ],
+  "duration": 100,
+  "power": 100,
+  "order": 47872,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_plastic"
+    },
+    {
+      "material": "copper",
+      "shape": "pipe",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_circuit"
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.tcalloy"
+  ]
+}

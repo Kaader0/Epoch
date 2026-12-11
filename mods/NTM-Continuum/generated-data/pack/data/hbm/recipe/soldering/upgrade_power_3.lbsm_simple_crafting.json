@@ -1,0 +1,34 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:upgrade_power_3",
+  "duration": 400,
+  "consumption": 25000,
+  "fluid": {
+    "type": "hbm:solvent",
+    "amount": 500
+  },
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 4
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:upgrade_power_2"
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 4
+    }
+  ],
+  "requires": [
+    "!enable_528",
+    "lbsm_simple_crafting"
+  ],
+  "order": 34
+}

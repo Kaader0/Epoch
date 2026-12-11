@@ -1,0 +1,8 @@
+{
+  "type": "hbm:arc_furnace",
+  "input": {
+    "ingredient": "hbm:sand_quartz"
+  },
+  "solid_output": "hbm:glass_quartz",
+  "order": 11
+}

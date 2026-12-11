@@ -1,0 +1,6 @@
+{
+  "type": "hbm:lemegeton",
+  "input": "#c:ingots/u238",
+  "output": "hbm:ingot_u235",
+  "order": 15
+}

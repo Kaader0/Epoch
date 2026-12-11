@@ -1,0 +1,12 @@
+{
+  "type": "hbm:fraction",
+  "input": "hbm:egg",
+  "left": {
+    "type": "hbm:cholesterol",
+    "amount": 50
+  },
+  "right": {
+    "type": "hbm:radiosolvent",
+    "amount": 50
+  }
+}

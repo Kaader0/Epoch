@@ -1,0 +1,31 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.explastic",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:ingots/any_plastic",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 8
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:solvent",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:item_expensive_plastic"
+  ],
+  "duration": 120,
+  "power": 100000,
+  "order": 12,
+  "ignition_temp": 1000000
+}

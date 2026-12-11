@@ -1,0 +1,29 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.mpt15bf",
+  "input_items": [
+    {
+      "ingredient": "hbm:seg_15"
+    },
+    {
+      "material": "dura_steel",
+      "shape": "pipe",
+      "count": 5
+    },
+    {
+      "material": "tungsten",
+      "shape": "castplate",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/saturnite",
+      "count": 16
+    }
+  ],
+  "output_items": [
+    "hbm:mp_thruster_15_balefire"
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 74240
+}

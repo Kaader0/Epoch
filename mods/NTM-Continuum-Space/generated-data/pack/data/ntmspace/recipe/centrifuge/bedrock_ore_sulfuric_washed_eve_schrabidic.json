@@ -1,0 +1,14 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_sulfuric_washed_eve_schrabidic"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_fragment_solinium",
+      "count": 9
+    },
+    "ntmspace:bedrock_ore_crumbs_eve_schrabidic"
+  ],
+  "order": 732
+}

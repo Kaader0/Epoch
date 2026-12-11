@@ -1,0 +1,23 @@
+{
+  "type": "hbm:mixer",
+  "name": "mixer.alumina.1",
+  "input_items": [
+    {
+      "ingredient": "hbm:chunk_ore_cryolite"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:sodium_aluminate",
+      "amount": 150
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:alumina",
+      "amount": 300
+    }
+  ],
+  "duration": 40,
+  "order": 47
+}

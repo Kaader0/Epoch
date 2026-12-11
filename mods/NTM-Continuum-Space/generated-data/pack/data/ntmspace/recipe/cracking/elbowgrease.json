@@ -1,0 +1,12 @@
+{
+  "type": "hbm:cracking",
+  "input": "ntmspace:elbowgrease",
+  "left": {
+    "type": "hbm:mercury",
+    "amount": 70
+  },
+  "right": {
+    "type": "hbm:sourgas",
+    "amount": 50
+  }
+}

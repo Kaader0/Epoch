@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#hbm:blast_resistant/nuclear",
+    "ntmspace:machine_htr3",
+    "ntmspace:machine_htrf4neo",
+    "ntmspace:machine_magma",
+    "ntmspace:machine_xenon_thruster"
+  ]
+}

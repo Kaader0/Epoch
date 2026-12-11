@@ -1,0 +1,21 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:bedrock_ore_primary_solvent_minmus_rare"
+  },
+  "outputs": [
+    {
+      "id": "ntmspace:bedrock_ore_primary_nosolvent_minmus_rare",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_sulfuric_byproduct_minmus_rare",
+      "count": 2
+    },
+    {
+      "id": "ntmspace:bedrock_ore_solvent_byproduct_minmus_rare",
+      "count": 2
+    }
+  ],
+  "order": 349
+}

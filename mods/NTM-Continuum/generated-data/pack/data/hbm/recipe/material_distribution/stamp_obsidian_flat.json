@@ -1,0 +1,10 @@
+{
+  "type": "hbm:material_distribution",
+  "input": "hbm:stamp_obsidian_flat",
+  "materials": [
+    {
+      "material": "obsidian",
+      "amount": 216
+    }
+  ]
+}

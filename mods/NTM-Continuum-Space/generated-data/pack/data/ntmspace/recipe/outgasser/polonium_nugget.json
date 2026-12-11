@@ -1,0 +1,14 @@
+{
+  "type": "hbm:outgasser",
+  "name": "outgasser.polonium_nugget",
+  "input_items": [
+    {
+      "ingredient": "#c:nuggets/bismuth"
+    }
+  ],
+  "output_items": [
+    "hbm:nugget_polonium"
+  ],
+  "duration": 10000,
+  "order": 6
+}

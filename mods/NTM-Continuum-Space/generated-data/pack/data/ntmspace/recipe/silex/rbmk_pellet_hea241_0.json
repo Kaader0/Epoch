@@ -1,0 +1,25 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_hea241",
+    "stage": 0
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "xray",
+  "outputs": [
+    {
+      "data": "hbm:nugget_am241",
+      "weight": 100
+    },
+    {
+      "data": "ntmspace:nugget_bk247",
+      "weight": 1
+    },
+    {
+      "data": "ntmspace:nuclear_waste_short_tiny_americium241",
+      "weight": 4
+    }
+  ],
+  "order": 69
+}

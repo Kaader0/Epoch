@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "minecraft:nether_quartz_ore",
+  "output": {
+    "id": "hbm:powder_quartz",
+    "count": 2
+  }
+}

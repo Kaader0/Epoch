@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "ntmspace:bobblehead_juice",
+    "ntmspace:ore_asbestos",
+    "ntmspace:ore_asbestos_dres",
+    "ntmspace:ore_asbestos_duna",
+    "ntmspace:ore_asbestos_eve",
+    "ntmspace:ore_asbestos_ike",
+    "ntmspace:ore_asbestos_laythe",
+    "ntmspace:ore_asbestos_minmus",
+    "ntmspace:ore_asbestos_moho",
+    "ntmspace:ore_asbestos_mun",
+    "ntmspace:ore_asbestos_tekto"
+  ]
+}
