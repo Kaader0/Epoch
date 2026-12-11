@@ -188,3 +188,31 @@ idea {
         downloadJavadoc = true
     }
 }
+// ---------------------------------------------------------------------------
+// Epoch bundle: nest every mod built from ../mods into this jar (NeoForge jar-in-jar).
+// Run ../tools/build-all.sh first: it builds each mod and drops its jar in ../build/mods.
+// Each nested mod keeps its own mod id; players only install the Epoch jar.
+// ---------------------------------------------------------------------------
+def bundleDir = file("../build/mods")
+def bundleMeta = layout.buildDirectory.dir("epochBundle")
+
+var epochBundleMetadata = tasks.register("epochBundleMetadata") {
+    inputs.dir(bundleDir).optional()
+    outputs.dir(bundleMeta)
+    doLast {
+        def jars = (bundleDir.listFiles() ?: []).findAll { it.name.endsWith(".jar") }.sort { it.name }.collect {
+            [identifier  : [group: "epoch.bundled", artifact: it.name - ".jar"],
+             version     : [range: "[0,)", artifactVersion: "0"],
+             path        : "META-INF/jarjar/${it.name}",
+             isObfuscated: false]
+        }
+        def out = new File(bundleMeta.get().asFile, "META-INF/jarjar/metadata.json")
+        out.parentFile.mkdirs()
+        out.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson([jars: jars]))
+    }
+}
+
+tasks.named("jar", Jar) {
+    from(bundleDir) { include "*.jar"; into "META-INF/jarjar" }
+    from(epochBundleMetadata)
+}
