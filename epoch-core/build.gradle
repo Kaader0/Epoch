@@ -56,6 +56,9 @@ neoForge {
             client()
             // Comma-separated list of namespaces to load gametests from. Empty = all namespaces.
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            // Skip the menus: open (or create) this world at startup. See client/DevTestWorld.java.
+            systemProperty 'epoch.testWorld', 'Epoch Test'
+            programArguments.addAll '--username', 'Dev'
         }
 
         server {
@@ -216,3 +219,40 @@ tasks.named("jar", Jar) {
     from(bundleDir) { include "*.jar"; into "META-INF/jarjar" }
     from(epochBundleMetadata)
 }
+
+// ---------------------------------------------------------------------------
+// Dev client: runClient first rebuilds the mods in ../mods that changed since their last build, then copies
+// every mod jar (../build/mods) and every addon jar you drop in ../addons into run/mods. Epoch Core itself runs
+// from source, so the game you test is the same set of mods players get.
+// ---------------------------------------------------------------------------
+def gitBash = new File("C:/Program Files/Git/bin/bash.exe")
+var buildChangedMods = tasks.register("buildChangedMods", Exec) {
+    group = "epoch"
+    description = "Rebuilds only the mods in ../mods whose files changed since their jar in ../build/mods."
+    workingDir = file("..")
+    commandLine((gitBash.exists() ? gitBash.path : "bash"), "tools/build-all.sh", "--changed")
+    // The mods' own Gradle wrappers need a JDK; give them the one running this build.
+    environment "JAVA_HOME", System.getProperty("java.home")
+}
+
+// Only one test client at a time: close the one still open from the last run (it also locks run/mods on Windows).
+var closeOldClient = tasks.register("closeOldClient", Exec) {
+    group = "epoch"
+    onlyIf { System.getProperty("os.name").startsWith("Windows") }
+    commandLine "powershell", "-NoProfile", "-Command",
+        "Get-CimInstance Win32_Process -Filter \"name='java.exe' or name='javaw.exe'\" | " +
+        "Where-Object { \$_.CommandLine -like '*${projectDir.path}*clientRunVmArgs*' } | " +
+        "ForEach-Object { Stop-Process -Id \$_.ProcessId -Force }"
+}
+
+var syncRunMods = tasks.register("syncRunMods", Sync) {
+    dependsOn closeOldClient
+    group = "epoch"
+    description = "Copies the built mods and the addons into run/mods."
+    dependsOn buildChangedMods
+    from("../build/mods") { include "*.jar" }
+    from("../addons") { include "*.jar" }
+    into "run/mods"
+}
+
+tasks.matching { it.name == "runClient" }.configureEach { dependsOn syncRunMods }

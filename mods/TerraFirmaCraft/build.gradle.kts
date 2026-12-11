@@ -19,7 +19,8 @@ val jeiVersion: String = "19.25.0.321"
 val patchouliVersion: String = "1.21.1-92-NEOFORGE"
 
 val modId: String = "tfc"
-val modVersion: String = System.getenv("VERSION") ?: "0.0.0-indev"
+// Epoch: upstream falls back to 0.0.0-indev, which addons that need a minimum TFC version reject.
+val modVersion: String = System.getenv("VERSION") ?: "4.2.16-indev"
 val modJavaVersion: String = "21"
 val modIsInCI: Boolean = !modVersion.contains("-indev")
 val modDataOutput: String = "src/generated/resources"

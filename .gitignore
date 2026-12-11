@@ -1,4 +1,9 @@
 # Jars collected by tools/build-all.sh
 /build/
-.idea/
+.idea/*
+# Shared: the list of Gradle projects (epoch-core and every mod) IntelliJ links on open.
+!.idea/gradle.xml
 .gradle/
+
+# Addon jars (see addons/README.txt)
+/addons/*.jar
