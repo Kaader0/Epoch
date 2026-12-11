@@ -41,6 +41,8 @@ MODS=(
 )
 
 # Libraries a mod needs at runtime that are not in its own jar: name | URL.
+# Mods we do not edit that the game needs: never bundled, only downloaded into addons/ (next to Patchouli and the
+# other addons) so the test client has them. Players install these separately.
 LIBS=(
   # GemRender (NTM's fast machine renderer) also brings the Flywheel that Create runs on; see mods/Create/build.gradle.
   "GemRender|https://cursemaven.com/curse/maven/gemrender-1735539/10182064/gemrender-1735539-10182064.jar"
@@ -64,7 +66,7 @@ done
 
 for entry in "${LIBS[@]}"; do
   IFS='|' read -r name url <<<"$entry"
-  [ -f "$OUT/$name.jar" ] || curl -fsSL -o "$OUT/$name.jar" "$url"
+  [ -f "addons/$name.jar" ] || curl -fsSL -o "addons/$name.jar" "$url"
 done
 [ $CHANGED = 1 ] && exit 0
 

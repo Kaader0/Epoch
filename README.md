@@ -22,9 +22,18 @@ inside it (NeoForge jar-in-jar) and keeps its own mod id (`create`, `tfc`, `hbm`
 | `mods/TFC-Ore-Washing/` | TFC Ore Washing | no public source: decompiled from the 1.1.7 release jar | Academic Free License 3.0 |
 | `mods/smallships/` | Small Ships (Architectury: only `neoforge/` matters) | talhanation/smallships `1.21.1` | none stated |
 
+The Epoch jar holds only the mods above, the ones we edit. Everything else is a separate jar installed next to it:
+
+| Required mod | Needed by | Get it |
+|---|---|---|
+| Patchouli 1.21.1-93 | TerraFirmaCraft | [Modrinth](https://modrinth.com/mod/patchouli) |
+| Kotlin for Forge 5.13.0 | SuperbWarfare | [Modrinth](https://modrinth.com/mod/kotlin-for-forge) |
+| Universal Mod Core 1.3.2, Track API 1.3 | Immersive Railroading | [teamopenindustry.cc maven](https://teamopenindustry.cc/maven/) |
+| GemRender 0.2.0 | Create (runs on GemRender's Flywheel), NTM machine rendering | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gemrender) |
+
+`tools/build-all.sh` downloads all but Patchouli into `addons/` (exact links in its `LIBS` list).
 Addons we do **not** edit (Astikor Carts TFC, TFC Aged Alcohol, TFC Support Indicator, TFC Hot or Not,
-Better Prospecting TFC, Macaw's, Macaw's for TFC Reborn, Corpse) are not in this repo. They are installed
-next to the Epoch jar. **Patchouli** (TFC needs it) must also be installed next to the Epoch jar.
+Better Prospecting TFC, Macaw's, Macaw's for TFC Reborn, Corpse) are not in this repo either; put them in `addons/`.
 
 Each mod keeps its own Gradle build, because they use different Gradle versions and build plugins.
 Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on the glue.
@@ -37,7 +46,7 @@ Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on 
   Upstream generates them from `src/recipes` on Minecraft 26.1, which we do not build. Edit the JSON directly.
 - Immersive Railroading is a UMC mod. Its build files were generated once with `UMCSetup.jar 1.21.1-neoforge`
   and are committed; do not run the setup again (it deletes `ImmersiveRailroadingIntegration/`). It needs
-  Universal Mod Core and Track API at runtime, which `tools/build-all.sh` downloads and bundles.
+  Universal Mod Core and Track API at runtime (separate jars, see above).
 - DragonRise:Reforge and TFC Ore Washing were decompiled (Vineflower) because their authors publish no
   source. The code builds into the same classes as the release jars, but comments and some local variable
   names are lost. Credit their authors (listed in each `neoforge.mods.toml`) in any release.
