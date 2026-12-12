@@ -31,9 +31,18 @@ The Epoch jar holds only the mods above, the ones we edit. Everything else is a 
 | Universal Mod Core 1.3.2, Track API 1.3 | Immersive Railroading | [teamopenindustry.cc maven](https://teamopenindustry.cc/maven/) |
 | GemRender 0.2.0 | Create (runs on GemRender's Flywheel), NTM machine rendering | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gemrender) |
 
-`tools/build-all.sh` downloads all but Patchouli into `addons/` (exact links in its `LIBS` list).
-Addons we do **not** edit (Astikor Carts TFC, TFC Aged Alcohol, TFC Support Indicator, TFC Hot or Not,
-Better Prospecting TFC, Macaw's, Macaw's for TFC Reborn, Corpse) are not in this repo either; put them in `addons/`.
+Addons we do **not** edit, also separate jars:
+
+| Addon | Needs |
+|---|---|
+| Astikor Carts TFC 1.2.4 | AstikorCarts Redux, TFC Registry API |
+| TFC Aged Alcohol 3.1, Precision Prospecting 2.1, Macaw's for TFC Reborn 1.1.0 | TFC (Macaw's also Patchouli) |
+| TFC Hot or Not 1.2 | TFC Registry API |
+| TFC Support Indicator 1.0.7 | Jade |
+| Corpse 1.1.22 | nothing |
+
+`tools/build-all.sh` downloads every one of these into `addons/` (exact links in its `LIBS` list), and so does the
+Epoch Client run. To add a mod, add its link to `LIBS`.
 
 Each mod keeps its own Gradle build, because they use different Gradle versions and build plugins.
 Open a single mod folder in IntelliJ to work on it, or `epoch-core/` to work on the glue.

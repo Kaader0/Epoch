@@ -50,6 +50,19 @@ LIBS=(
   # Immersive Railroading runs on Universal Mod Core and Track API (versions from its build.gradle).
   "UniversalModCore|https://teamopenindustry.cc/maven/cam72cam/universalmodcore/UniversalModCore/1.21.1-neoforge-1.3.2-18c2ae0/UniversalModCore-1.21.1-neoforge-1.3.2-18c2ae0.jar"
   "TrackAPI|https://teamopenindustry.cc/maven/trackapi/TrackAPI/1.21.1-neoforge-1.3/TrackAPI-1.21.1-neoforge-1.3.jar"
+  # TFC addons and other mods for the pack.
+  "Patchouli|https://cursemaven.com/curse/maven/patchouli-306770/7730942/patchouli-306770-7730942.jar"   # guide books (TFC needs it)
+  "AstikorCartsTFC|https://cursemaven.com/curse/maven/astikor-carts-tfc-844019/8054123/astikor-carts-tfc-844019-8054123.jar"
+  "TFCAgedAlcohol|https://cursemaven.com/curse/maven/tfc-aged-alcohol-880532/7172822/tfc-aged-alcohol-880532-7172822.jar"
+  "TFCSupportIndicator|https://cursemaven.com/curse/maven/tfc-support-indicator-1195624/7699998/tfc-support-indicator-1195624-7699998.jar"
+  "TFCHotOrNot|https://cursemaven.com/curse/maven/tfc-hot-or-not-499096/7342480/tfc-hot-or-not-499096-7342480.jar"
+  "PrecisionProspecting|https://cursemaven.com/curse/maven/precision-prospecting-700638/8672142/precision-prospecting-700638-8672142.jar"
+  "MacawsTFC|https://cursemaven.com/curse/maven/macaws-for-terrafirmacraft-reborn-1669399/8740467/macaws-for-terrafirmacraft-reborn-1669399-8740467.jar"
+  "Corpse|https://cursemaven.com/curse/maven/corpse-316582/9289316/corpse-316582-9289316.jar"
+  # Needed by the addons above.
+  "TFCRegistryAPI|https://cursemaven.com/curse/maven/tfc-registry-api-1396119/7324760/tfc-registry-api-1396119-7324760.jar"   # Astikor Carts TFC, Hot or Not
+  "AstikorCartsRedux|https://cursemaven.com/curse/maven/astikor-carts-redux-916493/8590778/astikor-carts-redux-916493-8590778.jar"   # Astikor Carts TFC
+  "Jade|https://cursemaven.com/curse/maven/jade-324717/8591319/jade-324717-8591319.jar"   # Support Indicator
 )
 
 for entry in "${MODS[@]}"; do
