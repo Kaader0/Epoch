@@ -26,20 +26,25 @@ The Epoch jar holds only the mods above, the ones we edit. Everything else is a 
 
 | Required mod | Needed by | Get it |
 |---|---|---|
-| Patchouli 1.21.1-93 | TerraFirmaCraft | [Modrinth](https://modrinth.com/mod/patchouli) |
+| Patchouli 1.21.1-93 | TerraFirmaCraft | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/patchouli) |
 | Kotlin for Forge 5.13.0 | SuperbWarfare | [Modrinth](https://modrinth.com/mod/kotlin-for-forge) |
 | Universal Mod Core 1.3.2, Track API 1.3 | Immersive Railroading | [teamopenindustry.cc maven](https://teamopenindustry.cc/maven/) |
 | GemRender 0.2.0 | Create (runs on GemRender's Flywheel), NTM machine rendering | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gemrender) |
 
 Addons we do **not** edit, also separate jars:
 
-| Addon | Needs |
-|---|---|
-| Astikor Carts TFC 1.2.4 | AstikorCarts Redux, TFC Registry API |
-| TFC Aged Alcohol 3.1, Precision Prospecting 2.1, Macaw's for TFC Reborn 1.1.0 | TFC (Macaw's also Patchouli) |
-| TFC Hot or Not 1.2 | TFC Registry API |
-| TFC Support Indicator 1.0.7 | Jade |
-| Corpse 1.1.22 | nothing |
+| Addon | Needs | Get it |
+|---|---|---|
+| Astikor Carts TFC 1.2.4 | AstikorCarts Redux, TFC Registry API | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/astikor-carts-tfc) |
+| TFC Aged Alcohol 3.1 | TFC | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-aged-alcohol) |
+| TFC Support Indicator 1.0.7 | Jade | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-support-indicator) |
+| TFC Hot or Not 1.2 | TFC Registry API | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-hot-or-not) |
+| Precision Prospecting 2.1 | TFC | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/precision-prospecting) |
+| Macaw's for TFC Reborn 1.1.0 | TFC, Patchouli | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/macaws-for-terrafirmacraft-reborn) |
+| Corpse 1.1.22 | nothing | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/corpse) |
+| AstikorCarts Redux 1.2.4 | (needed by Astikor Carts TFC) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/astikor-carts-redux) |
+| TFC Registry API 1.2 | (needed by Astikor Carts TFC, Hot or Not) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-registry-api) |
+| Jade 15.10.6 | (needed by TFC Support Indicator) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jade) |
 
 `tools/build-all.sh` downloads every one of these into `addons/` (exact links in its `LIBS` list), and so does the
 Epoch Client run. To add a mod, add its link to `LIBS`.
