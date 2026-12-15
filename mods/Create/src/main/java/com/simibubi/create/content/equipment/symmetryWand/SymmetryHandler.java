@@ -47,6 +47,8 @@ public class SymmetryHandler {
 
 	@SubscribeEvent(priority = EventPriority.LOWEST)
 	public static void onBlockPlaced(EntityPlaceEvent event) {
+		if (true) // EPOCH: Wand of Symmetry is disabled
+			return;
 		if (event.getLevel()
 			.isClientSide())
 			return;
@@ -61,6 +63,8 @@ public class SymmetryHandler {
 
 	@SubscribeEvent(priority = EventPriority.LOWEST)
 	public static void onBlockDestroyed(BreakEvent event) {
+		if (true) // EPOCH: Wand of Symmetry is disabled
+			return;
 		if (event.getLevel()
 			.isClientSide())
 			return;

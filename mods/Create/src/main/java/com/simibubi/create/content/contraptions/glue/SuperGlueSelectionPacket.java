@@ -23,6 +23,8 @@ public record SuperGlueSelectionPacket(BlockPos from, BlockPos to) implements Se
 
 	@Override
 	public void handle(ServerPlayer player) {
+		if (true) // EPOCH: Super Glue is disabled, no new glue can be applied
+			return;
 		if (!player.canInteractWithBlock(to, 2))
 			return;
 		if (!to.closerThan(from, 25))

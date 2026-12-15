@@ -1,6 +1,7 @@
 package com.epoch.epochcore;
 
 import com.mojang.logging.LogUtils;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import org.slf4j.Logger;
 
@@ -12,4 +13,10 @@ import org.slf4j.Logger;
 public class EpochCore {
     public static final String MODID = "epochcore";
     public static final Logger LOGGER = LogUtils.getLogger();
+
+    public EpochCore(IEventBus modBus) {
+        EpochRegistry.register(modBus);
+        com.epoch.epochcore.metal.EpochFluids.register(modBus);
+        com.epoch.epochcore.geology.EpochOres.register(modBus);
+    }
 }

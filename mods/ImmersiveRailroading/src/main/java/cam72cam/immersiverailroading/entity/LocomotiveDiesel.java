@@ -1,6 +1,13 @@
 package cam72cam.immersiverailroading.entity;
 
+import com.hbm.inventory.fluid.FluidType;
+import com.hbm.inventory.fluid.Fluids;
+import com.hbm.items.machine.IItemFluidId;
+import com.hbm.tileentity.machine.MachineFluidContainerIO;
+import com.hbm.tileentity.machine.TileEntityMachineDiesel;
+
 import cam72cam.immersiverailroading.Config;
+import cam72cam.immersiverailroading.epoch.LocoFuelMenu;
 import cam72cam.immersiverailroading.library.GuiTypes;
 import cam72cam.immersiverailroading.library.KeyTypes;
 import cam72cam.immersiverailroading.library.ModelComponentType;
@@ -91,10 +98,60 @@ public class LocomotiveDiesel extends Locomotive {
 	@Override
 	public boolean openGui(Player player) {
 		if (!getDefinition().isCabCar() && player.hasPermission(Permissions.LOCOMOTIVE_CONTROL)) {
-			GuiTypes.DIESEL_LOCOMOTIVE.open(player, this);
+			// EPOCH: NTM-style fuel GUI (fuel container + fluid identifier + tank)
+			LocoFuelMenu.open(player.internal, this);
 			return true;
 		}
 		return false;
+	}
+
+	/*
+	 * EPOCH: diesel locomotives burn HBM's Nuclear Tech fuels, the same ones the NTM diesel generator burns.
+	 * Slots (ntm.items): 0/1 fluid identifier in/out, 2/3 full fuel container in / empty out.
+	 */
+	@Override
+	public boolean usesNtmFluids() {
+		return true;
+	}
+
+	@Override
+	public boolean acceptsNtmFluid(FluidType fluid) {
+		return fluid != null && TileEntityMachineDiesel.getHEFromFuel(fluid) > 0;
+	}
+
+	@Override
+	public int getInventorySize() {
+		return 0; // the fuel slots are in ntm.items
+	}
+
+	@Override
+	protected void tickNtmItems() {
+		// Identifier: only accepted if it names a fuel.
+		net.minecraft.world.item.ItemStack id = ntm.items.getStackInSlot(0);
+		if (id.getItem() instanceof IItemFluidId identifier
+				&& acceptsNtmFluid(identifier.getType(null, 0, 0, 0, id))) {
+			ntm.tank.setType(ntm.items, 0, 1);
+		}
+		// Container: an empty tank takes the container's fluid, but only if it is a fuel.
+		if (ntm.tank.getFill() == 0 && !ntm.tank.isStrict()) {
+			MachineFluidContainerIO.identify(ntm.tank, ntm.items, 2);
+			if (!acceptsNtmFluid(ntm.tank.getFluid())) {
+				ntm.tank.resetTank();
+			}
+		}
+		if (acceptsNtmFluid(ntm.tank.getFluid())) {
+			MachineFluidContainerIO.load(ntm.tank, ntm.items, 2, 3);
+		}
+	}
+
+	/** Burn value of the NTM fuel in the tank, on IR's scale: NTM diesel = 200 (IR's diesel value). */
+	private float ntmBurnTime() {
+		long fuel = TileEntityMachineDiesel.getHEFromFuel(ntm.tank.getFluid());
+		long diesel = TileEntityMachineDiesel.getHEFromFuel(Fluids.DIESEL);
+		if (fuel <= 0) {
+			return 0;
+		}
+		return diesel <= 0 ? 200 : 200f * fuel / diesel;
 	}
 
 	/*
@@ -223,9 +280,14 @@ public class LocomotiveDiesel extends Locomotive {
 		
 		if (this.getLiquidAmount() > 0 && isRunning()) {
 			float consumption = Math.abs(getThrottle()) + 0.05f;
-			float burnTime = getDefinition().getOverriddenFuels().getOrDefault(this.getLiquid(), 0);
-			if (burnTime == 0) {
-				burnTime = BurnUtil.getBurnTime(this.getLiquid());
+			float burnTime;
+			if (usesNtmFluids()) {
+				burnTime = ntmBurnTime(); // EPOCH
+			} else {
+				burnTime = getDefinition().getOverriddenFuels().getOrDefault(this.getLiquid(), 0);
+				if (burnTime == 0) {
+					burnTime = BurnUtil.getBurnTime(this.getLiquid());
+				}
 			}
 			if (burnTime == 0) {
 				burnTime = 200;
@@ -236,7 +298,11 @@ public class LocomotiveDiesel extends Locomotive {
 
 			while (internalBurn < 0 && this.getLiquidAmount() > 0) {
 				internalBurn += burnTime;
-				theTank.drain(new FluidStack(theTank.getContents().getFluid(), 1), false);
+				if (usesNtmFluids()) {
+					ntm.tank.setFill(Math.max(0, ntm.tank.getFill() - 1)); // EPOCH
+				} else {
+					theTank.drain(new FluidStack(theTank.getContents().getFluid(), 1), false);
+				}
 			}
 			
 			consumption *= 100;

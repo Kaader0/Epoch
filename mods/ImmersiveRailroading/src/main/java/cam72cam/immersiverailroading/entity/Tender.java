@@ -11,6 +11,12 @@ import cam72cam.mod.entity.Player;
 import cam72cam.mod.fluid.Fluid;
 
 public class Tender extends CarTank {
+	// EPOCH: tenders keep IR's normal water tank, only tank cars use NTM fluids.
+	@Override
+	public boolean usesNtmFluids() {
+		return false;
+	}
+
 	@Override
 	public TenderDefinition getDefinition() {
 		return super.getDefinition(TenderDefinition.class);

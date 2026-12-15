@@ -60,6 +60,8 @@ public class SuperGlueHandler {
 	}
 
 	public static void glueInOffHandAppliesOnBlockPlace(EntityPlaceEvent event, BlockPos pos, Player placer) {
+		if (true) // EPOCH: Super Glue is disabled
+			return;
 		ItemStack itemstack = placer.getOffhandItem();
 		AttributeInstance reachAttribute = placer.getAttribute(Attributes.BLOCK_INTERACTION_RANGE);
 		if (!AllItems.SUPER_GLUE.isIn(itemstack) || reachAttribute == null)

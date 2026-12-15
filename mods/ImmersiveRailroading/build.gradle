@@ -117,6 +117,12 @@ dependencies {
     umcShade 'de.poizy:luaj-ir:3.1.1'
 }
 
+// EPOCH: tank cars use HBM's Nuclear Tech fluids (src/main/java/cam72cam/immersiverailroading/epoch).
+// Build ../NTM-Continuum and ../Golem-Core first (tools/build-all.sh does); they are at runtime in the Epoch jar.
+dependencies {
+    compileOnly files('../../build/mods/NTM-Continuum.jar', '../../build/mods/Golem-Core.jar')
+}
+
 apply from: 'ImmersiveRailroadingIntegration/dependencies.gradle'
 
 jar {

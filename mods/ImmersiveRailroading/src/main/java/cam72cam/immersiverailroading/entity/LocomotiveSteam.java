@@ -64,10 +64,39 @@ public class LocomotiveSteam extends Locomotive {
 	@Override
 	public boolean openGui(Player player) {
 		if (!getDefinition().isCabCar() && player.hasPermission(Permissions.LOCOMOTIVE_CONTROL)) {
-			GuiTypes.STEAM_LOCOMOTIVE.open(player, this);
+			// EPOCH: NTM-style GUI (water container + tank + firebox slots)
+			cam72cam.immersiverailroading.epoch.LocoFuelMenu.open(player.internal, this);
 			return true;
 		}
 		return false;
+	}
+
+	/*
+	 * EPOCH: water comes in through NTM containers (water canisters, tanks, buckets ...), slot 0 in,
+	 * slot 1 out. It can only go in: nothing empties the boiler into a container.
+	 * The boiler keeps IR's own water tank, NTM's water is the same fluid.
+	 */
+	@Override
+	protected void checkInvent() {
+		if (getWorld().isClient || !this.isBuilt() || cargoItems.getSlotCount() < 2) {
+			return;
+		}
+		int space = theTank.getCapacity() - theTank.getContents().getAmount();
+		if (space <= 0 || cargoItems.get(0).isEmpty()) {
+			return;
+		}
+		com.hbm.inventory.NTMItemHandler slots = new com.hbm.inventory.NTMItemHandler(2);
+		slots.setStackInSlot(0, cargoItems.get(0).internal().copy());
+		slots.setStackInSlot(1, cargoItems.get(1).internal().copy());
+		com.hbm.inventory.fluid.tank.FluidTankNTM water =
+				new com.hbm.inventory.fluid.tank.FluidTankNTM(com.hbm.inventory.fluid.Fluids.WATER, space);
+		water.setTankTypeByIdentifier(com.hbm.inventory.fluid.Fluids.WATER);
+		com.hbm.tileentity.machine.MachineFluidContainerIO.load(water, slots, 0, 1);
+		if (water.getFill() > 0) {
+			theTank.fill(new FluidStack(Fluid.WATER, water.getFill()), false);
+			cargoItems.setUnchecked(0, new ItemStack(slots.getStackInSlot(0)));
+			cargoItems.setUnchecked(1, new ItemStack(slots.getStackInSlot(1)));
+		}
 	}
 
 	public float getBoilerTemperature() {

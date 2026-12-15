@@ -166,6 +166,14 @@ sourceSets.main.resources.srcDir generateModMetadata
 // To avoid having to run "generateModMetadata" manually, make it run on every project reload
 neoForge.ideSyncTask generateModMetadata
 
+// Epoch: mods Epoch Core links together (the tank car loading station uses NTM pipes and IR tank cars).
+// They come from ../build/mods and ../addons (tools/build-all.sh builds and downloads them first) and are
+// in the game at runtime, so they are only needed to compile.
+dependencies {
+    compileOnly files('../build/mods/NTM-Continuum.jar', '../build/mods/Golem-Core.jar',
+            '../build/mods/ImmersiveRailroading.jar', '../addons/UniversalModCore.jar')
+}
+
 // Example configuration to allow publishing using the maven-publish plugin
 publishing {
     publications {
@@ -236,6 +244,23 @@ var buildChangedMods = tasks.register("buildChangedMods", Exec) {
 }
 
 // Only one test client at a time: close the one still open from the last run (it also locks run/mods on Windows).
+// Epoch Core compiles against the jars in ../build/mods, so rebuild the changed mods before compiling it.
+tasks.named("compileJava") { dependsOn buildChangedMods }
+
+// Epoch geology (the TFC ores in com.epoch.epochcore.geology): its ~670 models, textures, recipes, veins and tags
+// are made by src/geology/gen_geology.py and kept in one zip, unpacked into the jar here. Files with the same path
+// in src/main/resources win.
+tasks.named("processResources", ProcessResources) {
+    from(zipTree("src/geology/geology_resources.zip")) {
+        duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    }
+    // TFC ingot pile textures (tfc:block/metal/smooth|block/<metal>) for every c:ingots/<metal> TFC has none for:
+    // NTM, Create, Superb Warfare and vanilla ingots, recoloured from TFC's silver. Made by src/geology/gen_ingot_piles.py.
+    from(zipTree("src/geology/ingot_piles.zip")) {
+        duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    }
+}
+
 var closeOldClient = tasks.register("closeOldClient", Exec) {
     group = "epoch"
     onlyIf { System.getProperty("os.name").startsWith("Windows") }

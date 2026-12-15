@@ -101,6 +101,7 @@ public class ImmersiveRailroading extends ModCore.Mod {
 				IRBlocks.register();
 				IRItems.register();
 				GuiTypes.register();
+				cam72cam.immersiverailroading.epoch.NtmTankCarRegistry.register(); // EPOCH: NTM tank car menu
 				DamageTypes.register();
 
 				Command.register(new IRCommand());
@@ -133,6 +134,7 @@ public class ImmersiveRailroading extends ModCore.Mod {
 	public void clientEvent(ModEvent event) {
 		switch (event) {
 			case CONSTRUCT:
+				cam72cam.immersiverailroading.epoch.NtmTankCarClient.register(); // EPOCH: NTM tank car screen
 				BlockRender.register(IRBlocks.BLOCK_RAIL, RailBaseModel::getModel, TileRail.class);
 				BlockRender.register(IRBlocks.BLOCK_RAIL_GAG, RailBaseModel::getModel, TileRailGag.class);
 				BlockRender.register(IRBlocks.BLOCK_RAIL_PREVIEW, RailPreviewRender::render, TileRailPreview.class);
