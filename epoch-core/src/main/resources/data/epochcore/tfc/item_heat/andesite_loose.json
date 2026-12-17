@@ -1,0 +1,11 @@
+{
+  "ingredient": [
+    {
+      "item": "tfc:rock/loose/andesite"
+    },
+    {
+      "item": "tfc:rock/mossy_loose/andesite"
+    }
+  ],
+  "heat_capacity": 1.9047621
+}

@@ -1,0 +1,8 @@
+{
+  "gui_hover": {
+    "sounds": [ "epochcore:gui_hover" ]
+  },
+  "gui_click": {
+    "sounds": [ "epochcore:gui_click" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": { "item": "hbm:plate_steel" },
+    "D": { "item": "hbm:fluid_duct_neo" },
+    "V": { "item": "hbm:fluid_valve" },
+    "I": { "tag": "c:ingots/steel" }
+  },
+  "pattern": [
+    "PDP",
+    "DVD",
+    "IPI"
+  ],
+  "result": { "count": 1, "id": "epochcore:tank_car_station" }
+}

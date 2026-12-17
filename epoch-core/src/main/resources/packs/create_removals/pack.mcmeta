@@ -1,0 +1,90 @@
+{
+  "pack": {
+    "description": "Epoch: removes and replaces Create features (loaded on top of every mod)",
+    "pack_format": 48
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "create",
+        "path": "advancement/(anvil_plough|cardboard|cardboard_armor|cardboard_armor_trim|contraption_actors|crafter_lazy_000|deployer|diving_suit_lava|extendo_grip|extendo_grip_dual|fist_bump|hose_pulley|hose_pulley_lava|linked_controller|mechanical_crafter|portable_storage_interface|potato_cannon|potato_cannon_collide|pulley_maxed|self_deploying|super_glue)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "advancement/recipes/combat/crafting/appliances/(netherite_backtank|netherite_backtank_from_netherite|netherite_diving_boots|netherite_diving_boots_from_netherite|netherite_diving_helmet|netherite_diving_helmet_from_netherite)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "advancement/recipes/misc/crafting/(tree_fertilizer)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "advancement/recipes/misc/crafting/appliances/(book|cardboard_boots|cardboard_chestplate|cardboard_helmet|cardboard_leggings|cardboard_sword|item_frame|linked_controller|name_tag|tree_fertilizer)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "advancement/recipes/misc/crafting/kinetics/(deployer|elevator_pulley|hose_pulley|mechanical_bearing|mechanical_crafter|mechanical_drill|mechanical_harvester|mechanical_plough|portable_storage_interface|rope_pulley|super_glue)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "advancement/recipes/misc/crafting/logistics/(redstone_link)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "advancement/recipes/misc/crafting/materials/(bound_cardboard_block|cardboard_block|cardboard_from_block|cardboard_from_bound_block|experience_block|experience_nugget_from_block)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "advancement/recipes/misc/crafting/schematics/(schematicannon)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "neoforge/biome_modifier/(zinc_ore)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/crafting/(tree_fertilizer)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/crafting/appliances/(book|cardboard_boots|cardboard_chestplate|cardboard_helmet|cardboard_leggings|cardboard_sword|item_frame|linked_controller|name_tag|netherite_backtank|netherite_backtank_from_netherite|netherite_diving_boots|netherite_diving_boots_from_netherite|netherite_diving_helmet|netherite_diving_helmet_from_netherite|tree_fertilizer)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/crafting/kinetics/(deployer|elevator_pulley|hose_pulley|mechanical_bearing|mechanical_crafter|mechanical_drill|mechanical_harvester|mechanical_plough|portable_storage_interface|rope_pulley|super_glue)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/crafting/logistics/(redstone_link)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/crafting/materials/(bound_cardboard_block|cardboard_block|cardboard_from_block|cardboard_from_bound_block|experience_block|experience_nugget_from_block)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/crafting/schematics/(schematicannon)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/deploying/.*"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/item_application/(bound_cardboard_inworld)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/mechanical_crafting/.*"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/pressing/(cardboard)\\.json"
+      },
+      {
+        "namespace": "create",
+        "path": "recipe/sequenced_assembly/(precision_mechanism|track)\\.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "create:sleepers"
+    },
+    "N": [
+      {
+        "tag": "c:nuggets/iron"
+      },
+      {
+        "tag": "c:nuggets/zinc"
+      }
+    ]
+  },
+  "pattern": [
+    "N",
+    "S",
+    "N"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:track"
+  }
+}

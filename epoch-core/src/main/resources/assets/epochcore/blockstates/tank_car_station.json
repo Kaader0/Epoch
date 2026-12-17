@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "unloading=false": { "model": "epochcore:block/tank_car_station_loading" },
+    "unloading=true": { "model": "epochcore:block/tank_car_station_unloading" }
+  }
+}
