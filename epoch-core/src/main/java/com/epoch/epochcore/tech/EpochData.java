@@ -105,6 +105,7 @@ public class EpochData extends SavedData {
         } else {
             PlayerInfo p = player(id);
             if (p.intel < t.cost()) return "Needs " + (int) t.cost() + " intelligence.";
+            p.intel -= t.cost();
             p.techs.add(techId);
         }
         setDirty();

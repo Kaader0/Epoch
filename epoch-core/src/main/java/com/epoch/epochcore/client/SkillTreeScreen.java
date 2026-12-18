@@ -291,7 +291,7 @@ public class SkillTreeScreen extends Screen {
         List<Component> lines = new ArrayList<>();
         lines.add(Component.literal(t.name()).withStyle(ChatFormatting.GOLD));
         if (!t.description().isEmpty()) lines.add(Component.literal(t.description()).withStyle(ChatFormatting.GRAY));
-        lines.add(Component.literal((t.isCountry() ? "Research cost: " : "Needs intelligence: ") + (int) t.cost()));
+        lines.add(Component.literal((t.isCountry() ? "Research cost: " : "Costs intelligence: ") + (int) t.cost()));
         for (String req : t.requires()) {
             Tech r = Tech.ALL.get(req);
             if (r == null) continue;
