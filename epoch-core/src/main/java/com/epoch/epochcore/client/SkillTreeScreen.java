@@ -447,6 +447,16 @@ public class SkillTreeScreen extends Screen {
         this.minecraft.setScreen(parent);
     }
 
+    /** The menu key closes every Epoch menu (Minecraft does not pass keybinds on while a screen is open). */
+    @Override
+    public boolean keyPressed(int keyCode, int scanCode, int modifiers) {
+        if (EpochKeybinds.OPEN_EPOCH_MENU.matches(keyCode, scanCode)) {
+            this.minecraft.setScreen(null);
+            return true;
+        }
+        return super.keyPressed(keyCode, scanCode, modifiers);
+    }
+
     @Override
     public boolean isPauseScreen() {
         return false;

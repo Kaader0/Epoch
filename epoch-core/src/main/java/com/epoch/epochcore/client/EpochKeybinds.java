@@ -36,10 +36,9 @@ public class EpochKeybinds {
         while (OPEN_EPOCH_MENU.consumeClick()) {
             Minecraft minecraft = Minecraft.getInstance();
 
+            // Closing is in the screens' keyPressed: keybinds do not fire while a screen is open.
             if (minecraft.screen == null) {
                 minecraft.setScreen(new EpochScreen());
-            } else if (minecraft.screen instanceof EpochScreen) {
-                minecraft.setScreen(null);
             }
         }
     }
