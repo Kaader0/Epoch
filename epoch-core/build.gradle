@@ -171,7 +171,8 @@ neoForge.ideSyncTask generateModMetadata
 // in the game at runtime, so they are only needed to compile.
 dependencies {
     compileOnly files('../build/mods/NTM-Continuum.jar', '../build/mods/Golem-Core.jar',
-            '../build/mods/ImmersiveRailroading.jar', '../addons/UniversalModCore.jar')
+            '../build/mods/ImmersiveRailroading.jar', '../addons/UniversalModCore.jar',
+            '../build/mods/TerraFirmaCraft.jar')
 }
 
 // Example configuration to allow publishing using the maven-publish plugin

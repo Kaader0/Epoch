@@ -1,6 +1,19 @@
 package com.epoch.epochcore.client;
 
+import com.epoch.epochcore.tech.Tech;
+import com.epoch.epochcore.tech.TechSync;
 import com.mojang.blaze3d.systems.RenderSystem;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import net.minecraft.ChatFormatting;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.network.PacketDistributor;
 
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
@@ -155,7 +168,7 @@ public class SkillTreeScreen extends Screen {
         renderContent(graphics, mouseX, mouseY);
     }
 
-    /** The right side. This is where the actual skill nodes will be drawn. */
+    /** The right side: the tech nodes of the selected category, from techs.json. */
     private void renderContent(GuiGraphics graphics, int mouseX, int mouseY) {
         int cx = sx(CONTENT.x);
         int cy = sy(CONTENT.y);
@@ -166,9 +179,146 @@ public class SkillTreeScreen extends Screen {
 
         String title = (tab == Tab.COUNTRY ? "Country" : "Player") + " - " + selected.label;
         graphics.drawCenteredString(this.font, title, cx + cw / 2, cy + 8, 0xFFE8C66A);
-        graphics.drawCenteredString(this.font, "Tree coming soon", cx + cw / 2, cy + 24, 0xFF9A8F80);
+
+        TechSync s = TechSync.client;
+        if (tab == Tab.COUNTRY && s.nation().isEmpty()) {
+            graphics.drawCenteredString(this.font, "You are not in a nation.", cx + cw / 2, cy + 30, 0xFF9A8F80);
+            graphics.drawCenteredString(this.font, "/nation create <name> or /nation join <name>", cx + cw / 2, cy + 42, 0xFF9A8F80);
+            graphics.disableScissor();
+            return;
+        }
+        if (tab == Tab.COUNTRY) {
+            graphics.drawCenteredString(this.font, s.nation(), cx + cw / 2, cy + 20, 0xFFFFFFFF);
+        }
+
+        Map<Tech, Box> nodes = layout();
+        Tech hovered = null;
+
+        // Lines first, from each prerequisite in this category to the tech that needs it.
+        for (var e : nodes.entrySet()) {
+            for (String req : e.getKey().requires()) {
+                Box from = nodes.get(Tech.ALL.get(req));
+                if (from == null) continue;
+                Box to = e.getValue();
+                int x0 = sx(from.x + from.w), y0 = sy(from.y + NODE_ICON / 2), x1 = sx(to.x), y1 = sy(to.y + NODE_ICON / 2);
+                int mid = (x0 + x1) / 2;
+                int color = has(req) ? 0xFFE8C66A : 0xFF5A5040;
+                graphics.fill(x0, y0, mid + 1, y0 + 1, color);
+                graphics.fill(mid, Math.min(y0, y1), mid + 1, Math.max(y0, y1) + 1, color);
+                graphics.fill(mid, y1, x1, y1 + 1, color);
+            }
+        }
+
+        for (var e : nodes.entrySet()) {
+            Tech t = e.getKey();
+            Box b = e.getValue();
+            Box icon = new Box(b.x, b.y, NODE_ICON, NODE_ICON);
+            Box banner = new Box(b.x + NODE_ICON, b.y + 4, b.w - NODE_ICON, NODE_ICON - 8);
+            boolean done = has(t.id());
+            boolean researching = t.id().equals(s.researching());
+            boolean open = t.requires().stream().allMatch(this::has);
+            int border = done ? 0xFFE8C66A : researching ? 0xFF6AB0E8 : open ? 0xFFFFFFFF : 0xFF5A5040;
+
+            // ponytail: plain boxes until we have the circle + banner node frame as a PNG.
+            fill(graphics, banner, 0xFF1A1C24);
+            outline(graphics, banner, border);
+            fill(graphics, icon, 0xFF1A1C24);
+            outline(graphics, icon, border);
+
+            Item item = BuiltInRegistries.ITEM.get(ResourceLocation.tryParse(t.icon()));
+            graphics.renderItem(new ItemStack(item == Items.AIR ? Items.PAPER : item),
+                    (sx(icon.x) + sx(icon.x + icon.w)) / 2 - 8, (sy(icon.y) + sy(icon.y + icon.h)) / 2 - 8);
+
+            // Name, shrunk to fit the banner.
+            int bw = sx(banner.x + banner.w) - sx(banner.x) - 6;
+            float textScale = Math.min(1f, bw / (float) Math.max(1, this.font.width(t.name())));
+            graphics.pose().pushPose();
+            graphics.pose().translate(sx(banner.x) + 4, (sy(banner.y) + sy(banner.y + banner.h)) / 2f - 4 * textScale, 200);
+            graphics.pose().scale(textScale, textScale, 1);
+            graphics.drawString(this.font, t.name(), 0, 0, done ? 0xFFE8C66A : open ? 0xFFFFFFFF : 0xFF8A8070, false);
+            graphics.pose().popPose();
+
+            if (researching) {
+                int x0 = sx(banner.x), x1 = sx(banner.x + banner.w), y = sy(banner.y + banner.h) + 1;
+                graphics.fill(x0, y, x1, y + 2, 0xFF303030);
+                graphics.fill(x0, y, x0 + (int) ((x1 - x0) * Math.min(1, s.progress() / t.cost())), y + 2, 0xFF6AB0E8);
+            }
+            if (b.contains(toImgX(mouseX), toImgY(mouseY))) hovered = t;
+        }
 
         graphics.disableScissor();
+        if (hovered != null) graphics.renderComponentTooltip(this.font, tooltip(hovered), mouseX, mouseY);
+    }
+
+    // Node size in image pixels: a square icon, then the name banner. Columns follow the prerequisites.
+    private static final int NODE_ICON = 22;
+    private static final int NODE_W = 96;
+    private static final int COL_W = 102;
+    private static final int ROW_H = 32;
+
+    /** Where each tech of the selected category goes: one column per step of prerequisites. */
+    private Map<Tech, Box> layout() {
+        String tree = tab == Tab.COUNTRY ? "country" : "player";
+        String category = selected.name().toLowerCase();
+        Map<Tech, Box> nodes = new LinkedHashMap<>();
+        Map<Integer, Integer> rows = new HashMap<>();
+        for (Tech t : Tech.ALL.values()) {
+            if (!t.tree().equals(tree) || !t.category().equals(category)) continue;
+            int col = depth(t, category);
+            int row = rows.merge(col, 1, Integer::sum) - 1;
+            nodes.put(t, new Box(CONTENT.x + 6 + col * COL_W, CONTENT.y + 34 + row * ROW_H, NODE_W, NODE_ICON));
+        }
+        return nodes;
+    }
+
+    private static int depth(Tech t, String category) {
+        int d = 0;
+        for (String req : t.requires()) {
+            Tech r = Tech.ALL.get(req);
+            if (r != null && r.category().equals(category) && r.tree().equals(t.tree())) d = Math.max(d, depth(r, category) + 1);
+        }
+        return d;
+    }
+
+    /** Whether this client's player (or their nation, for country techs) has the tech. */
+    private boolean has(String id) {
+        Tech t = Tech.ALL.get(id);
+        if (t == null) return false;
+        return t.isCountry() ? TechSync.client.nationTechs().contains(id) : TechSync.client.techs().contains(id);
+    }
+
+    private List<Component> tooltip(Tech t) {
+        List<Component> lines = new ArrayList<>();
+        lines.add(Component.literal(t.name()).withStyle(ChatFormatting.GOLD));
+        if (!t.description().isEmpty()) lines.add(Component.literal(t.description()).withStyle(ChatFormatting.GRAY));
+        lines.add(Component.literal((t.isCountry() ? "Research cost: " : "Needs intelligence: ") + (int) t.cost()));
+        for (String req : t.requires()) {
+            Tech r = Tech.ALL.get(req);
+            if (r == null) continue;
+            lines.add(Component.literal((has(req) ? "✔ " : "✘ ") + r.name() + (r.isCountry() ? " (country)" : " (player)"))
+                    .withStyle(has(req) ? ChatFormatting.GREEN : ChatFormatting.RED));
+        }
+        TechSync s = TechSync.client;
+        if (has(t.id())) {
+            lines.add(Component.literal(t.isCountry() ? "Researched" : "Learned").withStyle(ChatFormatting.GREEN));
+        } else if (t.id().equals(s.researching())) {
+            double left = s.rate() > 0 ? (t.cost() - s.progress()) / s.rate() : Double.POSITIVE_INFINITY;
+            lines.add(Component.literal("Researching: " + (int) s.progress() + " / " + (int) t.cost()
+                    + (Double.isInfinite(left) ? " (no intelligence)" : ", " + (long) Math.ceil(left) + " s left"))
+                    .withStyle(ChatFormatting.AQUA));
+        } else {
+            lines.add(Component.literal(t.isCountry() ? "Click to research" : "Click to learn").withStyle(ChatFormatting.YELLOW));
+        }
+        return lines;
+    }
+
+    /** The tech node under the mouse, or null. */
+    private Tech nodeAt(double imgX, double imgY) {
+        if (tab == Tab.COUNTRY && TechSync.client.nation().isEmpty()) return null;
+        for (var e : layout().entrySet()) {
+            if (e.getValue().contains(imgX, imgY)) return e.getKey();
+        }
+        return null;
     }
 
     private void drawInfo(GuiGraphics graphics, Box box, String value) {
@@ -201,6 +351,12 @@ public class SkillTreeScreen extends Screen {
                 switchTab(Tab.PLAYER);
                 return true;
             }
+            Tech node = nodeAt(imgX, imgY);
+            if (node != null && !has(node.id())) {
+                EpochSounds.click();
+                PacketDistributor.sendToServer(new TechSync.Start(node.id()));
+                return true;
+            }
             for (Category c : tab.categories) {
                 if (c.box.contains(imgX, imgY)) {
                     EpochSounds.click();
@@ -224,7 +380,7 @@ public class SkillTreeScreen extends Screen {
                 return c;
             }
         }
-        return null;
+        return nodeAt(imgX, imgY);
     }
 
     private void switchTab(Tab newTab) {
@@ -232,9 +388,9 @@ public class SkillTreeScreen extends Screen {
         selected = newTab.categories[0];
     }
 
-    // ---------------------------------------------------------------- data (placeholders)
+    // ---------------------------------------------------------------- data
 
-    // TODO: read these from the player / country data once it exists.
+    // TODO: eras and tiers once they exist.
     private String getEra() {
         return "Stone Age";
     }
@@ -245,13 +401,13 @@ public class SkillTreeScreen extends Screen {
     }
 
     // Intel the player has.
-    private int getIntel() {
-        return 0;
+    private long getIntel() {
+        return (long) TechSync.client.intel();
     }
 
-    // Intel the country produces each second.
-    private int getIntelPerSecond() {
-        return 0;
+    // Intel the country produces each second: sum of its members' intel / 5000.
+    private String getIntelPerSecond() {
+        return String.format("%.2f", TechSync.client.rate());
     }
 
     // ---------------------------------------------------------------- helpers

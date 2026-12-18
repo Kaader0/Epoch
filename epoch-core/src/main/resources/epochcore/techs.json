@@ -1,0 +1,30 @@
+{
+  "_comment": [
+    "Every technology of both trees. tree: country or player. category: production, military, society (country) or skills, politics (player).",
+    "cost: country = nation intelligence the research needs (nation makes sum(player intelligence) / 5000 per second);",
+    "      player  = intelligence the player must have to learn it (it is not spent).",
+    "requires: ids of other techs, from either tree. A player tech that requires a country tech needs the player's nation to have it.",
+    "intelBonus: country techs only, extra intelligence members earn (0.1 = +10%).",
+    "icon: item shown in the node. The nodes below are placeholders until the real tree is written."
+  ],
+  "techs": [
+    { "id": "metallurgy", "name": "Metallurgy", "tree": "country", "category": "production", "cost": 100,
+      "icon": "tfc:metal/ingot/copper", "description": "Lets your country build forges." },
+    { "id": "iron_production", "name": "Iron Production", "tree": "country", "category": "production", "cost": 500,
+      "requires": ["metallurgy"], "icon": "tfc:metal/ingot/wrought_iron", "description": "Bloomeries and wrought iron." },
+
+    { "id": "firearms_production", "name": "Firearms Production", "tree": "country", "category": "military", "cost": 2000,
+      "requires": ["iron_production"], "icon": "minecraft:crossbow", "description": "Guns and gunpowder." },
+
+    { "id": "writing", "name": "Writing", "tree": "country", "category": "society", "cost": 150,
+      "intelBonus": 0.1, "icon": "minecraft:writable_book", "description": "Members earn 10% more intelligence." },
+
+    { "id": "pottery", "name": "Pottery", "tree": "player", "category": "skills", "cost": 10,
+      "icon": "tfc:ceramic/vessel", "description": "Clay vessels and molds." },
+    { "id": "metalworking", "name": "Metalworking", "tree": "player", "category": "skills", "cost": 50,
+      "requires": ["pottery", "metallurgy"], "icon": "tfc:metal/hammer/copper", "description": "Work in your country's forges." },
+
+    { "id": "leadership", "name": "Leadership", "tree": "player", "category": "politics", "cost": 25,
+      "icon": "minecraft:bell", "description": "The first step to founding a settlement." }
+  ]
+}

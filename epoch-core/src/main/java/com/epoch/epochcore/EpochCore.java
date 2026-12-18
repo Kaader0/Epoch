@@ -18,5 +18,6 @@ public class EpochCore {
         EpochRegistry.register(modBus);
         com.epoch.epochcore.metal.EpochFluids.register(modBus);
         com.epoch.epochcore.geology.EpochOres.register(modBus);
+        modBus.addListener(com.epoch.epochcore.tech.TechServer::registerPayloads);
     }
 }
